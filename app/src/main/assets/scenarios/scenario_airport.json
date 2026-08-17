@@ -1,0 +1,1066 @@
+{
+  "id": "scenario_airport",
+  "title": "How to Speak English at the Airport",
+  "subtitle": "Check in, navigate security, find your gate, handle delays, and manage transit.",
+  "category": "Travel & Transport",
+  "difficulty": "Beginner / Intermediate",
+  "estimatedMinutes": 25,
+  "iconName": "flight",
+  "imageResName": "img_airport_scenario",
+  "sortOrder": 2,
+  "prerequisiteScenarioId": "scenario_restaurant",
+  "content": {
+    "situationIntro": {
+      "title": "Navigating International Airports & Flights in English",
+      "location": "Airport Terminal / Security / Departure Gate / Transit Desk",
+      "description": "Comprehensive practical course for airport navigation: locating airline check-in desks, checking in luggage, understanding baggage weight limits, requesting aisle vs window seats, presenting passports and visa documents, navigating security checkpoints (removing laptops, liquids), locating departure gates, understanding flight delay and gate change announcements, inquiring about connecting transit flights, dealing with lost luggage, and asking airport staff for help.",
+      "communicationGoals": [
+        "Find check-in counters and present passport, visa, and booking confirmation documents",
+        "Check in luggage, inquire about baggage weight limits, and handle excess baggage fees",
+        "Express seat preferences (window, aisle, extra legroom) politely at check-in",
+        "Understand security screening instructions (removing laptops, belts, shoes, liquids)",
+        "Ask directions to boarding gates, restrooms, lounge areas, and currency exchange desks",
+        "Comprehend departure board status terms: 'Boarding', 'Delayed', 'Cancelled', 'Gate Changed'",
+        "Inquire about connecting transit flights and handle delayed connections or lost baggage"
+      ],
+      "culturalTips": [
+        "Airport agents process thousands of travelers; state your questions clearly, concisely, and directly.",
+        "Always hold your passport, ticket confirmation, and boarding pass ready before reaching counters or security lines.",
+        "Security staff instructions ('Laptops out', 'Shoes off') must be followed promptly and quietly.",
+        "Liquids in hand luggage are typically restricted to containers of 100ml (3.4 oz) or less in a clear plastic bag."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Finding Check-in Desk & Inquiring",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, where is the check-in counter for Emirates?",
+            "textBn": "ক্ষমা করবেন, এমিরেটসের চেক-ইন কাউন্টারটি কোথায়?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, এমিরেটসের চেক-ইন কাউন্টারটি কোথায়?",
+              "hi": "माफ कीजियेगा, अमीरात का चेक-इन काउंटर कहाँ है?",
+              "es": "Disculpe, ¿dónde está el mostrador de facturación de Emirates?",
+              "ar": "معذرة، أين مكتب تسجيل الوصول لشركة طيران الإمارات؟",
+              "fr": "Excusez-moi, où se trouve le comptoir d'enregistrement d'Emirates ?",
+              "de": "Entschuldigung, wo ist der Check-in-Schalter von Emirates?"
+            }
+          },
+          {
+            "textEn": "Which terminal does flight EK 202 depart from?",
+            "textBn": "ফ্লাইট EK 202 কোন টার্মিনাল থেকে ছাড়বে?",
+            "translations": {
+              "bn": "ফ্লাইট EK 202 কোন টার্মিনাল থেকে ছাড়বে?",
+              "hi": "उड़ान EK 202 किस टर्मिनल से रवाना होती है?",
+              "es": "¿De qué terminal sale el vuelo EK 202?",
+              "ar": "من أي مبنى ركاب تغادر الرحلة EK 202؟",
+              "fr": "De quel terminal part le vol EK 202 ?",
+              "de": "Von welchem Terminal fliegt Flug EK 202 ab?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Check-in Desk & Baggage Handling",
+        "exampleSentences": [
+          {
+            "textEn": "Here is my passport and booking confirmation.",
+            "textBn": "এই যে আমার পাসপোর্ট এবং বুকিং কনফার্মেশন।",
+            "translations": {
+              "bn": "এই যে আমার পাসপোর্ট এবং বুকিং কনফার্মেশন।",
+              "hi": "यह मेरा पासपोर्ट और बुकिंग पुष्टि है।",
+              "es": "Aquí tiene mi pasaporte y confirmación de reserva.",
+              "ar": "إليك جواز سفري وتأكيد الحجز.",
+              "fr": "Voici mon passeport et ma confirmation de réservation.",
+              "de": "Hier ist mein Reisepass und meine Buchungsbestätigung."
+            }
+          },
+          {
+            "textEn": "I have two bags to check in and one carry-on bag.",
+            "textBn": "আমার চেক-ইন করার জন্য ২টি ব্যাগ এবং ১টি ক্যারেজ ব্যাগ আছে।",
+            "translations": {
+              "bn": "আমার চেক-ইন করার জন্য ২টি ব্যাগ এবং ১টি ক্যারেজ ব্যাগ আছে।",
+              "hi": "मेरे पास चेक-इन के लिए दो बैग और एक हैंड बैग है।",
+              "es": "Tengo dos maletas para facturar y una maleta de mano.",
+              "ar": "لدي حقيبتان لتسجيلهما وحقيبة يد واحدة.",
+              "fr": "J'ai deux bagages à enregistrer et un bagage à main.",
+              "de": "Ich habe zwei Gepäckstücke zum Einchecken und ein Handgepäckstück."
+            }
+          },
+          {
+            "textEn": "Could I get an aisle seat, please?",
+            "textBn": "আমাকে কি আইল সিট (প্যাসেজের পাশের সিট) দেওয়া যাবে?",
+            "translations": {
+              "bn": "আমাকে কি আইল সিট (প্যাসেজের পাশের সিট) দেওয়া যাবে?",
+              "hi": "क्या मुझे आइल सीट मिल सकती है, कृपया?",
+              "es": "¿Podría darme un asiento de pasillo, por favor?",
+              "ar": "هل يمكنني الحصول على مقعد على الممر، من فضلك؟",
+              "fr": "Puis-je avoir un siège côté couloir, s'il vous plaît ?",
+              "de": "Könnte ich bitte einen Gangplatz bekommen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Security Checkpoints & Directions",
+        "exampleSentences": [
+          {
+            "textEn": "Is this the line for international security screening?",
+            "textBn": "এটা কি আন্তর্জাতিক সিকিউরিটি চেকিংয়ের লাইন?",
+            "translations": {
+              "bn": "এটা কি আন্তর্জাতিক সিকিউরিটি চেকিংয়ের লাইন?",
+              "hi": "क्या यह अंतरराष्ट्रीय सुरक्षा जांच की लाइन है?",
+              "es": "¿Es esta la fila para el control de seguridad internacional?",
+              "ar": "هل هذا هو طابور التفتيش الأمني الدولي؟",
+              "fr": "Est-ce la file d'attente pour le contrôle de sécurité international ?",
+              "de": "Ist das die Schlange für die internationale Sicherheitskontrolle?"
+            }
+          },
+          {
+            "textEn": "Excuse me, where can I find Gate B12?",
+            "textBn": "ক্ষমা করবেন, B12 নম্বর গেটটি কোথায় পাব?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, B12 নম্বর গেটটি কোথায় পাব?",
+              "hi": "माफ कीजियेगा, गेट B12 कहाँ मिलेगा?",
+              "es": "Disculpe, ¿dónde puedo encontrar la Puerta B12?",
+              "ar": "معذرة، أين يمكنني العثور على البوابة B12؟",
+              "fr": "Excusez-moi, où puis-je trouver la porte B12 ?",
+              "de": "Entschuldigung, wo finde ich Gate B12?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Flight Status & Connection Transit",
+        "exampleSentences": [
+          {
+            "textEn": "Has flight BA 142 been delayed?",
+            "textBn": "ফ্লাইট BA 142 কি বিলম্বিত হয়েছে?",
+            "translations": {
+              "bn": "ফ্লাইট BA 142 কি বিলম্বিত হয়েছে?",
+              "hi": "क्या उड़ान BA 142 में देरी हुई है?",
+              "es": "¿Se ha retrasado el vuelo BA 142?",
+              "ar": "هل تم تأخير الرحلة BA 142؟",
+              "fr": "Le vol BA 142 a-t-il été retardé ?",
+              "de": "Hat der Flug BA 142 Verspätung?"
+            }
+          },
+          {
+            "textEn": "I have a connecting flight to Paris in one hour. Where do I go?",
+            "textBn": "এক ঘন্টার মধ্যে প্যারিসে আমার কানেক্টিং ফ্লাইট আছে। আমি কোথায় যাব?",
+            "translations": {
+              "bn": "এক ঘন্টার মধ্যে প্যারিসে আমার কানেক্টিং ফ্লাইট আছে। আমি কোথায় যাব?",
+              "hi": "एक घंटे में पेरिस के लिए मेरी कनेक्टिंग फ्लाइट है। मुझे कहाँ जाना चाहिए?",
+              "es": "Tengo un vuelo de conexión a París en una hora. ¿A dónde voy?",
+              "ar": "لدي رحلة متابعة إلى باريس خلال ساعة واحدة. أين أذهب؟",
+              "fr": "J'ai un vol de correspondance pour Paris dans une heure. Où dois-je aller ?",
+              "de": "Ich habe in einer Stunde einen Anschlussflug nach Paris. Wo muss ich hin?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "av1",
+        "word": "Boarding pass",
+        "ipa": "/ˈbɔː.dɪŋ ˌpɑːs/",
+        "meaning": "Official document granting permission to enter the airplane.",
+        "exampleSentence": "Please have your boarding pass and passport open for inspection.",
+        "translations": {
+          "bn": "বোর্ডিং পাস (বিমানে ওঠার পাস)",
+          "hi": "बोर्डिंग पास",
+          "es": "Tarjeta de embarque",
+          "ar": "بطاقة صعود الطائرة",
+          "fr": "Carte d'embarquement",
+          "de": "Bordkarte"
+        }
+      },
+      {
+        "id": "av2",
+        "word": "Check-in counter",
+        "ipa": "/ˈtʃek.ɪn ˌkaʊn.tər/",
+        "meaning": "The desk where you show documents and drop off bags.",
+        "exampleSentence": "The check-in counter opens three hours before departure.",
+        "translations": {
+          "bn": "চেক-ইন কাউন্টার",
+          "hi": "चेক-इन काउंटर",
+          "es": "Mostrador de facturación",
+          "ar": "مكتب تسجيل الوصول",
+          "fr": "Comptoir d'enregistrement",
+          "de": "Check-in-Schalter"
+        }
+      },
+      {
+        "id": "av3",
+        "word": "Carry-on luggage",
+        "ipa": "/ˈkær.i.ɒn ˈlʌɡ.ɪdʒ/",
+        "meaning": "Small bags you carry into the airplane cabin yourself.",
+        "exampleSentence": "Is this trolley bag suitable as carry-on luggage?",
+        "translations": {
+          "bn": "সাথে নেওয়ার ছোট ব্যাগ (ক্যাবিন ব্যাগেজ)",
+          "hi": "साथ ले जाने वाला सामान",
+          "es": "Equipaje de mano",
+          "ar": "أمتعة اليد",
+          "fr": "Bagage à main",
+          "de": "Handgepäck"
+        }
+      },
+      {
+        "id": "av4",
+        "word": "Gate",
+        "ipa": "/ɡeɪt/",
+        "meaning": "The specific area in the terminal where passengers board the plane.",
+        "exampleSentence": "Your flight is boarding at Gate 14.",
+        "translations": {
+          "bn": "বোর্ডিং গেট",
+          "hi": "बोर्डिंग गेट",
+          "es": "Puerta de embarque",
+          "ar": "بوابة صعود الطائرة",
+          "fr": "Porte d'embarquement",
+          "de": "Flugsteig / Gate"
+        }
+      },
+      {
+        "id": "av5",
+        "word": "Delayed / Cancelled",
+        "ipa": "/dɪˈleɪd/ , /ˈkæn.səld/",
+        "meaning": "Pushed back to a later time / called off entirely.",
+        "exampleSentence": "Due to fog, the flight has been delayed by 90 minutes.",
+        "translations": {
+          "bn": "বিলম্বিত / বাতিল",
+          "hi": "विलंबित / रद्द",
+          "es": "Retrasado / Cancelado",
+          "ar": "متأخر / ملغى",
+          "fr": "Retardé / Annulé",
+          "de": "Verspätet / Annulliert"
+        }
+      },
+      {
+        "id": "av6",
+        "word": "Connecting flight",
+        "ipa": "/kəˈnek.tɪŋ flaɪt/",
+        "meaning": "A flight requiring a change of aircraft at an intermediate airport.",
+        "exampleSentence": "Will my luggage be checked through to my connecting flight?",
+        "translations": {
+          "bn": "কানেক্টিং বা ট্রানজিট ফ্লাইট",
+          "hi": "कनेक्टिंग फ्लाइट",
+          "es": "Vuelo de conexión",
+          "ar": "رحلة متابعة",
+          "fr": "Vol de correspondance",
+          "de": "Anschlussflug"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "ae1",
+        "expression": "Where is the check-in desk for Qatar Airways?",
+        "contextNote": "Locating check-in area.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "কাতার এয়ারওয়েজের চেক-ইন কাউন্টারটি কোথায়?",
+          "hi": "कतार एयरवेज का चेक-इन काउंटर कहाँ है?",
+          "es": "¿Dónde está el mostrador de facturación de Qatar Airways?",
+          "ar": "أين مكتب تسجيل الوصول للخطوط القطرية؟",
+          "fr": "Où se trouve le comptoir d'enregistrement de Qatar Airways ?",
+          "de": "Wo ist der Check-in-Schalter von Qatar Airways?"
+        }
+      },
+      {
+        "id": "ae2",
+        "expression": "Could I get a window seat, please?",
+        "contextNote": "Seating preference request.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমাকে কি জানালার পাশের সিট দেওয়া যাবে?",
+          "hi": "क्या मुझे खिड़की के पास वाली सीट मिल सकती है?",
+          "es": "¿Podría darme un asiento de ventanilla, por favor?",
+          "ar": "هل يمكنني الحصول على مقعد بجانب النافذة، من فضلك؟",
+          "fr": "Puis-je avoir un siège côté fenêtre, s'il vous plaît ?",
+          "de": "Könnte ich bitte einen Fensterplatz bekommen?"
+        }
+      },
+      {
+        "id": "ae3",
+        "expression": "Where can I find Gate B12?",
+        "contextNote": "Gate direction request.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "B12 নম্বর গেটটি কোথায় পাব?",
+          "hi": "गेट B12 कहाँ मिलेगा?",
+          "es": "¿Dónde puedo encontrar la Puerta B12?",
+          "ar": "أين يمكنني العثور على البوابة B12؟",
+          "fr": "Où puis-je trouver la porte B12 ?",
+          "de": "Wo finde ich Gate B12?"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "Where can I find + [Gate / Location]?",
+        "usageExplanation": "Standard formula for requesting directions inside terminal buildings.",
+        "examples": [
+          {
+            "textEn": "Where can I find Gate 15?",
+            "textBn": "১৫ নম্বর গেটটি কোথায় পাব?",
+            "translations": {
+              "bn": "১৫ নম্বর গেটটি কোথায় পাব?",
+              "hi": "गेट 15 कहाँ मिलेगा?",
+              "es": "¿Dónde puedo encontrar la Puerta 15?",
+              "ar": "أين يمكنني العثور على البوابة 15؟",
+              "fr": "Où puis-je trouver la porte 15 ?",
+              "de": "Wo finde ich Gate 15?"
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "asb1",
+        "prompt": "Build a sentence requesting an aisle seat at check-in.",
+        "scrambledChunks": [
+          "Could I get",
+          "an aisle seat,",
+          "please?"
+        ],
+        "correctSentence": "Could I get an aisle seat, please?",
+        "nativeHint": {
+          "bn": "আমি কি একটি আইল সিট পেতে পারি?",
+          "hi": "क्या मुझे गलियारे वाली सीट मिल सकती है?",
+          "es": "¿Podría darme un asiento de pasillo, por favor?",
+          "ar": "هل يمكنني الحصول على مقعد بجانب الممر، من فضلك؟",
+          "fr": "Pourrais-je avoir un siège côté couloir, s'il vous plaît ?",
+          "de": "Könnte ich bitte einen Gangplatz bekommen?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["window", "ticket", "gate"],
+        "patternReference": "Could I get + [Item] + please?"
+      },
+      {
+        "id": "asb2",
+        "prompt": "Hand over your passport and booking confirmation to the agent.",
+        "scrambledChunks": [
+          "Here is my passport",
+          "and booking",
+          "confirmation."
+        ],
+        "correctSentence": "Here is my passport and booking confirmation.",
+        "nativeHint": {
+          "bn": "এই নিন আমার পাসপোর্ট এবং বুকিং নিশ্চিতকরণ।",
+          "hi": "यह रहा मेरा पासपोर्ट और बुकिंग पुष्टि।",
+          "es": "Aquí está mi pasaporte y la confirmación de la reserva.",
+          "ar": "تفضل جواز سفري وتأكيد الحجز الخاص بي.",
+          "fr": "Voici mon passeport et ma confirmation de réservation.",
+          "de": "Hier sind mein Reisepass und meine Buchungsbestätigung."
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["ticket", "bag", "show"],
+        "patternReference": "Here is my + [Items]"
+      },
+      {
+        "id": "asb3",
+        "prompt": "Ask the passenger how many bags they are checking in.",
+        "scrambledChunks": [
+          "How many bags",
+          "are you checking in",
+          "today?"
+        ],
+        "correctSentence": "How many bags are you checking in today?",
+        "nativeHint": {
+          "bn": "আপনি আজ কয়টি ব্যাগ চেক-ইন করছেন?",
+          "hi": "आज आप कितने बैग चेक-इन कर रहे हैं?",
+          "es": "¿Cuántas maletas va a facturar hoy?",
+          "ar": "كم عدد الحقائب التي تشحنها اليوم؟",
+          "fr": "Combien de bagages enregistrez-vous aujourd'hui ?",
+          "de": "Wie viele Gepäckstücke geben Sie heute auf?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["carry", "ticket", "much"],
+        "patternReference": "How many + [Items] + are you + [Action]?"
+      },
+      {
+        "id": "asb4",
+        "prompt": "Ask for the boarding gate number of a flight.",
+        "scrambledChunks": [
+          "Where is",
+          "the boarding gate",
+          "for flight BA249?"
+        ],
+        "correctSentence": "Where is the boarding gate for flight BA249?",
+        "nativeHint": {
+          "bn": "ফ্লাইট BA249-এর বোর্ডিং গেটটি কোথায়?",
+          "hi": "उड़ान BA249 के लिए बोर्डिंग गेट कहां है?",
+          "es": "¿Dónde está la puerta de embarque para el vuelo BA249?",
+          "ar": "أين بوابة الصعود للرحلة BA249؟",
+          "fr": "Où se trouve la porte d'embarquement pour le vol BA249 ?",
+          "de": "Wo ist das Flugsteig für Flug BA249?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["terminal", "time", "seat"],
+        "patternReference": "Where is the + [Location] + for + [Flight]?"
+      },
+      {
+        "id": "asb5",
+        "prompt": "Inquire what time flight boarding begins.",
+        "scrambledChunks": [
+          "What time does",
+          "boarding begin",
+          "for London?"
+        ],
+        "correctSentence": "What time does boarding begin for London?",
+        "nativeHint": {
+          "bn": "লন্ডনের ফ্লাইটের বোর্ডিং কয়টায় শুরু হবে?",
+          "hi": "लंदन के लिए बोर्डिंग कितने बजे शुरू होगी?",
+          "es": "¿A qué hora comienza el embarque para Londres?",
+          "ar": "في أي وقت يبدأ الصعود إلى طائرة لندن؟",
+          "fr": "À quelle heure commence l'embarquement pour Londres ?",
+          "de": "Wann beginnt das Boarding nach London?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["flight", "leave", "gate"],
+        "patternReference": "What time does + [Action] + begin for + [Destination]?"
+      },
+      {
+        "id": "asb6",
+        "prompt": "Politely ask for a window seat near the front of the plane.",
+        "scrambledChunks": [
+          "Could I please have",
+          "a window seat",
+          "near the front?"
+        ],
+        "correctSentence": "Could I please have a window seat near the front?",
+        "nativeHint": {
+          "bn": "আমি কি সামনের দিকে জানালার পাশের একটি সিট পেতে পারি?",
+          "hi": "क्या मुझे आगे की तरफ खिड़की वाली सीट मिल सकती है?",
+          "es": "¿Podría tener un asiento de ventanilla cerca de la parte delantera?",
+          "ar": "هل يمكنني الحصول على مقعد بجانب النافذة في المقدمة؟",
+          "fr": "Pourrais-je avoir un siège côté fenêtre près de l'avant ?",
+          "de": "Könnte ich bitte einen Fensterplatz vorne bekommen?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["aisle", "back", "middle"],
+        "patternReference": "Could I please have + [Item] + near + [Location]?"
+      },
+      {
+        "id": "asb7",
+        "prompt": "Ask if baggage needs collection during layover.",
+        "scrambledChunks": [
+          "Do I need to collect",
+          "my luggage during",
+          "the layover?"
+        ],
+        "correctSentence": "Do I need to collect my luggage during the layover?",
+        "nativeHint": {
+          "bn": "লেওভারের সময় কি আমার লাগেজ সংগ্রহ করতে হবে?",
+          "hi": "क्या मुझे लेओवर के दौरान अपना सामान लेना होगा?",
+          "es": "¿Tengo que recoger mi equipaje durante la escala?",
+          "ar": "هل أحتاج إلى استلام أمتعتي أثناء فترة التوقف؟",
+          "fr": "Dois-je récupérer mes bagages pendant l'escale ?",
+          "de": "Muss ich mein Gepäck während des Zwischenstopps abholen?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["check", "flight", "transfer"],
+        "patternReference": "Do I need to + [Verb] + [Item] + during + [Event]?"
+      },
+      {
+        "id": "asb8",
+        "prompt": "Check if hand luggage meets weight and size rules.",
+        "scrambledChunks": [
+          "Is my carry-on bag",
+          "within the size and",
+          "weight limit?"
+        ],
+        "correctSentence": "Is my carry-on bag within the size and weight limit?",
+        "nativeHint": {
+          "bn": "আমার হ্যান্ডব্যাগ কি নির্ধারিত ওজন ও মাপের মধ্যে আছে?",
+          "hi": "क्या मेरा हैंडबैग आकार और वजन सीमा के भीतर है?",
+          "es": "¿Mi equipaje de mano está dentro del límite de tamaño y peso?",
+          "ar": "هل حقيبتي المحمولة ضمن حدود الحجم والوزن؟",
+          "fr": "Mon bagage à main respecte-t-il la limite de taille et de poids ?",
+          "de": "Liegt mein Handgepäck innerhalb der Größen- und Gewichtsgrenzen?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["heavy", "extra", "ticket"],
+        "patternReference": "Is my + [Item] + within + [Requirement]?"
+      },
+      {
+        "id": "asb9",
+        "prompt": "Ask which security line moves the fastest.",
+        "scrambledChunks": [
+          "Excuse me, which security",
+          "checkpoint is the",
+          "fastest?"
+        ],
+        "correctSentence": "Excuse me, which security checkpoint is the fastest?",
+        "nativeHint": {
+          "bn": "মাফ করবেন, কোন সিকিউরিটি চেকপয়েন্টটি সবচেয়ে দ্রুত?",
+          "hi": "माफ कीजिए, कौन सा सुरक्षा जांच बिंदु सबसे तेज है?",
+          "es": "Disculpe, ¿qué control de seguridad es el más rápido?",
+          "ar": "عفواً، أي نقطة تفتيش أمني هي الأسرع؟",
+          "fr": "Excusez-moi, quel point de contrôle de sécurité est le plus rapide ?",
+          "de": "Entschuldigung, welche Sicherheitskontrolle ist die schnellste?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["gate", "line", "where"],
+        "patternReference": "Excuse me, which + [Item] + is the + [Superlative]?"
+      },
+      {
+        "id": "asb10",
+        "prompt": "Instruct passenger to place electronics in the tray.",
+        "scrambledChunks": [
+          "Please place your",
+          "electronic devices in",
+          "the plastic tray."
+        ],
+        "correctSentence": "Please place your electronic devices in the plastic tray.",
+        "nativeHint": {
+          "bn": "অনুগ্রহ করে আপনার ইলেকট্রনিক ডিভাইসগুলো প্লাস্টিকের ট্রেতে রাখুন।",
+          "hi": "कृपया अपने इलेक्ट्रॉनिक उपकरण प्लास्टिक ट्रे में रखें।",
+          "es": "Por favor, coloque sus dispositivos electrónicos en la bandeja de plástico.",
+          "ar": "يرجى وضع أجهزتك الإلكترونية في الصينية البلاستيكية.",
+          "fr": "Veuillez placer vos appareils électroniques dans le bac en plastique.",
+          "de": "Bitte legen Sie Ihre elektronischen Geräte in die Plastikschale."
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["bag", "shoes", "take"],
+        "patternReference": "Please place your + [Items] + in + [Location]"
+      },
+      {
+        "id": "asb11",
+        "prompt": "Ask if a water bottle is allowed through security.",
+        "scrambledChunks": [
+          "Can I take this",
+          "water bottle through",
+          "security screening?"
+        ],
+        "correctSentence": "Can I take this water bottle through security screening?",
+        "nativeHint": {
+          "bn": "আমি কি সিকিউরিটি স্ক্রিনিং দিয়ে এই পানির বোতলটি নিতে পারব?",
+          "hi": "क्या मैं यह पानी की बोतल सुरक्षा जांच से ले जा सकता हूं?",
+          "es": "¿Puedo pasar esta botella de agua por el control de seguridad?",
+          "ar": "هل يمكنني أخذ زجاجة الماء هذه عبر التفتيش الأمني؟",
+          "fr": "Puis-je passer cette bouteille d'eau au contrôle de sécurité ?",
+          "de": "Darf ich diese Wasserflasche durch die Sicherheitskontrolle mitnehmen?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["liquid", "drink", "bag"],
+        "patternReference": "Can I take this + [Item] + through + [Checkpoint]?"
+      },
+      {
+        "id": "asb12",
+        "prompt": "Ask if a flight has been delayed or cancelled.",
+        "scrambledChunks": [
+          "Has the flight to",
+          "New York been delayed",
+          "or cancelled?"
+        ],
+        "correctSentence": "Has the flight to New York been delayed or cancelled?",
+        "nativeHint": {
+          "bn": "নিউ ইয়র্কের ফ্লাইটটি কি বিলম্বিত বা বাতিল হয়েছে?",
+          "hi": "क्या न्यूयॉर्क की उड़ान में देरी हुई है या रद्द कर दी गई है?",
+          "es": "¿El vuelo a Nueva York se ha retrasado o cancelado?",
+          "ar": "هل تأخرت رحلة نيويورك أم ألغيت؟",
+          "fr": "Le vol pour New York a-t-il été retardé ou annulé ?",
+          "de": "Wurde der Flug nach New York verspätet oder annulliert?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["late", "gate", "leave"],
+        "patternReference": "Has the flight to + [Destination] + been + [Status]?"
+      },
+      {
+        "id": "asb13",
+        "prompt": "Inquire about the nearest currency exchange booth.",
+        "scrambledChunks": [
+          "Where can I find",
+          "the nearest currency",
+          "exchange booth?"
+        ],
+        "correctSentence": "Where can I find the nearest currency exchange booth?",
+        "nativeHint": {
+          "bn": "সবচেয়ে কাছের মুদ্রা বিনিময় বুথটি কোথায় পাব?",
+          "hi": "मुझे निकटतम मुद्रा विनिमय बूथ कहां मिल सकता है?",
+          "es": "¿Dónde puedo encontrar la casa de cambio más cercana?",
+          "ar": "أين يمكنني العثور على أقرب مكتب صرافة؟",
+          "fr": "Où puis-je trouver le bureau de change le plus proche ?",
+          "de": "Wo finde ich die nächste Geldwechselstube?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["atm", "bank", "money"],
+        "patternReference": "Where can I find the nearest + [Service]?"
+      },
+      {
+        "id": "asb14",
+        "prompt": "Ask for directions to the baggage claim area.",
+        "scrambledChunks": [
+          "Could you please help",
+          "me find the baggage",
+          "claim area?"
+        ],
+        "correctSentence": "Could you please help me find the baggage claim area?",
+        "nativeHint": {
+          "bn": "লাগেজ সংগ্রহ করার স্থানটি খুঁজে পেতে কি সাহায্য করবেন?",
+          "hi": "क्या आप सामान दावा क्षेत्र खोजने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a encontrar la zona de recogida de equipaje?",
+          "ar": "هل يمكنك مساعدتي في العثور على منطقة استلام الأمتعة؟",
+          "fr": "Pourriez-vous m'aider à trouver la zone de récupération des bagages ?",
+          "de": "Könnten Sie mir bitte helfen, die Gepäckausgabe zu finden?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["exit", "customs", "show"],
+        "patternReference": "Could you please help me find + [Location]?"
+      },
+      {
+        "id": "asb15",
+        "prompt": "Report a missing bag from the carousel.",
+        "scrambledChunks": [
+          "My suitcase is missing",
+          "from carousel",
+          "number four."
+        ],
+        "correctSentence": "My suitcase is missing from carousel number four.",
+        "nativeHint": {
+          "bn": "চার নম্বর ক্যারোজেল থেকে আমার স্যুটকেসটি পাওয়া যাচ্ছে না।",
+          "hi": "चार नंबर हिंडोला से मेरा सूटकेस गायब है।",
+          "es": "Mi maleta no aparece en la cinta número cuatro.",
+          "ar": "حقيبتي مفقودة من الحزام الدائري رقم أربعة.",
+          "fr": "Ma valise est introuvable sur le tapis roulant numéro quatre.",
+          "de": "Mein Koffer fehlt auf Gepäckband Nummer vier."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["lost", "belt", "three"],
+        "patternReference": "My + [Item] + is missing from + [Location]"
+      },
+      {
+        "id": "asb16",
+        "prompt": "Ask if free Wi-Fi is available in the terminal.",
+        "scrambledChunks": [
+          "Is there free airport",
+          "Wi-Fi available in",
+          "this terminal?"
+        ],
+        "correctSentence": "Is there free airport Wi-Fi available in this terminal?",
+        "nativeHint": {
+          "bn": "এই টার্মিনালে কি বিনামূল্যে এয়ারপোর্ট ওয়াইফাই পাওয়া যাবে?",
+          "hi": "क्या इस टर्मिनल में मुफ्त एयरपोर्ट वाई-फाई उपलब्ध है?",
+          "es": "¿Hay Wi-Fi gratuito disponible en esta terminal?",
+          "ar": "هل تتوفر خدمة الواي فاي المجانية في هذا المبنى؟",
+          "fr": "Y a-t-il du Wi-Fi gratuit disponible dans ce terminal ?",
+          "de": "Gibt es in diesem Terminal kostenloses Flughafen-WLAN?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["internet", "password", "lounge"],
+        "patternReference": "Is there + [Service] + available in + [Location]?"
+      },
+      {
+        "id": "asb17",
+        "prompt": "Request urgent transit assistance for a tight connection.",
+        "scrambledChunks": [
+          "I have a connecting flight",
+          "in forty minutes,",
+          "can you assist?"
+        ],
+        "correctSentence": "I have a connecting flight in forty minutes, can you assist?",
+        "nativeHint": {
+          "bn": "চল্লিশ মিনিট পর আমার কানেক্টিং ফ্লাইট আছে, একটু সাহায্য করবেন কি?",
+          "hi": "मेरी चालीस मिनट में कनेक्टिंग फ्लाइट है, क्या आप मदद कर सकते हैं?",
+          "es": "Tengo un vuelo de conexión en cuarenta minutos, ¿puede ayudarme?",
+          "ar": "لدي رحلة متابعة بعد أربعين دقيقة، هل يمكنك المساعدة؟",
+          "fr": "J'ai un vol de correspondance dans quarante minutes, pouvez-vous m'aider ?",
+          "de": "Ich habe in vierzig Minuten einen Anschlussflug, können Sie mir helfen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["late", "gate", "run"],
+        "patternReference": "I have a + [Event] + in + [Time], can you + [Action]?"
+      },
+      {
+        "id": "asb18",
+        "prompt": "Ask for the location of the customer service desk.",
+        "scrambledChunks": [
+          "Where is the designated",
+          "customer service desk",
+          "located?"
+        ],
+        "correctSentence": "Where is the designated customer service desk located?",
+        "nativeHint": {
+          "bn": "নির্ধারিত কাস্টমার সার্ভিস ডেস্কটি কোথায় অবস্থিত?",
+          "hi": "नामित ग्राहक सेवा डेस्क कहां स्थित है?",
+          "es": "¿Dónde está ubicado el mostrador de atención al cliente?",
+          "ar": "أين يقع مكتب خدمة العملاء المخصص؟",
+          "fr": "Où se trouve le comptoir du service client désigné ?",
+          "de": "Wo befindet sich der zuständige Kundenservice-Schalter?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["help", "information", "gate"],
+        "patternReference": "Where is the designated + [Service] + located?"
+      },
+      {
+        "id": "asb19",
+        "prompt": "Request priority boarding for elderly passengers.",
+        "scrambledChunks": [
+          "We would like to request",
+          "priority boarding for",
+          "elderly passengers."
+        ],
+        "correctSentence": "We would like to request priority boarding for elderly passengers.",
+        "nativeHint": {
+          "bn": "আমরা প্রবীণ যাত্রীদের জন্য অগ্রাধিকার বোর্ডিংয়ের অনুরোধ করতে চাই।",
+          "hi": "हम बुजुर्ग यात्रियों के लिए प्राथमिकता बोर्डिंग का अनुरोध करना चाहते हैं।",
+          "es": "Nos gustaría solicitar embarque prioritario para pasajeros mayores.",
+          "ar": "نود طلب صعود أولوية للمسافرين كبار السن.",
+          "fr": "Nous aimerions demander un embarquement prioritaire pour les personnes âgées.",
+          "de": "Wir möchten Priority Boarding für ältere Fluggäste anfragen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["wheelchair", "early", "gate"],
+        "patternReference": "We would like to request + [Service] + for + [Beneficiary]"
+      },
+      {
+        "id": "asb20",
+        "prompt": "Ask the agent to reprint a lost boarding pass.",
+        "scrambledChunks": [
+          "Could you please reprint",
+          "my boarding pass because",
+          "I lost it?"
+        ],
+        "correctSentence": "Could you please reprint my boarding pass because I lost it?",
+        "nativeHint": {
+          "bn": "আমার বোর্ডিং পাসটি হারিয়ে গেছে, অনুগ্রহ করে কি পুনরায় প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप कृपया मेरा बोर्डिंग पास फिर से प्रिंट कर सकते हैं क्योंकि यह खो गया है?",
+          "es": "¿Podría reimprimir mi tarjeta de embarque porque la he perdido?",
+          "ar": "هل يمكنك إعادة طباعة بطاقة الصعود الخاصة بي لأنني فقدتها؟",
+          "fr": "Pourriez-vous réimprimer ma carte d'embarquement parce que je l'ai perdue ?",
+          "de": "Könnten Sie bitte meine Bordkarte neu ausdrucken, da ich sie verloren habe?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["ticket", "passport", "find"],
+        "patternReference": "Could you please + [Action] + because + [Reason]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "ad1",
+        "contextTitle": "Check-in Desk Interaction",
+        "lines": [
+          {
+            "speaker": "Agent",
+            "textEn": "Good morning! Passport and ticket confirmation, please?",
+            "translations": {
+              "bn": "শুভ সকাল! আপনার পাসপোর্ট ও টিকিট কনফার্মেশনটি দিন?",
+              "hi": "सुप्रभात! आपका पासपोर्ट और टिकट पुष्टि दीजिए?",
+              "es": "¡Buenos días! ¿Pasaporte y confirmación de billete, por favor?",
+              "ar": "صباح الخير! جواز السفر وتأكيد التذكرة، من فضلك؟",
+              "fr": "Bonjour ! Passeport et confirmation de billet, s'il vous plaît ?",
+              "de": "Guten Morgen! Reisepass und Ticketbestätigung, bitte?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "You",
+            "textEn": "Here you go. I have two bags to check in.",
+            "translations": {
+              "bn": "এই যে নিন। আমার ২ টি ব্যাগ চেক-ইন করতে হবে।",
+              "hi": "यह लीजिये। मेरे पास चेक-इन के लिए 2 बैग हैं।",
+              "es": "Aquí tiene. Tengo dos maletas para facturar.",
+              "ar": "تفضل. لدي حقيبتان لتسجيلهما.",
+              "fr": "Voilà. J'ai deux bagages à enregistrer.",
+              "de": "Bitteschön. Ich habe zwei Gepäckstücke zum Einchecken."
+            },
+            "isUserRole": true
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "als1",
+        "instruction": "Practice asking for gate directions.",
+        "targetPhraseEn": "Where can I find Gate 15?",
+        "phoneticHint": "weər kæn aɪ faɪnd ɡeɪt fɪfˈtiːn",
+        "translations": {
+          "bn": "১৫ নম্বর গেটটি কোথায় পাব?",
+          "hi": "गेट 15 कहाँ मिलेगा?",
+          "es": "¿Dónde puedo encontrar la Puerta 15?",
+          "ar": "أين يمكنني العثور على البوابة 15؟",
+          "fr": "Où puis-je trouver la porte 15 ?",
+          "de": "Wo finde ich Gate 15?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "amcq1",
+        "prompt": "Which document is required at the gate to board your plane?",
+        "options": [
+          "Boarding pass",
+          "Library card",
+          "Hotel receipt",
+          "Gym membership"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A boarding pass is the required document issued at check-in."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "afib1",
+        "sentenceWithBlank": "Which ___ is my flight leaving from?",
+        "options": [
+          "gate",
+          "door",
+          "street",
+          "table"
+        ],
+        "correctAnswer": "gate",
+        "explanation": "In an airport, departures are assigned to specific gates."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "aas1",
+        "prompt": "Arrange the tokens to ask for gate directions:",
+        "scrambledTokens": [
+          "find",
+          "Where can I",
+          "Gate 12?"
+        ],
+        "correctSentence": "Where can I find Gate 12?",
+        "explanation": "Question phrase (Where can I) + verb (find) + gate name (Gate 12)."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "arlr1",
+        "situationPrompt": "The check-in agent asks: 'Do you prefer a window seat or an aisle seat?'",
+        "partnerStatement": "Do you prefer a window seat or an aisle seat?",
+        "responseOptions": [
+          "An aisle seat, please.",
+          "I sleeping at home.",
+          "Where is sofa?",
+          "No seat."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "'An aisle seat, please' directly states your seating choice politely."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "amc1",
+        "incorrectPhrase": "❌ Where is aeroplane gate?",
+        "naturalPhrase": "✅ Which gate is my flight leaving from?",
+        "explanation": "'Which gate is my flight leaving from?' is natural native usage."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Check-in: Show passport, drop bags, request seat preferences ('Could I get an aisle seat?')",
+        "Security: Comply with instructions promptly",
+        "Gate Navigation: Ask directions ('Where can I find Gate 15?')",
+        "Flight Status: Watch boards for 'Boarding', 'Delayed', 'Cancelled'"
+      ],
+      "essentialVocabularyRecap": [
+        "Boarding pass",
+        "Check-in counter",
+        "Carry-on luggage",
+        "Gate",
+        "Delayed / Cancelled",
+        "Connecting flight"
+      ],
+      "topExpressionsRecap": [
+        "Where is the check-in desk for [Airline]?",
+        "Could I get a window seat, please?",
+        "Which gate is my flight leaving from?",
+        "Where can I find Gate B12?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Airport Final Mastery Test",
+      "description": "Demonstrate that you can navigate international airport situations in English.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_a1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You arrived at the airport terminal and need to find your airline counter.",
+          "partnerStatement": "Airport Info Desk Agent: Hello! How can I help you today?",
+          "prompt": "Type your question asking for the Emirates check-in counter:",
+          "expectedAnswer": "Where is the check-in counter for Emirates, please?",
+          "acceptedVariants": [
+            "Where is the check-in counter for Emirates?",
+            "Where can I find the check-in counter for Emirates?",
+            "Where is the Emirates check-in counter?",
+            "Excuse me, where is the check-in counter for Emirates?"
+          ],
+          "requiredKeywords": [
+            "check-in",
+            "emirates"
+          ],
+          "explanation": "'Where is the check-in counter for Emirates?' is the standard natural question.",
+          "nativeHint": {
+            "bn": "চেক-ইন কাউন্টারের স্থান জানতে চান"
+          }
+        },
+        {
+          "id": "fmt_a2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "At the check-in counter, you prefer a seat next to the walkway aisle.",
+          "partnerStatement": "Check-in Agent: Would you prefer a window seat or an aisle seat?",
+          "prompt": "Type your response requesting an aisle seat:",
+          "expectedAnswer": "An aisle seat, please.",
+          "acceptedVariants": [
+            "Could I get an aisle seat, please?",
+            "I'd like an aisle seat, please.",
+            "I would like an aisle seat, please.",
+            "An aisle seat please."
+          ],
+          "requiredKeywords": [
+            "aisle",
+            "seat"
+          ],
+          "explanation": "'Could I get an aisle seat, please?' or 'An aisle seat, please' is polite and natural.",
+          "nativeHint": {
+            "bn": "প্যাসেজের পাশের সিট চান"
+          }
+        },
+        {
+          "id": "fmt_a3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You passed security and need to find Gate 24.",
+          "partnerStatement": "Airport Staff Member: Hi there, do you need help finding anything?",
+          "prompt": "Type your question asking for Gate 24 directions:",
+          "expectedAnswer": "Excuse me, where can I find Gate 24?",
+          "acceptedVariants": [
+            "Where is Gate 24?",
+            "Where can I find Gate 24?",
+            "Excuse me, where is Gate 24?",
+            "How do I get to Gate 24?"
+          ],
+          "requiredKeywords": [
+            "gate",
+            "24"
+          ],
+          "explanation": "'Where can I find Gate 24?' or 'Where is Gate 24?' is the standard direction request.",
+          "nativeHint": {
+            "bn": "২৪ নম্বর গেটের পথ জিজ্ঞেস করুন"
+          }
+        },
+        {
+          "id": "fmt_a4",
+          "type": "MULTIPLE_CHOICE",
+          "situationContext": "Boarding document requirement",
+          "partnerStatement": "Gate Agent: Boarding for flight 404 is now commencing.",
+          "prompt": "Which document must you present to board the aircraft?",
+          "options": [
+            "Boarding pass",
+            "Library card",
+            "Hotel key",
+            "Gym pass"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "A boarding pass is mandatory to board an aircraft."
+        },
+        {
+          "id": "fmt_a5",
+          "type": "FILL_IN_BLANK",
+          "situationContext": "Connecting flight inquiry",
+          "prompt": "Complete: I have a ___ flight to Paris in two hours.",
+          "options": [
+            "connecting",
+            "connected",
+            "connects",
+            "connectional"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'connecting flight' refers to a transit flight transfer."
+        },
+        {
+          "id": "fmt_a6",
+          "type": "ARRANGE_SENTENCE",
+          "situationContext": "Inquiring about baggage limits",
+          "prompt": "Arrange the tokens to ask about carry-on allowance:",
+          "scrambledTokens": [
+            "carry-on luggage",
+            "How much",
+            "am I allowed?"
+          ],
+          "correctSentence": "How much carry-on luggage am I allowed?",
+          "explanation": "Question phrase (How much) + noun (carry-on luggage) + verb (am I allowed)."
+        },
+        {
+          "id": "fmt_a7",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "Your flight has been delayed by 2 hours.",
+          "partnerStatement": "Gate Announcement: Flight BA 102 to London is delayed by two hours due to weather.",
+          "prompt": "Type a question asking the gate agent about the new departure time:",
+          "expectedAnswer": "What is the new departure time, please?",
+          "acceptedVariants": [
+            "What time will the flight depart?",
+            "What is the new departure time?",
+            "What time is the new departure?",
+            "What time does the flight leave now?"
+          ],
+          "requiredKeywords": [
+            "departure",
+            "time"
+          ],
+          "explanation": "'What is the new departure time?' is standard after flight delay announcements.",
+          "nativeHint": {
+            "bn": "নতুন ছেড়ে যাওয়ার সময় জানতে চান"
+          }
+        },
+        {
+          "id": "fmt_a8",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You arrived at your destination but your checked bag didn't arrive.",
+          "partnerStatement": "Baggage Claim Officer: Hello, how can I assist you?",
+          "prompt": "Type your sentence reporting that your luggage is missing:",
+          "expectedAnswer": "My luggage is missing.",
+          "acceptedVariants": [
+            "My baggage is missing.",
+            "My bag hasn't arrived.",
+            "I can't find my luggage.",
+            "My checked bag is missing."
+          ],
+          "requiredKeywords": [
+            "luggage"
+          ],
+          "explanation": "'My luggage is missing' or 'My baggage is missing' reports lost bags clearly.",
+          "nativeHint": {
+            "bn": "আপনার ব্যাগ পাওয়া যাচ্ছে না তা জানান"
+          }
+        },
+        {
+          "id": "fmt_a9",
+          "type": "MULTIPLE_CHOICE",
+          "situationContext": "Understanding flight status terms",
+          "partnerStatement": "Departure Board shows: FLIGHT EK 202 - CANCELLED",
+          "prompt": "What does 'CANCELLED' mean?",
+          "options": [
+            "Flight is leaving early.",
+            "Flight has been called off completely.",
+            "Flight is free.",
+            "Flight is boarding now."
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "'CANCELLED' means the flight has been called off and will not operate."
+        },
+        {
+          "id": "fmt_a10",
+          "type": "FILL_IN_BLANK",
+          "situationContext": "Asking about boarding time",
+          "prompt": "Complete: What time does ___ start?",
+          "options": [
+            "boarding",
+            "boarded",
+            "boards",
+            "boarder"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'boarding' is the noun form for the passenger entering process."
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

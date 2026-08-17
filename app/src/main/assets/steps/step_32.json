@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Expressing Past Regrets with 'Wish' & 'If only' (অতীতের অনুতাপ প্রকাশ)",
+        "explanation": "অতীতে ঘটে যাওয়া কোনো কাজ নিয়ে আফসোস প্রকাশ করতে 'I wish' বা 'If only'-র পর Past Perfect (had + V3) বসে।",
+        "formula": "Subject + wish(es) + Subject + Past Perfect (had + V3)  |  If only + Subject + Past Perfect",
+        "examples": [
+          {
+            "textEn": "I wish I had studied computer science in university.",
+            "translations": {
+              "bn": "আমি যদি বিশ্ববিদ্যালয়ে কম্পিউটার সায়েন্স পড়তাম! (আফসোস)",
+              "hi": "काश मैंने विश्वविद्यालय में कंप्यूटर विज्ञान पढ़ा होता।",
+              "es": "Ojalá hubiera estudiado informática en la universidad.",
+              "ar": "أتمنى لو درست علوم الحاسوب في الجامعة.",
+              "fr": "J'aimerais avoir étudié l'informatique à l'université.",
+              "de": "Ich wünschte, ich hätte an der Universität Informatik studiert."
+            },
+            "audioPhrase": "I wish I had studied computer science in university."
+          },
+          {
+            "textEn": "If only we had reserved the hotel rooms earlier!",
+            "translations": {
+              "bn": "আমরা যদি আগে হোটেল রুম বুক করতাম!",
+              "hi": "काश हमने होटल के कमरे पहले ही बुक कर लिए होते!",
+              "es": "¡Si tan solo hubiéramos reservado las habitaciones de hotel antes!",
+              "ar": "لو أننا حجزنا الغرف في الفندق في وقت سابق!",
+              "fr": "Si seulement nous avions réservé les chambres d'hôtel plus tôt!",
+              "de": "Wenn wir nur die Hotelzimmer früher reserviert hätten!"
+            },
+            "audioPhrase": "If only we had reserved the hotel rooms earlier!"
+          },
+          {
+            "textEn": "She wishes she hadn't spent all her savings on vacation.",
+            "translations": {
+              "bn": "সে আফসোস করে যে সে তার সমস্ত সঞ্চয় ছুটিতে খরচ না করত।",
+              "hi": "वह पछताती है कि उसने अपनी सारी बचत छुट्टियों में खर्च नहीं की होती।",
+              "es": "Ella desearía no haber gastado todos sus ahorros en vacaciones.",
+              "ar": "هي تتمنى لو أنها لم تنفق كل مدخراتها في العطلة.",
+              "fr": "Elle regrette de ne pas avoir dépensé toutes ses économies en vacances.",
+              "de": "Sie wünschte, sie hätte nicht ihre gesamten Ersparnisse im Urlaub ausgegeben."
+            },
+            "audioPhrase": "She wishes she hadn't spent all her savings on vacation."
+          }
+        ]
+      },
+      {
+        "title": "2. Present Wishes with 'Wish' & 'Were' (বর্তমান অবাস্তব ইচ্ছা)",
+        "explanation": "বর্তমান কোনো পরিস্থিতি যা পরিবর্তন করতে চান কিন্তু অসম্ভব, তা প্রকাশ করতে 'I wish' + Simple Past বসে। (I-র সাথে 'was'-এর পরিবর্তে 'were' ব্যবহার করা বেশি মার্জিত)।",
+        "formula": "Subject + wish(es) + Subject + Simple Past (V2)  (I wish I were taller)",
+        "examples": [
+          {
+            "textEn": "I wish I knew how to play the piano fluently.",
+            "translations": {
+              "bn": "আমি যদি অনর্গল পিয়ানো বাজাতে জানতাম!",
+              "hi": "काश मैं धाराप्रवाह पियानो बजाना जानता।",
+              "es": "Desearía saber tocar el piano con fluidez.",
+              "ar": "أتمنى لو كنت أعرف كيف أعزف على البيانو بطلاقة.",
+              "fr": "J'aimerais savoir jouer du piano couramment.",
+              "de": "Ich wünschte, ich wüsste, wie man fließend Klavier spielt."
+            },
+            "audioPhrase": "I wish I knew how to play the piano fluently."
+          },
+          {
+            "textEn": "He wishes he were living near the beach.",
+            "translations": {
+              "bn": "সে আশা করে যে সে যদি সমুদ্রসৈকতের কাছাকাছি বাস করত।",
+              "hi": "वह चाहता है कि वह समुद्र तट के पास रह रहा होता।",
+              "es": "Él desearía estar viviendo cerca de la playa.",
+              "ar": "يتمنى لو كان يعيش بالقرب من الشاطئ.",
+              "fr": "Il aimerait vivre près de la plage.",
+              "de": "Er wünschte, er würde in der Nähe des Strandes leben."
+            },
+            "audioPhrase": "He wishes he were living near the beach."
+          },
+          {
+            "textEn": "If only I had more time to travel with my family!",
+            "translations": {
+              "bn": "আমার যদি পরিবারের সাথে ভ্রমণ করার আরও সময় থাকত!",
+              "hi": "काश मेरे पास अपने परिवार के साथ यात्रा करने के लिए अधिक समय होता!",
+              "es": "¡Si tan solo tuviera más tiempo para viajar con mi familia!",
+              "ar": "لو أن لدي المزيد من الوقت للسفر مع عائلتي!",
+              "fr": "Si seulement j'avais plus de temps pour voyager avec ma famille!",
+              "de": "Wenn ich nur mehr Zeit hätte, um mit meiner Familie zu reisen!"
+            },
+            "audioPhrase": "If only I had more time to travel with my family!"
+          }
+        ]
+      },
+      {
+        "title": "3. Mixed Conditionals: Past Cause ➔ Present Result (মিশ্র শর্তাধীন বাক্য)",
+        "explanation": "অতীতে ঘটে যাওয়া কোনো শর্তের প্রভাব যদি বর্তমানে বিদ্যমান থাকে, তবে If-clause এ Past Perfect (had + V3) এবং Main clause এ Would + Base Verb (V1) বসে।",
+        "formula": "If + Past Perfect (had + V3), Subject + would + Verb(base) + NOW",
+        "examples": [
+          {
+            "textEn": "If I had studied medicine, I would be a doctor now.",
+            "translations": {
+              "bn": "আমি যদি অতীতে চিকিৎসাশাস্ত্র পড়তাম, তবে আমি এখন একজন ডাক্তার হতাম।",
+              "hi": "अगर मैंने मेडिकल की पढ़ाई की होती, तो मैं अभी डॉक्टर होता।",
+              "es": "Si hubiera estudiado medicina, ahora sería médico.",
+              "ar": "لو درست الطب، لكنت طبيباً الآن.",
+              "fr": "Si j'avais étudié la médecine, je serais médecin maintenant.",
+              "de": "Wenn ich Medizin studiert hätte, wäre ich jetzt Arzt."
+            },
+            "audioPhrase": "If I had studied medicine, I would be a doctor now."
+          },
+          {
+            "textEn": "If he had taken the advice, he wouldn't be in trouble today.",
+            "translations": {
+              "bn": "সে যদি উপদেশটা শুনত, তবে আজকে সে বিপদে পড়ত না।",
+              "hi": "अगर उसने सलाह ली होती, तो वह आज मुसीबत में न होता।",
+              "es": "Si hubiera tomado el consejo, hoy no estaría en problemas.",
+              "ar": "لو أنه أخذ بنصيحة، لما كان في مأزق اليوم.",
+              "fr": "S'il avait suivi les conseils, il ne serait pas en difficulté aujourd'hui.",
+              "de": "Wenn er den Rat befolgt hätte, wäre er heute nicht in Schwierigkeiten."
+            },
+            "audioPhrase": "If he had taken the advice, he wouldn't be in trouble today."
+          },
+          {
+            "textEn": "If we had born in Italy, we would speak Italian fluently today.",
+            "translations": {
+              "bn": "আমরা যদি ইতালিতে জন্মগ্রহণ করতাম, তবে আজ আমরা অনর্গল ইতালীয় ভাষায় কথা বলতাম।",
+              "hi": "अगर हम इटली में पैदा हुए होते, तो आज हम धाराप्रवाह इतालवी बोलते।",
+              "es": "Si hubiéramos nacido en Italia, hoy hablaríamos italiano con fluidez.",
+              "ar": "لو ولدنا في إيطاليا، لتحدثنا الإيطالية بطلاقة اليوم.",
+              "fr": "Si nous étions nés en Italie, nous parlerions couramment italien aujourd'hui.",
+              "de": "Wenn wir in Italien geboren wären, würden wir heute fließend Italienisch sprechen."
+            },
+            "audioPhrase": "If we had born in Italy, we would speak Italian fluently today."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I wish I had studied computer science, If only reserved hotel earlier",
+      "I wish I knew play piano, If only had more time to travel",
+      "If I had studied medicine doctor now, Wouldn't be in trouble today"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which structure expresses regret about a past action using 'wish'?",
+      "options": ["Subject + wish + Simple Present", "Subject + wish + Will + V1", "Subject + wish(es) + Subject + Past Perfect (had + V3)", "Subject + wish + Is/Are + V-ing"],
+      "correctOptionIndex": 2,
+      "explanation": "'wish + Past Perfect (had + V3)' expresses regret about past events."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for a past regret: 'I wish I ______ your advice before making the investment.'",
+      "options": ["had taken", "take", "will take", "am taking"],
+      "correctOptionIndex": 0,
+      "explanation": "'had taken' expresses past regret."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete the mixed conditional sentence: 'If I had saved money last year, I ______ rich now.'",
+      "options": ["will be", "had been", "am", "would be"],
+      "correctOptionIndex": 3,
+      "explanation": "Mixed conditional past cause ➔ present result takes 'would be + now'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct sentence expressing a past regret:",
+      "options": ["I wish I accept job offer.", "I wish I had accepted that job offer last year.", "I wish I will accept job offer.", "I wish I accepting job offer."],
+      "correctOptionIndex": 1,
+      "explanation": "'I wish I had accepted...' is grammatically correct for past regrets."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the strong emphasis phrase: '______ I had listened to my parents!'",
+      "options": ["If only", "Wish that", "Unless", "Because"],
+      "correctOptionIndex": 0,
+      "explanation": "'If only' expresses strong regret or desire."
+    },
+    {
+      "id": "q6",
+      "prompt": "Choose the sentence for an impossible present wish:",
+      "options": ["I wish I knew how to speak Spanish fluently.", "I wish I know how to speak Spanish.", "I wish I will know Spanish.", "I wish I have known Spanish."],
+      "correctOptionIndex": 0,
+      "explanation": "'I wish + Simple Past (knew)' expresses a present impossible desire."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does a Mixed Conditional (Past Cause ➔ Present Result) combine?",
+      "options": ["Future cause with past result", "Past condition with a present result", "Present habit with future decision", "Scientific truth with past action"],
+      "correctOptionIndex": 1,
+      "explanation": "It connects a past action/condition (had + V3) to a current present effect (would + V1)."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct mixed conditional sentence:",
+      "options": ["If I study medicine, I am doctor now.", "If I studied medicine, I would had been doctor.", "If I study medicine, I will be doctor.", "If I had studied medicine, I would be a doctor now."],
+      "correctOptionIndex": 3,
+      "explanation": "'If I had studied (past cause)... I would be (present result)' is correct."
+    }
+  ]
+}

@@ -1,0 +1,3705 @@
+{
+  "id": "scenario_immigration",
+  "title": "How to Speak English at Airport Immigration & Customs",
+  "subtitle": "Master practical English communication during passport control, answering purpose-of-visit questions, explaining length of stay and accommodation, customs declarations, and asking officers for clarification.",
+  "category": "Travel & Transport",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 45,
+  "iconName": "flight",
+  "imageResName": "img_immigration_scenario",
+  "sortOrder": 11,
+  "prerequisiteScenarioId": "scenario_trainstation",
+  "content": {
+    "situationIntro": {
+      "title": "Airport Passport Control & Customs Clearance",
+      "location": "International Airport Arrival Hall",
+      "description": "Passing through airport immigration and customs requires knowing how to present your passport and landing card, answer questions about your travel purpose, state your length of stay and hotel address, explain your return ticket details, politely ask an officer to repeat a question if you didn't hear clearly, and declare duty-free or regulated items accurately at customs checkpoint barriers.",
+      "communicationGoals": [
+        "Present your passport, visa, and arrival card politely to the border control officer",
+        "Explain the purpose of your visit clearly (tourism, business conference, visiting family, transit)",
+        "State your intended duration of stay and name your hotel or host accommodation address",
+        "Provide return ticket details and explain your home occupation or employment status",
+        "Politely ask an officer to repeat or rephrase a question when you do not understand",
+        "Declare luggage items, agricultural products, or currency amounts accurately at customs",
+        "Ask airport staff for directions to baggage claim carousels or connecting flight gates"
+      ],
+      "culturalTips": [
+        "Have your passport, visa page, printed hotel booking, return flight ticket, and arrival landing card ready in your hand before reaching the officer counter.",
+        "Maintain direct eye contact, remain calm, and answer officer questions concisely and directly.",
+        "If you do not hear or understand a question, say: 'Pardon me, officer. Could you please repeat that?' rather than guessing.",
+        "Never use mobile phones or cameras inside the passport control security area as photography is strictly prohibited."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Presenting Passport & Stating Purpose of Visit",
+        "exampleSentences": [
+          {
+            "textEn": "Good evening, officer. Here is my passport and completed arrival landing card.",
+            "textBn": "শুভ সন্ধ্যা, অফিসার। এই নিন আমার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল ল্যান্ডিং কার্ড।",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা, অফিসার। এই নিন আমার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল ল্যান্ডিং কার্ড।",
+              "hi": "शुभ संध्या, अधिकारी। यह मेरा पासपोर्ट और भरा हुआ आगमन कार्ड है।",
+              "es": "Buenas noches, oficial. Aquí está mi pasaporte y la tarjeta de llegada completada.",
+              "ar": "مساء الخير، سيادة الضابط. إليك جواز سفري وبطاقة الوصول المكتملة.",
+              "fr": "Bonsoir, monsieur l'officier. Voici mon passeport et ma carte d'arrivée remplie.",
+              "de": "Guten Abend, Herr Offizier. Hier sind mein Reisepass und die ausgefüllte Einreisekarte."
+            }
+          },
+          {
+            "textEn": "The purpose of my visit is tourism and sightseeing for two weeks.",
+            "textBn": "আমার সফরের উদ্দেশ্য হলো দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+            "translations": {
+              "bn": "আমার সফরের উদ্দেশ্য হলো দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+              "hi": "मेरी यात्रा का उद्देश्य दो सप्ताह के लिए पर्यटन और दर्शनीय स्थलों की सैर करना है।",
+              "es": "El propósito de mi visita es el turismo y hacer turismo durante dos semanas.",
+              "ar": "الغرض من زيارتي هو السياحة ومشاهدة المعالم السياحية لمدة أسبوعين.",
+              "fr": "Le but de ma visite est le tourisme et les visites touristiques pendant deux semaines.",
+              "de": "Der Zweck meines Besuchs ist Tourismus und Sightseeing für zwei Wochen."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Explaining Duration of Stay & Accommodation",
+        "exampleSentences": [
+          {
+            "textEn": "I will be staying in London for ten days before returning home.",
+            "textBn": "আমি দেশে ফেরার আগে লন্ডনে দশ দিন থাকব।",
+            "translations": {
+              "bn": "আমি দেশে ফেরার আগে লন্ডনে দশ দিন থাকব।",
+              "hi": "मैं वापस लौटने से पहले दस दिनों के लिए लंदन में रहूंगा।",
+              "es": "Me quedaré en Londres durante diez días antes de regresar a casa.",
+              "ar": "سأقيم في لندن لمدة عشرة أيام قبل العودة إلى الوطن.",
+              "fr": "Je resterai à Londres pendant dix jours avant de rentrer chez moi.",
+              "de": "Ich werde zehn Tage in London bleiben, bevor ich nach Hause zurückkehre."
+            }
+          },
+          {
+            "textEn": "I have a confirmed hotel reservation at the Grand Central Hotel downtown.",
+            "textBn": "ডাউনটাউনের গ্র্যান্ড সেন্ট্রাল হোটেলে আমার নিশ্চিত হোটেল বুকিং রয়েছে।",
+            "translations": {
+              "bn": "ডাউনটাউনের গ্র্যান্ড সেন্ট্রাল হোটেলে আমার নিশ্চিত হোটেল বুকিং রয়েছে।",
+              "hi": "मेरे पास डाउनटाउन के ग्रैंड सेंट्रल होटल में एक पुष्ट होटल आरक्षण है।",
+              "es": "Tengo una reserva de hotel confirmada en el Grand Central Hotel en el centro.",
+              "ar": "لدي حجز فندقي مؤكد في فندق غراند سنترال وسط المدينة.",
+              "fr": "J'ai une réservation d'hôtel confirmée au Grand Central Hotel en ville.",
+              "de": "Ich habe eine bestätigte Hotelreservierung im Grand Central Hotel im Stadtzentrum."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Return Ticket & Occupation Details",
+        "exampleSentences": [
+          {
+            "textEn": "Here is my printed return flight confirmation for August twenty-fifth.",
+            "textBn": "এই নিন আমার আগস্টের ২৫ তারিখের রিটার্ন ফ্লাইটের প্রিন্ট করা কনফার্মেশন।",
+            "translations": {
+              "bn": "এই নিন আমার আগস্টের ২৫ তারিখের রিটার্ন ফ্লাইটের প্রিন্ট করা কনফার্মেশন।",
+              "hi": "यह 25 अगस्त के लिए मेरी मुद्रित वापसी उड़ान पुष्टि है।",
+              "es": "Aquí está mi confirmación impresa de vuelo de regreso para el veinticinco de agosto.",
+              "ar": "إليك تأكيد رحلة العودة المطبوعة ليوم الخامس والعشرين من أغسطس.",
+              "fr": "Voici ma confirmation imprimée de vol retour pour le 25 août.",
+              "de": "Hier ist meine gedruckte Rückflugbestätigung für den 25. August."
+            }
+          },
+          {
+            "textEn": "I work as a software engineer for an IT firm in my home country.",
+            "textBn": "আমি আমার নিজ দেশে একটি আইটি ফার্মে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+            "translations": {
+              "bn": "আমি আমার নিজ দেশে একটি আইটি ফার্মে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+              "hi": "मैं अपने गृह देश में एक आईटी फर्म के लिए एक सॉफ्टवेयर इंजीनियर के रूप में काम करता हूं।",
+              "es": "Trabajo como ingeniero de software para una empresa de TI en mi país de origen.",
+              "ar": "أعمل كمهندس برمجيات بشركة تكنولوجيا معلومات في بلدي الأم.",
+              "fr": "Je travaille comme ingénieur logiciel pour une entreprise informatique dans mon pays.",
+              "de": "Ich arbeite als Software-Ingenieur für eine IT-Firma in meinem Heimatland."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Asking Officers for Clarification Politely",
+        "exampleSentences": [
+          {
+            "textEn": "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+            "textBn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকটু আস্তে বলবেন?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকটু আস্তে বলবেন?",
+              "hi": "क्षमा करें, अधिकारी। क्या आप उस प्रश्न को थोड़ा और धीरे दोहरा सकते हैं?",
+              "es": "Perdóneme, oficial. ¿Podría repetir esa pregunta un poco más despacio, por favor?",
+              "ar": "عذراً، سيادة الضابط. هل يمكنك تكرار هذا السؤال ببطء أكثر من فضلك؟",
+              "fr": "Pardonnez-moi, monsieur l'officier. Pourriez-vous répéter cette question un peu plus lentement?",
+              "de": "Entschuldigen Sie, Herr Offizier. Könnten Sie diese Frage bitte etwas langsamer wiederholen?"
+            }
+          },
+          {
+            "textEn": "I'm sorry, I didn't quite catch the name of the document you requested.",
+            "textBn": "আমি দুঃখিত, আপনি যে নথির নাম চেয়েছেন তা আমি ঠিক বুঝতে পারিনি।",
+            "translations": {
+              "bn": "আমি দুঃখিত, আপনি যে নথির নাম চেয়েছেন তা আমি ঠিক বুঝতে পারিনি।",
+              "hi": "मुझे क्षमा करें, मैं आपके द्वारा अनुरोधित दस्तावेज़ का नाम ठीक से नहीं समझ पाया।",
+              "es": "Lo siento, no entendí bien el nombre del documento que solicitó.",
+              "ar": "أنا آسف، لم أفهم تماماً اسم الوثيقة التي طلبتها.",
+              "fr": "Je suis désolé, je n'ai pas bien compris le nom du document demandé.",
+              "de": "Es tut mir leid, ich habe den Namen des angeforderten Dokuments nicht ganz verstanden."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Customs Declaration & Baggage Inspection",
+        "exampleSentences": [
+          {
+            "textEn": "I have nothing to declare at customs except personal clothing and electronics.",
+            "textBn": "ব্যক্তিগত পোশাক এবং ইলেকট্রনিক্স ছাড়া কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+            "translations": {
+              "bn": "ব্যক্তিগত পোশাক এবং ইলেকট্রনিক্স ছাড়া কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+              "hi": "व्यक्तिगत कपड़ों और इलेक्ट्रॉनिक्स को छोड़कर मेरे पास सीमा शुल्क पर घोषित करने के लिए कुछ भी नहीं है।",
+              "es": "No tengo nada que declarar en la aduana excepto ropa personal y electrónica.",
+              "ar": "ليس لدي ما أعلنه في الجمارك باستثناء الملابس الشخصية والإلكترونيات.",
+              "fr": "Je n'ai rien à déclarer à la douane à part des vêtements personnels et des appareils électroniques.",
+              "de": "Ich habe beim Zoll nichts anzumelden außer persönlicher Kleidung und Elektronik."
+            }
+          },
+          {
+            "textEn": "I am carrying sealed packaged tea tins inside my checked suitcase.",
+            "textBn": "আমার চেকিং স্যুটকেসের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+            "translations": {
+              "bn": "আমার চেকিং স্যুটকেসের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+              "hi": "मैं अपने चेक किए गए सूटकेस के अंदर सीलबंद पैक्ड चाय के डिब्बे ले जा रहा हूं।",
+              "es": "Llevo latas de té empaquetadas y selladas dentro de mi maleta facturada.",
+              "ar": "أحمل علب شاي معبأة ومغلقة داخل حقيبة أمتعتي المفحوصة.",
+              "fr": "Je transporte des boîtes de thé emballées et scellées dans ma valise enregistrée.",
+              "de": "Ich führe versiegelte Teedosen in meinem aufgegebenen Koffer mit."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Connecting Flights & Exit Directions",
+        "exampleSentences": [
+          {
+            "textEn": "Where should I go to catch my connecting international flight to Paris?",
+            "textBn": "প্যারিসের পরবর্তী সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+            "translations": {
+              "bn": "প্যারিসের পরবর্তী সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+              "hi": "पेरिस के लिए मेरी कनेक्टिंग अंतरराष्ट्रीय उड़ान पकड़ने के लिए मुझे कहाँ जाना चाहिए?",
+              "es": "¿A dónde debo ir para tomar mi vuelo internacional de conexión a París?",
+              "ar": "أين يجب أن أذهب لركوب رحلتي الدولية المتصلة إلى باريس؟",
+              "fr": "Où dois-je aller pour prendre mon vol international de correspondance pour Paris?",
+              "de": "Wo muss ich hin, um meinen internationalen Anschlussflug nach Paris zu erreichen?"
+            }
+          },
+          {
+            "textEn": "Which exit leads to the baggage claim carousel for Flight BA-178?",
+            "textBn": "ফ্লাইট BA-178 এর লাগেজ বেল্টের দিকে কোন প্রস্থান পথটি গেছে?",
+            "translations": {
+              "bn": "ফ্লাইট BA-178 এর লাগেজ বেল্টের দিকে কোন প্রস্থান পথটি গেছে?",
+              "hi": "कौन सा निकास उड़ान BA-178 के लिए सामान दावा कैरोसेल की ओर जाता है?",
+              "es": "¿Qué salida lleva al carrusel de recogida de equipaje para el vuelo BA-178?",
+              "ar": "أي مخرج يؤدي إلى حزام استلام الأمتعة للرحلة BA-178؟",
+              "fr": "Quelle sortie mène au tapis de livraison des bagages pour le vol BA-178?",
+              "de": "Welcher Ausgang führt zur Gepäckausgabe für Flug BA-178?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "iv1",
+        "word": "Passport",
+        "ipa": "/ˈpæs.pɔːrt/",
+        "meaning": "An official government travel document certifying identity and citizenship.",
+        "exampleSentence": "Present your open passport at the border control desk.",
+        "translations": {
+          "bn": "পাসপোর্ট (পাসপোর্ট / ভ্রমণের সরকারি সনদ)",
+          "hi": "पासपोर्ट",
+          "es": "Pasaporte",
+          "ar": "جواز السفر",
+          "fr": "Passeport",
+          "de": "Reisepass"
+        }
+      },
+      {
+        "id": "iv2",
+        "word": "Visa",
+        "ipa": "/ˈviː.zə/",
+        "meaning": "An official endorsement on a passport granting permission to enter a country.",
+        "exampleSentence": "Check that your tourist visa validity covers your stay.",
+        "translations": {
+          "bn": "ভিসা (প্রবেশের ছাড়পত্র)",
+          "hi": "वीज़ा",
+          "es": "Visado / Visa",
+          "ar": "تأشيرة الدخول",
+          "fr": "Visa d'entrée",
+          "de": "Visum"
+        }
+      },
+      {
+        "id": "iv3",
+        "word": "Immigration Officer",
+        "ipa": "/ˌɪm.əˈɡreɪ.ʃən ˈɑː.fɪs.ɚ/",
+        "meaning": "A government border official examining entry documents of travelers.",
+        "exampleSentence": "The immigration officer asked to see my return ticket.",
+        "translations": {
+          "bn": "ইমিগ্রেশন অফিসার (ইমিগ্রেশন কর্মকর্তা)",
+          "hi": "इमिग्रेशन अधिकारी",
+          "es": "Oficial de inmigración",
+          "ar": "ضابط الهجرة والحدود",
+          "fr": "Agent d'immigration",
+          "de": "Einreisebeamter / Grenzbeamter"
+        }
+      },
+      {
+        "id": "iv4",
+        "word": "Purpose of Visit",
+        "ipa": "/ˈpɝː.pəs ʌv ˈvɪz.ɪt/",
+        "meaning": "The primary reason a traveler is entering a foreign country.",
+        "exampleSentence": "State clearly whether your purpose of visit is business or leisure.",
+        "translations": {
+          "bn": "সফরের উদ্দেশ্য (পারপাস অফ ভিজিট)",
+          "hi": "यात्रा का उद्देश्य",
+          "es": "Propósito de la visita",
+          "ar": "الغرض من الزيارة",
+          "fr": "Motif du séjour / Purpose of visit",
+          "de": "Zweck des Besuchs"
+        }
+      },
+      {
+        "id": "iv5",
+        "word": "Duration of Stay",
+        "ipa": "/dʊˈreɪ.ʃən ʌv steɪ/",
+        "meaning": "The total length of time a foreign visitor plans to remain.",
+        "exampleSentence": "My duration of stay is exactly fourteen calendar days.",
+        "translations": {
+          "bn": "অবস্থানের মেয়াদ (ডিউরেশন অফ স্টে)",
+          "hi": "रहने की अवधि",
+          "es": "Duración de la estancia",
+          "ar": "مدة الإقامة",
+          "fr": "Durée du séjour",
+          "de": "Aufenthaltsdauer"
+        }
+      },
+      {
+        "id": "iv6",
+        "word": "Accommodation",
+        "ipa": "/əˌkɑː.məˈdeɪ.ʃən/",
+        "meaning": "A place such as a hotel, apartment, or house where a visitor sleeps.",
+        "exampleSentence": "Provide the complete street address of your accommodation.",
+        "translations": {
+          "bn": "আবাসন / থাকার স্থান (একোমোডেশন)",
+          "hi": "आवास (रहने का स्थान)",
+          "es": "Alojamiento / Hospedaje",
+          "ar": "مكان الإقامة / الفندق",
+          "fr": "Hébergement",
+          "de": "Unterkunft"
+        }
+      },
+      {
+        "id": "iv7",
+        "word": "Return Ticket",
+        "ipa": "/rɪˈtɝːn ˈtɪk.ɪt/",
+        "meaning": "A confirmed flight ticket proving the visitor will exit the country.",
+        "exampleSentence": "Immigration officers often ask to inspect your return ticket.",
+        "translations": {
+          "bn": "রিটার্ন টিকিট (ফেরার প্লেনের টিকিট)",
+          "hi": "वापसी का टिकट",
+          "es": "Billete de vuelta",
+          "ar": "تذكرة العودة",
+          "fr": "Billet de retour",
+          "de": "Rückflugticket"
+        }
+      },
+      {
+        "id": "iv8",
+        "word": "Customs Declaration",
+        "ipa": "/ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən/",
+        "meaning": "A document or statement disclosing items or money brought into a nation.",
+        "exampleSentence": "Fill out the customs declaration form if carrying restricted items.",
+        "translations": {
+          "bn": "কাস্টমস ঘোষণা (কাস্টমস ডিক্লারেশন)",
+          "hi": "सीमा शुल्क घोषणा",
+          "es": "Declaración de aduana",
+          "ar": "الإقرار الجمركي",
+          "fr": "Déclaration en douane",
+          "de": "Zollerklärung"
+        }
+      },
+      {
+        "id": "iv9",
+        "word": "Duty-free",
+        "ipa": "/ˌduː.t̬iˈfriː/",
+        "meaning": "Goods exempt from national import taxes or customs duties.",
+        "exampleSentence": "You can purchase duty-free perfume inside the international hall.",
+        "translations": {
+          "bn": "ডিউটি-ফ্রি (শুল্কমুক্ত পণ্য)",
+          "hi": "शुल्क-मुक्त (ड्यूटी फ्री)",
+          "es": "Libre de impuestos / Duty-free",
+          "ar": "المبيعات المعفاة من الرسوم الجمركية",
+          "fr": "Hors taxes / Duty-free",
+          "de": "Zollfrei"
+        }
+      },
+      {
+        "id": "iv10",
+        "word": "Prohibited Items",
+        "ipa": "/prəˈhɪb.ɪ.t̬ɪd ˈaɪ.t̬əmz/",
+        "meaning": "Illegal or restricted objects forbidden from entering a country.",
+        "exampleSentence": "Fresh fruit and meat products are strictly prohibited items.",
+        "translations": {
+          "bn": "নিষিদ্ধ জিনিসপত্র (প্রোহিবিটেড আইটেমস)",
+          "hi": "प्रतिबंधित वस्तुएं",
+          "es": "Artículos prohibidos",
+          "ar": "المواد المحظورة",
+          "fr": "Articles interdits",
+          "de": "Verbotene Gegenstände"
+        }
+      },
+      {
+        "id": "iv11",
+        "word": "Baggage Claim",
+        "ipa": "/ˈbæɡ.ɪdʒ kleɪm/",
+        "meaning": "The area of an airport where arriving passengers collect checked luggage.",
+        "exampleSentence": "Proceed to baggage claim carousel 4 after clearing passport control.",
+        "translations": {
+          "bn": "লাগেজ সংগ্রহ স্থান (ব্যাগেজ ক্লেইম)",
+          "hi": "सामान प्राप्त करने का स्थान (बैगेज क्लेम)",
+          "es": "Recogida de equipaje",
+          "ar": "منطقة استلام الأمتعة",
+          "fr": "Livraison des bagages",
+          "de": "Gepäckausgabe"
+        }
+      },
+      {
+        "id": "iv12",
+        "word": "Passport Control",
+        "ipa": "/ˈpæs.pɔːrt kənˈtroʊl/",
+        "meaning": "The area at border crossings where passports are inspected by officers.",
+        "exampleSentence": "Follow the blue signs for non-EU passport control counters.",
+        "translations": {
+          "bn": "পাসপোর্ট কন্ট্রোল (পাসপোর্ট যাচাই কেন্দ্র)",
+          "hi": "पासपोर्ट नियंत्रण",
+          "es": "Control de pasaportes",
+          "ar": "مراقبة جوازات السفر",
+          "fr": "Contrôle des passeports",
+          "de": "Passkontrolle"
+        }
+      },
+      {
+        "id": "iv13",
+        "word": "Landing Card",
+        "ipa": "/ˈlæn.dɪŋ kɑːrd/",
+        "meaning": "A paper form completed by arriving foreign passengers providing personal data.",
+        "exampleSentence": "Hand your completed landing card to the officer with your passport.",
+        "translations": {
+          "bn": "ল্যান্ডিং কার্ড (আগমন তথ্য ফরম)",
+          "hi": "लैंडिंग कार्ड (आगमन पत्र)",
+          "es": "Tarjeta de desembarque / Tarjeta de llegada",
+          "ar": "بطاقة الوصول / الهبوط",
+          "fr": "Carte de débarquement",
+          "de": "Einreisekarte"
+        }
+      },
+      {
+        "id": "iv14",
+        "word": "Tourist",
+        "ipa": "/ˈtʊr.ɪst/",
+        "meaning": "A person visiting a country for pleasure or vacation.",
+        "exampleSentence": "I am traveling as a tourist to visit historical sights.",
+        "translations": {
+          "bn": "পর্যটক (ট্যুরিস্ট)",
+          "hi": "पर्यटक (टूरिस्ट)",
+          "es": "Turista / Visitante",
+          "ar": "السائح",
+          "fr": "Touriste",
+          "de": "Tourist / Urlauber"
+        }
+      },
+      {
+        "id": "iv15",
+        "word": "Transit",
+        "ipa": "/ˈtræn.sɪt/",
+        "meaning": "Passing through a country briefly to reach a third destination.",
+        "exampleSentence": "I am in transit for three hours before my connecting flight.",
+        "translations": {
+          "bn": "ট্রানজিট (সাময়িক বিরতিসহ যাত্রা)",
+          "hi": "ट्रांजिट (अल्पकालिक यात्रा)",
+          "es": "En tránsito",
+          "ar": "العبور / الترانزيت",
+          "fr": "En transit",
+          "de": "Transit / Durchreise"
+        }
+      },
+      {
+        "id": "iv16",
+        "word": "Connecting Flight",
+        "ipa": "/kəˈnek.tɪŋ flaɪt/",
+        "meaning": "A secondary flight taken after a transfer to reach final destination.",
+        "exampleSentence": "Follow transit signage if you have a connecting flight.",
+        "translations": {
+          "bn": "কানেক্টিং ফ্লাইট (পরবর্তী সংযোগকারী বিমান)",
+          "hi": "कनेक्टिंग उड़ान",
+          "es": "Vuelo de conexión",
+          "ar": "الرحلة المتصلة",
+          "fr": "Vol de correspondance",
+          "de": "Anschlussflug"
+        }
+      },
+      {
+        "id": "iv17",
+        "word": "Biometrics",
+        "ipa": "/ˌbaɪ.oʊˈmet.rɪks/",
+        "meaning": "Physical measurements like fingerprints or facial scans used for identification.",
+        "exampleSentence": "Place your fingers on the glass scanner for biometric check.",
+        "translations": {
+          "bn": "বায়োমেট্রিক্স (ডিজিটাল আঙ্গুলের ছাপ ও মুখমণ্ডল পরিমাপ)",
+          "hi": "बायोमेट्रिक्स",
+          "es": "Datos biométricos",
+          "ar": "البيانات الحيوية / البصمات",
+          "fr": "Données biométriques",
+          "de": "Biometrische Daten"
+        }
+      },
+      {
+        "id": "iv18",
+        "word": "Fingerprint Scan",
+        "ipa": "/ˈfɪŋ.ɡɚ.prɪnt skæn/",
+        "meaning": "Digital scanning of fingertips required during border entry.",
+        "exampleSentence": "Press four fingers flat on the scanner window for fingerprint scan.",
+        "translations": {
+          "bn": "আঙ্গুলের ছাপ স্ক্যান",
+          "hi": "फिंगरप्रिंट स्कैन",
+          "es": "Escaneo de huellas dactilares",
+          "ar": "مسح بصمات الأصابع",
+          "fr": "Scan des empreintes digitales",
+          "de": "Fingerabdruck-Scan"
+        }
+      },
+      {
+        "id": "iv19",
+        "word": "Declaration Form",
+        "ipa": "/ˌdek.ləˈreɪ.ʃən fɔːrm/",
+        "meaning": "An official printed form listing items subject to customs control.",
+        "exampleSentence": "Sign the bottom of the customs declaration form.",
+        "translations": {
+          "bn": "ডিক্লারেশন ফর্ম (ঘোষণা ফর্ম)",
+          "hi": "घोषणा पत्र",
+          "es": "Formulario de declaración",
+          "ar": "نموذج الإقرار الجمركي",
+          "fr": "Formulaire de déclaration",
+          "de": "Zollerklärungsformular"
+        }
+      },
+      {
+        "id": "iv20",
+        "word": "Currency",
+        "ipa": "/ˈkɝː.ən.si/",
+        "meaning": "Money in circulation such as cash notes and coins.",
+        "exampleSentence": "Carrying currency over $10,000 must be declared at customs.",
+        "translations": {
+          "bn": "মুদ্রা / নগদ অর্থ (কারেন্সি)",
+          "hi": "मुद्रा (करेंसी)",
+          "es": "Divisas / Dinero en efectivo",
+          "ar": "العملة النقدية",
+          "fr": "Devise / Argent liquide",
+          "de": "Währung / Bargeld"
+        }
+      },
+      {
+        "id": "iv21",
+        "word": "Inspection",
+        "ipa": "/ɪnˈspek.ʃən/",
+        "meaning": "Formal examination of documents or baggage by border officials.",
+        "exampleSentence": "Customs officers conducted a routine baggage inspection.",
+        "translations": {
+          "bn": "পরিদর্শন / পরীক্ষা (ইনস্পেকশন)",
+          "hi": "निरीक्षण / जांच",
+          "es": "Inspección de equipaje",
+          "ar": "التفتيش الجمركي",
+          "fr": "Inspection des bagages",
+          "de": "Zollkontrolle / Inspektion"
+        }
+      },
+      {
+        "id": "iv22",
+        "word": "Entry Stamp",
+        "ipa": "/ˈen.tri stæmp/",
+        "meaning": "An ink stamp placed in a passport recording entry date and status.",
+        "exampleSentence": "The officer stamped my passport with a 90-day entry stamp.",
+        "translations": {
+          "bn": "এন্ট্রি স্ট্যাম্প (প্রবেশ সিল)",
+          "hi": "प्रवेश मुहर (एंट्री स्टाम्प)",
+          "es": "Sello de entrada en pasaporte",
+          "ar": "ختم الدخول في الجواز",
+          "fr": "Tampon d'entrée dans le passeport",
+          "de": "Einreisestempel"
+        }
+      },
+      {
+        "id": "iv23",
+        "word": "Customs Clearance",
+        "ipa": "/ˈkʌs.təmz ˈklɪr.əns/",
+        "meaning": "Official permission to enter a country after passing luggage checks.",
+        "exampleSentence": "Proceed to the green channel after obtaining customs clearance.",
+        "translations": {
+          "bn": "কাস্টমস ক্লিয়ারেন্স (শুল্ক ছাড়পত্র)",
+          "hi": "सीमा शुल्क निकासी",
+          "es": "Despacho de aduana",
+          "ar": "التخليص الجمركي",
+          "fr": "Dédouanement",
+          "de": "Zollabfertigung"
+        }
+      },
+      {
+        "id": "iv24",
+        "word": "Expiry Date",
+        "ipa": "/ɪkˈspaɪ.ri deɪt/",
+        "meaning": "The official date on which a passport or visa ceases to be valid.",
+        "exampleSentence": "Ensure your passport expiry date is at least six months away.",
+        "translations": {
+          "bn": "মেয়াদোত্তীর্ণের তারিখ (এক্সপায়ারি ডেট)",
+          "hi": "समाप्ति तिथि",
+          "es": "Fecha de caducidad / Vencimiento",
+          "ar": "تاريخ الانتهاء",
+          "fr": "Date d'expiration",
+          "de": "Ablaufdatum / Gültigkeitsdatum"
+        }
+      },
+      {
+        "id": "iv25",
+        "word": "Sponsor",
+        "ipa": "/ˈspɑːn.sɚ/",
+        "meaning": "A person or company responsible for a foreign visitor's stay.",
+        "exampleSentence": "My host university acts as my official academic sponsor.",
+        "translations": {
+          "bn": "স্পন্সর (অর্থনৈতিক বা আইনি দায়িত্বপ্রাপ্ত পক্ষ)",
+          "hi": "प्रायोजक (स्पॉन्सर)",
+          "es": "Patrocinador / Anfitrión",
+          "ar": "الضامن / الكفيل",
+          "fr": "Sponsor / Garant",
+          "de": "Sponsor / Einladende Person"
+        }
+      },
+      {
+        "id": "iv26",
+        "word": "Occupation",
+        "ipa": "/ˌɑː.kjəˈpeɪ.ʃən/",
+        "meaning": "A person's job or profession in their home country.",
+        "exampleSentence": "State your current occupation on line 5 of the landing card.",
+        "translations": {
+          "bn": "পেশা (অকুপেশন)",
+          "hi": "व्यवसाय / पेशा",
+          "es": "Ocupación / Profesión",
+          "ar": "المهنة / الوظيفة",
+          "fr": "Profession / Occupation",
+          "de": "Beruf / Beschäftigung"
+        }
+      },
+      {
+        "id": "iv27",
+        "word": "Itinerary",
+        "ipa": "/aɪˈtɪn.ə.rer.i/",
+        "meaning": "A detailed plan or schedule of travel dates and locations.",
+        "exampleSentence": "Show your printed hotel and flight itinerary to the border officer.",
+        "translations": {
+          "bn": "ভ্রমণসূচি (আইটিনারারি)",
+          "hi": "यात्रा कार्यक्रम (आइटीनररी)",
+          "es": "Itinerario de viaje",
+          "ar": "جدول رحلة السفر",
+          "fr": "Itinéraire de voyage",
+          "de": "Reiseverlauf / Itinerary"
+        }
+      },
+      {
+        "id": "iv28",
+        "word": "Conveyor Belt",
+        "ipa": "/kənˈveɪ.ɚ belt/",
+        "meaning": "The moving belt that delivers checked luggage in baggage claim.",
+        "exampleSentence": "Wait beside conveyor belt 3 to pick up your suitcases.",
+        "translations": {
+          "bn": "কনভেয়ার বেল্ট (লাগেজ ঘূর্ণায়মান বেল্ট)",
+          "hi": "कन्वेयर बेल्ट",
+          "es": "Cinta transportadora de equipaje",
+          "ar": "حزام الأمتعة المتحرك",
+          "fr": "Tapis roulant à bagages",
+          "de": "Gepäckförderband"
+        }
+      },
+      {
+        "id": "iv29",
+        "word": "Green Channel",
+        "ipa": "/ɡriːn ˈtʃæn.əl/",
+        "meaning": "The exit route at customs for travelers with nothing to declare.",
+        "exampleSentence": "Walk through the Green Channel if carrying no taxable goods.",
+        "translations": {
+          "bn": "গ্রিন চ্যানেল (ঘোষণাহীন পণ্যের জন্য বের হওয়ার পথ)",
+          "hi": "ग्रीन चैनल (बिना घोषणा का रास्ता)",
+          "es": "Canal verde de aduana",
+          "ar": "المسار الأخضر للجمارك",
+          "fr": "Circuit vert de la douane",
+          "de": "Grüner Ausgang (anmeldefrei)"
+        }
+      },
+      {
+        "id": "tv30",
+        "word": "Red Channel",
+        "ipa": "/red ˈtʃæn.əl/",
+        "meaning": "The exit route at customs for travelers with taxable or declared goods.",
+        "exampleSentence": "Go to the Red Channel if you carry items exceeding duty limits.",
+        "translations": {
+          "bn": "রেড চ্যানেল (ঘোষণাযুক্ত পণ্যের জন্য শুল্ক পথ)",
+          "hi": "रेड चैनल (घोषित सामान का रास्ता)",
+          "es": "Canal rojo de aduana",
+          "ar": "المسار الأحمر للجمارك",
+          "fr": "Circuit rouge de la douane",
+          "de": "Roter Ausgang (anmeldepflichtig)"
+        }
+      },
+      {
+        "id": "iv31",
+        "word": "Border Control",
+        "ipa": "/ˈbɔːr.dɚ kənˈtroʊl/",
+        "meaning": "The national security checkpoint enforcing entry laws.",
+        "exampleSentence": "Border control agents inspect travel documentation.",
+        "translations": {
+          "bn": "সীমান্ত নিয়ন্ত্রণ (বর্ডার কন্ট্রোল)",
+          "hi": "सीमा नियंत्रण",
+          "es": "Control de fronteras",
+          "ar": "مراقبة الحدود والجمارك",
+          "fr": "Contrôle frontalier",
+          "de": "Grenzkontrolle"
+        }
+      },
+      {
+        "id": "iv32",
+        "word": "Facial Recognition",
+        "ipa": "/ˈfeɪ.ʃəl ˌrek.əɡˈnɪʃ.ən/",
+        "meaning": "Automated digital scan comparing camera photo with passport chip.",
+        "exampleSentence": "Look straight into the camera for automated facial recognition.",
+        "translations": {
+          "bn": "ফেসিয়াল রিকগনিশন (ডিজিটাল মুখমণ্ডল শনাক্তকরণ)",
+          "hi": "चेहरा पहचान (फेसियल रिकग्निशन)",
+          "es": "Reconocimiento facial",
+          "ar": "التعرف الرقمي على الوجه",
+          "fr": "Reconnaissance faciale",
+          "de": "Gesichtserkennung"
+        }
+      },
+      {
+        "id": "iv33",
+        "word": "Host",
+        "ipa": "/hoʊst/",
+        "meaning": "The person or family accommodating a visitor in a country.",
+        "exampleSentence": "My host family will meet me outside the airport arrival gate.",
+        "translations": {
+          "bn": "হোস্ট (আমন্ত্রণকারী বা আশ্রয়দাতা ব্যক্তি)",
+          "hi": "मेजबान (होस्ट)",
+          "es": "Anfitrión",
+          "ar": "المستضيف",
+          "fr": "Hôte",
+          "de": "Gastgeber"
+        }
+      },
+      {
+        "id": "iv34",
+        "word": "Secondary Inspection",
+        "ipa": "/ˈsek.ən.der.i ɪnˈspek.ʃən/",
+        "meaning": "An additional detailed interview or luggage verification area.",
+        "exampleSentence": "An officer directed the passenger for secondary document inspection.",
+        "translations": {
+          "bn": "দ্বিতীয় পর্যায়ের বিষদ পরীক্ষা",
+          "hi": "द्वितीयक निरीक्षण (सेकेंडरी इंस्पेक्शन)",
+          "es": "Inspección secundaria",
+          "ar": "التفتيش الثانوي التفيصلي",
+          "fr": "Inspection secondaire",
+          "de": "Sekundärkontrolle / Nachprüfung"
+        }
+      },
+      {
+        "id": "iv35",
+        "word": "Overstay",
+        "ipa": "/ˌoʊ.vɚˈsteɪ/",
+        "meaning": "Remaining in a country beyond the allowed visa duration.",
+        "exampleSentence": "Ensure you depart before visa expiry to avoid overstay violations.",
+        "translations": {
+          "bn": "অনুমোদিত সময়ের চেয়ে বেশি থাকা (ওভারস্টে করা)",
+          "hi": "अधिक समय तक रुकना (ओवरस्टे)",
+          "es": "Permanecer más allá del visado",
+          "ar": "تجاوز مدة الإقامة المسموحة",
+          "fr": "Dépassement de séjour",
+          "de": "Aufenthaltsüberziehung"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "ie1",
+        "expression": "Good evening, officer. Here is my passport and completed arrival card.",
+        "contextNote": "Polite initial greeting at passport control counter.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "শুভ সন্ধ্যা, অফিসার। এই নিন আমার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল কার্ড।",
+          "hi": "शुभ संध्या, अधिकारी। यह मेरा पासपोर्ट और भरा हुआ आगमन पत्र है।",
+          "es": "Buenas noches, oficial. Aquí está mi pasaporte y la tarjeta de llegada completada.",
+          "ar": "مساء الخير، سيادة الضابط. إليك جواز سفري وبطاقة الوصول المكتملة.",
+          "fr": "Bonsoir, monsieur l'officier. Voici mon passeport et ma carte d'arrivée remplie.",
+          "de": "Guten Abend, Herr Offizier. Hier sind mein Reisepass und die ausgefüllte Einreisekarte."
+        }
+      },
+      {
+        "id": "ie2",
+        "expression": "The purpose of my visit is tourism and sightseeing for two weeks.",
+        "contextNote": "Answering officer question regarding purpose of travel.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার সফরের উদ্দেশ্য হলো দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+          "hi": "मेरी यात्रा का उद्देश्य दो सप्ताह के लिए पर्यटन और दर्शनीय स्थलों की सैर करना है।",
+          "es": "El propósito de mi visita es el turismo y hacer turismo durante dos semanas.",
+          "ar": "الغرض من زيارتي هو السياحة ومشاهدة المعالم السياحية لمدة أسبوعين.",
+          "fr": "Le but de ma visite est le tourisme et les visites touristiques pendant deux semaines.",
+          "de": "Der Zweck meines Besuchs ist Tourismus und Sightseeing für zwei Wochen."
+        }
+      },
+      {
+        "id": "ie3",
+        "expression": "I will be staying in London for ten days before returning home.",
+        "contextNote": "Stating intended duration of stay clearly.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি দেশে ফেরার আগে লন্ডনে দশ দিন থাকব।",
+          "hi": "मैं वापस लौटने से पहले दस दिनों के लिए लंदन में रहूंगा।",
+          "es": "Me quedaré en Londres durante diez días antes de regresar a casa.",
+          "ar": "سأقيم في لندن لمدة عشرة أيام قبل العودة إلى الوطن.",
+          "fr": "Je resterai à Londres pendant dix jours avant de rentrer chez moi.",
+          "de": "Ich werde zehn Tage in London bleiben, bevor ich nach Hause zurückkehre."
+        }
+      },
+      {
+        "id": "ie4",
+        "expression": "I have a confirmed hotel reservation at the Grand Central Hotel downtown.",
+        "contextNote": "Providing hotel accommodation address details.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ডাউনটাউনের গ্র্যান্ড সেন্ট্রাল হোটেলে আমার নিশ্চিত হোটেল বুকিং রয়েছে।",
+          "hi": "मेरे पास डाउनटाउन के ग्रैंड सेंट्रल होटल में एक पुष्ट होटल आरक्षण है।",
+          "es": "Tengo una reserva de hotel confirmada en el Grand Central Hotel en el centro.",
+          "ar": "لدي حجز فندقي مؤكد في فندق غراند سنترال وسط المدينة.",
+          "fr": "J'ai une réservation d'hôtel confirmée au Grand Central Hotel en ville.",
+          "de": "Ich habe eine bestätigte Hotelreservierung im Grand Central Hotel im Stadtzentrum."
+        }
+      },
+      {
+        "id": "ie5",
+        "expression": "Here is my printed return flight confirmation for August twenty-fifth.",
+        "contextNote": "Showing proof of return flight itinerary.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই নিন আমার আগস্টের ২৫ তারিখের রিটার্ন ফ্লাইটের প্রিন্ট করা কনফার্মেশন।",
+          "hi": "यह 25 अगस्त के लिए मेरी मुद्रित वापसी उड़ान पुष्टि है।",
+          "es": "Aquí está mi confirmación impresa de vuelo de regreso para el veinticinco de agosto.",
+          "ar": "إليك تأكيد رحلة العودة المطبوعة ليوم الخامس والعشرين من أغسطس.",
+          "fr": "Voici ma confirmation imprimée de vol retour pour le 25 août.",
+          "de": "Hier ist meine gedruckte Rückflugbestätigung für den 25. August."
+        }
+      },
+      {
+        "id": "ie6",
+        "expression": "I work as a software engineer for an IT firm in my home country.",
+        "contextNote": "Explaining home employment status when asked.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি আমার নিজ দেশে একটি আইটি ফার্মে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+          "hi": "मैं अपने गृह देश में एक आईटी फर्म के लिए एक सॉफ्टवेयर इंजीनियर के रूप में काम करता हूं।",
+          "es": "Trabajo como ingeniero de software para una empresa de TI en mi país de origen.",
+          "ar": "أعمل كمهندس برمجيات بشركة تكنولوجيا معلومات في بلدي الأم.",
+          "fr": "Je travaille comme ingénieur logiciel pour une entreprise informatique dans mon pays.",
+          "de": "Ich arbeite als Software-Ingenieur für eine IT-Firma in meinem Heimatland."
+        }
+      },
+      {
+        "id": "ie7",
+        "expression": "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+        "contextNote": "Politely requesting officer to repeat or slow down.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকটু আস্তে বলবেন?",
+          "hi": "क्षमा करें, अधिकारी। क्या आप उस प्रश्न को थोड़ा और धीरे दोहरा सकते हैं?",
+          "es": "Perdóneme, oficial. ¿Podría repetir esa pregunta un poco más despacio, por favor?",
+          "ar": "عذراً، سيادة الضابط. هل يمكنك تكرار هذا السؤال ببطء أكثر من فضلك؟",
+          "fr": "Pardonnez-moi, monsieur l'officier. Pourriez-vous répéter cette question un peu plus lentement?",
+          "de": "Entschuldigen Sie, Herr Offizier. Könnten Sie diese Frage bitte etwas langsamer wiederholen?"
+        }
+      },
+      {
+        "id": "ie8",
+        "expression": "I'm sorry, I didn't quite catch the name of the document you requested.",
+        "contextNote": "Asking officer to clarify document names.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি দুঃখিত, আপনি যে নথির নাম চেয়েছেন তা আমি ঠিক বুঝতে পারিনি।",
+          "hi": "मुझे क्षमा करें, मैं आपके द्वारा अनुरोधित दस्तावेज़ का नाम ठीक से नहीं समझ पाया।",
+          "es": "Lo siento, no entendí bien el nombre del documento que solicitó.",
+          "ar": "أنا آسف، لم أفهم تماماً اسم الوثيقة التي طلبتها.",
+          "fr": "Je suis désolé, je n'ai pas bien compris le nom du document demandé.",
+          "de": "Es tut mir leid, ich habe den Namen des angeforderten Dokuments nicht ganz verstanden."
+        }
+      },
+      {
+        "id": "ie9",
+        "expression": "I have nothing to declare at customs except personal clothing and electronics.",
+        "contextNote": "Stating zero customs items at Green Channel.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ব্যক্তিগত পোশাক এবং ইলেকট্রনিক্স ছাড়া কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+          "hi": "व्यक्तिगत कपड़ों और इलेक्ट्रॉनिक्स को छोड़कर मेरे पास सीमा शुल्क पर घोषित करने के लिए कुछ भी नहीं है।",
+          "es": "No tengo nada que declarar en la aduana excepto ropa personal y electrónica.",
+          "ar": "ليس لدي ما أعلنه في الجمارك باستثناء الملابس الشخصية والإلكترونيات.",
+          "fr": "Je n'ai rien à déclarer à la douane à part des vêtements personnels et des appareils électroniques.",
+          "de": "Ich habe beim Zoll nichts anzumelden außer persönlicher Kleidung und Elektronik."
+        }
+      },
+      {
+        "id": "ie10",
+        "expression": "I am carrying sealed packaged tea tins inside my checked luggage.",
+        "contextNote": "Declaring specific food or souvenir items.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার চেকিং লাগেজের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+          "hi": "मैं अपने चेक किए गए सामान के अंदर सीलबंद पैक्ড चाय के डिब्बे ले जा रहा हूं।",
+          "es": "Llevo latas de té empaquetadas y selladas dentro de mi equipaje facturado.",
+          "ar": "أحمل علب شاي معبأة ومغلقة داخل حقيبة أمتعتي المفحوصة.",
+          "fr": "Je transporte des boîtes de thé emballées et scellées dans mes bagages enregistrés.",
+          "de": "Ich führe versiegelte Teedosen in meinem aufgegebenen Gepäck mit."
+        }
+      },
+      {
+        "id": "ie11",
+        "expression": "Where should I go to catch my connecting international flight to Paris?",
+        "contextNote": "Asking directions to transit connecting gates.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "প্যারিসের পরবর্তী সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+          "hi": "पेरिस के लिए मेरी कनेक्टिंग अंतरराष्ट्रीय उड़ान पकड़ने के लिए मुझे कहाँ जाना चाहिए?",
+          "es": "¿A dónde debo ir para tomar mi vuelo internacional de conexión a París?",
+          "ar": "أين يجب أن أذهب لركوب رحلتي الدولية المتصلة إلى باريس؟",
+          "fr": "Où dois-je aller pour prendre mon vol international de correspondance pour Paris?",
+          "de": "Wo muss ich hin, um meinen internationalen Anschlussflug nach Paris zu erreichen?"
+        }
+      },
+      {
+        "id": "ie12",
+        "expression": "Which exit leads to the baggage claim carousel for Flight BA-178?",
+        "contextNote": "Inquiring about baggage claim exit routes.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ফ্লাইট BA-178 এর লাগেজ বেল্টের দিকে কোন প্রস্থান পথটি গেছে?",
+          "hi": "कौन सा निकास उड़ान BA-178 के लिए सामान दावा कैरोसेल की ओर जाता है?",
+          "es": "¿Qué salida lleva al carrusel de recogida de equipaje para el vuelo BA-178?",
+          "ar": "أي مخرج يؤدي إلى حزام استلام الأمتعة للرحلة BA-178؟",
+          "fr": "Quelle sortie mène au tapis de livraison des bagages pour le vol BA-178?",
+          "de": "Welcher Ausgang führt zur Gepäckausgabe für Flug BA-178?"
+        }
+      },
+      {
+        "id": "ie13",
+        "expression": "I am attending an international business conference as an invited speaker.",
+        "contextNote": "Explaining business travel purpose.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি আমন্ত্রিত বক্তা হিসেবে একটি আন্তর্জাতিক ব্যবসায়িক সম্মেলনে যোগ দিচ্ছি।",
+          "hi": "मैं एक आमंत्रित वक्ता के रूप में एक अंतरराष्ट्रीय व्यावसायिक सम्मेलन में भाग ले रहा हूं।",
+          "es": "Asisto a una conferencia de negocios internacional como orador invitado.",
+          "ar": "أحضر مؤتمراً دولياً للأعمال كمتحدث مدعو.",
+          "fr": "J'assiste à une conférence internationale en tant qu'intervenant invité.",
+          "de": "Ich nehme als eingeladener Redner an einer internationalen Konferenz teil."
+        }
+      },
+      {
+        "id": "ie14",
+        "expression": "I will be visiting my relatives at their residence in Manchester.",
+        "contextNote": "Explaining family visit purpose.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি ম্যানচেস্টারে আমার আত্মীয়দের বাসায় বেড়াতে যাচ্ছি।",
+          "hi": "मैं मैनचेस्टर में अपने रिश्तेदारों के घर जा रहा हूँ।",
+          "es": "Visitaré a mis parientes en su residencia en Mánchester.",
+          "ar": "سأزور أقاربي في منزلهم في مانشستر.",
+          "fr": "Je vais rendre visite à ma famille dans leur résidence à Manchester.",
+          "de": "Ich werde meine Verwandten an ihrem Wohnort in Manchester besuchen."
+        }
+      },
+      {
+        "id": "ie15",
+        "expression": "Could you please tell me if I need to collect my bags during transit?",
+        "contextNote": "Asking about automatic baggage transfer in transit.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ট্রানজিটের সময় আমার ব্যাগগুলো তুলতে হবে কিনা বলবেন কি?",
+          "hi": "क्या आप कृपया मुझे बता सकते हैं कि क्या मुझे पारगमन के दौरान अपना सामान लेने की आवश्यकता है?",
+          "es": "¿Podría decirme si necesito recoger mis maletas durante el tránsito, por favor?",
+          "ar": "هل يمكنك إخباري عما إذا كنت بحاجة إلى استلام حقائبي أثناء الترانزيت؟",
+          "fr": "Pourriez-vous me dire si je dois récupérer mes bagages pendant le transit, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte sagen, ob ich mein Gepäck beim Transit selbst abholen muss?"
+        }
+      },
+      {
+        "id": "ie16",
+        "expression": "My total cash currency is under two thousand United States dollars.",
+        "contextNote": "Declaring cash currency amounts at customs.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার মোট নগদ অর্থ দুই হাজার মার্কিন ডলারের নিচে রয়েছে।",
+          "hi": "मेरी कुल नकद मुद्रा दो हजार अमेरिकी डॉलर से कम है।",
+          "es": "Mi moneda total en efectivo es inferior a dos mil dólares estadounidenses.",
+          "ar": "إجمالي نقودي الكاش أقل من ألفي دولار أمريكي.",
+          "fr": "Le total de mes devises en espèces est inférieur à deux mille dollars américains.",
+          "de": "Mein gesamtes Bargeld liegt unter zweitausend US-Dollar."
+        }
+      },
+      {
+        "id": "ie17",
+        "expression": "Here is my official university acceptance letter for my study program.",
+        "contextNote": "Presenting student visa support documents.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার স্টাডি প্রোগ্রামের জন্য এই নিন অফিসিয়াল বিশ্ববিদ্যালয় ভর্তির চিঠি।",
+          "hi": "मेरे अध्ययन कार्यक्रम के लिए यह मेरा आधिकारिक विश्वविद्यालय स्वीकृति पत्र है।",
+          "es": "Aquí está mi carta oficial de aceptación universitaria para mi programa de estudios.",
+          "ar": "إليك خطاب القبول الجامعي الرسمي لبرنامجي الدراسي.",
+          "fr": "Voici ma lettre d'acceptation universitaire officielle pour mon programme d'études.",
+          "de": "Hier ist mein offizieller Universitäts-Zulassungsbescheid für mein Studium."
+        }
+      },
+      {
+        "id": "ie18",
+        "expression": "Could you please show me where the currency exchange desk is located?",
+        "contextNote": "Asking directions to currency exchange.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "মুদ্রা বিনিময় (কারেন্সি এক্সচেঞ্জ) ডেস্কটি কোথায় তা দেখিয়ে দেবেন?",
+          "hi": "क्या आप कृपया मुझे दिखा सकते हैं कि मुद्रा विनिमय काउंटर कहाँ स्थित है?",
+          "es": "¿Podría mostrarme dónde se encuentra el mostrador de cambio de divisas, por favor?",
+          "ar": "هل يمكنك توضيح أين يقع مكتب صرف العملات من فضلك؟",
+          "fr": "Pourriez-vous me montrer où se trouve le bureau de change, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte zeigen, wo sich die Wechselstube befindet?"
+        }
+      },
+      {
+        "id": "ie19",
+        "expression": "I apologize, English is my second language. Thank you for your patience.",
+        "contextNote": "Politely explaining language limit to border officer.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি ক্ষমাপ্রার্থী, ইংরেজি আমার দ্বিতীয় ভাষা। আপনার ধৈর্যের জন্য ধন্যবাদ।",
+          "hi": "मैं क्षमा चाहता हूँ, अंग्रेजी मेरी दूसरी भाषा है। आपके धैर्य के लिए धन्यवाद।",
+          "es": "Pido disculpas, el inglés es mi segundo idioma. Gracias por su paciencia.",
+          "ar": "أعتذر، اللغة الإنجليزية هي لغتي الثانية. شكراً لك على صبرك.",
+          "fr": "Je m'excuse, l'anglais est ma seconde langue. Merci pour votre patience.",
+          "de": "Entschuldigung, Englisch ist meine Zweitsprache. Vielen Dank für Ihre Geduld."
+        }
+      },
+      {
+        "id": "ie20",
+        "expression": "Where can I find an official taxi stand outside the arrival terminal?",
+        "contextNote": "Asking airport exit ground transport options.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "অ্যারাইভাল টার্মিনালের বাইরে অফিশিয়াল ট্যাক্সি স্ট্যান্ড কোথায় পাব?",
+          "hi": "आगमन टर्मिनल के बाहर मुझे आधिकारिक टैक्सी स्टैंड कहाँ मिल सकता है?",
+          "es": "¿Dónde puedo encontrar una parada oficial de taxis fuera de la terminal de llegadas?",
+          "ar": "أين يمكنني العثور على موقف سيارات الأجرة الرسمي خارج مبنى الوصول؟",
+          "fr": "Où puis-je trouver une station de taxi officielle à la sortie du terminal d'arrivée?",
+          "de": "Wo finde ich einen offiziellen Taxistand außerhalb des Ankunftsterminals?"
+        }
+      },
+      {
+        "id": "ie21",
+        "expression": "Do I need to complete a separate arrival form for my minor child?",
+        "contextNote": "Asking family landing card rules.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার নাবালিকা সন্তানের জন্য কি আলাদা অ্যারাইভাল ফর্ম পূরণ করতে হবে?",
+          "hi": "क्या मुझे अपने नाबालिग बच्चे के लिए एक अलग आगमन फॉर्म पूरा करने की आवश्यकता है?",
+          "es": "¿Necesito llenar un formulario de llegada separado para mi hijo menor de edad?",
+          "ar": "هل أحتاج إلى إكمال نموذج وصول منفصل لطفلي القاصر؟",
+          "fr": "Dois-je remplir un formulaire d'arrivée séparé pour mon enfant mineur?",
+          "de": "Muss ich für mein minderjähriges Kind ein eigenes Einreiseformular ausfüllen?"
+        }
+      },
+      {
+        "id": "ie22",
+        "expression": "Here is the invitation letter from my business host company.",
+        "contextNote": "Presenting corporate invitation documents.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার আমন্ত্রিত ব্যবসায়িক হোস্ট কোম্পানির আমন্ত্রণপত্রটি এই নিন।",
+          "hi": "यह मेरी व्यावसायिक मेजबान कंपनी का निमंत्रण पत्र है।",
+          "es": "Aquí está la carta de invitación de la empresa anfitriona.",
+          "ar": "إليك خطاب الدعوة من الشركة المستضيفة للأعمال.",
+          "fr": "Voici la lettre d'invitation de l'entreprise d'accueil.",
+          "de": "Hier ist das Einladungsschreiben meines einladenden Unternehmens."
+        }
+      },
+      {
+        "id": "ie23",
+        "expression": "Is it permitted to carry sealed prescription medicines through customs?",
+        "contextNote": "Asking customs medical declaration rules.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "কাস্টমসের মধ্য দিয়ে সিল করা প্রেসক্রিপশনের ওষুধ নিয়ে যাওয়া কি অনুমোদিত?",
+          "hi": "क्या सीमा शुल्क के माध्यम से सीलबंद प्रिस्क्रिप्शन दवाएं ले जाने की अनुमति है?",
+          "es": "¿Está permitido llevar medicamentos con receta sellados a través de la aduana?",
+          "ar": "هل يُسمح بالحصول على أدوية موصوفة مغلقة عبر الجمارك؟",
+          "fr": "Est-il autorisé de transporter des médicaments sur ordonnance scellés à la douane?",
+          "de": "Ist es erlaubt, versiegelte verschreibungspflichtige Medikamente durch den Zoll zu führen?"
+        }
+      },
+      {
+        "id": "ie24",
+        "expression": "Which line should I stand in for biometric e-passport holders?",
+        "contextNote": "Asking queue guidance at passport control hall.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "বায়োমেট্রিক ই-পাসপোর্টধারীদের জন্য আমার কোন লাইনে দাঁড়ানো উচিত?",
+          "hi": "बायोमेट्रिक ई-पासपोर्ट धारकों के लिए मुझे किस लाइन में खड़ा होना चाहिए?",
+          "es": "¿En qué fila debo ponerme para los titulares de pasaportes electrónicos biométricos?",
+          "ar": "في أي خط يجب أن أقف لحاملي جوازات السفر الإلكترونية الحيوية؟",
+          "fr": "Dans quelle file dois-je me mettre pour les passeports biométriques?",
+          "de": "In welche Schlange soll ich mich für biometrische Reisepässe anstellen?"
+        }
+      },
+      {
+        "id": "ie25",
+        "expression": "Thank you for your assistance, officer. Have a pleasant day!",
+        "contextNote": "Polite closing statement after passport clearance stamp.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আপনার সহযোগিতার জন্য ধন্যবাদ, অফিসার। আপনার দিনটি শুভ হোক!",
+          "hi": "आपकी सहायता के लिए धन्यवाद, अधिकारी। आपका दिन शुभ हो!",
+          "es": "¡Gracias por su ayuda, oficial. Que tenga un buen día!",
+          "ar": "شكراً لك على مساعدتك يا سيادة الضابط. أتمنى لك يوماً طيباً!",
+          "fr": "Merci pour votre aide, monsieur l'officier. Bonne journée!",
+          "de": "Vielen Dank für Ihre Hilfe, Herr Offizier. Einen schönen Tag noch!"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "The purpose of my visit is + [Tourism / Business / Sightseeing / Visiting Family]",
+        "usageExplanation": "Essential pattern for answering purpose-of-visit questions at passport control.",
+        "examples": [
+          {
+            "textEn": "The purpose of my visit is tourism and sightseeing.",
+            "textBn": "আমার সফরের উদ্দেশ্য হলো পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+            "translations": {
+              "bn": "আমার সফরের উদ্দেশ্য হলো পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+              "hi": "मेरी यात्रा का उद्देश्य पर्यटन और दर्शनीय स्थलों की सैर करना है।",
+              "es": "El propósito de mi visita es el turismo y hacer turismo.",
+              "ar": "الغرض من زيارتي هو السياحة ومشاهدة المعالم السياحية.",
+              "fr": "Le but de ma visite est le tourisme et les visites.",
+              "de": "Der Zweck meines Besuchs ist Tourismus und Sightseeing."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I will be staying for + [Number] + [Days / Weeks] + at + [Hotel Name / Location]",
+        "usageExplanation": "Stating duration of stay and accommodation details clearly.",
+        "examples": [
+          {
+            "textEn": "I will be staying for ten days at the Grand Central Hotel.",
+            "textBn": "আমি গ্র্যান্ড সেন্ট্রাল হোটেলে দশ দিন থাকব।",
+            "translations": {
+              "bn": "আমি গ্র্যান্ড সেন্ট্রাল হোটেলে দশ দিন থাকব।",
+              "hi": "मैं ग्रैंड सेंट्रल होटल में दस दिनों के लिए रहूंगा।",
+              "es": "Me quedaré diez días en el Grand Central Hotel.",
+              "ar": "سأقيم لمدة عشرة أيام في فندق غراند سنترال.",
+              "fr": "Je resterai dix jours au Grand Central Hotel.",
+              "de": "Ich werde zehn Tage im Grand Central Hotel bleiben."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Here is my + [Document Name / Passport / Return Ticket]",
+        "usageExplanation": "Presenting requested physical documents to border officers.",
+        "examples": [
+          {
+            "textEn": "Here is my printed return flight confirmation.",
+            "textBn": "এই নিন আমার প্রিন্ট করা রিটার্ন ফ্লাইটের কনফার্মেশন।",
+            "translations": {
+              "bn": "এই নিন আমার প্রিন্ট করা রিটার্ন ফ্লাইটের কনফার্মেশন।",
+              "hi": "यह मेरी मुद्रित वापसी उड़ान पुष्टि है।",
+              "es": "Aquí está mi confirmación impresa de vuelo de regreso.",
+              "ar": "إليك تأكيد رحلة العودة المطبوعة الخاصة بي.",
+              "fr": "Voici ma confirmation imprimée de vol retour.",
+              "de": "Hier ist meine gedruckte Rückflugbestätigung."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Pardon me, officer. Could you please + [Repeat / Rephrase] + that question?",
+        "usageExplanation": "Politely requesting officer clarification when not hearing clearly.",
+        "examples": [
+          {
+            "textEn": "Pardon me, officer. Could you please repeat that question?",
+            "textBn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকবার বলবেন?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকবার বলবেন?",
+              "hi": "क्षमा करें, अधिकारी। क्या आप उस प्रश्न को दोहरा सकते हैं?",
+              "es": "Perdóneme, oficial. ¿Podría repetir esa pregunta, por favor?",
+              "ar": "عذراً، سيادة الضابط. هل يمكنك تكرار هذا السؤال من فضلك؟",
+              "fr": "Pardonnez-moi, monsieur l'officier. Pourriez-vous répéter cette question, s'il vous plaît?",
+              "de": "Entschuldigen Sie, Herr Offizier. Könnten Sie diese Frage bitte wiederholen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I have + [Nothing / Items] + to declare at customs",
+        "usageExplanation": "Declaring luggage goods at customs channels.",
+        "examples": [
+          {
+            "textEn": "I have nothing to declare at customs.",
+            "textBn": "কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+            "translations": {
+              "bn": "কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+              "hi": "मेरे पास सीमा शुल्क पर घोषित करने के लिए कुछ भी नहीं है।",
+              "es": "No tengo nada que declarar en la aduana.",
+              "ar": "ليس لدي ما أعلنه في الجمارك.",
+              "fr": "Je n'ai rien à déclarer à la douane.",
+              "de": "Ich habe beim Zoll nichts anzumelden."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where should I go to catch my connecting flight to + [City]?",
+        "usageExplanation": "Asking airport transit directions.",
+        "examples": [
+          {
+            "textEn": "Where should I go to catch my connecting flight to Paris?",
+            "textBn": "প্যারিসের সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+            "translations": {
+              "bn": "প্যারিসের সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+              "hi": "पेरिस के लिए मेरी कनेक्टिंग उड़ान पकड़ने के लिए मुझे कहाँ जाना चाहिए?",
+              "es": "¿A dónde debo ir para tomar mi vuelo de conexión a París?",
+              "ar": "أين يجب أن أذهب لركوب رحلتي المتصلة إلى باريس؟",
+              "fr": "Où dois-je aller pour prendre mon vol de correspondance pour Paris?",
+              "de": "Wo muss ich hin, um meinen Anschlussflug nach Paris zu erreichen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I work as a + [Occupation] + in my home country",
+        "usageExplanation": "Explaining home employment status when asked.",
+        "examples": [
+          {
+            "textEn": "I work as a software engineer in my home country.",
+            "textBn": "আমি আমার নিজ দেশে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+            "translations": {
+              "bn": "আমি আমার নিজ দেশে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+              "hi": "मैं अपने गृह देश में एक सॉफ्टवेयर इंजीनियर के रूप में काम करता हूं।",
+              "es": "Trabajo como ingeniero de software en mi país de origen.",
+              "ar": "أعمل كمهندس برمجيات في بلدي الأم.",
+              "fr": "Je travaille comme ingénieur logiciel dans mon pays.",
+              "de": "Ich arbeite als Software-Ingenieur in meinem Heimatland."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Which exit leads to the + [Baggage Claim / Customs] + for + [Flight Number]?",
+        "usageExplanation": "Inquiring about baggage exit carousel locations.",
+        "examples": [
+          {
+            "textEn": "Which exit leads to baggage claim for Flight BA-178?",
+            "textBn": "ফ্লাইট BA-178 এর লাগেজ সংগ্রহের দিকে কোন প্রস্থান পথটি গেছে?",
+            "translations": {
+              "bn": "ফ্লাইট BA-178 এর লাগেজ সংগ্রহের দিকে কোন প্রস্থান পথটি গেছে?",
+              "hi": "कौन सा निकास उड़ान BA-178 के लिए सामान दावे की ओर जाता है?",
+              "es": "¿Qué salida lleva a la recogida de equipaje para el vuelo BA-178?",
+              "ar": "أي مخرج يؤدي إلى استلام الأمتعة للرحلة BA-178؟",
+              "fr": "Quelle sortie mène aux bagages pour le vol BA-178?",
+              "de": "Welcher Ausgang führt zur Gepäckausgabe für Flug BA-178?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I am carrying + [Item Description] + inside my checked luggage",
+        "usageExplanation": "Declaring specific items inside checked bags.",
+        "examples": [
+          {
+            "textEn": "I am carrying packaged tea tins inside my checked luggage.",
+            "textBn": "আমার চেকিং লাগেজের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+            "translations": {
+              "bn": "আমার চেকিং লাগেজের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+              "hi": "मैं अपने चेक किए गए सामान के अंदर पैक्ड चाय के डिब्बे ले जा रहा हूं।",
+              "es": "Llevo latas de té empaquetadas dentro de mi equipaje facturado.",
+              "ar": "أحمل علب شاي معبأة داخل حقيبة أمتعتي المفحوصة.",
+              "fr": "Je transporte des boîtes de thé emballées dans mes bagages enregistrés.",
+              "de": "Ich führe verpackte Teedosen in meinem aufgegebenen Gepäck mit."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I am attending + [Event Name / Conference] + as a + [Role / Visitor]",
+        "usageExplanation": "Stating professional conference travel purposes.",
+        "examples": [
+          {
+            "textEn": "I am attending an international conference as a speaker.",
+            "textBn": "আমি বক্তা হিসেবে একটি আন্তর্জাতিক সম্মেলনে যোগ দিচ্ছি।",
+            "translations": {
+              "bn": "আমি বক্তা হিসেবে একটি আন্তর্জাতিক সম্মেলনে যোগ দিচ্ছি।",
+              "hi": "मैं एक वक्ता के रूप में एक अंतरराष्ट्रीय सम्मेलन में भाग ले रहा हूं।",
+              "es": "Asisto a una conferencia internacional como orador.",
+              "ar": "أحضر مؤتمراً دولياً كمتحدث.",
+              "fr": "J'assiste à une conférence internationale en tant qu'intervenant.",
+              "de": "Ich nehme als Redner an einer internationalen Konferenz teil."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please tell me if I need to + [Action] + during + [Transit / Stay]?",
+        "usageExplanation": "Asking procedure rules during layovers.",
+        "examples": [
+          {
+            "textEn": "Could you please tell me if I need to collect my bags during transit?",
+            "textBn": "ট্রানজিটের সময় আমার ব্যাগগুলো তুলতে হবে কিনা বলবেন কি?",
+            "translations": {
+              "bn": "ট্রানজিটের সময় আমার ব্যাগগুলো তুলতে হবে কিনা বলবেন কি?",
+              "hi": "क्या आप मुझे बता सकते हैं कि क्या मुझे ट्रांजिट के दौरान सामान लेने की आवश्यकता है?",
+              "es": "¿Podría decirme si necesito recoger mis maletas durante el tránsito?",
+              "ar": "هل يمكنك إخباري عما إذا كنت بحاجة إلى استلام حقائبي أثناء الترانزيت؟",
+              "fr": "Pourriez-vous me dire si je dois récupérer mes bagages pendant le transit?",
+              "de": "Könnten Sie mir bitte sagen, ob ich mein Gepäck beim Transit abholen muss?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "My total cash currency is under + [Amount / Limit]",
+        "usageExplanation": "Stating cash currency totals under customs reporting caps.",
+        "examples": [
+          {
+            "textEn": "My total cash currency is under two thousand dollars.",
+            "textBn": "আমার মোট নগদ অর্থ দুই হাজার ডলারের নিচে রয়েছে।",
+            "translations": {
+              "bn": "আমার মোট নগদ অর্থ দুই হাজার ডলারের নিচে রয়েছে।",
+              "hi": "मेरी कुल नकद मुद्रा दो हजार डॉलर से कम है।",
+              "es": "Mi moneda total en efectivo es inferior a dos mil dólares.",
+              "ar": "إجمالي نقودي الكاش أقل من ألفي دولار.",
+              "fr": "Le total de mes espèces est inférieur à deux mille dollars.",
+              "de": "Mein gesamtes Bargeld liegt unter zweitausend Dollar."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where can I find an official + [Service / Stand] + outside the terminal?",
+        "usageExplanation": "Asking location of airport exit transportation.",
+        "examples": [
+          {
+            "textEn": "Where can I find an official taxi stand outside the terminal?",
+            "textBn": "টার্মিনালের বাইরে অফিশিয়াল ট্যাক্সি স্ট্যান্ড কোথায় পাব?",
+            "translations": {
+              "bn": "টার্মিনালের বাইরে অফিশিয়াল ট্যাক্সি স্ট্যান্ড কোথায় পাব?",
+              "hi": "टर्मिनल के बाहर मुझे आधिकारिक टैक्सी स्टैंड कहाँ मिल सकता है?",
+              "es": "¿Dónde puedo encontrar una parada oficial de taxis fuera de la terminal?",
+              "ar": "أين يمكنني العثور على موقف سيارات الأجرة الرسمي خارج المبنى؟",
+              "fr": "Où puis-je trouver une station de taxi officielle à la sortie du terminal?",
+              "de": "Wo finde ich einen offiziellen Taxistand außerhalb des Terminals?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Which line should I stand in for + [Passport / Ticket Type]?",
+        "usageExplanation": "Inquiring about queue lane assignment in arrival hall.",
+        "examples": [
+          {
+            "textEn": "Which line should I stand in for biometric e-passports?",
+            "textBn": "বায়োমেট্রিক ই-পাসপোর্টের জন্য আমার কোন লাইনে দাঁড়ানো উচিত?",
+            "translations": {
+              "bn": "বায়োমেট্রিক ই-পাসপোর্টের জন্য আমার কোন লাইনে দাঁড়ানো উচিত?",
+              "hi": "बायोमेट्रिक ई-पासपोर्ट के लिए मुझे किस लाइन में खड़ा होना चाहिए?",
+              "es": "¿En qué fila debo ponerme para pasaportes biométricos?",
+              "ar": "في أي خط يجب أن أقف لجوازات السفر الإلكترونية الحيوية؟",
+              "fr": "Dans quelle file dois-je me mettre pour les passeports biométriques?",
+              "de": "In welche Schlange soll ich mich für biometrische Pässe anstellen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I apologize, English is my + [Language Status]. Thank you for your patience.",
+        "usageExplanation": "Explaining language difficulties politely to officials.",
+        "examples": [
+          {
+            "textEn": "I apologize, English is my second language. Thank you for your patience.",
+            "textBn": "আমি ক্ষমাপ্রার্থী, ইংরেজি আমার দ্বিতীয় ভাষা। আপনার ধৈর্যের জন্য ধন্যবাদ।",
+            "translations": {
+              "bn": "আমি ক্ষমাপ্রার্থী, ইংরেজি আমার দ্বিতীয় ভাষা। আপনার ধৈর্যের জন্য ধন্যবাদ।",
+              "hi": "मैं क्षमा चाहता हूँ, अंग्रेजी मेरी दूसरी भाषा है। आपके धैर्य के लिए धन्यवाद।",
+              "es": "Pido disculpas, el inglés es mi segundo idioma. Gracias por su paciencia.",
+              "ar": "أعتذر، اللغة الإنجليزية هي لغتي الثانية. شكراً لك على صبرك.",
+              "fr": "Je m'excuse, l'anglais est ma seconde langue. Merci pour votre patience.",
+              "de": "Entschuldigung, Englisch ist meine Zweitsprache. Vielen Dank für Ihre Geduld."
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "isb1",
+        "prompt": "Construct a sentence presenting passport and arrival landing card.",
+        "scrambledChunks": [
+          "Good evening, officer.",
+          "Here is my passport",
+          "and completed arrival landing card."
+        ],
+        "correctSentence": "Good evening, officer. Here is my passport and completed arrival landing card.",
+        "nativeHint": {
+          "bn": "শুভ সন্ধ্যা, অফিসার। এই নিন আমার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল ল্যান্ডিং কার্ড।",
+          "hi": "शुभ संध्या, अधिकारी। यह मेरा पासपोर्ट और भरा हुआ आगमन पत्र है।",
+          "es": "Buenas noches, oficial. Aquí está mi pasaporte y la tarjeta de llegada completada.",
+          "ar": "مساء الخير، سيادة الضابط. إليك جواز سفري وبطاقة الوصول المكتملة.",
+          "fr": "Bonsoir, monsieur l'officier. Voici mon passeport et ma carte d'arrivée remplie.",
+          "de": "Guten Abend, Herr Offizier. Hier sind mein Reisepass und die ausgefüllte Einreisekarte."
+        }
+      },
+      {
+        "id": "isb2",
+        "prompt": "State tourism and sightseeing purpose of visit.",
+        "scrambledChunks": [
+          "The purpose of my visit is",
+          "tourism and sightseeing",
+          "for two weeks."
+        ],
+        "correctSentence": "The purpose of my visit is tourism and sightseeing for two weeks.",
+        "nativeHint": {
+          "bn": "আমার সফরের উদ্দেশ্য হলো দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+          "hi": "मेरी यात्रा का उद्देश्य दो सप्ताह के लिए पर्यटन और दर्शनीय स्थलों की सैर करना है।",
+          "es": "El propósito de mi visita es el turismo y hacer turismo durante dos semanas.",
+          "ar": "الغرض من زيارتي هو السياحة ومشاهدة المعالم السياحية لمدة أسبوعين.",
+          "fr": "Le but de ma visite est le tourisme et les visites touristiques pendant deux semaines.",
+          "de": "Der Zweck meines Besuchs ist Tourismus und Sightseeing für zwei Wochen."
+        }
+      },
+      {
+        "id": "isb3",
+        "prompt": "State staying in London for ten days.",
+        "scrambledChunks": [
+          "I will be staying in London",
+          "for ten days",
+          "before returning home."
+        ],
+        "correctSentence": "I will be staying in London for ten days before returning home.",
+        "nativeHint": {
+          "bn": "আমি দেশে ফেরার আগে লন্ডনে দশ দিন থাকব।",
+          "hi": "मैं वापस लौटने से पहले दस दिनों के लिए लंदन में रहूंगा।",
+          "es": "Me quedaré en Londres durante diez días antes de regresar a casa.",
+          "ar": "سأقيم في لندن لمدة عشرة أيام قبل العودة إلى الوطن.",
+          "fr": "Je resterai à Londres pendant dix jours avant de rentrer chez moi.",
+          "de": "Ich werde zehn Tage in London bleiben, bevor ich nach Hause zurückkehre."
+        }
+      },
+      {
+        "id": "isb4",
+        "prompt": "State confirmed hotel reservation at Grand Central Hotel.",
+        "scrambledChunks": [
+          "I have a confirmed hotel reservation",
+          "at the Grand Central Hotel downtown."
+        ],
+        "correctSentence": "I have a confirmed hotel reservation at the Grand Central Hotel downtown.",
+        "nativeHint": {
+          "bn": "ডাউনটাউনের গ্র্যান্ড সেন্ট্রাল হোটেলে আমার নিশ্চিত হোটেল বুকিং রয়েছে।",
+          "hi": "मेरे पास डाउनटाउन के ग्रैंड सेंट्रल होटल में एक पुष्ट होटल आरक्षण है।",
+          "es": "Tengo una reserva de hotel confirmada en el Grand Central Hotel en el centro.",
+          "ar": "لدي حجز فندقي مؤكد في فندق غراند سنترال وسط المدينة.",
+          "fr": "J'ai une réservation d'hôtel confirmée au Grand Central Hotel en ville.",
+          "de": "Ich habe eine bestätigte Hotelreservierung im Grand Central Hotel im Stadtzentrum."
+        }
+      },
+      {
+        "id": "isb5",
+        "prompt": "Present printed return flight confirmation for August 25.",
+        "scrambledChunks": [
+          "Here is my printed return flight confirmation",
+          "for August twenty-fifth."
+        ],
+        "correctSentence": "Here is my printed return flight confirmation for August twenty-fifth.",
+        "nativeHint": {
+          "bn": "এই নিন আমার আগস্টের ২৫ তারিখের রিটার্ন ফ্লাইটের কনফার্মেশন।",
+          "hi": "यह 25 अगस्त के लिए मेरी मुद्रित वापसी उड़ान पुष्टि है।",
+          "es": "Aquí está mi confirmación impresa de vuelo de regreso para el veinticinco de agosto.",
+          "ar": "إليك تأكيد رحلة العودة المطبوعة ليوم الخامس والعشرين من أغسطس.",
+          "fr": "Voici ma confirmation imprimée de vol retour pour le 25 août.",
+          "de": "Hier ist meine gedruckte Rückflugbestätigung für den 25. August."
+        }
+      },
+      {
+        "id": "isb6",
+        "prompt": "Explain home country software engineer occupation.",
+        "scrambledChunks": [
+          "I work as a software engineer",
+          "for an IT firm",
+          "in my home country."
+        ],
+        "correctSentence": "I work as a software engineer for an IT firm in my home country.",
+        "nativeHint": {
+          "bn": "আমি আমার নিজ দেশে একটি আইটি ফার্মে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+          "hi": "मैं अपने गृह देश में एक आईटी फर्म के लिए एक सॉफ्टवेयर इंजीनियर के रूप में काम करता हूं।",
+          "es": "Trabajo como ingeniero de software para una empresa de TI en mi país de origen.",
+          "ar": "أعمل كمهندس برمجيات بشركة تكنولوجيا معلومات في بلدي الأم.",
+          "fr": "Je travaille comme ingénieur logiciel pour une entreprise informatique dans mon pays.",
+          "de": "Ich arbeite als Software-Ingenieur für eine IT-Firma in meinem Heimatland."
+        }
+      },
+      {
+        "id": "isb7",
+        "prompt": "Ask officer to repeat question a bit more slowly.",
+        "scrambledChunks": [
+          "Pardon me, officer.",
+          "Could you please repeat that question",
+          "a bit more slowly?"
+        ],
+        "correctSentence": "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+        "nativeHint": {
+          "bn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকটু আস্তে বলবেন?",
+          "hi": "क्षमा करें, अधिकारी। क्या आप उस प्रश्न को थोड़ा और धीरे दोहरा सकते हैं?",
+          "es": "Perdóneme, oficial. ¿Podría repetir esa pregunta un poco más despacio, por favor?",
+          "ar": "عذراً، سيادة الضابط. هل يمكنك تكرار هذا السؤال ببطء أكثر من فضلك؟",
+          "fr": "Pardonnez-moi, monsieur l'officier. Pourriez-vous répéter cette question un peu plus lentement?",
+          "de": "Entschuldigen Sie, Herr Offizier. Könnten Sie diese Frage bitte etwas langsamer wiederholen?"
+        }
+      },
+      {
+        "id": "isb8",
+        "prompt": "Politely state not catching requested document name.",
+        "scrambledChunks": [
+          "I'm sorry, I didn't quite catch",
+          "the name of the document you requested."
+        ],
+        "correctSentence": "I'm sorry, I didn't quite catch the name of the document you requested.",
+        "nativeHint": {
+          "bn": "আমি দুঃখিত, আপনি যে নথির নাম চেয়েছেন তা আমি ঠিক বুঝতে পারিনি।",
+          "hi": "मुझे क्षमा करें, मैं आपके द्वारा अनुरोधित दस्तावेज़ का नाम ठीक से नहीं समझ पाया।",
+          "es": "Lo siento, no entendí bien el nombre del documento que solicitó.",
+          "ar": "أنا آسف، لم أفهم تماماً اسم الوثيقة التي طلبتها.",
+          "fr": "Je suis désolé, je n'ai pas bien compris le nom du document demandé.",
+          "de": "Es tut mir leid, ich habe den Namen des angeforderten Dokuments nicht ganz verstanden."
+        }
+      },
+      {
+        "id": "isb9",
+        "prompt": "State nothing to declare at customs except clothing.",
+        "scrambledChunks": [
+          "I have nothing to declare at customs",
+          "except personal clothing and electronics."
+        ],
+        "correctSentence": "I have nothing to declare at customs except personal clothing and electronics.",
+        "nativeHint": {
+          "bn": "ব্যক্তিগত পোশাক এবং ইলেকট্রনিক্স ছাড়া কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+          "hi": "व्यक्तिगत कपड़ों और इलेक्ट्रॉनिक्स को छोड़कर मेरे पास सीमा शुल्क पर घोषित करने के लिए कुछ भी नहीं है।",
+          "es": "No tengo nada que declarar en la aduana excepto ropa personal y electrónica.",
+          "ar": "ليس لدي ما أعلنه في الجمارك باستثناء الملابس الشخصية والإلكترونيات.",
+          "fr": "Je n'ai rien à déclarer à la douane à part des vêtements personnels et des appareils électroniques.",
+          "de": "Ich habe beim Zoll nichts anzumelden außer persönlicher Kleidung und Elektronik."
+        }
+      },
+      {
+        "id": "isb10",
+        "prompt": "Declare packaged tea tins inside checked luggage.",
+        "scrambledChunks": [
+          "I am carrying sealed packaged tea tins",
+          "inside my checked luggage."
+        ],
+        "correctSentence": "I am carrying sealed packaged tea tins inside my checked luggage.",
+        "nativeHint": {
+          "bn": "আমার চেকিং লাগেজের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+          "hi": "मैं अपने चेक किए गए सामान के अंदर सीलबंद पैक्ड चाय के डिब्बे ले जा रहा हूं।",
+          "es": "Llevo latas de té empaquetadas y selladas dentro de mi equipaje facturado.",
+          "ar": "أحمل علب شاي معبأة ومغلقة داخل حقيبة أمتعتي المفحوصة.",
+          "fr": "Je transporte des boîtes de thé emballées et scellées dans mes bagages enregistrés.",
+          "de": "Ich führe versiegelte Teedosen in meinem aufgegebenen Gepäck mit."
+        }
+      },
+      {
+        "id": "isb11",
+        "prompt": "Ask directions to connecting flight gate to Paris.",
+        "scrambledChunks": [
+          "Where should I go to catch",
+          "my connecting international flight to Paris?"
+        ],
+        "correctSentence": "Where should I go to catch my connecting international flight to Paris?",
+        "nativeHint": {
+          "bn": "প্যারিসের সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+          "hi": "पेरिस के लिए मेरी कनेक्टिंग अंतरराष्ट्रीय उड़ान पकड़ने के लिए मुझे कहाँ जाना चाहिए?",
+          "es": "¿A dónde debo ir para tomar mi vuelo internacional de conexión a París?",
+          "ar": "أين يجب أن أذهب لركوب رحلتي الدولية المتصلة إلى باريس؟",
+          "fr": "Où dois-je aller pour prendre mon vol international de correspondance pour Paris?",
+          "de": "Wo muss ich hin, um meinen internationalen Anschlussflug nach Paris zu erreichen?"
+        }
+      },
+      {
+        "id": "isb12",
+        "prompt": "Ask which exit leads to baggage claim carousel for Flight BA-178.",
+        "scrambledChunks": [
+          "Which exit leads to the baggage claim carousel",
+          "for Flight BA-178?"
+        ],
+        "correctSentence": "Which exit leads to the baggage claim carousel for Flight BA-178?",
+        "nativeHint": {
+          "bn": "ফ্লাইট BA-178 এর লাগেজ বেল্টের দিকে কোন প্রস্থান পথটি গেছে?",
+          "hi": "कौन सा निकास उड़ान BA-178 के लिए सामान दावा कैरोसेल की ओर जाता है?",
+          "es": "¿Qué salida lleva al carrusel de recogida de equipaje para el vuelo BA-178?",
+          "ar": "أي مخرج تؤدي إلى حزام استلام الأمتعة للرحلة BA-178؟",
+          "fr": "Quelle sortie mène au tapis de livraison des bagages pour le vol BA-178?",
+          "de": "Welcher Ausgang führt zur Gepäckausgabe für Flug BA-178?"
+        }
+      },
+      {
+        "id": "isb13",
+        "prompt": "Ask if bags need to be collected during transit.",
+        "scrambledChunks": [
+          "Could you please tell me",
+          "if I need to collect my bags",
+          "during transit?"
+        ],
+        "correctSentence": "Could you please tell me if I need to collect my bags during transit?",
+        "nativeHint": {
+          "bn": "ট্রানজিটের সময় আমার ব্যাগগুলো তুলতে হবে কিনা বলবেন কি?",
+          "hi": "क्या आप मुझे बता सकते हैं कि क्या मुझे ट्रांजिट के दौरान सामान लेने की आवश्यकता है?",
+          "es": "¿Podría decirme si necesito recoger mis maletas durante el tránsito, por favor?",
+          "ar": "هل يمكنك إخباري عما إذا كنت بحاجة إلى استلام حقائبي أثناء الترانزيت؟",
+          "fr": "Pourriez-vous me dire si je dois récupérer mes bagages pendant le transit, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte sagen, ob ich mein Gepäck beim Transit abholen muss?"
+        }
+      },
+      {
+        "id": "isb14",
+        "prompt": "Ask line location for biometric e-passports.",
+        "scrambledChunks": [
+          "Which line should I stand in",
+          "for biometric e-passport holders?"
+        ],
+        "correctSentence": "Which line should I stand in for biometric e-passport holders?",
+        "nativeHint": {
+          "bn": "বায়োমেট্রিক ই-পাসপোর্টধারীদের জন্য আমার কোন লাইনে দাঁড়ানো উচিত?",
+          "hi": "बायोमेट्रिक ई-पासपोर्ट धारकों के लिए मुझे किस लाइन में खड़ा होना चाहिए?",
+          "es": "¿En qué fila debo ponerme para los titulares de pasaportes electrónicos biométricos?",
+          "ar": "في أي خط يجب أن أقف لحاملي جوازات السفر الإلكترونية الحيوية؟",
+          "fr": "Dans quelle file dois-je me mettre pour les passeports biométriques?",
+          "de": "In welche Schlange soll ich mich für biometrische Reisepässe anstellen?"
+        }
+      },
+      {
+        "id": "isb15",
+        "prompt": "Apologize politely for English language limitations.",
+        "scrambledChunks": [
+          "I apologize, English is my second language.",
+          "Thank you for your patience."
+        ],
+        "correctSentence": "I apologize, English is my second language. Thank you for your patience.",
+        "nativeHint": {
+          "bn": "আমি ক্ষমাপ্রার্থী, ইংরেজি আমার দ্বিতীয় ভাষা। আপনার ধৈর্যের জন্য ধন্যবাদ।",
+          "hi": "मैं क्षमा चाहता हूँ, अंग्रेजी मेरी दूसरी भाषा है। आपके धैर्य के लिए धन्यवाद।",
+          "es": "Pido disculpas, el inglés es mi segundo idioma. Gracias por su paciencia.",
+          "ar": "أعتذر، اللغة الإنجليزية هي لغتي الثانية. شكراً لك على صبرك.",
+          "fr": "Je m'excuse, l'anglais est ma seconde langue. Merci pour votre patience.",
+          "de": "Entschuldigung, Englisch ist meine Zweitsprache. Vielen Dank für Ihre Geduld."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["understand", "speak", "repeat"],
+        "patternReference": "I apologize, + [Language] + is my second language."
+      },
+      {
+        "id": "isb16",
+        "prompt": "State sufficient financial funds for trip.",
+        "scrambledChunks": [
+          "I have sufficient financial funds",
+          "and an international credit card",
+          "for my trip."
+        ],
+        "correctSentence": "I have sufficient financial funds and an international credit card for my trip.",
+        "nativeHint": {
+          "bn": "আমার সফরের জন্য পর্যাপ্ত আর্থিক তহবিল এবং একটি আন্তর্জাতিক ক্রেডিট কার্ড রয়েছে।",
+          "hi": "मेरे पास अपनी यात्रा के लिए पर्याप्त वित्तीय धन और एक अंतरराष्ट्रीय क्रेडिट कार्ड है।",
+          "es": "Tengo suficientes fondos financieros y una tarjeta de crédito internacional para mi viaje.",
+          "ar": "لدي أموال كافية وبطاقة ائتمان دولية لرحلتي.",
+          "fr": "J'ai des fonds financiers suffisants et une carte de crédit internationale pour mon voyage.",
+          "de": "Ich verfüge über ausreichende finanzielle Mittel und eine internationale Kreditkarte für meine Reise."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["money", "bank", "cash"],
+        "patternReference": "I have sufficient + [Funds] + and + [Payment Method] + for my trip."
+      },
+      {
+        "id": "isb17",
+        "prompt": "Ask location of quarantine inspection counter.",
+        "scrambledChunks": [
+          "Could you please tell me where",
+          "the quarantine inspection counter",
+          "is located?"
+        ],
+        "correctSentence": "Could you please tell me where the quarantine inspection counter is located?",
+        "nativeHint": {
+          "bn": "কোয়ারেন্টাইন পরিদর্শন কাউন্টারটি কোথায় অবস্থিত তা বলবেন কি?",
+          "hi": "क्या आप कृपया मुझे बता सकते हैं कि संगरोध निरीक्षण काउंटर कहाँ स्थित है?",
+          "es": "¿Podría decirme dónde se encuentra el mostrador de inspección de cuarentena?",
+          "ar": "هل يمكنك إخباري أين يقع مكتب فحص الحجر الصحي؟",
+          "fr": "Pourriez-vous me dire où se trouve le comptoir d'inspection de quarantaine ?",
+          "de": "Könnten Sie mir bitte sagen, wo sich der Schalter für die Quarantänekontrolle befindet?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["exit", "customs", "baggage"],
+        "patternReference": "Could you please tell me where + [Facility] + is located?"
+      },
+      {
+        "id": "isb18",
+        "prompt": "Explain traveling together with family members in line.",
+        "scrambledChunks": [
+          "I am traveling with my family members",
+          "who are standing right behind",
+          "me in line."
+        ],
+        "correctSentence": "I am traveling with my family members who are standing right behind me in line.",
+        "nativeHint": {
+          "bn": "আমি আমার পরিবারের সদস্যদের সাথে ভ্রমণ করছি যারা লাইনে ঠিক আমার পেছনে দাঁড়িয়ে আছে।",
+          "hi": "मैं अपने परिवार के सदस्यों के साथ यात्रा कर रहा हूँ जो लाइन में मेरे ठीक पीछे खड़े हैं।",
+          "es": "Viajo con los miembros de mi familia que están parados justo detrás de mí en la fila.",
+          "ar": "أنا أسافر مع أفراد عائلتي الذين يقفون خلفي تماماً في الطابور.",
+          "fr": "Je voyage avec les membres de ma famille qui attendent juste derrière moi dans la file.",
+          "de": "Ich reise mit meinen Familienmitgliedern, die in der Schlange direkt hinter mir stehen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["alone", "group", "friends"],
+        "patternReference": "I am traveling with + [Group] + who are standing + [Location]"
+      },
+      {
+        "id": "isb19",
+        "prompt": "Explain booked guided holiday tour package.",
+        "scrambledChunks": [
+          "We have booked a guided tour package",
+          "across three historical cities",
+          "during our holiday."
+        ],
+        "correctSentence": "We have booked a guided tour package across three historical cities during our holiday.",
+        "nativeHint": {
+          "bn": "আমাদের ছুটির সময় আমরা তিনটি ঐতিহাসিক শহরে একটি গাইডেড ট্যুর প্যাকেজ বুক করেছি।",
+          "hi": "हमने अपनी छुट्टियों के दौरान तीन ऐतिहासिक शहरों में एक निर्देशित टूर पैकेज बुक किया है।",
+          "es": "Hemos reservado un paquete turístico guiado por tres ciudades históricas durante nuestras vacaciones.",
+          "ar": "لقد حجزنا باقة جولة إرشادية عبر ثلاث مدن تاريخية خلال عطلتنا.",
+          "fr": "Nous avons réservé un voyage organisé guidé à travers trois villes historiques pour nos vacances.",
+          "de": "Wir haben für unseren Urlaub eine geführte Rundreise durch drei historische Städte gebucht."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["hotel", "ticket", "visit"],
+        "patternReference": "We have booked a + [Tour] + across + [Location] + during + [Time]"
+      },
+      {
+        "id": "isb20",
+        "prompt": "Request physical entry stamp in passport.",
+        "scrambledChunks": [
+          "Could you please stamp my physical passport",
+          "as proof of official entry",
+          "into the country?"
+        ],
+        "correctSentence": "Could you please stamp my physical passport as proof of official entry into the country?",
+        "nativeHint": {
+          "bn": "দেশে আনুষ্ঠানিক প্রবেশের প্রমাণ হিসেবে দয়া করে কি আমার পাসপোর্টে সিল মেরে দেবেন?",
+          "hi": "क्या आप कृपया देश में आधिकारिक प्रवेश के प्रमाण के रूप में मेरे भौतिक पासपोर्ट पर मुहर लगा सकते हैं?",
+          "es": "¿Podría sellar mi pasaporte físico como prueba de entrada oficial al país?",
+          "ar": "هل يمكنك ختم جواز سفري الفعلي كدليل على الدخول الرسمي إلى البلاد؟",
+          "fr": "Pourriez-vous tamponner mon passeport physique comme preuve d'entrée officielle dans le pays ?",
+          "de": "Könnten Sie bitte meinen Reisepass als Nachweis der offiziellen Einreise ins Land abstempeln?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["card", "visa", "check"],
+        "patternReference": "Could you please stamp my + [Document] + as proof of + [Purpose]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "id1",
+        "contextTitle": "Passport Control & Stating Purpose of Visit",
+        "lines": [
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "Good evening. Passport and landing card, please.",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা। আপনার পাসপোর্ট এবং ল্যান্ডিং কার্ড দিন, দয়া করে।",
+              "hi": "शुभ संध्या। कृपया पासपोर्ट और लैंडिंग कार्ड दिखाएं।",
+              "es": "Buenas noches. Pasaporte y tarjeta de desembarque, por favor.",
+              "ar": "مساء الخير. جواز السفر وبطاقة الوصول، من فضلك.",
+              "fr": "Bonsoir. Passeport et carte de débarquement, s'il vous plaît.",
+              "de": "Guten Abend. Reisepass und Einreisekarte, bitte."
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "Good evening, officer. Here is my passport and completed arrival card.",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা, অফিসার। এই নিন আমার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল কার্ড।",
+              "hi": "शुभ संध्या, अधिकारी। यह मेरा पासपोर्ट और भरा हुआ आगमन पत्र है।",
+              "es": "Buenas noches, oficial. Aquí está mi pasaporte y la tarjeta de llegada completada.",
+              "ar": "مساء الخير، سيادة الضابط. إليك جواز سفري وبطاقة الوصول المكتملة.",
+              "fr": "Bonsoir, monsieur l'officier. Voici mon passeport et ma carte d'arrivée remplie.",
+              "de": "Guten Abend, Herr Offizier. Hier sind mein Reisepass und die ausgefüllte Einreisekarte."
+            }
+          },
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "What is the main purpose of your visit to the country today?",
+            "translations": {
+              "bn": "আজ দেশে আপনার আসার প্রধান উদ্দেশ্য কী?",
+              "hi": "आज देश में आपकी यात्रा का मुख्य उद्देश्य क्या है?",
+              "es": "¿Cuál es el propósito principal de su visita al país hoy?",
+              "ar": "ما هو الغرض الرئيسي من زيارتك للبلاد اليوم؟",
+              "fr": "Quel est le motif principal de votre visite dans le pays aujourd'hui?",
+              "de": "Was ist der Hauptzweck Ihres Besuchs im Land heute?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "The purpose of my visit is tourism and sightseeing for two weeks.",
+            "translations": {
+              "bn": "আমার সফরের উদ্দেশ্য হলো দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+              "hi": "मेरी यात्रा का उद्देश्य दो सप्ताह के लिए पर्यटन और दर्शनीय स्थलों की सैर करना है।",
+              "es": "El propósito de mi visita es el turismo y hacer turismo durante dos semanas.",
+              "ar": "الغرض من زيارتي هو السياحة ومشاهدة المعالم السياحية لمدة أسبوعين.",
+              "fr": "Le but de ma visite est le tourisme et les visites touristiques pendant deux semaines.",
+              "de": "Der Zweck meines Besuchs ist Tourismus und Sightseeing für zwei Wochen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "id2",
+        "contextTitle": "Duration of Stay & Accommodation Details",
+        "lines": [
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "How long will you be staying in the country?",
+            "translations": {
+              "bn": "আপনি কত দিন এই দেশে থাকবেন?",
+              "hi": "आप देश में कितने समय तक रहेंगे?",
+              "es": "¿Cuánto tiempo se quedará en el país?",
+              "ar": "كم من الوقت ستقيم في البلاد؟",
+              "fr": "Combien de temps resterez-vous dans le pays?",
+              "de": "Wie lange werden Sie im Land bleiben?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "I will be staying in London for ten days before returning home.",
+            "translations": {
+              "bn": "আমি দেশে ফেরার আগে লন্ডনে দশ দিন থাকব।",
+              "hi": "मैं वापस लौटने से पहले दस दिनों के लिए लंदन में रहूंगा।",
+              "es": "Me quedaré en Londres durante diez días antes de regresar a casa.",
+              "ar": "سأقيم في لندن لمدة عشرة أيام قبل العودة إلى الوطن.",
+              "fr": "Je resterai à Londres pendant dix jours avant de rentrer chez moi.",
+              "de": "Ich werde zehn Tage in London bleiben, bevor ich nach Hause zurückkehre."
+            }
+          },
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "Where will you be staying during these ten days?",
+            "translations": {
+              "bn": "এই দশ দিন আপনি কোথায় থাকবেন?",
+              "hi": "इन दस दिनों के दौरान आप कहाँ ठहरेंगे?",
+              "es": "¿Dónde se alojará durante estos diez días?",
+              "ar": "أين ستقيم خلال هذه الأيام العشرة؟",
+              "fr": "Où logerez-vous pendant ces dix jours?",
+              "de": "Wo werden Sie während dieser zehn Tage wohnen?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "I have a confirmed hotel reservation at the Grand Central Hotel downtown. Here is the printed booking.",
+            "translations": {
+              "bn": "ডাউনটাউনের গ্র্যান্ড সেন্ট্রাল হোটেলে আমার নিশ্চিত হোটেল বুকিং রয়েছে। এই নিন প্রিন্ট করা বুকিং কপি।",
+              "hi": "मेरे पास डाउनटाउन के ग्रैंड सेंट्रल होटल में एक पुष्ट होटल आरक्षण है। यह मुद्रित बुकिंग है।",
+              "es": "Tengo una reserva de hotel confirmada en el Grand Central Hotel en el centro. Aquí está la reserva impresa.",
+              "ar": "لدي حجز فندقي مؤكد في فندق غراند سنترال وسط المدينة. إليك الحجز المطبوع.",
+              "fr": "J'ai une réservation d'hôtel confirmée au Grand Central Hotel en ville. Voici la réservation imprimée.",
+              "de": "Ich habe eine bestätigte Hotelreservierung im Grand Central Hotel im Stadtzentrum. Hier ist die Buchung."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "id3",
+        "contextTitle": "Return Ticket Verification & Home Occupation",
+        "lines": [
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "Do you have a return flight ticket booked back to your home country?",
+            "translations": {
+              "bn": "আপনার নিজ দেশে ফিরে যাওয়ার কোনো রিটার্ন প্লেনের টিকিট বুক করা আছে কি?",
+              "hi": "क्या आपने अपने गृह देश वापस जाने के लिए रिटर्न उड़ान टिकट बुक किया है?",
+              "es": "¿Tiene un billete de vuelo de regreso reservado a su país de origen?",
+              "ar": "هل لديك تذكرة طيران عودة محجوزة إلى بلدك الأم؟",
+              "fr": "Avez-vous un billet de retour réservé pour votre pays d'origine?",
+              "de": "Haben Sie einen Rückflug in Ihr Heimatland gebucht?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "Yes. Here is my printed return flight confirmation for August twenty-fifth.",
+            "translations": {
+              "bn": "হ্যাঁ। এই নিন আমার আগস্টের ২৫ তারিখের রিটার্ন ফ্লাইটের কনফার্মেশন।",
+              "hi": "हाँ। यह 25 अगस्त के लिए मेरी मुद्रित वापसी उड़ान पुष्टि है।",
+              "es": "Sí. Aquí está mi confirmación impresa de vuelo de regreso para el veinticinco de agosto.",
+              "ar": "نعم. إليك تأكيد رحلة العودة المطبوعة ليوم الخامس والعشرين من أغسطس.",
+              "fr": "Oui. Voici ma confirmation imprimée de vol retour pour le 25 août.",
+              "de": "Ja. Hier ist meine gedruckte Rückflugbestätigung für den 25. August."
+            }
+          },
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "What is your occupation back home?",
+            "translations": {
+              "bn": "আপনার নিজ দেশে আপনার পেশা কী?",
+              "hi": "आपके देश में आपका व्यवसाय क्या है?",
+              "es": "¿Cuál es su ocupación en su país?",
+              "ar": "ما هي مهنتك في وطنك؟",
+              "fr": "Quelle est votre profession dans votre pays?",
+              "de": "Was ist Ihr Beruf in Ihrem Heimatland?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "I work as a software engineer for an IT firm in my home country.",
+            "translations": {
+              "bn": "আমি আমার নিজ দেশে একটি আইটি ফার্মে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+              "hi": "मैं अपने गृह देश में एक आईटी फर्म के लिए एक सॉफ्टवेयर इंजीनियर के रूप में काम करता हूं।",
+              "es": "Trabajo como ingeniero de software para una empresa de TI en mi país de origen.",
+              "ar": "أعمل كمهندس برمجيات بشركة تكنولوجيا معلومات في بلدي الأم.",
+              "fr": "Je travaille comme ingénieur logiciel pour une entreprise informatique dans mon pays.",
+              "de": "Ich arbeite als Software-Ingenieur für eine IT-Firma in meinem Heimatland."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "id4",
+        "contextTitle": "Asking Officer to Repeat / Clarify Politely",
+        "lines": [
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "(speaking fast) Do you carry any agricultural customs commodities?",
+            "translations": {
+              "bn": "(দ্রুত গতিতে) আপনি কি কোনো কৃষি শুল্ক সংক্রান্ত পণ্য সাথে বহন করছেন?",
+              "hi": "(तेजी से बोलते हुए) क्या आप कोई कृषि सीमा शुल्क वस्तुएं ले जा रहे हैं?",
+              "es": "(hablando rápido) ¿Lleva alguna mercancía agrícola sujeta a aduana?",
+              "ar": "(يتحدث بسرعة) هل تحمل أي بضائع زراعية خاضعة للجمارك؟",
+              "fr": "(parlant vite) Transportez-vous des marchandises agricoles?",
+              "de": "(spricht schnell) Führen Sie landwirtschaftliche Zollwaren mit?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকটু আস্তে বলবেন?",
+              "hi": "क्षमा करें, अधिकारी। क्या आप उस प्रश्न को थोड़ा और धीरे दोहरा सकते हैं?",
+              "es": "Perdóneme, oficial. ¿Podría repetir esa pregunta un poco más despacio, por favor?",
+              "ar": "عذراً، سيادة الضابط. هل يمكنك تكرار هذا السؤال ببطء أكثر من فضلك؟",
+              "fr": "Pardonnez-moi, monsieur l'officier. Pourriez-vous répéter cette question un peu plus lentement?",
+              "de": "Entschuldigen Sie, Herr Offizier. Könnten Sie diese Frage bitte etwas langsamer wiederholen?"
+            }
+          },
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "Sure! Are you carrying any fresh fruits, plants, or meat products in your bags?",
+            "translations": {
+              "bn": "অবশ্যই! আপনি কি আপনার ব্যাগে কোনো তাজা ফলমূল, গাছপালা বা মাংসের তৈরি খাবার বহন করছেন?",
+              "hi": "ज़रूर! क्या आप अपने बैग में ताजे फल, पौधे या मांस उत्पाद ले जा रहे हैं?",
+              "es": "¡Claro! ¿Lleva frutas frescas, plantas o productos cárnicos en sus bolsas?",
+              "ar": "بالتأكيد! هل تحمل أي فواكه طازجة أو نباتات أو منتجات لحوم في حقائبك؟",
+              "fr": "Bien sûr! Transportez-vous des fruits frais, des plantes ou des produits carnés?",
+              "de": "Sicher! Führen Sie frisches Obst, Pflanzen oder Fleischprodukte in Ihren Taschen mit?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "No, officer. I carry no fresh food, plants, or meat products at all.",
+            "translations": {
+              "bn": "না, অফিসার। আমি কোনো তাজা খাবার, গাছপালা বা মাংসের পণ্য বহন করছি না।",
+              "hi": "नहीं, अधिकारी। मैं कोई ताजा भोजन, पौधे या मांस उत्पाद नहीं ले जा रहा हूं।",
+              "es": "No, oficial. No llevo comida fresca, plantas ni productos cárnicos en absoluto.",
+              "ar": "لا، يا سيادة الضابط. لا أحمل أي طعام طازج أو نباتات أو منتجات لحوم على الإطلاق.",
+              "fr": "Non, monsieur l'officier. Je ne transporte aucun produit frais, plante ou viande.",
+              "de": "Nein, Herr Offizier. Ich führe keinerlei frische Lebensmittel, Pflanzen oder Fleischprodukte mit."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "id5",
+        "contextTitle": "Customs Declaration & Checked Bag Inspection",
+        "lines": [
+          {
+            "speaker": "Customs Inspector",
+            "textEn": "Good evening. Do you have anything to declare from your checked luggage?",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা। আপনার চেকিং লাগেজের কি কোনো কিছু ঘোষণা করার আছে?",
+              "hi": "शुभ संध्या। क्या आपके पास चेक किए गए सामान से घोषित करने के लिए कुछ है?",
+              "es": "Buenas noches. ¿Tiene algo que declarar de su equipaje facturado?",
+              "ar": "مساء الخير. هل لديك أي شيء تعلنه من حقائبك المفحوصة؟",
+              "fr": "Bonsoir. Avez-vous quelque chose à déclarer dans vos bagages enregistrés?",
+              "de": "Guten Abend. Haben Sie aus Ihrem aufgegebenen Gepäck etwas anzumelden?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "I have nothing to declare at customs except personal clothing, souvenirs, and electronics.",
+            "translations": {
+              "bn": "ব্যক্তিগত পোশাক, স্মারক (স্মারক উপহার) এবং ইলেকট্রনিক্স ছাড়া কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+              "hi": "व्यक्तिगत कपड़ों, स्मृति चिन्हों और इलेक्ट्रॉनिक्स को छोड़कर मेरे पास सीमा शुल्क पर घोषित करने के लिए कुछ भी नहीं है।",
+              "es": "No tengo nada que declarar en la aduana excepto ropa personal, recuerdos y electrónica.",
+              "ar": "ليس لدي ما أعلنه في الجمارك باستثناء الملابس الشخصية والتذكارات والإلكترونيات.",
+              "fr": "Je n'ai rien à déclarer à la douane à part des vêtements, des souvenirs et des appareils électroniques.",
+              "de": "Ich habe beim Zoll nichts anzumelden außer persönlicher Kleidung, Souvenirs und Elektronik."
+            }
+          },
+          {
+            "speaker": "Customs Inspector",
+            "textEn": "Are you carrying currency cash exceeding ten thousand US dollars or equivalent?",
+            "translations": {
+              "bn": "আপনি কি দশ হাজার মার্কিন ডলার বা তার সমপরিমাণ নগদ অর্থ বহন করছেন?",
+              "hi": "क्या आप दस हजार अमेरिकी डॉलर या उसके बराबर नकद मुद्रा ले जा रहे हैं?",
+              "es": "¿Lleva dinero en efectivo que supere los diez mil dólares estadounidenses o su equivalente?",
+              "ar": "هل تحمل أموالاً نقدية تزيد عن عشرة آلاف دولار أمريكي أو ما يعادلها؟",
+              "fr": "Transportez-vous des devises en espèces dépassant dix mille dollars américains ou l'équivalent?",
+              "de": "Führen Sie Bargeld im Wert von über zehntausend US-Dollar oder den Gegenwert mit?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "No, officer. My total cash currency is under fifteen hundred US dollars.",
+            "translations": {
+              "bn": "না, অফিসার। আমার মোট নগদ অর্থ ১৫০০ মার্কিন ডলারের নিচে রয়েছে।",
+              "hi": "नहीं, अधिकारी। मेरी कुल नकद मुद्रा पंद्रह सौ अमेरिकी डॉलर से कम है।",
+              "es": "No, oficial. Mi moneda total en efectivo es inferior a mil quinientos dólares estadounidenses.",
+              "ar": "لا، يا سيادة الضابط. إجمالي نقودي الكاش أقل من ألف وخمسائة دولار أمريكي.",
+              "fr": "Non, monsieur l'officier. Le total de mes espèces est inférieur à mille cinq cents dollars.",
+              "de": "Nein, Herr Offizier. Mein gesamtes Bargeld liegt unter fünfzehnhundert US-Dollar."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "id6",
+        "contextTitle": "Connecting Flight Transit Directions",
+        "lines": [
+          {
+            "speaker": "Traveler",
+            "textEn": "Excuse me, where should I go to catch my connecting international flight to Paris?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, প্যারিসের সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+              "hi": "क्षमा करें, पेरिस के लिए मेरी कनेक्टिंग अंतरराष्ट्रीय उड़ान पकड़ने के लिए मुझे कहाँ जाना चाहिए?",
+              "es": "Disculpe, ¿a dónde debo ir para tomar mi vuelo internacional de conexión a París?",
+              "ar": "عذراً، أين يجب أن أذهب لركوب رحلتي الدولية المتصلة إلى باريس؟",
+              "fr": "Excusez-moi, où dois-je aller pour prendre mon vol international de correspondance pour Paris?",
+              "de": "Entschuldigung, wo muss ich hin, um meinen internationalen Anschlussflug nach Paris zu erreichen?"
+            }
+          },
+          {
+            "speaker": "Airport Staff",
+            "textEn": "Follow the purple 'Flight Transfers' overhead signs towards Terminal 2 Gate B-14.",
+            "translations": {
+              "bn": "টার্মিনাল ২ গেট বি-১৪ এর দিকে বেগুনি রঙের 'ফ্লাইট ট্রান্সফার' নির্দেশক চিহ্নগুলো অনুসরণ করুন।",
+              "hi": "टर्मिनल 2 गेट B-14 की ओर बैंगनी 'फ्लाइट ट्रांसफर' ओवरहेड संकेतों का पालन करें।",
+              "es": "Siga las señales moradas de 'Transbordos de vuelos' hacia la Puerta B-14 de la Terminal 2.",
+              "ar": "اتبع اللوحات الإرشادية البنفسجية 'تحويلات الرحلات' نحو مبنى 2 البوابة B-14.",
+              "fr": "Suivez les panneaux violets 'Correspondances' vers la porte B-14 du Terminal 2.",
+              "de": "Folgen Sie den violetten Schildern 'Transfer' in Richtung Terminal 2 Gate B-14."
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "Could you please tell me if I need to collect my checked bags during this layover?",
+            "translations": {
+              "bn": "এই বিরতির সময় আমার চেকিং করা ব্যাগগুলো তুলতে হবে কিনা বলবেন কি?",
+              "hi": "क्या आप कृपया मुझे बता सकते हैं कि क्या मुझे इस लेओवर के दौरान अपने चेक किए गए बैग लेने की आवश्यकता है?",
+              "es": "¿Podría decirme si necesito recoger mis maletas facturadas durante esta escala, por favor?",
+              "ar": "هل يمكنك إخباري عما إذا كنت بحاجة إلى استلام حقائبي المفحوصة أثناء هذا التوقف؟",
+              "fr": "Pourriez-vous me dire si je dois récupérer mes bagages enregistrés pendant cette escale?",
+              "de": "Könnten Sie mir bitte sagen, ob ich mein aufgegebenes Gepäck während dieser Zwischenlandung abholen muss?"
+            }
+          },
+          {
+            "speaker": "Airport Staff",
+            "textEn": "No, your luggage tags are checked through directly to Paris Charles de Gaulle.",
+            "translations": {
+              "bn": "না, আপনার লাগেজ ট্যাগগুলো সরাসরি প্যারিস চার্লস ডি গল বিমানবন্দর পর্যন্ত পাঠানো হয়েছে।",
+              "hi": "नहीं, आपके लगेज टैग सीधे पेरिस चार्ल्स डी गॉल के लिए चेक किए गए हैं।",
+              "es": "No, sus etiquetas de equipaje están facturadas directamente a París Charles de Gaulle.",
+              "ar": "لا، تم فحص بطاقات أمتعتك مباشرة حتى باريس شارل ديغول.",
+              "fr": "Non, vos étiquettes de bagages sont enregistrées directement jusqu'à Paris Charles de Gaulle.",
+              "de": "Nein, Ihre Gepäckanhänger sind direkt bis Paris Charles de Gaulle durchgecheckt."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "id7",
+        "contextTitle": "Politely Clarifying Misunderstandings with Officers",
+        "lines": [
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "Where is your official visa entry document?",
+            "translations": {
+              "bn": "আপনার অফিসিয়াল প্রবেশ ভিসা নথিটি কোথায়?",
+              "hi": "आपका आधिकारिक वीज़ा प्रवेश दस्तावेज़ कहाँ है?",
+              "es": "¿Dónde está su documento oficial de entrada de visado?",
+              "ar": "أين هي وثيقة دخول التأشيرة الرسمية الخاصة بك؟",
+              "fr": "Où se trouve votre document officiel de visa d'entrée?",
+              "de": "Wo ist Ihr offizielles Visumskokument?"
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "I apologize, English is my second language. Here is my digital e-visa printed copy.",
+            "translations": {
+              "bn": "আমি ক্ষমাপ্রার্থী, ইংরেজি আমার দ্বিতীয় ভাষা। এই নিন আমার ডিজিটাল ই-ভিসার প্রিন্ট করা কপি।",
+              "hi": "मैं क्षमा चाहता हूँ, अंग्रेजी मेरी दूसरी भाषा है। यह मेरी डिजिटल ई-वीज़ा मुद्रित प्रति है।",
+              "es": "Pido disculpas, el inglés es mi segundo idioma. Aquí está la copia impresa de mi visado electrónico.",
+              "ar": "أعتذر، اللغة الإنجليزية هي لغتي الثانية. إليك النسخة المطبوعة من التأشيرة الإلكترونية.",
+              "fr": "Je m'excuse, l'anglais est ma seconde langue. Voici la copie imprimée de mon e-visa.",
+              "de": "Entschuldigung, Englisch ist meine Zweitsprache. Hier ist mein ausgedrucktes E-Visum."
+            }
+          },
+          {
+            "speaker": "Immigration Officer",
+            "textEn": "Thank you. Place your right index finger on the biometric scanner.",
+            "translations": {
+              "bn": "ধন্যবাদ। বায়োমেট্রিক স্ক্যানারে আপনার ডান হাতের তর্জনী রাখুন।",
+              "hi": "धन्यवाद। अपनी दाहिनी तर्जनी को बायोमेट्रिक स्कैनर पर रखें।",
+              "es": "Gracias. Coloque su dedo índice derecho en el escáner biométrico.",
+              "ar": "شكراً لك. ضع سبابة يدك اليمنى على الماسح الحيوى (البصمة).",
+              "fr": "Merci. Placez votre index droit sur le scanner biométrique.",
+              "de": "Vielen Dank. Legen Sie Ihren rechten Zeigefinger auf den biometrischen Scanner."
+            }
+          },
+          {
+            "speaker": "Traveler",
+            "textEn": "All done, officer. Thank you very much for your patience!",
+            "translations": {
+              "bn": "সব সম্পন্ন হয়েছে, অফিসার। আপনার ধৈর্যের জন্য আপনাকে অসংখ্য ধন্যবাদ!",
+              "hi": "सब हो गया, अधिकारी। आपके धैर्य के लिए बहुत-बहुत धन्यवाद!",
+              "es": "¡Todo listo, oficial. ¡Muchas gracias por su paciencia!",
+              "ar": "تم كل شيء، يا سيادة الضابط. شكراً جزيلاً لك على صبرك!",
+              "fr": "Tout est fait, monsieur l'officier. Merci beaucoup pour votre patience!",
+              "de": "Alles erledigt, Herr Offizier. Vielen Dank für Ihre Geduld!"
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "ils1",
+        "instruction": "Practice presenting passport and arrival card at control desk.",
+        "targetPhraseEn": "Good evening, officer. Here is my passport and completed arrival card.",
+        "phoneticHint": "ɡʊd ˈiːv.nɪŋ ˈɑː.fɪs.ɚ hɪr ɪz maɪ ˈpæs.pɔːrt ænd kəmˈpliː.t̬ɪd əˈraɪ.vəl kɑːrd",
+        "translations": {
+          "bn": "শুভ সন্ধ্যা, অফিসার। এই নিন আমার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল কার্ড।",
+          "hi": "शुभ संध्या, अधिकारी। यह मेरा पासपोर्ट और भरा हुआ आगमन पत्र है।",
+          "es": "Buenas noches, oficial. Aquí está mi pasaporte y la tarjeta de llegada completada.",
+          "ar": "مساء الخير، سيادة الضابط. إليك جواز سفري وبطاقة الوصول المكتملة.",
+          "fr": "Bonsoir, monsieur l'officier. Voici mon passeport et ma carte d'arrivée remplie.",
+          "de": "Guten Abend, Herr Offizier. Hier sind mein Reisepass und die ausgefüllte Einreisekarte."
+        }
+      },
+      {
+        "id": "ils2",
+        "instruction": "Practice stating tourism purpose of visit clearly.",
+        "targetPhraseEn": "The purpose of my visit is tourism and sightseeing for two weeks.",
+        "phoneticHint": "ðə ˈpɝː.pəs ʌv maɪ ˈvɪz.ɪt ɪz ˈtʊr.ɪz.əm ænd ˈsaɪtˌsiː.ɪŋ fɔːr tuː wiːks",
+        "translations": {
+          "bn": "আমার সফরের উদ্দেশ্য হলো দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান ঘুরে দেখা।",
+          "hi": "मेरी यात्रा का उद्देश्य दो सप्ताह के लिए पर्यटन और दर्शनीय स्थलों की सैर करना है।",
+          "es": "El propósito de mi visita es el turismo y hacer turismo durante dos semanas.",
+          "ar": "الغرض من زيارتي هو السياحة ومشاهدة المعالم السياحية لمدة أسبوعين.",
+          "fr": "Le but de ma visite est le tourisme et les visites touristiques pendant deux semaines.",
+          "de": "Der Zweck meines Besuchs ist Tourismus und Sightseeing für zwei Wochen."
+        }
+      },
+      {
+        "id": "ils3",
+        "instruction": "Practice stating duration of stay at destination.",
+        "targetPhraseEn": "I will be staying in London for ten days before returning home.",
+        "phoneticHint": "aɪ wɪl biː ˈsteɪ.ɪŋ ɪn ˈlʌn.dən fɔːr ten deɪz bɪˈfɔːr rɪˈtɝː.nɪŋ hoʊm",
+        "translations": {
+          "bn": "আমি দেশে ফেরার আগে লন্ডনে দশ দিন থাকব।",
+          "hi": "मैं वापस लौटने से पहले दस दिनों के लिए लंदन में रहूंगा।",
+          "es": "Me quedaré en Londres durante diez días antes de regresar a casa.",
+          "ar": "سأقيم في لندن لمدة عشرة أيام قبل العودة إلى الوطن.",
+          "fr": "Je resterai à Londres pendant dix jours avant de rentrer chez moi.",
+          "de": "Ich werde zehn Tage in London bleiben, bevor ich nach Hause zurückkehre."
+        }
+      },
+      {
+        "id": "ils4",
+        "instruction": "Practice giving hotel accommodation booking details.",
+        "targetPhraseEn": "I have a confirmed hotel reservation at the Grand Central Hotel downtown.",
+        "phoneticHint": "aɪ hæv ə kənˈfɝːmd hoʊˈtel ˌrez.ɚˈveɪ.ʃən æt ðə ɡrænd ˈsen.trəl hoʊˈtel daʊnˈtaʊn",
+        "translations": {
+          "bn": "ডাউনটাউনের গ্র্যান্ড সেন্ট্রাল হোটেলে আমার নিশ্চিত হোটেল বুকিং রয়েছে।",
+          "hi": "मेरे पास डाउनटाउन के ग्रैंड सेंट्रल होटल में एक पुष्ट होटल आरक्षण है।",
+          "es": "Tengo una reserva de hotel confirmada en el Grand Central Hotel en el centro.",
+          "ar": "لدي حجز فندقي مؤكد في فندق غراند سنترال وسط المدينة.",
+          "fr": "J'ai une réservation d'hôtel confirmée au Grand Central Hotel en ville.",
+          "de": "Ich habe eine bestätigte Hotelreservierung im Grand Central Hotel im Stadtzentrum."
+        }
+      },
+      {
+        "id": "ils5",
+        "instruction": "Practice showing return flight confirmation document.",
+        "targetPhraseEn": "Here is my printed return flight confirmation for August twenty-fifth.",
+        "phoneticHint": "hɪr ɪz maɪ ˈprɪn.t̬ɪd rɪˈtɝːn flaɪt ˌkɑːn.fɚˈmeɪ.ʃən fɔːr ˈɑː.ɡəst ˈtwen.ti fɪfθ",
+        "translations": {
+          "bn": "এই নিন আমার আগস্টের ২৫ তারিখের রিটার্ন ফ্লাইটের প্রিন্ট করা কনফার্মেশন।",
+          "hi": "यह 25 अगस्त के लिए मेरी मुद्रित वापसी उड़ान पुष्टि है।",
+          "es": "Aquí está mi confirmación impresa de vuelo de regreso para el veinticinco de agosto.",
+          "ar": "إليك تأكيد رحلة العودة المطبوعة ليوم الخامس والعشرين من أغسطس.",
+          "fr": "Voici ma confirmation imprimée de vol retour pour le 25 août.",
+          "de": "Hier ist meine gedruckte Rückflugbestätigung für den 25. August."
+        }
+      },
+      {
+        "id": "ils6",
+        "instruction": "Practice stating software engineer home occupation.",
+        "targetPhraseEn": "I work as a software engineer for an IT firm in my home country.",
+        "phoneticHint": "aɪ wɝːk æz ə ˈsɑːft.wer ˌen.dʒɪˈnɪr fɔːr ən aɪ tiː fɝːm ɪn maɪ hoʊm ˈkʌn.tri",
+        "translations": {
+          "bn": "আমি আমার নিজ দেশে একটি আইটি ফার্মে সফটওয়্যার প্রকৌশলী হিসেবে কাজ করি।",
+          "hi": "मैं अपने गृह देश में एक आईटी फर्म के लिए एक सॉफ्टवेयर इंजीनियर के रूप में काम करता हूं।",
+          "es": "Trabajo como ingeniero de software para una empresa de TI en mi país de origen.",
+          "ar": "أعمل كمهندس برمجيات بشركة تكنولوجيا معلومات في بلدي الأم.",
+          "fr": "Je travaille comme ingénieur logiciel pour une entreprise informatique dans mon pays.",
+          "de": "Ich arbeite als Software-Ingenieur für eine IT-Firma in meinem Heimatland."
+        }
+      },
+      {
+        "id": "ils7",
+        "instruction": "Practice asking officer to repeat question a bit more slowly.",
+        "targetPhraseEn": "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+        "phoneticHint": "ˈpɑːr.dən miː ˈɑː.fɪs.ɚ kʊd juː pliːz rɪˈpiːt ðæt ˈkwes.tʃən ə bɪt mɔːr ˈsloʊ.li",
+        "translations": {
+          "bn": "ক্ষমা করবেন, অফিসার। আপনি কি প্রশ্নটি আরেকটু আস্তে বলবেন?",
+          "hi": "क्षमा करें, अधिकारी। क्या आप उस प्रश्न को थोड़ा और धीरे दोहरा सकते हैं?",
+          "es": "Perdóneme, oficial. ¿Podría repetir esa pregunta un poco más despacio, por favor?",
+          "ar": "عذراً، سيادة الضابط. هل يمكنك تكرار هذا السؤال ببطء أكثر من فضلك؟",
+          "fr": "Pardonnez-moi, monsieur l'officier. Pourriez-vous répéter cette question un peu plus lentement?",
+          "de": "Entschuldigen Sie, Herr Offizier. Könnten Sie diese Frage bitte etwas langsamer wiederholen?"
+        }
+      },
+      {
+        "id": "ils8",
+        "instruction": "Practice stating not understanding requested document name.",
+        "targetPhraseEn": "I'm sorry, I didn't quite catch the name of the document you requested.",
+        "phoneticHint": "aɪm ˈsɑːr.i aɪ ˈdɪd.ənt kwaɪt kætʃ ðə neɪm ʌv ðə ˈdɑː.kjə.ment juː rɪˈkwes.t̬ɪd",
+        "translations": {
+          "bn": "আমি দুঃখিত, আপনি যে নথির নাম চেয়েছেন তা আমি ঠিক বুঝতে পারিনি।",
+          "hi": "मुझे क्षमा करें, मैं आपके द्वारा अनुरोधित दस्तावेज़ का नाम ठीक से नहीं समझ पाया।",
+          "es": "Lo siento, no entendí bien el nombre del documento que solicitó.",
+          "ar": "أنا آسف، لم أفهم تماماً اسم الوثيقة التي طلبتها.",
+          "fr": "Je suis désolé, je n'ai pas bien compris le nom du document demandé.",
+          "de": "Es tut mir leid, ich habe den Namen des angeforderten Dokuments nicht ganz verstanden."
+        }
+      },
+      {
+        "id": "ils9",
+        "instruction": "Practice declaring zero taxable goods at customs.",
+        "targetPhraseEn": "I have nothing to declare at customs except personal clothing and electronics.",
+        "phoneticHint": "aɪ hæv ˈnʌθ.ɪŋ tuː dɪˈkler æt ˈkʌs.təmz ɪkˈsept ˈpɝː.sən.əl ˈkloʊ.ðɪŋ ænd ɪˌlekˈtrɑː.nɪks",
+        "translations": {
+          "bn": "ব্যক্তিগত পোশাক এবং ইলেকট্রনিক্স ছাড়া কাস্টমসে আমার ঘোষণা করার মতো কিছুই নেই।",
+          "hi": "व्यक्तिगत कपड़ों और इलेक्ट्रॉनिक्स को छोड़कर मेरे पास सीमा शुल्क पर घोषित करने के लिए कुछ भी नहीं है।",
+          "es": "No tengo nada que declarar en la aduana excepto ropa personal y electrónica.",
+          "ar": "ليس لدي ما أعلنه في الجمارك باستثناء الملابس الشخصية والإلكترونيات.",
+          "fr": "Je n'ai rien à déclarer à la douane à part des vêtements personnels et des appareils électroniques.",
+          "de": "Ich habe beim Zoll nichts anzumelden außer persönlicher Kleidung und Elektronik."
+        }
+      },
+      {
+        "id": "ils10",
+        "instruction": "Practice declaring packaged tea tins inside checked bags.",
+        "targetPhraseEn": "I am carrying sealed packaged tea tins inside my checked luggage.",
+        "phoneticHint": "aɪ æm ˈkær.i.ɪŋ siːld ˈpæk.ɪdʒd tiː tɪnz ɪnˈsaɪd maɪ tʃekt ˈlʌɡ.ɪdʒ",
+        "translations": {
+          "bn": "আমার চেকিং লাগেজের ভেতরে প্যাকেটজাত চা-এর বয়াম রয়েছে।",
+          "hi": "मैं अपने चेक किए गए सामान के अंदर सीलबंद पैक्ड चाय के डिब्बे ले जा रहा हूं।",
+          "es": "Llevo latas de té empaquetadas y selladas dentro de mi equipaje facturado.",
+          "ar": "أحمل علب شاي معبأة ومغلقة داخل حقيبة أمتعتي المفحوصة.",
+          "fr": "Je transporte des boîtes de thé emballées et scellées dans mes bagages enregistrés.",
+          "de": "Ich führe versiegelte Teedosen in meinem aufgegebenen Gepäck mit."
+        }
+      },
+      {
+        "id": "ils11",
+        "instruction": "Practice asking directions to connecting flight gate to Paris.",
+        "targetPhraseEn": "Where should I go to catch my connecting international flight to Paris?",
+        "phoneticHint": "wer ʃʊd aɪ ɡoʊ tuː kætʃ maɪ kəˈnek.tɪŋ ˌɪn.t̬ɚˈnæʃ.ən.əl flaɪt tuː ˈpær.ɪs",
+        "translations": {
+          "bn": "প্যারিসের সংযোগকারী ফ্লাইট ধরতে আমার কোথায় যাওয়া উচিত?",
+          "hi": "पेरिस के लिए मेरी कनेक्टिंग अंतरराष्ट्रीय उड़ान पकड़ने के लिए मुझे कहाँ जाना चाहिए?",
+          "es": "¿A dónde debo ir para tomar mi vuelo internacional de conexión a París?",
+          "ar": "أين يجب أن أذهب لركوب رحلتي الدولية المتصلة إلى باريس؟",
+          "fr": "Où dois-je aller pour prendre mon vol international de correspondance pour Paris?",
+          "de": "Wo muss ich hin, um meinen internationalen Anschlussflug nach Paris zu erreichen?"
+        }
+      },
+      {
+        "id": "ils12",
+        "instruction": "Practice asking exit route for Flight BA-178 baggage claim carousel.",
+        "targetPhraseEn": "Which exit leads to the baggage claim carousel for Flight BA-178?",
+        "phoneticHint": "wɪtʃ ˈek.sɪt liːdz tuː ðə ˈbæɡ.ɪdʒ kleɪm ˌkær.əˈsel fɔːr flaɪt biː eɪ wʌn ˈsev.ən eɪt",
+        "translations": {
+          "bn": "ফ্লাইট BA-178 এর লাগেজ বেল্টের দিকে কোন প্রস্থান পথটি গেছে?",
+          "hi": "कौन सा निकास उड़ान BA-178 के लिए सामान दावा कैरोसेल की ओर जाता है?",
+          "es": "¿Qué salida lleva al carrusel de recogida de equipaje para el vuelo BA-178?",
+          "ar": "أي مخرج يؤدي إلى حزام استلام الأمتعة للرحلة BA-178؟",
+          "fr": "Quelle sortie mène au tapis de livraison des bagages pour le vol BA-178?",
+          "de": "Welcher Ausgang führt zur Gepäckausgabe für Flug BA-178?"
+        }
+      },
+      {
+        "id": "ils13",
+        "instruction": "Practice asking if bags need to be collected in transit.",
+        "targetPhraseEn": "Could you please tell me if I need to collect my bags during transit?",
+        "phoneticHint": "kʊd juː pliːz tel miː ɪf aɪ niːd tuː kəˈlekt maɪ bæɡz ˈdʊr.ɪŋ ˈtræn.sɪt",
+        "translations": {
+          "bn": "ট্রানজিটের সময় আমার ব্যাগগুলো তুলতে হবে কিনা বলবেন কি?",
+          "hi": "क्या आप मुझे बता सकते हैं कि क्या मुझे ट्रांजिट के दौरान सामान लेने की आवश्यकता है?",
+          "es": "¿Podría decirme si necesito recoger mis maletas durante el tránsito, por favor?",
+          "ar": "هل يمكنك إخباري عما إذا كنت بحاجة إلى استلام حقائبي أثناء الترانزيت؟",
+          "fr": "Pourriez-vous me dire si je dois récupérer mes bagages pendant le transit, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte sagen, ob ich mein Gepäck beim Transit abholen muss?"
+        }
+      },
+      {
+        "id": "ils14",
+        "instruction": "Practice asking line placement for biometric e-passports.",
+        "targetPhraseEn": "Which line should I stand in for biometric e-passport holders?",
+        "phoneticHint": "wɪtʃ laɪn ʃʊd aɪ stænd ɪn fɔːr ˌbaɪ.oʊˈmet.rɪk iː ˈpæs.pɔːrt ˈhoʊl.dɚz",
+        "translations": {
+          "bn": "বায়োমেট্রিক ই-পাসপোর্টধারীদের জন্য আমার কোন লাইনে দাঁড়ানো উচিত?",
+          "hi": "बायোमेट्रिक ई-पासपोर्ट धारकों के लिए मुझे किस लाइन में खड़ा होना चाहिए?",
+          "es": "¿En qué fila debo ponerme para los titulares de pasaportes electrónicos biométricos?",
+          "ar": "في أي خط يجب أن أقف لحاملي جوازات السفر الإلكترونية الحيوية؟",
+          "fr": "Dans quelle file dois-je me mettre pour les passeports biométriques?",
+          "de": "In welche Schlange soll ich mich für biometrische Pässe anstellen?"
+        }
+      },
+      {
+        "id": "ils15",
+        "instruction": "Practice apologizing for second-language limits politely.",
+        "targetPhraseEn": "I apologize, English is my second language. Thank you for your patience.",
+        "phoneticHint": "aɪ əˈpɑː.lə.dʒaɪz ˈɪŋ.ɡlɪʃ ɪz maɪ ˈsek.ənd ˈlæŋ.ɡwɪdʒ θæŋk juː fɔːr jʊr ˈpeɪ.ʃəns",
+        "translations": {
+          "bn": "আমি ক্ষমাপ্রার্থী, ইংরেজি আমার দ্বিতীয় ভাষা। আপনার ধৈর্যের জন্য ধন্যবাদ।",
+          "hi": "मैं क्षमा चाहता हूँ, अंग्रेजी मेरी दूसरी भाषा है। आपके धैर्य के लिए धन्यवाद।",
+          "es": "Pido disculpas, el inglés es mi segundo idioma. Gracias por su paciencia.",
+          "ar": "أعتذر، اللغة الإنجليزية هي لغتي الثانية. شكراً لك على صبرك.",
+          "fr": "Je m'excuse, l'anglais est ma seconde langue. Merci pour votre patience.",
+          "de": "Entschuldigung, Englisch ist meine Zweitsprache. Vielen Dank für Ihre Geduld."
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "imcq1",
+        "prompt": "What is the polite way to present your passport to an immigration officer?",
+        "options": [
+          "Good evening, officer. Here is my passport and completed arrival card.",
+          "Throw passport on desk!",
+          "Look at paper now.",
+          "I keep passport in pocket."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Good evening, officer. Here is my passport...' is polite and standard."
+      },
+      {
+        "id": "imcq2",
+        "prompt": "What is 'purpose of visit'?",
+        "options": [
+          "The primary reason you are entering the country (e.g. tourism, business, study)",
+          "The color of your passport cover",
+          "The seat number on your airplane",
+          "The name of the airport taxi"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Purpose of visit explains why you are entering the nation."
+      },
+      {
+        "id": "imcq3",
+        "prompt": "What does 'duration of stay' refer to?",
+        "options": [
+          "The total length of time you plan to stay in the country",
+          "The time taken to clear customs queue",
+          "The duration of the airplane flight",
+          "The age of your passport"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Duration of stay indicates total number of days/weeks spent in country."
+      },
+      {
+        "id": "imcq4",
+        "prompt": "What phrase should you use if you didn't hear an officer's question clearly?",
+        "options": [
+          "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+          "What did you say screaming?",
+          "I ignore your question.",
+          "You talk too fast stop."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Pardon me, officer. Could you please repeat that question...' is respectful."
+      },
+      {
+        "id": "imcq5",
+        "prompt": "What exit channel should you use at customs if carrying no taxable or restricted items?",
+        "options": [
+          "Green Channel",
+          "Red Channel",
+          "Blue Channel",
+          "Emergency Fire Exit"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Green Channel is designated for passengers with nothing to declare."
+      },
+      {
+        "id": "imcq6",
+        "prompt": "What exit channel should you choose at customs if carrying items over allowable tax limits?",
+        "options": [
+          "Red Channel",
+          "Green Channel",
+          "Yellow Channel",
+          "Staff Exit"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The Red Channel is for declaring goods or currency exceeding limits."
+      },
+      {
+        "id": "imcq7",
+        "prompt": "What is a 'landing card' or 'arrival card'?",
+        "options": [
+          "A paper form providing personal and flight data completed by arriving passengers",
+          "A plane ticket stub",
+          "A hotel discount coupon",
+          "A credit card statement"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Landing cards record visitor personal and entry itinerary details."
+      },
+      {
+        "id": "imcq8",
+        "prompt": "What is 'baggage claim'?",
+        "options": [
+          "The airport area with conveyor belts where arriving passengers retrieve checked luggage",
+          "The airplane cockpit",
+          "The duty-free shop",
+          "The airport security scanner"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Baggage claim delivers checked bags on revolving carousels."
+      },
+      {
+        "id": "imcq9",
+        "prompt": "What does 'transit' mean in travel context?",
+        "options": [
+          "Passing through an airport briefly to catch a connecting flight to another nation",
+          "Staying in a country for 5 years",
+          "Riding a bicycle",
+          "Cancelling a flight ticket"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Transit travelers stop briefly to catch connecting international flights."
+      },
+      {
+        "id": "imcq10",
+        "prompt": "What physical measurement is checked during a 'fingerprint scan'?",
+        "options": [
+          "Digital reading of fingertips at biometric immigration barriers",
+          "Body height measurement",
+          "Luggage weight check",
+          "Eye vision test"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fingerprint scans collect digital biometric readings of fingertips."
+      },
+      {
+        "id": "imcq11",
+        "prompt": "How do you explain your accommodation details at immigration?",
+        "options": [
+          "I have a confirmed hotel reservation at the Grand Central Hotel downtown.",
+          "I sleep on street.",
+          "Hotel is secret.",
+          "I don't know address."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Provide concrete hotel names and street addresses."
+      },
+      {
+        "id": "imcq12",
+        "prompt": "What document proves you will leave the country after your vacation?",
+        "options": [
+          "Printed return flight confirmation ticket",
+          "A library card",
+          "A restaurant menu",
+          "A bus receipt"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Return flight tickets confirm planned exit dates."
+      },
+      {
+        "id": "imcq13",
+        "prompt": "What should you say if English is not your native language and you feel confused?",
+        "options": [
+          "I apologize, English is my second language. Thank you for your patience.",
+          "I don't speak words.",
+          "No talk me.",
+          "English is bad."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I apologize, English is my second language' is polite and sets clear context."
+      },
+      {
+        "id": "imcq14",
+        "prompt": "What are 'prohibited items' at border customs?",
+        "options": [
+          "Restricted or illegal goods forbidden from entering the country (e.g. fresh meat, illegal plants)",
+          "Duty-free souvenirs",
+          "Personal clothing items",
+          "Reading books"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Prohibited items cannot be legally imported across national borders."
+      },
+      {
+        "id": "imcq15",
+        "prompt": "What stamp is placed in your passport upon entry approval?",
+        "options": [
+          "Entry stamp recording date and permitted stay status",
+          "Customs tax receipt stamp",
+          "Airline baggage stamp",
+          "Hotel logo stamp"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Entry stamps record official arrival date and authorized duration of stay."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "ifib1",
+        "sentenceWithBlank": "Present your open ___ and arrival card at border control.",
+        "options": [
+          "passport",
+          "ticket",
+          "seat",
+          "bag"
+        ],
+        "correctAnswer": "passport",
+        "explanation": "Passports are primary international identification documents."
+      },
+      {
+        "id": "ifib2",
+        "sentenceWithBlank": "The ___ of my visit is tourism and sightseeing.",
+        "options": [
+          "purpose",
+          "time",
+          "price",
+          "color"
+        ],
+        "correctAnswer": "purpose",
+        "explanation": "'Purpose' states your travel reason."
+      },
+      {
+        "id": "ifib3",
+        "sentenceWithBlank": "My duration of ___ is fourteen days.",
+        "options": [
+          "stay",
+          "flight",
+          "seat",
+          "car"
+        ],
+        "correctAnswer": "stay",
+        "explanation": "'Duration of stay' means total days spent."
+      },
+      {
+        "id": "ifib4",
+        "sentenceWithBlank": "I have a confirmed hotel reservation for my ___.",
+        "options": [
+          "accommodation",
+          "flight",
+          "ticket",
+          "seat"
+        ],
+        "correctAnswer": "accommodation",
+        "explanation": "'Accommodation' refers to lodging/hotel."
+      },
+      {
+        "id": "ifib5",
+        "sentenceWithBlank": "Here is my printed ___ flight ticket for August 25th.",
+        "options": [
+          "return",
+          "one-way",
+          "bus",
+          "train"
+        ],
+        "correctAnswer": "return",
+        "explanation": "A 'return' flight ticket proves exit plans."
+      },
+      {
+        "id": "ifib6",
+        "sentenceWithBlank": "Pardon me, officer. Could you please ___ that question?",
+        "options": [
+          "repeat",
+          "stop",
+          "delete",
+          "write"
+        ],
+        "correctAnswer": "repeat",
+        "explanation": "'Repeat' asks the officer to say the question again."
+      },
+      {
+        "id": "ifib7",
+        "sentenceWithBlank": "I have nothing to ___ at customs except personal clothing.",
+        "options": [
+          "declare",
+          "buy",
+          "sell",
+          "throw"
+        ],
+        "correctAnswer": "declare",
+        "explanation": "'Declare' means official disclosure of goods."
+      },
+      {
+        "id": "ifib8",
+        "sentenceWithBlank": "Walk through the ___ Channel if carrying no taxable goods.",
+        "options": [
+          "Green",
+          "Red",
+          "Blue",
+          "Black"
+        ],
+        "correctAnswer": "Green",
+        "explanation": "The 'Green Channel' is for passengers with nothing to declare."
+      },
+      {
+        "id": "ifib9",
+        "sentenceWithBlank": "Proceed to baggage ___ carousel 4 to collect your bags.",
+        "options": [
+          "claim",
+          "desk",
+          "gate",
+          "counter"
+        ],
+        "correctAnswer": "claim",
+        "explanation": "'Baggage claim' is where checked bags arrive."
+      },
+      {
+        "id": "ifib10",
+        "sentenceWithBlank": "Where should I go for my connecting ___ to Paris?",
+        "options": [
+          "flight",
+          "bus",
+          "car",
+          "train"
+        ],
+        "correctAnswer": "flight",
+        "explanation": "A 'connecting flight' takes you to your next airport stop."
+      },
+      {
+        "id": "ifib11",
+        "sentenceWithBlank": "Press your fingers flat on the scanner for biometric ___.",
+        "options": [
+          "fingerprint",
+          "face",
+          "eye",
+          "voice"
+        ],
+        "correctAnswer": "fingerprint",
+        "explanation": "A 'fingerprint' scan checks digital fingertip patterns."
+      },
+      {
+        "id": "ifib12",
+        "sentenceWithBlank": "Fresh fruit and meat products are strictly ___ items.",
+        "options": [
+          "prohibited",
+          "free",
+          "duty-free",
+          "welcome"
+        ],
+        "correctAnswer": "prohibited",
+        "explanation": "'Prohibited' items are forbidden across borders."
+      },
+      {
+        "id": "ifib13",
+        "sentenceWithBlank": "The officer placed an entry ___ in my passport.",
+        "options": [
+          "stamp",
+          "sticker",
+          "card",
+          "paper"
+        ],
+        "correctAnswer": "stamp",
+        "explanation": "An entry 'stamp' records date of arrival."
+      },
+      {
+        "id": "ifib14",
+        "sentenceWithBlank": "My total cash ___ is under two thousand dollars.",
+        "options": [
+          "currency",
+          "ticket",
+          "card",
+          "tax"
+        ],
+        "correctAnswer": "currency",
+        "explanation": "'Currency' means physical cash money."
+      },
+      {
+        "id": "ifib15",
+        "sentenceWithBlank": "I apologize, English is my ___ language.",
+        "options": [
+          "second",
+          "first",
+          "third",
+          "no"
+        ],
+        "correctAnswer": "second",
+        "explanation": "'Second' language explains non-native English background."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "ias1",
+        "prompt": "Arrange the tokens to present passport and arrival card:",
+        "scrambledTokens": [
+          "passport",
+          "Here",
+          "is",
+          "completed",
+          "my",
+          "arrival",
+          "and",
+          "card."
+        ],
+        "correctSentence": "Here is my passport and completed arrival card.",
+        "explanation": "Subject structure + verb + possessive + noun phrase."
+      },
+      {
+        "id": "ias2",
+        "prompt": "Arrange the tokens to state tourism purpose of visit:",
+        "scrambledTokens": [
+          "visit",
+          "The",
+          "is",
+          "purpose",
+          "of",
+          "my",
+          "tourism."
+        ],
+        "correctSentence": "The purpose of my visit is tourism.",
+        "explanation": "Subject noun phrase + verb + predicate noun."
+      },
+      {
+        "id": "ias3",
+        "prompt": "Arrange the tokens to state ten days duration of stay:",
+        "scrambledTokens": [
+          "will",
+          "staying",
+          "be",
+          "I",
+          "ten",
+          "for",
+          "days."
+        ],
+        "correctSentence": "I will be staying for ten days.",
+        "explanation": "Subject + future continuous verb + time phrase."
+      },
+      {
+        "id": "ias4",
+        "prompt": "Arrange the tokens to state hotel accommodation reservation:",
+        "scrambledTokens": [
+          "reservation.",
+          "hotel",
+          "a",
+          "have",
+          "confirmed",
+          "I"
+        ],
+        "correctSentence": "I have a confirmed hotel reservation.",
+        "explanation": "Subject + verb + adjective + object noun phrase."
+      },
+      {
+        "id": "ias5",
+        "prompt": "Arrange the tokens to present return flight ticket:",
+        "scrambledTokens": [
+          "my",
+          "Here",
+          "return",
+          "is",
+          "ticket.",
+          "flight"
+        ],
+        "correctSentence": "Here is my return flight ticket.",
+        "explanation": "Demonstrative adverb + verb + possessive noun phrase."
+      },
+      {
+        "id": "ias6",
+        "prompt": "Arrange the tokens to ask officer to repeat question slowly:",
+        "scrambledTokens": [
+          "Could",
+          "repeat",
+          "you",
+          "that",
+          "question",
+          "slowly?",
+          "please"
+        ],
+        "correctSentence": "Could you please repeat that question slowly?",
+        "explanation": "Modal + subject + polite adverb + verb + object + adverb."
+      },
+      {
+        "id": "ias7",
+        "prompt": "Arrange the tokens to state nothing to declare at customs:",
+        "scrambledTokens": [
+          "to",
+          "declare.",
+          "nothing",
+          "have",
+          "I",
+          "customs",
+          "at"
+        ],
+        "correctSentence": "I have nothing to declare at customs.",
+        "explanation": "Subject + verb + pronoun + infinitive + location phrase."
+      },
+      {
+        "id": "ias8",
+        "prompt": "Arrange the tokens to ask connecting flight directions:",
+        "scrambledTokens": [
+          "should",
+          "Where",
+          "go",
+          "connecting",
+          "my",
+          "flight?",
+          "for",
+          "I"
+        ],
+        "correctSentence": "Where should I go for my connecting flight?",
+        "explanation": "Question word + modal + subject + verb + purpose phrase."
+      },
+      {
+        "id": "ias9",
+        "prompt": "Arrange the tokens to state home occupation as engineer:",
+        "scrambledTokens": [
+          "work",
+          "engineer.",
+          "I",
+          "as",
+          "an"
+        ],
+        "correctSentence": "I work as an engineer.",
+        "explanation": "Subject + verb + prepositional role."
+      },
+      {
+        "id": "ias10",
+        "prompt": "Arrange the tokens to ask baggage claim carousel exit:",
+        "scrambledTokens": [
+          "exit",
+          "leads",
+          "claim?",
+          "Which",
+          "to",
+          "baggage"
+        ],
+        "correctSentence": "Which exit leads to baggage claim?",
+        "explanation": "Question phrase + verb + prepositional destination."
+      },
+      {
+        "id": "ias11",
+        "prompt": "Arrange the tokens to declare packaged tea tins in checked bag:",
+        "scrambledTokens": [
+          "carrying",
+          "am",
+          "tea.",
+          "packaged",
+          "I"
+        ],
+        "correctSentence": "I am carrying packaged tea.",
+        "explanation": "Subject + continuous verb + noun phrase."
+      },
+      {
+        "id": "ias12",
+        "prompt": "Arrange the tokens to ask if bags need collection during transit:",
+        "scrambledTokens": [
+          "collect",
+          "to",
+          "I",
+          "Do",
+          "need",
+          "bags?",
+          "my"
+        ],
+        "correctSentence": "Do I need to collect my bags?",
+        "explanation": "Auxiliary + subject + verb + infinitive + object."
+      },
+      {
+        "id": "ias13",
+        "prompt": "Arrange the tokens to state cash currency total under limit:",
+        "scrambledTokens": [
+          "cash",
+          "is",
+          "limit.",
+          "under",
+          "My",
+          "the"
+        ],
+        "correctSentence": "My cash is under the limit.",
+        "explanation": "Subject noun phrase + verb + prepositional phrase."
+      },
+      {
+        "id": "ias14",
+        "prompt": "Arrange the tokens to ask line placement for e-passports:",
+        "scrambledTokens": [
+          "line",
+          "Which",
+          "I",
+          "stand",
+          "should",
+          "in?"
+        ],
+        "correctSentence": "Which line should I stand in?",
+        "explanation": "Question phrase + modal + subject + verb + preposition."
+      },
+      {
+        "id": "ias15",
+        "prompt": "Arrange the tokens to apologize for second language limits:",
+        "scrambledTokens": [
+          "English",
+          "my",
+          "second",
+          "is",
+          "language."
+        ],
+        "correctSentence": "English is my second language.",
+        "explanation": "Subject + verb + possessive ordinal noun phrase."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "irlr1",
+        "situationPrompt": "The immigration officer says: 'Good evening. Passports and arrival cards, please.'",
+        "partnerStatement": "Good evening. Passports and arrival cards, please.",
+        "responseOptions": [
+          "Good evening, officer. Here is my passport and completed arrival card.",
+          "I have no passport.",
+          "Take my suitcase.",
+          "No paper today."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Greet officer politely and present passport and completed arrival card."
+      },
+      {
+        "id": "irlr2",
+        "situationPrompt": "The border officer asks: 'What is the purpose of your visit?'",
+        "partnerStatement": "What is the purpose of your visit?",
+        "responseOptions": [
+          "The purpose of my visit is tourism and sightseeing for two weeks.",
+          "I visit nowhere.",
+          "Why you ask?",
+          "No purpose."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State travel purpose clearly ('tourism and sightseeing for two weeks')."
+      },
+      {
+        "id": "irlr3",
+        "situationPrompt": "The officer asks: 'How long will you be staying in the country?'",
+        "partnerStatement": "How long will you be staying in the country?",
+        "responseOptions": [
+          "I will be staying in London for ten days before returning home.",
+          "I stay forever.",
+          "Maybe zero days.",
+          "I don't know time."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State exact duration of stay and return plans."
+      },
+      {
+        "id": "irlr4",
+        "situationPrompt": "The officer asks: 'Where will you be staying during your visit?'",
+        "partnerStatement": "Where will you be staying during your visit?",
+        "responseOptions": [
+          "I have a confirmed hotel reservation at the Grand Central Hotel downtown.",
+          "Sleep on grass.",
+          "No hotel address.",
+          "I live everywhere."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Provide hotel name and address details."
+      },
+      {
+        "id": "irlr5",
+        "situationPrompt": "The officer asks: 'Do you have a return ticket back to your home country?'",
+        "partnerStatement": "Do you have a return ticket back to your home country?",
+        "responseOptions": [
+          "Yes. Here is my printed return flight confirmation for August twenty-fifth.",
+          "Return ticket lost.",
+          "I don't buy return.",
+          "No plane ticket."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Confirm yes and present printed return flight confirmation."
+      },
+      {
+        "id": "irlr6",
+        "situationPrompt": "The officer speaks too fast and you didn't catch the question.",
+        "partnerStatement": "(rapid speech) Do you carry agricultural commodities?",
+        "responseOptions": [
+          "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+          "Scream louder!",
+          "I ignore you.",
+          "Speak fast yes."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask: 'Pardon me, officer. Could you please repeat that question a bit more slowly?'."
+      },
+      {
+        "id": "irlr7",
+        "situationPrompt": "Customs inspector asks: 'Do you have anything to declare from your checked bags?'",
+        "partnerStatement": "Do you have anything to declare from your checked bags?",
+        "responseOptions": [
+          "I have nothing to declare at customs except personal clothing and electronics.",
+          "I carry illegal items.",
+          "Customs is secret.",
+          "No bags here."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State 'I have nothing to declare at customs except personal clothing and electronics'."
+      },
+      {
+        "id": "irlr8",
+        "situationPrompt": "You are carrying packaged souvenirs of tea tins inside your luggage.",
+        "partnerStatement": "Is there any food or agricultural item inside your suitcase?",
+        "responseOptions": [
+          "I am carrying sealed packaged tea tins inside my checked luggage.",
+          "I carry fresh meat.",
+          "No food at all.",
+          "Suitcase empty."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Accurately declare sealed packaged souvenir items."
+      },
+      {
+        "id": "irlr9",
+        "situationPrompt": "You have a layover and need to find your connecting flight gate.",
+        "partnerStatement": "Welcome to airport international transit area.",
+        "responseOptions": [
+          "Where should I go to catch my connecting international flight to Paris?",
+          "Paris flight where sky?",
+          "I stay in airport.",
+          "No connection."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Where should I go to catch my connecting international flight to Paris?'."
+      },
+      {
+        "id": "irlr10",
+        "situationPrompt": "You want to know which exit leads to Flight BA-178 baggage carousel.",
+        "partnerStatement": "Follow the signs for baggage claim exit.",
+        "responseOptions": [
+          "Which exit leads to the baggage claim carousel for Flight BA-178?",
+          "Baggage belt where?",
+          "No bag exit.",
+          "I leave bags."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire which exit leads to your flight's baggage claim carousel."
+      },
+      {
+        "id": "irlr11",
+        "situationPrompt": "The officer asks about your job back home.",
+        "partnerStatement": "What is your occupation in your home country?",
+        "responseOptions": [
+          "I work as a software engineer for an IT firm in my home country.",
+          "No job.",
+          "I do nothing.",
+          "Work is secret."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your home country profession clearly."
+      },
+      {
+        "id": "irlr12",
+        "situationPrompt": "You want to know if you must re-claim luggage during a layover.",
+        "partnerStatement": "Your connecting flight leaves in two hours.",
+        "responseOptions": [
+          "Could you please tell me if I need to collect my bags during transit?",
+          "Bags lost transit?",
+          "I carry all bags.",
+          "No transit bags."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask if baggage collection is required during layover transit."
+      },
+      {
+        "id": "irlr13",
+        "situationPrompt": "You are carrying cash under the ten thousand dollar customs reporting limit.",
+        "partnerStatement": "Are you carrying cash currency exceeding ten thousand dollars?",
+        "responseOptions": [
+          "No, officer. My total cash currency is under fifteen hundred US dollars.",
+          "I have millions.",
+          "Cash is zero.",
+          "I don't tell money."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State cash currency amount clearly ('under fifteen hundred US dollars')."
+      },
+      {
+        "id": "irlr14",
+        "situationPrompt": "You enter the passport control hall and see multiple queue lanes.",
+        "partnerStatement": "Please join the appropriate passport control line.",
+        "responseOptions": [
+          "Which line should I stand in for biometric e-passport holders?",
+          "Line everywhere?",
+          "I jump queue.",
+          "No line for me."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask line queue assignment for biometric e-passport holders."
+      },
+      {
+        "id": "irlr15",
+        "situationPrompt": "The officer finishes inspecting your passport and stamps your entry visa.",
+        "partnerStatement": "Passport control complete. Welcome to the country!",
+        "responseOptions": [
+          "Thank you for your assistance, officer. Have a pleasant day!",
+          "I leave fast.",
+          "Bye police.",
+          "Done."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Conclude interaction politely: 'Thank you for your assistance, officer. Have a pleasant day!'."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "imc1",
+        "incorrectPhrase": "❌ I come here for roam around.",
+        "naturalPhrase": "✅ The purpose of my visit is tourism and sightseeing.",
+        "explanation": "Use 'The purpose of my visit is tourism and sightseeing'."
+      },
+      {
+        "id": "imc2",
+        "incorrectPhrase": "❌ I stay 10 days time.",
+        "naturalPhrase": "✅ I will be staying for ten days.",
+        "explanation": "Use 'I will be staying for ten days'."
+      },
+      {
+        "id": "imc3",
+        "incorrectPhrase": "❌ Sleep hotel downtown.",
+        "naturalPhrase": "✅ I have a confirmed hotel reservation at the Grand Central Hotel.",
+        "explanation": "State 'I have a confirmed hotel reservation at [Hotel]'."
+      },
+      {
+        "id": "imc4",
+        "incorrectPhrase": "❌ See paper fly back.",
+        "naturalPhrase": "✅ Here is my printed return flight ticket.",
+        "explanation": "Use 'Here is my printed return flight ticket'."
+      },
+      {
+        "id": "imc5",
+        "incorrectPhrase": "❌ Say again fast loud.",
+        "naturalPhrase": "✅ Could you please repeat that question a bit more slowly?",
+        "explanation": "Politely ask 'Could you please repeat that question a bit more slowly?'."
+      },
+      {
+        "id": "imc6",
+        "incorrectPhrase": "❌ No tax goods inside bag.",
+        "naturalPhrase": "✅ I have nothing to declare at customs.",
+        "explanation": "Use 'I have nothing to declare at customs'."
+      },
+      {
+        "id": "imc7",
+        "incorrectPhrase": "❌ Where Paris plane change?",
+        "naturalPhrase": "✅ Where should I go for my connecting flight to Paris?",
+        "explanation": "Ask 'Where should I go for my connecting flight to Paris?'."
+      },
+      {
+        "id": "imc8",
+        "incorrectPhrase": "❌ I computer guy in home.",
+        "naturalPhrase": "✅ I work as a software engineer in my home country.",
+        "explanation": "Use 'I work as a software engineer in my home country'."
+      },
+      {
+        "id": "imc9",
+        "incorrectPhrase": "❌ Where bag belt walk exit?",
+        "naturalPhrase": "✅ Which exit leads to baggage claim for Flight BA-178?",
+        "explanation": "Ask 'Which exit leads to baggage claim for [Flight]?'."
+      },
+      {
+        "id": "imc10",
+        "incorrectPhrase": "❌ I take bag out middle flight?",
+        "naturalPhrase": "✅ Do I need to collect my bags during transit?",
+        "explanation": "Ask 'Do I need to collect my bags during transit?'."
+      },
+      {
+        "id": "imc11",
+        "incorrectPhrase": "❌ Money in pocket little.",
+        "naturalPhrase": "✅ My total cash currency is under two thousand dollars.",
+        "explanation": "State 'My total cash currency is under [Amount]'."
+      },
+      {
+        "id": "imc12",
+        "incorrectPhrase": "❌ Which line e-passport stand?",
+        "naturalPhrase": "✅ Which line should I stand in for biometric e-passports?",
+        "explanation": "Use 'Which line should I stand in for biometric e-passports?'."
+      },
+      {
+        "id": "imc13",
+        "incorrectPhrase": "❌ Sorry English bad small.",
+        "naturalPhrase": "✅ I apologize, English is my second language. Thank you for your patience.",
+        "explanation": "Use 'I apologize, English is my second language'."
+      },
+      {
+        "id": "imc14",
+        "incorrectPhrase": "❌ Carry tea bag inside.",
+        "naturalPhrase": "✅ I am carrying sealed packaged tea tins in my checked bag.",
+        "explanation": "Use 'I am carrying sealed packaged tea tins in my checked bag'."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Presenting documents: 'Good evening, officer. Here is my passport and arrival card'",
+        "Purpose of visit: 'The purpose of my visit is tourism and sightseeing for two weeks'",
+        "Duration & stay: 'I will be staying in London for ten days at the Grand Central Hotel'",
+        "Return ticket: 'Here is my printed return flight confirmation for August 25th'",
+        "Asking clarification: 'Pardon me, officer. Could you please repeat that question a bit more slowly?'",
+        "Customs declaration: 'I have nothing to declare at customs except personal clothing'",
+        "Connecting flights: 'Where should I go to catch my connecting flight to Paris?'"
+      ],
+      "essentialVocabularyRecap": [
+        "Passport",
+        "Visa",
+        "Immigration Officer",
+        "Purpose of Visit",
+        "Duration of Stay",
+        "Accommodation",
+        "Return Ticket",
+        "Customs Declaration",
+        "Duty-free",
+        "Prohibited Items",
+        "Baggage Claim",
+        "Passport Control",
+        "Landing Card",
+        "Tourist",
+        "Transit",
+        "Connecting Flight",
+        "Biometrics",
+        "Fingerprint Scan",
+        "Declaration Form",
+        "Currency",
+        "Inspection",
+        "Entry Stamp"
+      ],
+      "topExpressionsRecap": [
+        "Good evening, officer. Here is my passport and completed arrival card.",
+        "The purpose of my visit is tourism and sightseeing for two weeks.",
+        "I will be staying in London for ten days before returning home.",
+        "Here is my printed return flight confirmation for August twenty-fifth.",
+        "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+        "I have nothing to declare at customs except personal clothing and electronics."
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Airport Immigration & Customs Final Mastery Test",
+      "description": "Demonstrate complete English fluency in passport control interactions, purpose of visit statements, accommodation details, polite officer clarification requests, customs declarations, and connecting flight inquiries.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_i1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You approach the border control counter.",
+          "partnerStatement": "Immigration Officer: 'Good evening. Passports and arrival cards, please.'",
+          "prompt": "Politely present your passport and completed arrival card.",
+          "expectedAnswer": "Good evening, officer. Here is my passport and completed arrival card.",
+          "acceptedVariants": [
+            "Good evening, officer. Here is my passport and completed arrival card",
+            "Here is my passport and completed arrival card",
+            "Good evening officer. Here is my passport and arrival card"
+          ],
+          "requiredKeywords": [
+            "passport",
+            "arrival card"
+          ],
+          "explanation": "Say 'Good evening, officer. Here is my passport and completed arrival card'.",
+          "nativeHint": {
+            "bn": "অফিসারকে আপনার পাসপোর্ট এবং পূরণ করা অ্যারাইভাল কার্ড দিন।",
+            "hi": "अधिकारी को अपना पासपोर्ट और भरा हुआ आगमन पत्र विनम्रता से दें।",
+            "es": "Presente educadamente su pasaporte y la tarjeta de llegada completada al oficial.",
+            "ar": "قدم بلطف جواز سفرك وبطاقة الوصول المكتملة إلى الضابط.",
+            "fr": "Présentez poliment votre passeport et votre carte d'arrivée remplie à l'officier.",
+            "de": "Übergeben Sie dem Offizier höflich Ihren Reisepass und die ausgefüllte Einreisekarte."
+          }
+        },
+        {
+          "id": "fmt_i2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The officer asks about your travel reason.",
+          "partnerStatement": "Immigration Officer: 'What is the purpose of your visit?'",
+          "prompt": "State that the purpose of your visit is tourism and sightseeing for two weeks.",
+          "expectedAnswer": "The purpose of my visit is tourism and sightseeing for two weeks.",
+          "acceptedVariants": [
+            "The purpose of my visit is tourism and sightseeing for two weeks",
+            "The purpose of my visit is tourism and sightseeing",
+            "My purpose of visit is tourism and sightseeing for two weeks"
+          ],
+          "requiredKeywords": [
+            "purpose",
+            "visit",
+            "tourism"
+          ],
+          "explanation": "State 'The purpose of my visit is tourism and sightseeing for two weeks'.",
+          "nativeHint": {
+            "bn": "আপনার সফরের উদ্দেশ্য দুই সপ্তাহের জন্য পর্যটন এবং দর্শনীয় স্থান দেখা বলে জানান।",
+            "hi": "बताएं कि आपकी यात्रा का उद्देश्य दो सप्ताह के लिए पर्यटन और दर्शनीय स्थल देखना है।",
+            "es": "Indique que el propósito de su visita es el turismo y hacer turismo durante dos semanas.",
+            "ar": "اذكر أن الغرض من زيارتك هو السياحة ومشاهدة المعالم السياحية لمدة أسبوعين.",
+            "fr": "Indiquez que le but de votre visite est le tourisme et les visites pendant deux semaines.",
+            "de": "Geben Sie an, dass der Zweck Ihres Besuchs Tourismus und Sightseeing für zwei Wochen ist."
+          }
+        },
+        {
+          "id": "fmt_i3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The officer asks about your length of stay.",
+          "partnerStatement": "Immigration Officer: 'How long will you be staying in the country?'",
+          "prompt": "State that you will be staying in London for ten days before returning home.",
+          "expectedAnswer": "I will be staying in London for ten days before returning home.",
+          "acceptedVariants": [
+            "I will be staying in London for ten days before returning home",
+            "I will be staying in London for ten days",
+            "I'll be staying in London for ten days before returning home"
+          ],
+          "requiredKeywords": [
+            "staying",
+            "London",
+            "ten days"
+          ],
+          "explanation": "State 'I will be staying in London for ten days before returning home'.",
+          "nativeHint": {
+            "bn": "দেশে ফেরার আগে লন্ডনে ১০ দিন থাকবেন বলে জানান।",
+            "hi": "बताएं कि आप वापस लौटने से पहले दस दिनों के लिए लंदन में रहेंगे।",
+            "es": "Indique que se quedará en Londres durante diez días antes de regresar a casa.",
+            "ar": "اذكر أنك ستقيم في لندن لمدة عشرة أيام قبل العودة إلى الوطن.",
+            "fr": "Indiquez que vous resterez à Londres pendant dix jours avant de rentrer chez vous.",
+            "de": "Geben Sie an, dass Sie zehn Tage in London bleiben werden, bevor Sie nach Hause zurückkehren."
+          }
+        },
+        {
+          "id": "fmt_i4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The officer speaks too quickly.",
+          "partnerStatement": "Immigration Officer: '(rapidly) Do you carry agricultural items?'",
+          "prompt": "Politely ask the officer to repeat the question a bit more slowly.",
+          "expectedAnswer": "Pardon me, officer. Could you please repeat that question a bit more slowly?",
+          "acceptedVariants": [
+            "Pardon me, officer. Could you please repeat that question a bit more slowly",
+            "Pardon me officer, could you please repeat that question a bit more slowly",
+            "Could you please repeat that question a bit more slowly"
+          ],
+          "requiredKeywords": [
+            "repeat",
+            "question",
+            "slowly"
+          ],
+          "explanation": "Say 'Pardon me, officer. Could you please repeat that question a bit more slowly?'.",
+          "nativeHint": {
+            "bn": "অফিসারকে প্রশ্নটি আরেকটু আস্তে বলতে অনুরোধ করুন।",
+            "hi": "अधिकारी से प्रश्न को थोड़ा और धीरे दोहराने का विनम्रतापूर्वक अनुरोध करें।",
+            "es": "Pida educadamente al oficial que repita la pregunta un poco más despacio.",
+            "ar": "اطلب بلطف من الضابط تكرار السؤال ببطء أكثر.",
+            "fr": "Demandez poliment à l'officier de répéter la question un peu plus lentement.",
+            "de": "Bitten Sie den Offizier höflich, die Frage etwas langsamer zu wiederholen."
+          }
+        },
+        {
+          "id": "fmt_i5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What document certifies identity and nationality at international border control?",
+          "options": [
+            "Passport",
+            "Library card",
+            "Bus ticket",
+            "Credit card"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Passports are primary government travel documents.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'purpose of visit'?",
+          "options": [
+            "The primary travel reason entering a country (e.g. tourism, business)",
+            "The length of airplane flight",
+            "The price of hotel rooms",
+            "The weight of luggage"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Purpose of visit explains why a traveler enters a nation.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What customs exit channel is for travelers carrying nothing to declare?",
+          "options": [
+            "Green Channel",
+            "Red Channel",
+            "VIP Exit",
+            "Staff Counter"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "The Green Channel is for declaring no taxable goods.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Present your open ___ and arrival card at border control.",
+          "options": [
+            "passport",
+            "ticket",
+            "seat",
+            "bag"
+          ],
+          "correctAnswer": "passport",
+          "explanation": "Passports are presented at border control desks.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The ___ of my visit is tourism and sightseeing.",
+          "options": [
+            "purpose",
+            "time",
+            "price",
+            "color"
+          ],
+          "correctAnswer": "purpose",
+          "explanation": "'Purpose' explains travel intent.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "My duration of ___ is fourteen days.",
+          "options": [
+            "stay",
+            "flight",
+            "seat",
+            "car"
+          ],
+          "correctAnswer": "stay",
+          "explanation": "'Duration of stay' means total trip days.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to present passport and arrival card:",
+          "scrambledTokens": [
+            "passport",
+            "Here",
+            "is",
+            "completed",
+            "my",
+            "arrival",
+            "and",
+            "card."
+          ],
+          "correctSentence": "Here is my passport and completed arrival card.",
+          "explanation": "Demonstrative + verb + possessive + noun phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state tourism purpose of visit:",
+          "scrambledTokens": [
+            "visit",
+            "The",
+            "is",
+            "purpose",
+            "of",
+            "my",
+            "tourism."
+          ],
+          "correctSentence": "The purpose of my visit is tourism.",
+          "explanation": "Subject noun phrase + verb + predicate noun.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask officer to repeat question slowly:",
+          "scrambledTokens": [
+            "Could",
+            "repeat",
+            "you",
+            "that",
+            "question",
+            "slowly?",
+            "please"
+          ],
+          "correctSentence": "Could you please repeat that question slowly?",
+          "explanation": "Modal + subject + polite adverb + verb + object + adverb.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What exit channel is selected at customs when carrying goods over tax caps?",
+          "options": [
+            "Red Channel",
+            "Green Channel",
+            "Fast Lane",
+            "Pilot Lounge"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "The Red Channel is for declaring taxable items or currency.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'landing card' or 'arrival card'?",
+          "options": [
+            "A personal data entry form completed by arriving foreign passengers",
+            "A plane boarding pass",
+            "A train ticket",
+            "A credit card"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Landing cards record visitor personal and entry data.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I have a confirmed hotel reservation for my ___.",
+          "options": [
+            "accommodation",
+            "flight",
+            "ticket",
+            "seat"
+          ],
+          "correctAnswer": "accommodation",
+          "explanation": "Accommodation refers to lodging.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Pardon me, officer. Could you please ___ that question?",
+          "options": [
+            "repeat",
+            "stop",
+            "delete",
+            "write"
+          ],
+          "correctAnswer": "repeat",
+          "explanation": "'Repeat' asks the officer to say it again.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state ten days duration of stay:",
+          "scrambledTokens": [
+            "will",
+            "staying",
+            "be",
+            "I",
+            "ten",
+            "for",
+            "days."
+          ],
+          "correctSentence": "I will be staying for ten days.",
+          "explanation": "Subject + future continuous verb + time phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state hotel accommodation reservation:",
+          "scrambledTokens": [
+            "reservation.",
+            "hotel",
+            "a",
+            "have",
+            "confirmed",
+            "I"
+          ],
+          "correctSentence": "I have a confirmed hotel reservation.",
+          "explanation": "Subject + verb + adjective + object noun phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does airport 'transit' mean?",
+          "options": [
+            "Passing through an airport briefly to catch a connecting flight",
+            "Living in a country permanently",
+            "Cancelling a passport",
+            "Riding a subway"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Transit travelers pass through briefly to catch connecting flights.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'baggage claim'?",
+          "options": [
+            "The area where arriving passengers retrieve checked luggage from carousels",
+            "The duty-free store",
+            "The security metal detector",
+            "The airplane cockpit"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Baggage claim delivers checked luggage.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I have nothing to ___ at customs except personal clothing.",
+          "options": [
+            "declare",
+            "buy",
+            "sell",
+            "throw"
+          ],
+          "correctAnswer": "declare",
+          "explanation": "'Declare' means official disclosure of goods.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Walk through the ___ Channel if carrying no taxable goods.",
+          "options": [
+            "Green",
+            "Red",
+            "Blue",
+            "Black"
+          ],
+          "correctAnswer": "Green",
+          "explanation": "The Green Channel is for zero declared items.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state nothing to declare at customs:",
+          "scrambledTokens": [
+            "to",
+            "declare.",
+            "nothing",
+            "have",
+            "I",
+            "customs",
+            "at"
+          ],
+          "correctSentence": "I have nothing to declare at customs.",
+          "explanation": "Subject + verb + pronoun + infinitive + location phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask connecting flight directions:",
+          "scrambledTokens": [
+            "should",
+            "Where",
+            "go",
+            "connecting",
+            "my",
+            "flight?",
+            "for",
+            "I"
+          ],
+          "correctSentence": "Where should I go for my connecting flight?",
+          "explanation": "Question word + modal + subject + verb + purpose phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What items are strictly forbidden from entering a country at border customs?",
+          "options": [
+            "Prohibited items (e.g. illegal plants, illegal fresh meats)",
+            "Personal clothes",
+            "Books and notebooks",
+            "Printed tickets"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Prohibited items are forbidden from border entry.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What official mark is stamped in a passport upon arrival clearance?",
+          "options": [
+            "Entry stamp",
+            "Customs receipt",
+            "Baggage barcode sticker",
+            "Airline logo"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Entry stamps record official arrival date and authorized duration of stay.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_i28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I apologize, English is my ___ language.",
+          "options": [
+            "second",
+            "first",
+            "third",
+            "no"
+          ],
+          "correctAnswer": "second",
+          "explanation": "'Second' language explains non-native background.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

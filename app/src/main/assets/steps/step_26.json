@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Second Conditional Structure (দ্বিতীয় শর্তাধীন বাক্য - কাল্পনিক শর্ত)",
+        "explanation": "বর্তমানে বা ভবিষ্যতে অবাস্তব, কাল্পনিক বা অসম্ভাব্য কোনো পরিস্থিতি ও তার কল্পনাপ্রসূত ফলাফল প্রকাশ করতে Second Conditional ব্যবহৃত হয়। If-clause এ Simple Past এবং Main-clause এ Would + Base Verb (V1) বসে।",
+        "formula": "If + Simple Past (V2), Subject + would + Verb(base)  (If I won a lottery, I would travel)",
+        "examples": [
+          {
+            "textEn": "If I won a million dollars, I would travel around the world.",
+            "translations": {
+              "bn": "আমি যদি দশ লাখ ডলার জিততাম, তবে আমি বিশ্ব ভ্রমণ করতাম।",
+              "hi": "अगर मैं दस लाख डॉलर जीतता, तो मैं दुनिया भर की यात्रा करता।",
+              "es": "Si ganara un millón de dólares, viajaría por todo el mundo.",
+              "ar": "لو فزت بمليون دولار، لسافرت حول العالم.",
+              "fr": "Si je gagnais un million de dollars, je voyagerais à travers le monde.",
+              "de": "Wenn ich eine Million Dollar gewinnen würde, würde ich um die Welt reisen."
+            },
+            "audioPhrase": "If I won a million dollars, I would travel around the world."
+          },
+          {
+            "textEn": "If I had more spare time, I would learn how to play the violin.",
+            "translations": {
+              "bn": "আমার যদি আরও অবসর সময় থাকত, তবে আমি বেহালা বাজানো শিখতাম।",
+              "hi": "अगर मेरे पास और ख़ाली समय होता, तो मैं वायलिन बजाना सीखता।",
+              "es": "Si tuviera más tiempo libre, aprendería a tocar el violín.",
+              "ar": "لو كان لدي المزيد من وقت الفراغ، لتعلمت عزف الكمان.",
+              "fr": "Si j'avais plus de temps libre, j'apprendrais à jouer du violon.",
+              "de": "Wenn ich mehr Freizeit hätte, würde ich lernen, Violine zu spielen."
+            },
+            "audioPhrase": "If I had more spare time, I would learn how to play the violin."
+          },
+          {
+            "textEn": "If she lived closer to the city, she would visit us more often.",
+            "translations": {
+              "bn": "সে যদি শহরের কাছাকাছি থাকত, তবে সে আমাদের সাথে ঘনঘন দেখা করত।",
+              "hi": "अगर वह शहर के करीब रहती, तो वह हमसे अधिक बार मिलने आती।",
+              "es": "Si ella viviera más cerca de la ciudad, nos visitaría con más frecuencia.",
+              "ar": "لو كانت تعيش بالقرب من المدينة، لزارتنا بشكل متكرر.",
+              "fr": "Si elle habitait plus près de la ville, elle nous rendrait visite plus souvent.",
+              "de": "Wenn sie näher an der Stadt wohnen würde, würde sie uns öfter besuchen."
+            },
+            "audioPhrase": "If she lived closer to the city, she would visit us more often."
+          }
+        ]
+      },
+      {
+        "title": "2. Hypothetical Advice: If I were you... (পরামর্শমূলক কাল্পনিক বাক্য)",
+        "explanation": "উপদেশ বা পরামর্শ দিতে 'If I were you, I would...' কাঠামো ব্যবহার করা হয়। উল্লেখ্য, Second Conditional-এ I/He/She/It-এর সাথে সাধারণত 'was'-এর পরিবর্তে 'were' বসে।",
+        "formula": "If I were you, I would + Verb(base)  (If I were you, I would accept the job)",
+        "examples": [
+          {
+            "textEn": "If I were you, I would accept that job offer immediately.",
+            "translations": {
+              "bn": "আমি যদি তোমার জায়গায় হতাম, তবে আমি অবিলম্বে সেই চাকরির অফারটি গ্রহণ করতাম।",
+              "hi": "अगर मैं आपकी जगह होता, तो मैं तुरंत उस नौकरी की पेशकश को स्वीकार कर लेता।",
+              "es": "Si yo fuera tú, aceptaría esa oferta de trabajo de inmediato.",
+              "ar": "لو كنت مكانك، لقبلت عرض العمل ذلك فوراً.",
+              "fr": "Si j'étais vous, j'accepterais cette offre d'emploi immédiatement.",
+              "de": "Wenn ich du wäre, würde ich dieses Stellenangebot sofort annehmen."
+            },
+            "audioPhrase": "If I were you, I would accept that job offer immediately."
+          },
+          {
+            "textEn": "If I were the president, I would reduce taxes for poor families.",
+            "translations": {
+              "bn": "আমি যদি রাষ্ট্রপতি হতাম, তবে দরিদ্র পরিবারগুলোর জন্য কর কমাতাম।",
+              "hi": "अगर मैं राष्ट्रपति होता, तो मैं गरीब परिवारों के लिए कर कम कर देता।",
+              "es": "Si yo fuera el presidente, reduciría los impuestos para las familias pobres.",
+              "ar": "لو كنت رئيساً، لخفضت الضرائب على العائلات الفقيرة.",
+              "fr": "Si j'étais président, je réduirais les impôts pour les familles pauvres.",
+              "de": "Wenn ich der Präsident wäre, würde ich die Steuern für arme Familien senken."
+            },
+            "audioPhrase": "If I were the president, I would reduce taxes for poor families."
+          },
+          {
+            "textEn": "If he were more careful, he wouldn't make so many mistakes.",
+            "translations": {
+              "bn": "সে যদি আরও সতর্ক হতো, তবে সে এত ভুল করত না।",
+              "hi": "अगर वह अधिक सावधान होता, तो वह इतनी गलतियाँ नहीं करता।",
+              "es": "Si él fuera más cuidadoso, no cometería tantos errores.",
+              "ar": "لو كان أكثر حذراً، لما ارتكب هذا القدر من الأخطاء.",
+              "fr": "S'il était plus prudent, il ne ferait pas autant d'erreurs.",
+              "de": "Wenn er vorsichtiger wäre, würde er nicht so viele Fehler machen."
+            },
+            "audioPhrase": "If he were more careful, he wouldn't make so many mistakes."
+          }
+        ]
+      },
+      {
+        "title": "3. Could & Might in Second Conditional (Could ও Might এর ব্যবহার)",
+        "explanation": "শর্তসাপেক্ষ ফলাফল ১০০% নিশ্চিত না হয়ে সামর্থ্য বা সম্ভাবনা বোঝালে 'would'-এর পরিবর্তে 'could' বা 'might' ব্যবহৃত হয়।",
+        "formula": "If + Simple Past, Subject + could/might + Verb(base)",
+        "examples": [
+          {
+            "textEn": "If I spoke French, I could work for an international company.",
+            "translations": {
+              "bn": "আমি যদি ফরাসি ভাষায় কথা বলতে পারতাম, তবে আমি একটি আন্তর্জাতিক কোম্পানিতে কাজ করতে পারতাম।",
+              "hi": "अगर मैं फ़्रेंच बोल पाता, तो मैं एक अंतरराष्ट्रीय कंपनी में काम कर सकता था।",
+              "es": "Si hablara francés, podría trabajar para una empresa internacional.",
+              "ar": "لو كنت أتحدث الفرنسية، لتمكنت من العمل في شركة دولية.",
+              "fr": "Si je parlais français, je pourrais travailler pour une entreprise internationale.",
+              "de": "Wenn ich Französisch sprechen würde, könnte ich für ein internationales Unternehmen arbeiten."
+            },
+            "audioPhrase": "If I spoke French, I could work for an international company."
+          },
+          {
+            "textEn": "If it stopped raining, we might go for a walk in the park.",
+            "translations": {
+              "bn": "বৃষ্টি থামলে আমরা পার্কে হাঁটতে যেতে পারি (সম্ভাবনা আছে)।",
+              "hi": "अगर बारिश बंद हो जाए तो हम पार्क में टहलने जा सकते हैं।",
+              "es": "Si dejara de llover, tal vez saldríamos a caminar por el parque.",
+              "ar": "لو توقف المطر، فقد نذهب للنزهة في الحديقة.",
+              "fr": "S'il s'arrêtait de pleuvoir, nous pourrions aller nous promener dans le parc.",
+              "de": "Wenn es aufhören würde zu regnen, könnten wir im Park spazieren gehen."
+            },
+            "audioPhrase": "If it stopped raining, we might go for a walk in the park."
+          },
+          {
+            "textEn": "If she had wings, she could fly anywhere in the sky.",
+            "translations": {
+              "bn": "তার যদি ডানা থাকত, সে আকাশে যেকোনো জায়গায় উড়তে পারত।",
+              "hi": "अगर उसके पंख होते, तो वह आसमान में कहीं भी उड़ सकती थी।",
+              "es": "Si ella tuviera alas, podría volar a cualquier parte del cielo.",
+              "ar": "لو كانت لديها أجنحة، لاستطاعت الطيران في أي مكان في السماء.",
+              "fr": "Si elle avait des ailes, elle pourrait voler n'importe où dans le ciel.",
+              "de": "Wenn sie Flügel hätte, könnte sie überall am Himmel fliegen."
+            },
+            "audioPhrase": "If she had wings, she could fly anywhere in the sky."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Won million dollars travel world, Had time learn violin",
+      "If I were you accept job, If I were president reduce taxes",
+      "If I spoke French could work, If stopped raining might walk"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Second Conditional Sentences:",
+      "options": ["If + Simple Present, Will + V1", "If + Past Perfect, Would have + V3", "If + Continuous, Was + V1", "If + Simple Past, Would + Base Verb"],
+      "correctOptionIndex": 3,
+      "explanation": "Second Conditional: If + Simple Past (V2), Subject + would + Verb(base)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for an imaginary condition: 'If I ______ a lottery, I would buy a villa.'",
+      "options": ["won", "win", "will win", "had won"],
+      "correctOptionIndex": 0,
+      "explanation": "The If-clause takes Simple Past ('won')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the main clause verb form: 'If he had more money, he ______ a sports car.'",
+      "options": ["will buy", "buys", "would buy", "bought"],
+      "correctOptionIndex": 2,
+      "explanation": "Main clause in Second Conditional takes 'would + base verb' ('would buy')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose the correct advice sentence with 'were':",
+      "options": ["If I was you, I will accept job.", "If I were you, I would accept the job offer.", "If I am you, I would accept job.", "If I be you, I would accept job."],
+      "correctOptionIndex": 1,
+      "explanation": "'If I were you, I would...' is the standard structure for hypothetical advice."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'If we knew his address, we ______ him a letter.'",
+      "options": ["will send", "sent", "would send", "send"],
+      "correctOptionIndex": 2,
+      "explanation": "Main clause takes 'would send'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct Second Conditional sentence:",
+      "options": ["If I had more time, I would learn French.", "If I have more time, I would learn French.", "If I had more time, I will learn French.", "If I have more time, I learned French."],
+      "correctOptionIndex": 0,
+      "explanation": "'If + had (simple past), would learn' follows Second Conditional rule."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does Second Conditional Tense express?",
+      "options": ["A past completed action", "A routine daily habit", "A real future event", "A hypothetical, imaginary, or unreal present/future situation"],
+      "correctOptionIndex": 3,
+      "explanation": "Second Conditional expresses imaginary, unreal, or hypothetical situations."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence:",
+      "options": ["If she lives closer, she would visit us.", "If she lived closer, she would visit us more often.", "If she live closer, she will visit us.", "If she lived closer, she visits us."],
+      "correctOptionIndex": 1,
+      "explanation": "'If + lived (past simple), would visit' is grammatically correct."
+    }
+  ]
+}

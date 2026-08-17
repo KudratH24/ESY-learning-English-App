@@ -1,0 +1,220 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Tier 2 Review: Tenses & Continuous Actions (Steps 11–13)",
+        "explanation": "Present Continuous (am/is/are + V-ing), Past Simple (V2 & did), এবং Future Simple (will & be going to)-এর মূল নিয়মসমূহের পুনরালোচনা।",
+        "formula": "Continuous (am/is/are + V-ing) | Past (V2 / did) | Future (will / going to)",
+        "examples": [
+          {
+            "textEn": "Present Continuous: I am studying for the exam right now.",
+            "translations": {
+              "bn": "চলমান বর্তমান: আমি এই মুহূর্তে পরীক্ষার জন্য পড়াশোনা করছি।",
+              "hi": "वर्तमान निरंतर: मैं अभी परीक्षा के लिए पढ़ रहा हूँ।",
+              "es": "Presente Continuo: Estoy estudiando para el examen en este momento."
+            },
+            "audioPhrase": "Present Continuous: I am studying for the exam right now."
+          },
+          {
+            "textEn": "Past Simple: She visited her uncle in London last week.",
+            "translations": {
+              "bn": "সাধারণ অতীত: সে গত সপ্তাহে লন্ডনে তার চাচার সাথে দেখা করেছিল।",
+              "hi": "सामान्य भूतकाल: उसने पिछले सप्ताह लंदन में अपने चाचा से मुलाकात की थी।",
+              "es": "Pasado Simple: Ella visitó a su tío en Londres la semana pasada."
+            },
+            "audioPhrase": "Past Simple: She visited her uncle in London last week."
+          },
+          {
+            "textEn": "Future Simple: We will launch our new website next month.",
+            "translations": {
+              "bn": "সাধারণ ভবিষ্যৎ: আমরা আগামী মাসে আমাদের নতুন ওয়েবসাইট চালু করব।",
+              "hi": "सामान्य भविष्यकाल: हम अगले महीने अपनी नई वेबसाइट लॉन्च करेंगे।",
+              "es": "Futuro Simple: Lanzaremos nuestro nuevo sitio web el próximo mes."
+            },
+            "audioPhrase": "Future Simple: We will launch our new website next month."
+          }
+        ]
+      },
+      {
+        "title": "2. Tier 2 Review: Modals & Questions (Steps 14–15)",
+        "explanation": "Modal verbs (can, could, should, must, may) এবং WH question structure (Who, What, Where, When, Why, How)-এর সারাংশ।",
+        "formula": "Modals + V1  |  WH + Aux + Subject + Main Verb?",
+        "examples": [
+          {
+            "textEn": "Modals: You should drink enough water every day.",
+            "translations": {
+              "bn": "মোডালস: তোমার প্রতিদিন পর্যাপ্ত পানি পান করা উচিত।",
+              "hi": "मोडल्स: आपको रोजाना पर्याप्त पानी पीना चाहिए।",
+              "es": "Modales: Deberías beber suficiente agua todos los días."
+            },
+            "audioPhrase": "Modals: You should drink enough water every day."
+          },
+          {
+            "textEn": "WH Question: Where does your brother work?",
+            "translations": {
+              "bn": "প্রশ্নবোধক: তোমার ভাই কোথায় কাজ করে?",
+              "hi": "प्रश्नवाचक: आपका भाई कहाँ काम करता है?",
+              "es": "Pregunta WH: ¿Dónde trabaja tu hermano?"
+            },
+            "audioPhrase": "WH Question: Where does your brother work?"
+          },
+          {
+            "textEn": "Modal Permission: May I borrow your pen for a minute?",
+            "translations": {
+              "bn": "অনুমতি: আমি কি এক মিনিটের জন্য আপনার কলমটি ধার নিতে পারি?",
+              "hi": "अनुमति: क्या मैं एक मिनट के लिए आपकी कलम उधार ले सकता हूँ?",
+              "es": "Permiso modal: ¿Puedo tomar prestado tu bolígrafo por un minuto?"
+            },
+            "audioPhrase": "Modal Permission: May I borrow your pen for a minute?"
+          }
+        ]
+      },
+      {
+        "title": "3. Tier 2 Review: Adverbs, Conjunctions, Comparatives & Perfect Tense (Steps 16–19)",
+        "explanation": "Adverbs of Manner/Frequency, FANBOYS & Subordinating Conjunctions, Comparatives/Superlatives, এবং Present Perfect (have/has + V3)-এর সারসংক্ষেপ।",
+        "formula": "Adverbs (-ly / frequency) | FANBOYS & Because | -er/more & est/most | Have/Has + V3",
+        "examples": [
+          {
+            "textEn": "Adverb & Conjunction: She spoke carefully because the topic was sensitive.",
+            "translations": {
+              "bn": "অ্যাডভার্ব ও কনজাংশন: সে সতর্কতার সাথে কথা বলেছিল কারণ বিষয়টি সংবেদনশীল ছিল।",
+              "hi": "क्रिया विशेषण और संयोजक: उसने सावधानी से बात की क्योंकि विषय संवेदनशील था।",
+              "es": "Adverbio y Conjunción: Ella habló con cuidado porque el tema era sensible."
+            },
+            "audioPhrase": "She spoke carefully because the topic was sensitive."
+          },
+          {
+            "textEn": "Comparative: Everest is higher than any other mountain.",
+            "translations": {
+              "bn": "তুলনা: এভারেস্ট অন্য যেকোনো পর্বতের চেয়ে উঁচু।",
+              "hi": "तुल्ना: एवरेस्ट किसी भी अन्य पर्वत से ऊंचा है।",
+              "es": "Comparativo: El Everest es más alto que cualquier otra montaña."
+            },
+            "audioPhrase": "Everest is higher than any other mountain."
+          },
+          {
+            "textEn": "Present Perfect: We have lived in this city since 2015.",
+            "translations": {
+              "bn": "পুরাঘটিত বর্তমান: আমরা ২০১৫ সাল থেকে এই শহরে বসবাস করছি।",
+              "hi": "वर्तमान पूर्ण: हम 2015 से इस शहर में रह रहे हैं।",
+              "es": "Presente Perfecto: Hemos vivido en esta ciudad desde 2015."
+            },
+            "audioPhrase": "We have lived in this city since 2015."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I am studying right now, She visited London last week",
+      "You should drink water, Where does your brother work",
+      "She spoke carefully, Everest is higher, Lived since 2015"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "[Step 11] Identify the Present Continuous sentence:",
+      "options": ["He plays football.", "He is playing football.", "He played football.", "He will play football."],
+      "correctOptionIndex": 1,
+      "explanation": "'is playing' indicates action happening now in Present Continuous."
+    },
+    {
+      "id": "q2",
+      "prompt": "[Step 12] What is the past simple form of irregular verb 'buy'?",
+      "options": ["buyed", "buys", "bought", "buying"],
+      "correctOptionIndex": 2,
+      "explanation": "'bought' is the irregular past simple form of 'buy'."
+    },
+    {
+      "id": "q3",
+      "prompt": "[Step 12] Complete the Past Simple negative: 'I ______ see him yesterday.'",
+      "options": ["didn't", "don't", "doesn't", "wasn't"],
+      "correctOptionIndex": 0,
+      "explanation": "'didn't' is the auxiliary verb for negative Past Simple sentences."
+    },
+    {
+      "id": "q4",
+      "prompt": "[Step 13] What is the contraction of 'will not'?",
+      "options": ["willn't", "wants", "win't", "won't"],
+      "correctOptionIndex": 3,
+      "explanation": "'won't' is the contracted negative of 'will not'."
+    },
+    {
+      "id": "q5",
+      "prompt": "[Step 13] Complete the planned future decision: 'I ______ start my project next week.'",
+      "options": ["am going to", "will to", "went to", "going"],
+      "correctOptionIndex": 0,
+      "explanation": "'am going to' expresses a planned future action."
+    },
+    {
+      "id": "q6",
+      "prompt": "[Step 14] Which modal verb expresses strong obligation?",
+      "options": ["should", "may", "could", "must"],
+      "correctOptionIndex": 3,
+      "explanation": "'must' expresses strong necessity and obligation."
+    },
+    {
+      "id": "q7",
+      "prompt": "[Step 14] Fill in for giving advice: 'You ______ get enough sleep.'",
+      "options": ["must to", "should", "canned", "might to"],
+      "correctOptionIndex": 1,
+      "explanation": "'should' is used for general advice and recommendations."
+    },
+    {
+      "id": "q8",
+      "prompt": "[Step 15] Which WH-word asks about location?",
+      "options": ["When", "Why", "Where", "Who"],
+      "correctOptionIndex": 2,
+      "explanation": "'Where' inquires about places."
+    },
+    {
+      "id": "q9",
+      "prompt": "[Step 15] Choose the correct phrase for countable quantity: '______ students are in class?'",
+      "options": ["How much", "How long", "How often", "How many"],
+      "correctOptionIndex": 3,
+      "explanation": "'How many' is used for countable nouns (students)."
+    },
+    {
+      "id": "q10",
+      "prompt": "[Step 16] Identify the Adverb of Manner in: 'She answered the question easily.'",
+      "options": ["easily", "question", "she", "answered"],
+      "correctOptionIndex": 0,
+      "explanation": "'easily' describes how the question was answered."
+    },
+    {
+      "id": "q11",
+      "prompt": "[Step 16] Correct frequency adverb placement with 'be' verb:",
+      "options": ["He is late always.", "He always is late.", "He is always late.", "Always he is late."],
+      "correctOptionIndex": 2,
+      "explanation": "With be-verbs (is/am/are), frequency adverbs come AFTER the be-verb."
+    },
+    {
+      "id": "q12",
+      "prompt": "[Step 17] Fill in the conjunction showing contrast: 'He was tired, ______ he kept working.'",
+      "options": ["and", "but", "so", "or"],
+      "correctOptionIndex": 1,
+      "explanation": "'but' introduces contrast between tiredness and continuing to work."
+    },
+    {
+      "id": "q13",
+      "prompt": "[Step 17] Complete the correlative pair: 'Neither tea ______ coffee is available.'",
+      "options": ["or", "and", "so", "nor"],
+      "correctOptionIndex": 3,
+      "explanation": "'Neither' is always paired with 'nor'."
+    },
+    {
+      "id": "q14",
+      "prompt": "[Step 18] What is the comparative form of 'good'?",
+      "options": ["better", "gooder", "best", "more good"],
+      "correctOptionIndex": 0,
+      "explanation": "'good' is irregular; its comparative form is 'better'."
+    },
+    {
+      "id": "q15",
+      "prompt": "[Step 19] Fill in the blank for a specific past time point: 'I have lived here ______ 2015.'",
+      "options": ["for", "from", "since", "during"],
+      "correctOptionIndex": 2,
+      "explanation": "'since' indicates a specific starting point in time (2015)."
+    }
+  ]
+}

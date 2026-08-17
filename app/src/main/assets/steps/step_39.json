@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Separable Phrasal Verbs & Pronoun Placement (বিভাজ্য Phrasal Verbs)",
+        "explanation": "যেসব Phrasal Verb-এ Object আলাদা করা যায় (যেমন turn off, put on, take off, call off), সেগুলোতে Object যদি Pronoun (it, them, him) হয়, তবে Pronoun টি Verb এবং Particle-এর মাঝখানে বসাতে হয়।",
+        "formula": "Verb + Noun + Particle  OR  Verb + Particle + Noun  |  BUT: Verb + PRONOUN + Particle",
+        "examples": [
+          {
+            "textEn": "Please turn off the lights. ➔ Please turn them off.",
+            "translations": {
+              "bn": "দয়া করে লাইটগুলো বন্ধ করুন। ➔ দয়া করে সেগুলো বন্ধ করুন।",
+              "hi": "कृपया लाइटें बंद कर दें। ➔ कृपया उन्हें बंद कर दें।",
+              "es": "Por favor apaga las luces. ➔ Por favor apágalas.",
+              "ar": "يرجى إطفاء الأنوار. ➔ يرجى إطفاءها.",
+              "fr": "S'il vous plaît éteignez les lumières. ➔ S'il vous plaît éteignez-les.",
+              "de": "Bitte schalten Sie das Licht aus. ➔ Bitte schalten Sie es aus."
+            },
+            "audioPhrase": "Please turn off the lights. Please turn them off."
+          },
+          {
+            "textEn": "He took off his jacket because it was warm. ➔ He took it off.",
+            "translations": {
+              "bn": "গরম লাগছিল বলে সে তার জ্যাকেট খুলে ফেলল। ➔ সে এটি খুলে ফেলল।",
+              "hi": "उसने अपनी जैकेट उतार दी क्योंकि गर्मी थी। ➔ उसने इसे उतार दिया।",
+              "es": "Se quitó la chaqueta porque hacía calor. ➔ Se la quitó.",
+              "ar": "خلع سطرته لأن الجو كان دافئاً. ➔ خلعها.",
+              "fr": "Il a enlevé sa veste parce qu'il faisait chaud. ➔ Il l'a enlevée.",
+              "de": "Er zog seine Jacke aus, weil es warm war. ➔ Er zog sie aus."
+            },
+            "audioPhrase": "He took off his jacket. He took it off."
+          },
+          {
+            "textEn": "They called off the outdoor concert due to heavy rain.",
+            "translations": {
+              "bn": "প্রবল বৃষ্টির কারণে তারা বাইরের কনসার্টটি বাতিল করেছিল।",
+              "hi": "भारी बारिश के कारण उन्होंने बाहरी कॉन्सर्ट रद्द कर दिया।",
+              "es": "Cancelaron el concierto al aire libre debido a la fuerte lluvia.",
+              "ar": "إلغوا الحفلة الموسيقية الخارجية بسبب الأمطار الغزيرة.",
+              "fr": "Ils ont annulé le concert en plein air en raison de la forte pluie.",
+              "de": "Sie sagten das Open-Air-Konzert wegen des starken Regens ab."
+            },
+            "audioPhrase": "They called off the outdoor concert due to heavy rain."
+          }
+        ]
+      },
+      {
+        "title": "2. Inseparable & Three-word Phrasal Verbs (অবিভাজ্য Phrasal Verbs)",
+        "explanation": "কিছু Phrasal Verb (যেমন look for, run into, look forward to, catch up with)-এ Verb এবং Particle কে আলাদা করা যায় না। Object সবসময় শেষে বসে।",
+        "formula": "Phrasal Verb + Object (Noun/Pronoun)  (look forward to meeting you)",
+        "examples": [
+          {
+            "textEn": "I am really looking forward to meeting you next week.",
+            "translations": {
+              "bn": "আগামী সপ্তাহে আপনার সাথে দেখা করার জন্য আমি সত্যিই অধীর আগ্রহে অপেক্ষা করছি।",
+              "hi": "मैं अगले हफ्ते आपसे मिलने का वाकई बेसब्री से इंतजार कर रहा हूँ।",
+              "es": "Realmente tengo muchas ganas de conocerte la próxima semana.",
+              "ar": "أنا أتطلع حقاً إلى لقائك الأسبوع المقبل.",
+              "fr": "J'ai vraiment hâte de vous rencontrer la semaine prochaine.",
+              "de": "Ich freue mich wirklich darauf, Sie nächste Woche zu treffen."
+            },
+            "audioPhrase": "I am really looking forward to meeting you next week."
+          },
+          {
+            "textEn": "She ran into her childhood friend at the supermarket yesterday.",
+            "translations": {
+              "bn": "গতকাল সুপারমার্কেটে হঠাৎ তার শৈশবের বন্ধুর সাথে দেখা হয়ে গেল।",
+              "hi": "कल सुपरमार्केट में उसकी मुलाकात अपनी बचपन की दोस्त से हो गई।",
+              "es": "Ella se encontró con su amiga de la infancia en el supermercado ayer.",
+              "ar": "التقت بصديقتها في الطفولة بالصدفة في السوبرماركت أمس.",
+              "fr": "Elle a croisé son amie d'enfance au supermarché hier.",
+              "de": "Sie ist gestern im Supermarkt zufällig ihrer Jugendfreundin begegnet."
+            },
+            "audioPhrase": "She ran into her childhood friend at the supermarket yesterday."
+          },
+          {
+            "textEn": "We need to catch up with our classmates on the assignment.",
+            "translations": {
+              "bn": "অ্যাসাইনমেন্ট বিষয়ে সহপাঠীদের সাথে আমাদের আলোচনা করে নেওয়ার প্রয়োজন।",
+              "hi": "हमें असाइनमेंट के बारे में अपने सहपाठियों से तालमेल बिठाने की जरूरत है।",
+              "es": "Necesitamos ponernos al día con nuestros compañeros sobre la tarea.",
+              "ar": "نحن بحاجة إلى اللحاق بزملائنا في الواجب الدراسي.",
+              "fr": "Nous devons rattraper nos camarades de classe sur le devoir.",
+              "de": "Wir müssen uns mit unseren Mitschülern bezüglich der Aufgabe austauschen."
+            },
+            "audioPhrase": "We need to catch up with our classmates on the assignment."
+          }
+        ]
+      },
+      {
+        "title": "3. High-Frequency Practical Phrasal Verbs (দৈনন্দিন ব্যবহারে প্রয়োজনীয় Phrasal Verbs)",
+        "explanation": "Give up (ত্যাগ করা/ছেড়ে দেওয়া), Find out (খুঁজে বের করা), Grow up (বড় হওয়া), Turn up (আবির্ভূত হওয়া/আওয়াজ বাড়ানো) ইত্যাদি সবচেয়ে বহুল ব্যবহৃত।",
+        "formula": "Give up (quit)  |  Find out (discover)  |  Grow up (mature)",
+        "examples": [
+          {
+            "textEn": "He gave up smoking after his doctor warned him.",
+            "translations": {
+              "bn": "ডাক্তার সতর্ক করার পর সে ধূমপান ছেড়ে দিয়েছিল।",
+              "hi": "डॉक्टर द्वारा चेतावनी दिए जाने के बाद उसने धूम्रपान छोड़ दिया।",
+              "es": "Él dejó de fumar después de que su médico se lo advirtiera.",
+              "ar": "أقلع عن التدخين بعد أن حذره طبيبه.",
+              "fr": "Il a arrêté de fumer après que son médecin l'a averti.",
+              "de": "Er hat mit dem Rauchen aufgehört, nachdem sein Arzt ihn gewarnt hatte."
+            },
+            "audioPhrase": "He gave up smoking after his doctor warned him."
+          },
+          {
+            "textEn": "I need to find out what time the museum opens tomorrow.",
+            "translations": {
+              "bn": "আগামীকাল কতটায় জাদুঘর খুলবে তা আমাকে জেনে নিতে হবে।",
+              "hi": "मुझे यह पता लगाने की जरूरत है कि कल संग्रहालय कितने बजे खुलता है।",
+              "es": "Necesito averiguar a qué hora abre el museo mañana.",
+              "ar": "أحتاج إلى معرفة وقت افتتاح المتحف غداً.",
+              "fr": "J'ai besoin de savoir à quelle heure le musée ouvre demain.",
+              "de": "Ich muss herausfinden, um wie viel Uhr das Museum morgen öffnet."
+            },
+            "audioPhrase": "I need to find out what time the museum opens tomorrow."
+          },
+          {
+            "textEn": "She grew up in a small peaceful village near the mountains.",
+            "translations": {
+              "bn": "পাহাড়ের কাছাকাছি একটি ছোট শান্ত গ্রামে সে বড় হয়েছিল।",
+              "hi": "वह पहाड़ों के पास एक छोटे से शांत गाँव में पली-बढ़ी।",
+              "es": "Creció en un pequeño y tranquilo pueblo cerca de las montañas.",
+              "ar": "نشأت في قرية صغيرة هادئة بالقرب من الجبال.",
+              "fr": "Elle a grandi dans un petit village paisible près des montagnes.",
+              "de": "Sie ist in einem kleinen, friedlichen Dorf in der Nähe der Berge aufgewachsen."
+            },
+            "audioPhrase": "She grew up in a small peaceful village near the mountains."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Please turn off lights, Took off jacket",
+      "Looking forward to meeting you, Ran into childhood friend",
+      "Gave up smoking, Find out museum time"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is a Phrasal Verb?",
+      "options": ["A verb in future tense", "A noun used as a verb", "An adjective", "A verb combined with a preposition/adverb that creates a new meaning"],
+      "correctOptionIndex": 3,
+      "explanation": "A Phrasal Verb combines a base verb with a particle (preposition/adverb) to create an idiomatic meaning."
+    },
+    {
+      "id": "q2",
+      "prompt": "Which sentence correctly places the pronoun object for a separable phrasal verb?",
+      "options": ["Please turn it off.", "Please turn off it.", "Please it turn off.", "Please off it turn."],
+      "correctOptionIndex": 0,
+      "explanation": "When the object of a separable phrasal verb is a pronoun ('it'), it MUST go between verb and particle ('turn it off')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Fill in the blank for a 3-word phrasal verb: 'I am looking ______ seeing you.'",
+      "options": ["up for", "out to", "forward to", "away from"],
+      "correctOptionIndex": 2,
+      "explanation": "'looking forward to' means anticipating with pleasure."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct sentence with noun object placement:",
+      "options": ["Please turning off the lights.", "Please turn off the lights before leaving.", "Please turn off lights off.", "Please off turn the lights."],
+      "correctOptionIndex": 1,
+      "explanation": "'turn off the lights' is the correct placement for the phrasal verb."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for quitting a habit: 'He decided to give ______ smoking.'",
+      "options": ["off", "in", "up", "away"],
+      "correctOptionIndex": 2,
+      "explanation": "'give up' means to quit or abandon a habit."
+    },
+    {
+      "id": "q6",
+      "prompt": "Choose the correct sentence for 'looking forward to':",
+      "options": ["I am looking forward to meeting you.", "I am looking forward to meet you.", "I look forward meet you.", "I looking forward for meet you."],
+      "correctOptionIndex": 0,
+      "explanation": "'look forward to' is followed by a Gerund V-ing ('to meeting you')."
+    },
+    {
+      "id": "q7",
+      "prompt": "What is the rule when using a pronoun object (it, them) with separable phrasal verbs?",
+      "options": ["The pronoun goes at the start of sentence", "The pronoun goes after the particle", "The pronoun is never used", "The pronoun MUST be placed between the verb and particle ('turn IT off')"],
+      "correctOptionIndex": 3,
+      "explanation": "Pronoun objects must be inserted inside separable phrasal verbs."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct phrasal verb sentence:",
+      "options": ["He gave out smoking.", "He gave up smoking last year.", "He gave off smoking.", "He gave in smoking."],
+      "correctOptionIndex": 1,
+      "explanation": "'gave up smoking' correctly means stopped smoking."
+    }
+  ]
+}

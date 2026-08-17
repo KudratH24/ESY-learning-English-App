@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Past Continuous Structure (অতীতের চলমান কাজ)",
+        "explanation": "অতীতে কোনো নির্দিষ্ট সময়ে কাজ চলছিল বোঝাতে Past Continuous Tense ব্যবহৃত হয়। I/He/She/It-এর সাথে 'was' এবং We/You/They-এর সাথে 'were' বসে। এর পর Verb-এর সাথে -ing যুক্ত হয়।",
+        "formula": "Subject + was/were + Verb(-ing) + Object  (I was sleeping / They were studying)",
+        "examples": [
+          {
+            "textEn": "I was studying for the exam at 9 PM last night.",
+            "translations": {
+              "bn": "গতকাল রাত ৯টায় আমি পরীক্ষার জন্য পড়াশোনা করছিলাম।",
+              "hi": "मैं कल रात 9 बजे परीक्षा के लिए पढ़ रहा था।",
+              "es": "Estaba estudiando para el examen a las 9 PM anoche.",
+              "ar": "كنت أدرس للاختبار في الساعة 9 مساءً الليلة الماضية.",
+              "fr": "J'étudiais pour l'examen à 21h hier soir.",
+              "de": "Ich habe gestern Abend um 21 Uhr für die Prüfung gelernt."
+            },
+            "audioPhrase": "I was studying for the exam at 9 PM last night."
+          },
+          {
+            "textEn": "They were playing football when it started to rain.",
+            "translations": {
+              "bn": "বৃষ্টি শুরু হওয়ার সময় তারা ফুটবল খেলছিল।",
+              "hi": "जब बारिश शुरू हुई तो वे फुटबॉल खेल रहे थे।",
+              "es": "Estaban jugando al fútbol cuando empezó a llover.",
+              "ar": "كانوا يلعبون كرة القدم عندما بدأت تمطر.",
+              "fr": "Ils jouaient au football quand il a commencé à pleuvoir.",
+              "de": "Sie spielten Fußball, als es zu regnen begann."
+            },
+            "audioPhrase": "They were playing football when it started to rain."
+          },
+          {
+            "textEn": "She was cooking dinner while her kids were watching cartoons.",
+            "translations": {
+              "bn": "তার বাচ্চারা কার্টুন দেখার সময় সে রাতের খাবার রান্না করছিল।",
+              "hi": "जब उसके बच्चे कार्टून देख रहे थे तब वह रात का खाना बना रही थी।",
+              "es": "Ella estaba cocinando la cena mientras sus hijos veían dibujos animados.",
+              "ar": "كانت تطبخ العشاء بينما كان أطفالها يشاهدون أفلام الكرتون.",
+              "fr": "Elle cuisinait le dîner pendant que ses enfants regardaient des dessins animés.",
+              "de": "Sie kochte das Abendessen, während ihre Kinder Cartoons sahen."
+            },
+            "audioPhrase": "She was cooking dinner while her kids were watching cartoons."
+          }
+        ]
+      },
+      {
+        "title": "2. Interrupted Past Actions: When vs While (বাধাগ্রস্ত অতীতে When ও While)",
+        "explanation": "অতীতে একটি কাজ চলাকালীন অন্য একটি কাজ ঘটলে চলমান কাজের জন্য Past Continuous (While + Continuous) এবং নতুন ঘটে যাওয়া কাজের জন্য Past Simple (When + Past Simple) বসে।",
+        "formula": "Past Continuous + when + Past Simple  OR  While + Past Continuous, Past Simple",
+        "examples": [
+          {
+            "textEn": "I was driving home when my car broke down.",
+            "translations": {
+              "bn": "আমি যখন বাড়ি গাড়ি চালিয়ে যাচ্ছিলাম, তখন আমার গাড়ি নষ্ট হয়ে গেল।",
+              "hi": "जब मेरी कार खराब हुई तो मैं घर ड्राइव कर रहा था।",
+              "es": "Estaba conduciendo a casa cuando mi coche se averió.",
+              "ar": "كنت أقود السيارة إلى المنزل عندما تعطلت سيارتي.",
+              "fr": "Je conduisais à la maison quand ma voiture est tombée en panne.",
+              "de": "Ich fuhr nach Hause, als mein Auto eine Panne hatte."
+            },
+            "audioPhrase": "I was driving home when my car broke down."
+          },
+          {
+            "textEn": "While we were having lunch, someone knocked on the door.",
+            "translations": {
+              "bn": "আমরা যখন দুপুরের খাবার খাচ্ছিলাম, তখন কেউ দরজায় টোকা দিল।",
+              "hi": "जब हम दोपहर का खाना खा रहे थे, तो किसी ने दरवाजा खटखटाया।",
+              "es": "Mientras almorzábamos, alguien llamó a la puerta.",
+              "ar": "بينما كنا نتناول الغداء، طرق أحدهم الباب.",
+              "fr": "Pendant que nous déjeunions, quelqu'un a frappé à la porte.",
+              "de": "Während wir zu Mittag aßen, klopfte jemand an die Tür."
+            },
+            "audioPhrase": "While we were having lunch, someone knocked on the door."
+          },
+          {
+            "textEn": "The phone rang while he was taking a shower.",
+            "translations": {
+              "bn": "সে যখন গোসল করছিল তখন ফোনটি বেজে উঠল।",
+              "hi": "जब वह नहा रहा था तब फोन बजा।",
+              "es": "El teléfono sonó mientras se estaba duchando.",
+              "ar": "رن الهاتف بينما كان يستحم.",
+              "fr": "Le téléphone a sonné pendant qu'il prenait une douche.",
+              "de": "Das Telefon klingelte, während er duschte."
+            },
+            "audioPhrase": "The phone rang while he was taking a shower."
+          }
+        ]
+      },
+      {
+        "title": "3. Negatives & Questions (না-বোধক ও প্রশ্নবোধক)",
+        "explanation": "না-বোধক বাক্যে was not (wasn't) / were not (weren't) বসে। প্রশ্ন তৈরিতে Was / Were বাক্যের শুরুতে চলে আসে।",
+        "formula": "Negative: Subject + wasn't/weren't + V(-ing)  |  Question: Was/Were + Subject + V(-ing)?",
+        "examples": [
+          {
+            "textEn": "He wasn't paying attention during the lecture.",
+            "translations": {
+              "bn": "লেকচারের সময় সে মনোযোগ দিচ্ছিল না।",
+              "hi": "व्याख्यान के दौरान वह ध्यान नहीं दे रहा था।",
+              "es": "Él no estaba prestando atención durante la conferencia.",
+              "ar": "لم يكن ينتبه أثناء المحاضرة.",
+              "fr": "Il ne faisait pas attention pendant le cours.",
+              "de": "Er passte während der Vorlesung nicht auf."
+            },
+            "audioPhrase": "He wasn't paying attention during the lecture."
+          },
+          {
+            "textEn": "Were you sleeping when I called you last night?",
+            "translations": {
+              "bn": "গত রাতে আমি যখন কল করেছিলাম তুমি কি ঘুমাচ্ছিলে?",
+              "hi": "जब मैंने कल रात आपको फोन किया तो क्या आप सो रहे थे?",
+              "es": "¿Estabas durmiendo cuando te llamé anoche?",
+              "ar": "هل كنت نائماً عندما اتصلت بك الليلة الماضية؟",
+              "fr": "Dormais-tu quand je t'ai appelé hier soir?",
+              "de": "Hast du geschlafen, als ich dich gestern Abend angerufen habe?"
+            },
+            "audioPhrase": "Were you sleeping when I called you last night?"
+          },
+          {
+            "textEn": "What were they doing at the park yesterday afternoon?",
+            "translations": {
+              "bn": "গতকাল বিকালে তারা পার্কে কী করছিল?",
+              "hi": "कल दोपहर वे पार्क में क्या कर रहे थे?",
+              "es": "¿Qué estaban haciendo en el parque ayer por la tarde?",
+              "ar": "ماذا كانوا يفعلون في الحديقة بعد ظهر الأمس؟",
+              "fr": "Que faisaient-ils au parc hier après-midi?",
+              "de": "Was haben sie gestern Nachmittag im Park gemacht?"
+            },
+            "audioPhrase": "What were they doing at the park yesterday afternoon?"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I was studying at 9 PM, They were playing football",
+      "I was driving home when car broke down, While we were having lunch",
+      "He wasn't paying attention, Were you sleeping when I called"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Past Continuous Tense:",
+      "options": ["Subject + am/is/are + V-ing", "Subject + was/were + V-ing", "Subject + had + V3", "Subject + did + V1"],
+      "correctOptionIndex": 1,
+      "explanation": "Past Continuous uses was/were + Verb(-ing)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'She ______ when the lights went out.'",
+      "options": ["reads", "read", "was reading", "is reading"],
+      "correctOptionIndex": 2,
+      "explanation": "'was reading' represents an action in progress when interrupted by past event."
+    },
+    {
+      "id": "q3",
+      "prompt": "Form the plural subject sentence: 'They ______ tennis yesterday at 4 PM.'",
+      "options": ["were playing", "was playing", "are playing", "played"],
+      "correctOptionIndex": 0,
+      "explanation": "Plural subject 'They' takes 'were playing'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose the correct completion: 'He was taking a bath ______'",
+      "options": ["while I am calling.", "since I called him.", "already I call him.", "when I called him."],
+      "correctOptionIndex": 3,
+      "explanation": "'when + Past Simple (when I called him)' interrupts Past Continuous action."
+    },
+    {
+      "id": "q5",
+      "prompt": "Identify the sentence using 'While' correctly:",
+      "options": ["While she cooked, doorbell ringing.", "While she was cooking, the doorbell rang.", "While she cooks, doorbell was rang.", "While she is cooking, doorbell rang."],
+      "correctOptionIndex": 1,
+      "explanation": "'While + Past Continuous, Past Simple' is the correct pattern."
+    },
+    {
+      "id": "q6",
+      "prompt": "Form the question: '______ you sleeping when the earthquake occurred?'",
+      "options": ["Was", "Did", "Were", "Are"],
+      "correctOptionIndex": 2,
+      "explanation": "'you' takes auxiliary verb 'Were' in Past Continuous questions."
+    },
+    {
+      "id": "q7",
+      "prompt": "Select the correct negative sentence:",
+      "options": ["I wasn't listening when you spoke.", "I didn't listening when you spoke.", "I am not listening yesterday.", "I not was listening."],
+      "correctOptionIndex": 0,
+      "explanation": "'I wasn't listening' is the correct Past Continuous negative."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which sentence describes an action in progress at a specific past time?",
+      "options": ["They watch TV every night.", "They watched TV yesterday.", "They will watch TV tomorrow.", "They were watching TV at 8 PM yesterday."],
+      "correctOptionIndex": 3,
+      "explanation": "'were watching TV at 8 PM yesterday' shows ongoing action at a specific past moment."
+    }
+  ]
+}

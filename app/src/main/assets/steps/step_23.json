@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Past Perfect Structure (অতীতে দুটি ঘটনার মধ্যে পূর্ববর্তী ঘটনা)",
+        "explanation": "অতীতে দুটি কাজ ঘটে থাকলে যে কাজটি আগে সম্পন্ন হয়েছিল তার ক্ষেত্রে Past Perfect Tense (had + V3) এবং যেটি পরে হয়েছিল তার ক্ষেত্রে Past Simple Tense (V2) ব্যবহৃত হয়।",
+        "formula": "Subject + had + Verb(V3) + Object  (I had finished / She had gone)",
+        "examples": [
+          {
+            "textEn": "The train had left before we reached the station.",
+            "translations": {
+              "bn": "আমরা স্টেশনে পৌঁছানোর আগেই ট্রেনটি ছেড়ে দিয়েছিল।",
+              "hi": "हमारे स्टेशन पहुंचने से पहले ही ट्रेन छूट चुकी थी।",
+              "es": "El tren ya se había ido antes de que llegáramos a la estación.",
+              "ar": "كان القطار قد غادر قبل أن نصل إلى المحطة.",
+              "fr": "Le train était parti avant notre arrivée à la gare.",
+              "de": "Der Zug war abgefahren, bevor wir den Bahnhof erreichten."
+            },
+            "audioPhrase": "The train had left before we reached the station."
+          },
+          {
+            "textEn": "She had already completed her homework when her mother called.",
+            "translations": {
+              "bn": "তার মা যখন কল করেছিলেন, সে তার বাড়ির কাজ আগেই শেষ করে ফেলেছিল।",
+              "hi": "जब उसकी माँ ने फोन किया तो वह अपना गृहकार्य पूरा कर चुकी थी।",
+              "es": "Ella ya había terminado la tarea cuando su madre la llamó.",
+              "ar": "كانت قد أكملت واجباتها المدرسية بالفعل عندما اتصلت والدتها.",
+              "fr": "Elle avait déjà terminé ses devoirs lorsque sa mère a appelé.",
+              "de": "Sie hatte ihre Hausaufgaben bereits erledigt, als ihre Mutter anrief."
+            },
+            "audioPhrase": "She had already completed her homework when her mother called."
+          },
+          {
+            "textEn": "He realized that he had forgotten his umbrella at home.",
+            "translations": {
+              "bn": "সে বুঝতে পেরেছিল যে সে বাড়িতে ছাতাটি ভুলে রেখে এসেছে।",
+              "hi": "उसे अहसास हुआ कि वह घर पर अपनी छतरी भूल आया था।",
+              "es": "Se dio cuenta de que se había olvidado el paraguas en casa.",
+              "ar": "أدرك أنه نسي مظلته في المنزل.",
+              "fr": "Il s'est rendu compte qu'il avait oublié son parapluie à la maison.",
+              "de": "Er bemerkte, dass er seinen Regenschirm zu Hause vergessen hatte."
+            },
+            "audioPhrase": "He realized that he had forgotten his umbrella at home."
+          }
+        ]
+      },
+      {
+        "title": "2. Time Connectors: Before, After & By the time (সময় সংযোগকারী)",
+        "explanation": "Past Perfect-এ ঘটনার পর্যায়ক্রম বোঝাতে 'Before' (পূর্বে - Past Perfect + before + Past Simple) এবং 'After' (পরে - Past Simple + after + Past Perfect) ব্যবহৃত হয়।",
+        "formula": "Past Perfect + before + Past Simple  |  Past Simple + after + Past Perfect",
+        "examples": [
+          {
+            "textEn": "I ate dinner after I had washed my hands thoroughly.",
+            "translations": {
+              "bn": "ভালোভাবে হাত ধোয়ার পর আমি রাতের খাবার খেয়েছিলাম।",
+              "hi": "अच्छी तरह हाथ धोने के बाद मैंने रात का खाना खाया।",
+              "es": "Cené después de haberme lavado bien las manos.",
+              "ar": "تناولت العشاء بعد أن غسلت يدي جيداً.",
+              "fr": "J'ai dîné après m'être bien lavé les mains.",
+              "de": "Ich habe zu Abend gegessen, nachdem ich mir gründlich die Hände gewaschen hatte."
+            },
+            "audioPhrase": "I ate dinner after I had washed my hands thoroughly."
+          },
+          {
+            "textEn": "By the time we arrived at the cinema, the movie had already started.",
+            "translations": {
+              "bn": "আমরা সিনেমা হলে পৌঁছানোর আগেই সিনেমাটি শুরু হয়ে গিয়েছিল।",
+              "hi": "जब तक हम सिनेमा पहुंचे, फिल्म शुरू हो चुकी थी।",
+              "es": "Para cuando llegamos al cine, la película ya había comenzado.",
+              "ar": "بحلول الوقت الذي وصلنا فيه إلى السينما، كان الفيلم قد بدأ بالفعل.",
+              "fr": "Au moment où nous sommes arrivés au cinéma, le film avait déjà commencé.",
+              "de": "Als wir im Kino ankamen, hatte der Film bereits begonnen."
+            },
+            "audioPhrase": "By the time we arrived at the cinema, the movie had already started."
+          },
+          {
+            "textEn": "They had lived in Spain for five years before moving to London.",
+            "translations": {
+              "bn": "লন্ডনে স্থানান্তরিত হওয়ার আগে তারা পাঁচ বছর স্পেনে বসবাস করেছিল।",
+              "hi": "लंदन जाने से पहले वे पांच साल तक स्पेन में रहे थे।",
+              "es": "Habían vivido en España durante cinco años antes de mudarse a Londres.",
+              "ar": "لقد عاشوا في إسبانيا لمدة خمس سنوات قبل الانتقال إلى لندَن.",
+              "fr": "Ils avaient vécu en Espagne pendant cinq ans avant de déménager à Londres.",
+              "de": "Sie hatten fünf Jahre in Spanien gelebt, bevor sie nach London zogen."
+            },
+            "audioPhrase": "They had lived in Spain for five years before moving to London."
+          }
+        ]
+      },
+      {
+        "title": "3. Negatives & Questions in Past Perfect (না-বোধক ও প্রশ্নবোধক)",
+        "explanation": "না-বোধক বাক্যে had not (hadn't) + V3 এবং প্রশ্ন তৈরি করতে Had বাক্যের শুরুতে বসে।",
+        "formula": "Negative: Subject + hadn't + Verb(V3)  |  Question: Had + Subject + Verb(V3)?",
+        "examples": [
+          {
+            "textEn": "I hadn't seen him for ages until we met at the conference.",
+            "translations": {
+              "bn": "সম্মেলনে দেখা হওয়ার আগ পর্যন্ত আমি তাকে দীর্ঘদিন দেখিনি।",
+              "hi": "सम्मेलन में मिलने से पहले मैंने उन्हें लंबे समय से नहीं देखा था।",
+              "es": "No lo había visto durante mucho tiempo hasta que nos encontramos en la conferencia.",
+              "ar": "لم أره منذ وقت طويل حتى التقينا في المؤتمر.",
+              "fr": "Je ne l'avais pas vu depuis longtemps jusqu'à ce que nous nous rencontrions à la conférence.",
+              "de": "Ich hatte ihn lange nicht gesehen, bis wir uns auf der Konferenz trafen."
+            },
+            "audioPhrase": "I hadn't seen him for ages until we met at the conference."
+          },
+          {
+            "textEn": "Had you ever flown on an airplane before that trip?",
+            "translations": {
+              "bn": "সেই ভ্রমণের আগে তুমি কি কখনও উড়োজাহাজে উঠেছিলে?",
+              "hi": "क्या आप उस यात्रा से पहले कभी हवाई जहाज में उड़े थे?",
+              "es": "¿Habías volado alguna vez en avión antes de ese viaje?",
+              "ar": "هل سافرت على متن طائرة من قبل تلك الرحلة؟",
+              "fr": "Aviez-vous déjà pris l'avion avant ce voyage?",
+              "de": "Waren Sie vor dieser Reise schon einmal mit dem Flugzeug geflogen?"
+            },
+            "audioPhrase": "Had you ever flown on an airplane before that trip?"
+          },
+          {
+            "textEn": "She hadn't locked the front door when she left the house.",
+            "translations": {
+              "bn": "ঘর থেকে বের হওয়ার সময় সে সামনের দরজায় তালা দেয়নি।",
+              "hi": "जब वह घर से निकली तो उसने सामने का दरवाजा बंद नहीं किया था।",
+              "es": "No había cerrado la puerta principal cuando salió de casa.",
+              "ar": "لم تكن قد أغلقت الباب الأمامي عندما غادرت المنزل.",
+              "fr": "Elle n'avait pas verrouillé la porte d'entrée quand elle a quitté la maison.",
+              "de": "Sie hatte die Haustür nicht abgeschlossen, als sie das Haus verließ."
+            },
+            "audioPhrase": "She hadn't locked the front door when she left the house."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Train had left before we arrived, Completed homework when mother called",
+      "Ate dinner after I had washed hands, Movie had already started",
+      "Hadn't seen him for ages, Had you ever flown before"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Past Perfect Tense:",
+      "options": ["Subject + have + V3", "Subject + was + V-ing", "Subject + did + V1", "Subject + had + V3"],
+      "correctOptionIndex": 3,
+      "explanation": "Past Perfect uses Subject + had + Past Participle (V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for the earlier past action: 'When we arrived at the station, the bus ______.'",
+      "options": ["had left", "has left", "leaves", "leaving"],
+      "correctOptionIndex": 0,
+      "explanation": "'had left' indicates the action that happened earlier in past time."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct verb form: 'She told me she ______ her exams.'",
+      "options": ["finish", "finishing", "had finished", "has finished"],
+      "correctOptionIndex": 2,
+      "explanation": "'had finished' is used for completed past action prior to reporting."
+    },
+    {
+      "id": "q4",
+      "prompt": "When two past actions occur, which one takes Past Perfect?",
+      "options": ["The later past action", "The earlier/first past action", "The action happening now", "The action happening in future"],
+      "correctOptionIndex": 1,
+      "explanation": "Past Perfect is used for the action that happened first in the past timeline."
+    },
+    {
+      "id": "q5",
+      "prompt": "Complete: 'We bought tickets after we ______'",
+      "options": ["reach cinema.", "had reached the cinema.", "before the movie started.", "reaching cinema."],
+      "correctOptionIndex": 1,
+      "explanation": "'after we had reached the cinema' correctly completes the Past Perfect sentence."
+    },
+    {
+      "id": "q6",
+      "prompt": "Form the question in Past Perfect:",
+      "options": ["Had you ever visited London before last year?", "Did you visited London before last year?", "Have you visit London before last year?", "Were you visit London before last year?"],
+      "correctOptionIndex": 0,
+      "explanation": "'Had + Subject + V3' is the correct Past Perfect question structure."
+    },
+    {
+      "id": "q7",
+      "prompt": "Select the correct negative sentence:",
+      "options": ["He didn't had slept.", "He hasn't slept yesterday.", "He not had slept.", "He hadn't studied before taking the test."],
+      "correctOptionIndex": 3,
+      "explanation": "'hadn't studied' is the correct Past Perfect negative."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which sentence correctly pairs Past Perfect with Past Simple using 'when'?",
+      "options": ["She eats lunch when I arrived.", "She had already eaten lunch when I arrived.", "She was eat lunch when I arrived.", "She has eaten lunch when I arrived."],
+      "correctOptionIndex": 1,
+      "explanation": "'had already eaten... when I arrived' correctly places earlier action in Past Perfect and later action in Past Simple."
+    }
+  ]
+}

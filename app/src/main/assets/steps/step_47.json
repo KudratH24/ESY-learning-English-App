@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Perfect Infinitive: to have + V3 (অতীতের সম্পন্ন কাজের রূপ)",
+        "explanation": "মূল Verb-এর পূর্বেই কোনো কাজ সম্পন্ন হয়েছে এমনটি প্রকাশ করতে Infinitive-এর জায়গায় 'to have + V3' ব্যবহৃত হয়। (যেমন: claim to have done, seem to have lost).",
+        "formula": "Subject + Verb (claim/seem/appear) + TO HAVE + Verb(V3)",
+        "examples": [
+          {
+            "textEn": "He claims to have completed the marathon in under three hours.",
+            "translations": {
+              "bn": "সে দাবি করে যে সে তিন ঘণ্টার কম সময়ে ম্যারাথন সম্পন্ন করেছে।",
+              "hi": "उनका दावा है कि उन्होंने तीन घंटे से भी कम समय में मैराथन पूरी कर ली है।",
+              "es": "Afirma haber completado el maratón en menos de tres horas.",
+              "ar": "يدعي أنه أكمل الماراثون في أقل من ثلاث ساعات.",
+              "fr": "Il prétend avoir terminé le marathon en moins de trois heures.",
+              "de": "Er behauptet, den Marathon in unter drei Stunden absolviert zu haben."
+            },
+            "audioPhrase": "He claims to have completed the marathon in under three hours."
+          },
+          {
+            "textEn": "She seems to have misplaced her car keys somewhere in the office.",
+            "translations": {
+              "bn": "মনে হচ্ছে সে অফিসের কোথাও তার গাড়ির চাবিগুলো হারিয়ে ফেলেছে।",
+              "hi": "ऐसा लगता है कि उसने कार्यालय में कहीं अपनी कार की चाबी रख दी है।",
+              "es": "Parece haber traspapelado las llaves de su coche en alguna parte de la oficina.",
+              "ar": "يبدو أنها أضاعت مفاتيح سيارتها في مكان ما في المكتب.",
+              "fr": "Elle semble avoir égaré ses clés de voiture quelque part dans le bureau.",
+              "de": "Sie scheint ihre Autoschlüssel irgendwo im Büro verlegt zu haben."
+            },
+            "audioPhrase": "She seems to have misplaced her car keys somewhere in the office."
+          },
+          {
+            "textEn": "They were glad to have met the famous author in person.",
+            "translations": {
+              "bn": "তারা বিখ্যাত লেখকের সাথে সরাসরি দেখা করতে পেরে আনন্দিত হয়েছিল।",
+              "hi": "वे प्रसिद्ध लेखक से व्यक्तिगत रूप से मिलकर प्रसन्न थे।",
+              "es": "Estaban encantados de haber conocido en persona al famoso autor.",
+              "ar": "كانوا مسرورين بلقاء الكاتب الشهير شخصياً.",
+              "fr": "Ils étaient ravis d'avoir rencontré le célèbre auteur en personne.",
+              "de": "Sie waren froh, den berühmten Autor persönlich getroffen zu haben."
+            },
+            "audioPhrase": "They were glad to have met the famous author in person."
+          }
+        ]
+      },
+      {
+        "title": "2. Continuous Infinitive: to be + V-ing (চলমান কাজ প্রকাশ)",
+        "explanation": "বর্তমানে কোনো কাজ চলছে এমন অবস্থা প্রকাশের জন্য 'to be + Verb(-ing)' কাঠামো ব্যবহৃত হয়।",
+        "formula": "Subject + Verb (seem/appear/happen) + TO BE + Verb(-ing)",
+        "examples": [
+          {
+            "textEn": "He appears to be working hard on the new research proposal.",
+            "translations": {
+              "bn": "মনে হচ্ছে সে নতুন গবেষণা প্রস্তাব নিয়ে কঠোর পরিশ্রম করছে (এখনো কাজ চলছে)।",
+              "hi": "ऐसा लगता है कि वह नए शोध प्रस्ताव पर कड़ी मेहनत कर रहा है।",
+              "es": "Parece estar trabajando duro en la nueva propuesta de investigación.",
+              "ar": "يبدو أنه يعمل بجد على اقتراح البحث الجديد.",
+              "fr": "Il semble travailler dur sur la nouvelle proposition de recherche.",
+              "de": "Er scheint hart an dem neuen Forschungsvorschlag zu arbeiten."
+            },
+            "audioPhrase": "He appears to be working hard on the new research proposal."
+          },
+          {
+            "textEn": "She is happy to be living in such a beautiful historic city.",
+            "translations": {
+              "bn": "এমন একটি সুন্দর ঐতিহাসিক শহরে বাস করতে পেরে সে আনন্দিত।",
+              "hi": "वह इतने खूबसूरत ऐतिहासिक शहर में रहकर खुश हैं।",
+              "es": "Ella está feliz de estar viviendo en una ciudad histórica tan hermosa.",
+              "ar": "هي سعيدة بالعيش في مثل هذه المدينة التاريخية الجميلة.",
+              "fr": "Elle est heureuse de vivre dans une si belle ville historique.",
+              "de": "Sie ist glücklich, in einer so schönen historischen Stadt zu leben."
+            },
+            "audioPhrase": "She is happy to be living in such a beautiful historic city."
+          },
+          {
+            "textEn": "They pretend to be listening, but they are actually distracted.",
+            "translations": {
+              "bn": "তারা শোনার ভান করছে, কিন্তু প্রকৃতপক্ষে তাদের মন অন্যদিকে।",
+              "hi": "वे सुनने का नाटक करते हैं, लेकिन वास्तव में उनका ध्यान भटका हुआ है।",
+              "es": "Pretenden estar escuchando, pero en realidad están distraídos.",
+              "ar": "يتظاهرون بالإصغاء، لكنهم في الواقع مشتتون.",
+              "fr": "Ils font semblant d'écouter, mais ils sont en fait distraits.",
+              "de": "Sie geben vor, zuzuhören, aber sie sind eigentlich abgelenkt."
+            },
+            "audioPhrase": "They pretend to be listening, but they are actually distracted."
+          }
+        ]
+      },
+      {
+        "title": "3. Passive & Perfect Gerunds (Passive ও অতীতের Gerund)",
+        "explanation": "Gerund-এর Passive রূপ হলো 'being + V3' এবং অতীতে সম্পন্ন কাজের Gerund হলো 'having + V3'।",
+        "formula": "Passive Gerund: being + Verb(V3)  |  Perfect Gerund: having + Verb(V3)",
+        "examples": [
+          {
+            "textEn": "He hates being kept waiting in long queues.",
+            "translations": {
+              "bn": "দীর্ঘ লাইনে অপেক্ষায় রাখা হওয়াকে সে অপছন্দ করে। (Passive Gerund)",
+              "hi": "लंबी कतारों में इंतजार कराया जाना उसे पसंद नहीं है।",
+              "es": "Odia que lo hagan esperar en largas colas.",
+              "ar": "يكره أن يتم إبقاؤه في الانتظار في طوابير طويلة.",
+              "fr": "Il déteste être fait attendre dans de longues files d'attente.",
+              "de": "Er hasst es, in langen Schlangen warten gelassen zu werden."
+            },
+            "audioPhrase": "He hates being kept waiting in long queues."
+          },
+          {
+            "textEn": "She admitted to having made a serious error in the calculation.",
+            "translations": {
+              "bn": "হিসাবে একটি গুরুতর ভুল করার কথা সে স্বীকার করেছিল। (Perfect Gerund)",
+              "hi": "उसने गणना में गंभीर गलती करने की बात स्वीकार की।",
+              "es": "Admitió haber cometido un grave error en el cálculo.",
+              "ar": "اعترفت بارتكاب خطأ جسيم في الحسابات.",
+              "fr": "Elle a admis avoir commis une grave erreur dans le calcul.",
+              "de": "Sie gab zu, einen schweren Fehler in der Berechnung gemacht zu haben."
+            },
+            "audioPhrase": "She admitted to having made a serious error in the calculation."
+          },
+          {
+            "textEn": "They were proud of having won the international championship.",
+            "translations": {
+              "bn": "আন্তর্জাতিক চ্যাম্পিয়নশিপ জয়ে তারা গর্বিত ছিল।",
+              "hi": "उन्हें अंतरराष्ट्रीय चैंपियनशिप जीतने पर गर्व था।",
+              "es": "Estaban orgullosos de haber ganado el campeonato internacional.",
+              "ar": "كانوا فخورين بالفوز بالبطولة الدولية.",
+              "fr": "Ils étaient fiers d'avoir remporté le championnat international.",
+              "de": "Sie waren stolz darauf, die internationale Meisterschaft gewonnen zu haben."
+            },
+            "audioPhrase": "They were proud of having won the international championship."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Claims to have completed marathon, Seems to have misplaced keys",
+      "Appears to be working hard, Pretend to be listening",
+      "Hates being kept waiting, Admitted to having made error"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which structure represents a Perfect Infinitive?",
+      "options": [
+        "to + V1",
+        "to be + V-ing",
+        "to have + Past Participle (V3)",
+        "being + V3"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "The Perfect Infinitive structure is 'to have + Past Participle (V3)'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'He claims ______ finished the exam before everyone else.'",
+      "options": [
+        "to have",
+        "to be",
+        "having",
+        "being"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'claims to have finished' correctly uses the Perfect Infinitive."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the Continuous Infinitive: 'Look at him! He seems ______ on his laptop right now.'",
+      "options": [
+        "to work",
+        "to have worked",
+        "working",
+        "to be working"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'seems to be working' expresses an action in progress right now."
+    },
+    {
+      "id": "q4",
+      "prompt": "Fill in the blank for a Passive Gerund: 'She dislikes ______ interrupted while speaking.'",
+      "options": [
+        "having",
+        "being",
+        "to be",
+        "been"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'dislikes being interrupted' uses the Passive Gerund ('being + V3')."
+    },
+    {
+      "id": "q5",
+      "prompt": "Complete the Perfect Gerund sentence: 'He admitted to ______ the money from the drawer.'",
+      "options": [
+        "having taken",
+        "have taken",
+        "to take",
+        "being taken"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'admitted to having taken' uses the Perfect Gerund after preposition 'to'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence using a Perfect Infinitive:",
+      "options": [
+        "She appears to lose her keys.",
+        "She appears losing keys.",
+        "She appears to have lost her keys yesterday.",
+        "She appears to be lost keys."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'appears to have lost' indicates that the action of losing happened prior to appearing."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does a Passive Gerund ('being + V3') convey?",
+      "options": [
+        "An active future intention",
+        "Receiving an action expressed in -ing form",
+        "A past perfect habit",
+        "An imperative command"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "It conveys that the subject is the receiver of the action in gerund form."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence using Continuous Infinitive:",
+      "options": [
+        "They happen to travel Europe this month.",
+        "They happen traveling Europe.",
+        "They happen to have travel.",
+        "They happen to be traveling in Europe this month."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'happen to be traveling' correctly uses the Continuous Infinitive."
+    }
+  ]
+}

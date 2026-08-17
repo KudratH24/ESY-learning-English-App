@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. It-Cleft Sentences (It... who/that দ্বারা নির্দিষ্ট অংশে জোর প্রদান)",
+        "explanation": "বাক্যের কোনো নির্দিষ্ট উপাদান (Subject, Object, Time, Place)-এর ওপর বিশেষ গুরুত্ব বা জোর দিতে 'It is/was + Element + who/that' কাঠামো ব্যবহার করা হয়।",
+        "formula": "It is / It was + Emphasized Word + WHO (for people) / THAT (for things/time) + Rest of Sentence",
+        "examples": [
+          {
+            "textEn": "It was Sarah who solved the complex puzzle first.",
+            "translations": {
+              "bn": "সারাহই সেই ব্যক্তি যে প্রথম জটিল পাজলটি সমাধান করেছিল।",
+              "hi": "सारा ही वह व्यक्ति थी जिसने सबसे पहले जटिल पहेली को सुलझाया।",
+              "es": "Fue Sarah quien resolvió primero el complejo rompecabezas.",
+              "ar": "كانت سارة هي التي حلت اللغز المعقد أولاً.",
+              "fr": "C'est Sarah qui a résolu le puzzle complexe en premier.",
+              "de": "Es war Sarah, die das komplexe Rätsel zuerst gelöst hat."
+            },
+            "audioPhrase": "It was Sarah who solved the complex puzzle first."
+          },
+          {
+            "textEn": "It is dedication that determines long-term career success.",
+            "translations": {
+              "bn": "উৎসর্গই সেই জিনিস যা দীর্ঘমেয়াদী পেশাগত সাফল্য নির্ধারণ করে।",
+              "hi": "समर्पण ही दीर्घकालिक करियर की सफलता निर्धारित करता है।",
+              "es": "Es la dedicación lo que determina el éxito profesional a largo plazo.",
+              "ar": "إن التفاني هو ما يحدد النجاح المهني طويل الأجل.",
+              "fr": "C'est le dévouement qui détermine le succès professionnel à long terme.",
+              "de": "Es ist Hingabe, die den langfristigen beruflichen Erfolg bestimmt."
+            },
+            "audioPhrase": "It is dedication that determines long-term career success."
+          },
+          {
+            "textEn": "It was in 1969 that astronauts first walked on the moon.",
+            "translations": {
+              "bn": "১৯৬৯ সালেই প্রথম নভোচারীরা চাঁদে হেঁটেছিলেন।",
+              "hi": "1969 में ही अंतरिक्ष यात्रियों ने पहली बार चंद्रमा पर कदम रखा था।",
+              "es": "Fue en 1969 cuando los astronautas caminaron por primera vez en la luna.",
+              "ar": "في عام 1969 مشى رواد الفضاء لأول مرة على القمر.",
+              "fr": "C'est en 1969 que les meastro nautes ont marché pour la première fois sur la lune.",
+              "de": "Es war 1969, als Astronauten zum ersten Mal den Mond betraten."
+            },
+            "audioPhrase": "It was in 1969 that astronauts first walked on the moon."
+          }
+        ]
+      },
+      {
+        "title": "2. Wh-Cleft Sentences / Pseudo-Clefts (What-ক্লজ দিয়ে জোর প্রদান)",
+        "explanation": "সম্পূর্ণ কাজ বা বিষয়কে বাক্যের শুরুতে 'What' যুক্ত ক্লজ দিয়ে প্রকাশ করে শেষে is/was দিয়ে নির্দিষ্ট বস্তুটি বসানো হয়।",
+        "formula": "What + Subject + Verb + IS / WAS + Emphasized Noun/Phrase  (What I need is a cup of tea)",
+        "examples": [
+          {
+            "textEn": "What I really need right now is a hot cup of coffee.",
+            "translations": {
+              "bn": "এই মুহূর্তে আমার যা সত্যিই দরকার তা হলো এক কাপ গরম কফি।",
+              "hi": "मुझे अभी जो वास्तव में चाहिए वह है एक कप गर्म कॉफी।",
+              "es": "Lo que realmente necesito ahora mismo es una taza de café caliente.",
+              "ar": "ما أحتاجه حقًا الآن هو فنجان قهوة ساخن.",
+              "fr": "Ce dont j'ai vraiment besoin en ce moment, c'est d'une tasse de café chaud.",
+              "de": "Was ich im Moment wirklich brauche, ist eine heiße Tasse Kaffee."
+            },
+            "audioPhrase": "What I really need right now is a hot cup of coffee."
+          },
+          {
+            "textEn": "What surprised everyone was his remarkable calm under pressure.",
+            "translations": {
+              "bn": "সবাইকে যা অবাক করেছিল তা হলো চাপের মুখে তার অসাধারণ শান্ত থাকা।",
+              "hi": "जिस बात ने सभी को आश्चर्यचकित किया वह दबाव में उनका उल्लेखनीय शांत रहना था।",
+              "es": "Lo que sorprendió a todos fue su notable calma bajo presión.",
+              "ar": "ما فاجأ الجميع هو هدوؤه الملحوظ تحت الضغط.",
+              "fr": "Ce qui a surpris tout le monde, c'est son calme remarquable sous la pression.",
+              "de": "Was alle überraschte, war seine bemerkenswerte Ruhe unter Druck."
+            },
+            "audioPhrase": "What surprised everyone was his remarkable calm under pressure."
+          },
+          {
+            "textEn": "What she enjoys most about her job is solving creative problems.",
+            "translations": {
+              "bn": "তার চাকরি সম্পর্কে সে যা সবচেয়ে বেশি উপভোগ করে তা হলো সৃজনশীল সমস্যার সমাধান করা।",
+              "hi": "उन्हें अपनी नौकरी के बारे में जो सबसे ज्यादा पसंद है वह है रचनात्मक समस्याओं को हल करना।",
+              "es": "Lo que más disfruta de su trabajo es resolver problemas creativos.",
+              "ar": "أكثر ما تستمتع به في عملها هو حل المشكلات الإبداعية.",
+              "fr": "Ce qu'elle aime le plus dans son travail, c'est résoudre des problèmes créatifs.",
+              "de": "Was sie an ihrem Job am meisten genießt, ist das Lösen kreativer Probleme."
+            },
+            "audioPhrase": "What she enjoys most about her job is solving creative problems."
+          }
+        ]
+      },
+      {
+        "title": "3. All-Clefts & Reverse Cleft Structures (All ও বিপরীত কাঠামো)",
+        "explanation": "'All' (একমাত্র যা) দিয়ে গঠিত সিআই ক্লজ কেবল একটিমাত্র চাহিদাকে প্রাধান্য দেয়। বিপরীত কাঠামোতে জোর দেওয়া অংশটি শুরুতে আসে।",
+        "formula": "All + Subject + Verb + IS/WAS + Noun/Phrase  |  Emphasized Noun + IS/WAS + What...",
+        "examples": [
+          {
+            "textEn": "All I want for my birthday is a quiet day with my family.",
+            "translations": {
+              "bn": "আমার জন্মদিনে আমি একমাত্র যা চাই তা হলো পরিবারের সাথে একটি শান্ত দিন।",
+              "hi": "मैं अपने जन्मदिन पर बस इतना चाहता हूं कि अपने परिवार के साथ एक शांत दिन बिताऊं।",
+              "es": "Todo lo que quiero para mi cumpleaños es un día tranquilo con mi familia.",
+              "ar": "كل ما أريده في عيد ميلادي هو يوم هادئ مع عائلتي.",
+              "fr": "Tout ce que je veux pour mon anniversaire, c'est une journée tranquille en famille.",
+              "de": "Alles, was ich mir zum Geburtstag wünsche, ist ein ruhiger Tag mit meiner Familie."
+            },
+            "audioPhrase": "All I want for my birthday is a quiet day with my family."
+          },
+          {
+            "textEn": "A good night's sleep is what you need after such a long journey.",
+            "translations": {
+              "bn": "এমন দীর্ঘ যাত্রার পর এক রাতের ভালো ঘুমই হলো যা তোমার প্রয়োজন।",
+              "hi": "इतनी लंबी यात्रा के बाद आपको एक अच्छी नींद की आवश्यकता है।",
+              "es": "Una buena noche de sueño es lo que necesitas después de un viaje tan largo.",
+              "ar": "النوم الجيد ليلاً هو ما تحتاجه بعد هذه الرحلة الطويلة.",
+              "fr": "Une bonne nuit de sommeil est ce dont vous avez besoin après un si long voyage.",
+              "de": "Ein guter Schlaf ist das, was Sie nach einer so langen Reise brauchen."
+            },
+            "audioPhrase": "A good night's sleep is what you need after such a long journey."
+          },
+          {
+            "textEn": "All they did was ask a few simple questions.",
+            "translations": {
+              "bn": "তারা একমাত্র যা করেছিল তা হলো কয়েকটি সহজ প্রশ্ন জিজ্ঞাসা করা।",
+              "hi": "उन्होंने बस इतना किया कि कुछ साधारण सवाल पूछे।",
+              "es": "Todo lo que hicieron fue hacer unas pocas preguntas sencillas.",
+              "ar": "كل ما فعلوه هو طرح بضعة أسئلة بسيطة.",
+              "fr": "Tout ce qu'ils ont fait, c'est poser quelques questions simples.",
+              "de": "Alles, was sie taten, war, ein paar einfache Fragen zu stellen."
+            },
+            "audioPhrase": "All they did was ask a few simple questions."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "It was Sarah who solved puzzle, It is dedication that determines success",
+      "What I really need hot coffee, What surprised everyone calm",
+      "All I want birthday quiet day, Good night sleep what need"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the purpose of a Cleft Sentence in English grammar?",
+      "options": [
+        "To convert an active sentence into passive voice",
+        "To split a sentence to emphasize a specific part",
+        "To form indirect speech questions",
+        "To express unreal past conditions"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "A cleft sentence divides a single clause into two parts to highlight and emphasize a particular information unit."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for an It-cleft: 'It was Mark ______ won the international chess tournament.'",
+      "options": [
+        "which",
+        "what",
+        "who",
+        "where"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'who' is used in It-clefts when emphasizing a person ('Mark')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete the Wh-cleft sentence: 'What I need most right now ______ a few hours of sleep.'",
+      "options": [
+        "are",
+        "were",
+        "be",
+        "is"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Wh-cleft clauses with a singular noun phrase take 'is' ('What I need is...')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose the correct It-cleft emphasizing the time element 'yesterday':",
+      "options": [
+        "It was yesterday that we signed the contract.",
+        "Yesterday was that we signed contract.",
+        "It is yesterday who we signed.",
+        "What yesterday we signed contract."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'It was yesterday that...' correctly emphasizes the time adverbial."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for an All-cleft sentence: 'All he did ______ complain about the noise.'",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "been"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'All he did was + base verb' is the correct pseudo-cleft structure."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct Wh-cleft sentence:",
+      "options": [
+        "What she said it was true.",
+        "What she said were starting early.",
+        "What she said was that we should start early.",
+        "What said she was start early."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'What she said was that...' is grammatically accurate."
+    },
+    {
+      "id": "q7",
+      "prompt": "Which element is emphasized in: 'It is hard work that guarantees excellence'?",
+      "options": [
+        "guarantees",
+        "excellence",
+        "It",
+        "hard work"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "The phrase immediately following 'It is' ('hard work') receives the emphasis."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct reverse cleft sentence:",
+      "options": [
+        "A vacation is what we all need right now.",
+        "A vacation what we need is right now.",
+        "What a vacation is we need.",
+        "We need what vacation is."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'A vacation is what we all need' is a grammatically valid reverse cleft."
+    }
+  ]
+}

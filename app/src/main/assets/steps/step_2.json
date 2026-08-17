@@ -1,0 +1,315 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Formal vs Informal Greetings (আনুষ্ঠানিক ও অনানুষ্ঠানিক অভিবাদন)",
+        "explanation": "বিভিন্ন পরিস্থিতিতে অন্যকে শুভেচ্ছা জানাতে সঠিক অভিবাদন নির্বাচন করা গুরুত্বপূর্ণ। পেশাগত বা অপরিচিতদের ক্ষেত্রে formal greetings এবং বন্ধুদের ক্ষেত্রে informal greetings ব্যবহার করুন।",
+        "formula": "Formal: Good morning / Hello / How do you do?  VS  Informal: Hi / Hey / What's up?",
+        "examples": [
+          {
+            "textEn": "Good morning!",
+            "translations": {
+              "bn": "শুভ সকাল!",
+              "hi": "सुप्रभात!",
+              "es": "¡Buenos días!"
+            },
+            "audioPhrase": "Good morning!"
+          },
+          {
+            "textEn": "Good afternoon!",
+            "translations": {
+              "bn": "শুভ অপরাহ্ন!",
+              "hi": "शुभ दोपहर!",
+              "es": "¡Buenas tardes!"
+            },
+            "audioPhrase": "Good afternoon!"
+          },
+          {
+            "textEn": "Good evening!",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা!",
+              "hi": "शुभ संध्या!",
+              "es": "¡Buenas noches!"
+            },
+            "audioPhrase": "Good evening!"
+          },
+          {
+            "textEn": "Hello, how are you?",
+            "translations": {
+              "bn": "হ্যালো, আপনি কেমন আছেন?",
+              "hi": "नमस्ते, आप कैसे हैं?",
+              "es": "Hola, ¿cómo estás?"
+            },
+            "audioPhrase": "Hello, how are you?"
+          },
+          {
+            "textEn": "How do you do?",
+            "translations": {
+              "bn": "আপনি কেমন আছেন? (অত্যন্ত আনুষ্ঠানিক)",
+              "hi": "आप कैसे हैं?",
+              "es": "¿Cómo le va?"
+            },
+            "audioPhrase": "How do you do?"
+          },
+          {
+            "textEn": "Hi, what's up?",
+            "translations": {
+              "bn": "হাই, কি খবর?",
+              "hi": "हाय, क्या चल रहा है?",
+              "es": "Hola, ¿qué tal?"
+            },
+            "audioPhrase": "Hi, what's up?"
+          },
+          {
+            "textEn": "Hey! How's it going?",
+            "translations": {
+              "bn": "হে! কেমন চলছে?",
+              "hi": "अरे! सब कैसा चल रहा है?",
+              "es": "¡Oye! ¿Cómo te va?"
+            },
+            "audioPhrase": "Hey! How's it going?"
+          },
+          {
+            "textEn": "Long time no see!",
+            "translations": {
+              "bn": "অনেক দিন পর দেখা!",
+              "hi": "बहुत दिनों से नहीं देखा!",
+              "es": "¡Cuánto tiempo sin verte!"
+            },
+            "audioPhrase": "Long time no see!"
+          },
+          {
+            "textEn": "Pleased to meet you.",
+            "translations": {
+              "bn": "আপনার সাথে দেখা হয়ে আনন্দিত।",
+              "hi": "आपसे मिलकर खुशी हुई।",
+              "es": "Encantado de conocerte."
+            },
+            "audioPhrase": "Pleased to meet you."
+          },
+          {
+            "textEn": "Good to see you!",
+            "translations": {
+              "bn": "আপনাকে দেখে ভালো লাগলো!",
+              "hi": "आपको देखकर खुशी हुई!",
+              "es": "¡Qué bueno verte!"
+            },
+            "audioPhrase": "Good to see you!"
+          }
+        ]
+      },
+      {
+        "title": "2. Comprehensive Self-Introduction Patterns (নিজের পূর্ণাঙ্গ পরিচয় দেওয়া)",
+        "explanation": "অন্যদের সাথে পরিচিত হওয়ার সময় সঠিক বাক্যে নিজের নাম, বয়স, বসবাসস্থল, পেশা এবং শখ প্রকাশ করুন।",
+        "formula": "Greeting -> Name -> Age -> Hometown -> Profession -> Hobbies",
+        "examples": [
+          {
+            "textEn": "Hello, my name is Alex.",
+            "translations": {
+              "bn": "হ্যালো, আমার নাম অ্যালেক্স।",
+              "hi": "नमस्ते, मेरा नाम एलेक्स है।",
+              "es": "Hola, mi nombre es Alex."
+            },
+            "audioPhrase": "Hello, my name is Alex."
+          },
+          {
+            "textEn": "I am 22 years old.",
+            "translations": {
+              "bn": "আমার বয়স ২২ বছর।",
+              "hi": "मैं 22 साल का हूँ।",
+              "es": "Tengo 22 años."
+            },
+            "audioPhrase": "I am 22 years old."
+          },
+          {
+            "textEn": "I live in Dhaka, Bangladesh.",
+            "translations": {
+              "bn": "আমি বাংলাদেশের ঢাকায় বাস করি।",
+              "hi": "मैं ढाका, बांग्लादेश में रहता हूँ।",
+              "es": "Vivo en Daca, Bangladés."
+            },
+            "audioPhrase": "I live in Dhaka, Bangladesh."
+          },
+          {
+            "textEn": "I work as a software developer.",
+            "translations": {
+              "bn": "আমি সফটওয়্যার ডেভেলপার হিসেবে কাজ করি।",
+              "hi": "मैं एक सॉफ्टवेयर डेवलपर के रूप में काम करता हूँ।",
+              "es": "Trabajo como desarrollador de software."
+            },
+            "audioPhrase": "I work as a software developer."
+          },
+          {
+            "textEn": "In my free time, I enjoy reading books and listening to music.",
+            "translations": {
+              "bn": "আমার অবসর সময়ে আমি বই পড়তে ও গান শুনতে পছন্দ করি।",
+              "hi": "अपने खाली समय में, मुझे किताबें पढ़ना और संगीत सुनना पसंद है।",
+              "es": "En mi tiempo libre, me gusta leer libros y escuchar música."
+            },
+            "audioPhrase": "In my free time, I enjoy reading books and listening to music."
+          }
+        ]
+      },
+      {
+        "title": "3. Essential Polite Expressions (দৈনন্দিন সৌজন্যমূলক বাক্য ও উত্তর)",
+        "explanation": "দৈনন্দিন জীবনে বিনম্রতা প্রকাশ করতে এই বাস্তবসম্মত বাক্য ও তাদের উত্তর ব্যবহার করা হয়।",
+        "formula": "Nice to meet you + Thank you + You're welcome + Excuse me + Pardon + See you later",
+        "examples": [
+          {
+            "textEn": "Nice to meet you.",
+            "translations": {
+              "bn": "আপনার সাথে পরিচিত হয়ে ভালো লাগলো।",
+              "hi": "आपसे मिलकर अच्छा लगा।",
+              "es": "Mucho gusto en conocerte."
+            },
+            "audioPhrase": "Nice to meet you."
+          },
+          {
+            "textEn": "Thank you very much!",
+            "translations": {
+              "bn": "আপনাকে অনেক ধন্যবাদ!",
+              "hi": "आपका बहुत-बहुत धन्यवाद!",
+              "es": "¡Muchas gracias!"
+            },
+            "audioPhrase": "Thank you very much!"
+          },
+          {
+            "textEn": "You're very welcome.",
+            "translations": {
+              "bn": "আপনাকে অনেক স্বাগতম।",
+              "hi": "आपका बहुत स्वागत है।",
+              "es": "De nada / Con mucho gusto."
+            },
+            "audioPhrase": "You're very welcome."
+          },
+          {
+            "textEn": "Excuse me, could you help me?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আপনি কি আমাকে সাহায্য করতে পারেন?",
+              "hi": "माफ़ कीजिए, क्या आप मेरी मदद कर सकते हैं?",
+              "es": "Disculpe, ¿podría ayudarme?"
+            },
+            "audioPhrase": "Excuse me, could you help me?"
+          },
+          {
+            "textEn": "I beg your pardon?",
+            "translations": {
+              "bn": "আমি কিছু বুঝতে পারিনি, আরেকবার বলবেন?",
+              "hi": "क्या आप दोहरा सकते हैं?",
+              "es": "¿Perdón? ¿Puede repetir?"
+            },
+            "audioPhrase": "I beg your pardon?"
+          },
+          {
+            "textEn": "I'm so sorry for the delay.",
+            "translations": {
+              "bn": "দেরি হওয়ার জন্য আমি খুবই দুঃখিত।",
+              "hi": "देरी के लिए मुझे बहुत खेद है।",
+              "es": "Siento mucho la demora."
+            },
+            "audioPhrase": "I'm so sorry for the delay."
+          },
+          {
+            "textEn": "No problem at all!",
+            "translations": {
+              "bn": "কোনো সমস্যা নেই!",
+              "hi": "कोई बात नहीं!",
+              "es": "¡No hay ningún problema!"
+            },
+            "audioPhrase": "No problem at all!"
+          },
+          {
+            "textEn": "Have a nice day!",
+            "translations": {
+              "bn": "আপনার দিনটি শুভ হোক!",
+              "hi": "आपका दिन शुभ हो!",
+              "es": "¡Que tengas un buen día!"
+            },
+            "audioPhrase": "Have a nice day!"
+          },
+          {
+            "textEn": "See you later!",
+            "translations": {
+              "bn": "পরে দেখা হবে!",
+              "hi": "बाद में मिलते हैं!",
+              "es": "¡Hasta luego!"
+            },
+            "audioPhrase": "See you later!"
+          },
+          {
+            "textEn": "Take care and goodbye!",
+            "translations": {
+              "bn": "নিজের যত্ন নেবেন এবং বিদায়!",
+              "hi": "अपना ख्याल रखें और अलविदा!",
+              "es": "¡Cuídate y adiós!"
+            },
+            "audioPhrase": "Take care and goodbye!"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Good morning, Hello, Hi, Hey, How do you do?, What's up?",
+      "Hello, my name is Alex. I am 22 years old. I live in Dhaka.",
+      "Nice to meet you, Thank you, You're welcome, Excuse me, Goodbye"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which greeting is most appropriate for a formal business meeting?",
+      "options": ["Good morning", "What's up?", "Hey bro", "Yo"],
+      "correctOptionIndex": 0,
+      "explanation": "'Good morning' is a formal greeting appropriate for professional business settings, whereas What's up?, Hey bro, and Yo are informal."
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the polite response to 'Thank you very much'?",
+      "options": ["Nice to meet you", "Good morning", "You're very welcome", "Pardon?"],
+      "correctOptionIndex": 2,
+      "explanation": "'You're very welcome' is the standard polite response to 'Thank you'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete the sentence: 'Nice to ______ you.'",
+      "options": ["see", "talk", "speak", "meet"],
+      "correctOptionIndex": 3,
+      "explanation": "'Nice to meet you' is the correct phrase used when meeting someone for the first time."
+    },
+    {
+      "id": "q4",
+      "prompt": "How do you introduce your name correctly in formal situations?",
+      "options": ["I am called Alex", "My name is Alex", "Me name Alex", "Myself Alex"],
+      "correctOptionIndex": 1,
+      "explanation": "'My name is Alex' is the grammatically correct and natural way to state your name in English."
+    },
+    {
+      "id": "q5",
+      "prompt": "What phrase should you use when you want to politely get someone's attention?",
+      "options": ["What's up?", "Goodbye", "Pleased to meet you", "Excuse me"],
+      "correctOptionIndex": 3,
+      "explanation": "'Excuse me' is used to politely get someone's attention."
+    },
+    {
+      "id": "q6",
+      "prompt": "How do you state your age correctly in English?",
+      "options": ["I have 22 years", "My age 22", "I am 22 years old", "I score 22 years"],
+      "correctOptionIndex": 2,
+      "explanation": "'I am [X] years old' is the standard English construction for expressing age."
+    },
+    {
+      "id": "q7",
+      "prompt": "What is the appropriate farewell phrase when parting ways until later?",
+      "options": ["See you later!", "Good morning", "Excuse me", "How do you do?"],
+      "correctOptionIndex": 0,
+      "explanation": "'See you later!' is a common casual farewell phrase."
+    },
+    {
+      "id": "q8",
+      "prompt": "What do you say if you didn't hear what someone said and want them to repeat?",
+      "options": ["You're welcome", "Good evening", "I beg your pardon?", "Nice to meet you"],
+      "correctOptionIndex": 2,
+      "explanation": "'I beg your pardon?' is a polite expression used to request someone to repeat what they said."
+    }
+  ]
+}

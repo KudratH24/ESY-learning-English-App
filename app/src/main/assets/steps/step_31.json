@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Third Conditional Structure (তৃতীয় শর্তাধীন বাক্য - অতীতের অনুতাপ)",
+        "explanation": "অতীতে ঘটে যাওয়া কোনো ঘটনা যা আর পরিবর্তন করা সম্ভব নয়, তার কাল্পনিক বা অনুতাপমূলক পরিস্থিতি ও ফলাফল প্রকাশ করতে Third Conditional ব্যবহৃত হয়। If-clause এ Past Perfect (had + V3) এবং Main-clause এ Would have + Verb-এর ৩য় রূপ (V3) বসে।",
+        "formula": "If + Past Perfect (had + V3), Subject + would have + Verb(V3)  (If I had studied, I would have passed)",
+        "examples": [
+          {
+            "textEn": "If I had studied harder, I would have passed the examination.",
+            "translations": {
+              "bn": "আমি যদি আরও কঠোর পড়াশোনা করতাম, তবে আমি পরীক্ষায় পাস করতাম।",
+              "hi": "अगर मैंने कड़ी पढ़ाई की होती, तो मैं परीक्षा पास कर लेता।",
+              "es": "Si hubiera estudiado más duro, habría aprobado el examen.",
+              "ar": "لو درست بجد أكبر، لنجحت في الامتحان.",
+              "fr": "Si j'avais étudié plus dur, j'aurais réussi l'examen.",
+              "de": "Wenn ich fleißiger gelernt hätte, hätte ich die Prüfung bestanden."
+            },
+            "audioPhrase": "If I had studied harder, I would have passed the examination."
+          },
+          {
+            "textEn": "If they had set their alarm, they would not have missed the flight.",
+            "translations": {
+              "bn": "তারা যদি অ্যালার্ম দিয়ে রাখত, তবে তাদের বিমান মিস হতো না।",
+              "hi": "अगर उन्होंने अलार्म लगाया होता, तो उनकी फ्लाइट न छूटती।",
+              "es": "Si hubieran puesto la alarma, no habrían perdido el vuelo.",
+              "ar": "لو اضبطوا المنبه، لما فاتتهم الرحلة الجوية.",
+              "fr": "S'ils avaient réglé leur réveil, ils n'auraient pas manqué leur vol.",
+              "de": "Wenn sie ihren Wecker gestellt hätten, hätten sie den Flug nicht verpasst."
+            },
+            "audioPhrase": "If they had set their alarm, they would not have missed the flight."
+          },
+          {
+            "textEn": "If we had left ten minutes earlier, we would have avoided the traffic jam.",
+            "translations": {
+              "bn": "আমরা যদি দশ মিনিট আগে বের হতাম, তবে ট্রাফিক জ্যাম এড়াতে পারতাম।",
+              "hi": "अगर हम दस मिनट पहले निकलते, तो हम ट्रैफिक जाम से बच सकते थे।",
+              "es": "Si hubiéramos salido diez minutos antes, habríamos evitado el atasco de tráfico.",
+              "ar": "لو غادرنا قبل عشر دقائق، لتجنبنا الاختناق المروري.",
+              "fr": "Si nous étions partis dix minutes plus tôt, nous aurions évité les embouteillages.",
+              "de": "Wenn wir zehn Minuten früher losgefahren wären, hätten wir den Stau vermieden."
+            },
+            "audioPhrase": "If we had left ten minutes earlier, we would have avoided the traffic jam."
+          }
+        ]
+      },
+      {
+        "title": "2. Could Have & Might Have in Third Conditional (Could have ও Might have এর ব্যবহার)",
+        "explanation": "অতীতে ফলাফলের সামর্থ্য বোঝাতে 'would have'-এর পরিবর্তে 'could have' এবং অনিশ্চিত সম্ভাবনা বোঝাতে 'might have' ব্যবহৃত হয়।",
+        "formula": "If + Past Perfect, Subject + could have / might have + Verb(V3)",
+        "examples": [
+          {
+            "textEn": "If you had informed me, I could have helped you.",
+            "translations": {
+              "bn": "তুমি যদি আমাকে জানাতে, তবে আমি তোমাকে সাহায্য করতে পারতাম।",
+              "hi": "अगर आपने मुझे सूचित किया होता, तो मैं आपकी मदद कर सकता था।",
+              "es": "Si me hubieras informado, podría haberte ayudado.",
+              "ar": "لو أخبرتني، لاستطعت مساعدتك.",
+              "fr": "Si tu m'avais informé, j'aurais pu t'aider.",
+              "de": "Wenn du mich informiert hättest, hätte ich dir helfen können."
+            },
+            "audioPhrase": "If you had informed me, I could have helped you."
+          },
+          {
+            "textEn": "If the weather had been clear, we might have gone hiking.",
+            "translations": {
+              "bn": "আবহাওয়া পরিষ্কার থাকলে আমরা হয়তো হাইকিংয়ে যেতে পারতাম।",
+              "hi": "अगर मौसम साफ होता, तो हम हाइकिंग के लिए जा सकते थे।",
+              "es": "Si el tiempo hubiera estado despejado, tal vez habríamos ido de excursión.",
+              "ar": "لو كان الطقس صافياً، لربما ذهبنا لممارسة المشي لمسافات طويلة.",
+              "fr": "Si le temps avait été dégagé, nous serions peut-être allés faire une randonnée.",
+              "de": "Wenn das Wetter klar gewesen wäre, wären wir vielleicht wandern gegangen."
+            },
+            "audioPhrase": "If the weather had been clear, we might have gone hiking."
+          },
+          {
+            "textEn": "She could have won the gold medal if she hadn't slipped during the jump.",
+            "translations": {
+              "bn": "লাফের সময় পা পিছলে না গেলে সে স্বর্ণপদক জিততে পারত।",
+              "hi": "अगर छलांग के दौरान उसका पैर न फिसला होता तो वह स्वर्ण पदक जीत सकती थी।",
+              "es": "Ella podría haber ganado la medalla de oro si no se hubiera resbalado durante el salto.",
+              "ar": "كان بإمكانها الفوز بالميدالية الذهبية لو لم تنزلق أثناء القفزة.",
+              "fr": "Elle aurait pu gagner la médaille d'or si elle n'avait pas glissé pendant le saut.",
+              "de": "Sie hätte die Goldmedaille gewinnen können, wenn sie beim Sprung nicht ausgerutscht wäre."
+            },
+            "audioPhrase": "She could have won the gold medal if she hadn't slipped during the jump."
+          }
+        ]
+      },
+      {
+        "title": "3. Reversing Clause Order in Third Conditional (ক্লজের অবস্থান পরিবর্তন)",
+        "explanation": "Main clause আগে বসলে 'if'-এর আগে কোনো কমা (,) বসে না।",
+        "formula": "Subject + would have + V3 + if + Subject + had + V3",
+        "examples": [
+          {
+            "textEn": "I would have called you if I had found your phone number.",
+            "translations": {
+              "bn": "তোমার ফোন নম্বর পেলে আমি তোমাকে কল করতাম।",
+              "hi": "अगर मुझे आपका फोन नंबर मिल जाता तो मैं आपको फोन करता।",
+              "es": "Te habría llamado si hubiera encontrado tu número de teléfono.",
+              "ar": "لصلت بك لو وجدت رقم هاتفك.",
+              "fr": "Je t'aurais appelé si j'avais trouvé ton numéro de téléphone.",
+              "de": "Ich hätte dich angerufen, wenn ich deine Telefonnummer gefunden hätte."
+            },
+            "audioPhrase": "I would have called you if I had found your phone number."
+          },
+          {
+            "textEn": "She would have bought the dress if it had been cheaper.",
+            "translations": {
+              "bn": "পোশাকটি আরও সস্তা হলে সে এটি কিনত।",
+              "hi": "अगर ड्रेस सस्ती होती तो वह उसे खरीद लेती।",
+              "es": "Ella habría comprado el vestido si hubiera sido más barato.",
+              "ar": "لكانت قد اشترت الفستان لو كان أرخص ثمنًا.",
+              "fr": "Elle aurait acheté la robe si elle avait été moins chère.",
+              "de": "Sie hätte das Kleid gekauft, wenn es billiger gewesen wäre."
+            },
+            "audioPhrase": "She would have bought the dress if it had been cheaper."
+          },
+          {
+            "textEn": "They would have reached on time if the road had not been closed.",
+            "translations": {
+              "bn": "রাস্তা বন্ধ না থাকলে তারা সময়ে পৌঁছে যেত।",
+              "hi": "अगर रास्ता बंद न होता तो वे समय पर पहुंच जाते।",
+              "es": "Habrían llegado a tiempo si la carretera no hubiera estado cerrada.",
+              "ar": "لكانوا قد وصلوا في الوقت المحدد لو لم تكن الطريق مغلقة.",
+              "fr": "Ils seraient arrivés à l'heure si la route n'avait pas été fermée.",
+              "de": "Sie wären pünktlich angekommen, wenn die Straße nicht gesperrt gewesen wäre."
+            },
+            "audioPhrase": "They would have reached on time if the road had not been closed."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "If I had studied harder passed exam, Left ten minutes earlier avoided traffic",
+      "If informed me could have helped, Weather clear might have gone hiking",
+      "Would have called if found number, Bought dress if cheaper"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct formula for Third Conditional Sentences:",
+      "options": ["If + Simple Present, Will + V1", "If + Simple Past, Would + V1", "If + Continuous, Was + V1", "If + Past Perfect, Would have + V3"],
+      "correctOptionIndex": 3,
+      "explanation": "Third Conditional: If + Past Perfect (had + V3), Subject + would have + Verb(V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'If I ______ about the contest, I would have participated.'",
+      "options": ["had known", "knew", "know", "have known"],
+      "correctOptionIndex": 0,
+      "explanation": "The If-clause in Third Conditional requires Past Perfect ('had known')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the main clause verb form: 'If she had practiced more, she ______ the recital.'",
+      "options": ["will pass", "would pass", "would have passed", "passed"],
+      "correctOptionIndex": 2,
+      "explanation": "Main clause requires 'would have + V3' ('would have passed')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct Third Conditional sentence:",
+      "options": ["If I knew meeting, I will attend.", "If I had known about the meeting, I would have attended.", "If I have known about meeting, I would attend.", "If I know about meeting, I attended."],
+      "correctOptionIndex": 1,
+      "explanation": "'If I had known... I would have attended' follows Third Conditional rules."
+    },
+    {
+      "id": "q5",
+      "prompt": "Complete: 'If the team had scored one more goal, they ______ the championship.'",
+      "options": ["will win", "would win", "would have won", "win"],
+      "correctOptionIndex": 2,
+      "explanation": "Main clause takes 'would have won'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Choose the correct negative Third Conditional sentence:",
+      "options": ["If she had caught the early train, she wouldn't have missed the flight.", "If she caught early train, she wouldn't miss flight.", "If she has caught train, she won't miss flight.", "If she will catch train, she hadn't missed flight."],
+      "correctOptionIndex": 0,
+      "explanation": "'If she had caught... she wouldn't have missed' is grammatically accurate."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does Third Conditional express?",
+      "options": ["Real future plans", "General scientific truths", "Present routines", "Unreal past conditions and hypothetical past regrets"],
+      "correctOptionIndex": 3,
+      "explanation": "Third Conditional expresses impossible past conditions and regrets about what cannot be changed."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct reversed order sentence:",
+      "options": ["I will call you if I had found number.", "I would have called you if I had found your phone number.", "I would call you if I find number.", "I called you if I would have found number."],
+      "correctOptionIndex": 1,
+      "explanation": "'Main clause (would have called) + if + Past Perfect (had found)' is correct."
+    }
+  ]
+}

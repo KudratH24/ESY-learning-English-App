@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Coordinating Conjunctions: FANBOYS (And, But, Or, So)",
+        "explanation": "দুটি সমমানের বাক্য বা শব্দকে যুক্ত করতে Coordinating Conjunctions বসে। And (এবং - মিল বোঝাতে), But (কিন্তু - বিপরীত বোঝাতে), Or (অথবা - বিকল্প বোঝাতে), So (তাই - ফলাফল বোঝাতে)।",
+        "formula": "Clause 1 + Conjunction (and / but / or / so) + Clause 2",
+        "examples": [
+          {
+            "textEn": "I wanted to go to the park, but it started raining heavily.",
+            "translations": {
+              "bn": "আমি পার্কে যেতে চেয়েছিলাম, কিন্তু মুষলধারে বৃষ্টি শুরু হলো।",
+              "hi": "मैं पार्क जाना चाहता था, लेकिन तेज बारिश शुरू हो गई।",
+              "es": "Quería ir al parque, pero empezó a llover fuertemente."
+            },
+            "audioPhrase": "I wanted to go to the park, but it started raining heavily."
+          },
+          {
+            "textEn": "She worked hard, so she passed the exam with top marks.",
+            "translations": {
+              "bn": "সে কঠোর পরিশ্রম করেছিল, তাই সে সর্বোচ্চ নম্বর পেয়ে পরীক্ষায় উত্তীর্ণ হয়েছিল।",
+              "hi": "उसने कड़ी मेहनत की, इसलिए उसने शीर्ष अंकों के साथ परीक्षा उत्तीर्ण की।",
+              "es": "Ella trabajó duro, así que aprobó el examen con las mejores notas."
+            },
+            "audioPhrase": "She worked hard, so she passed the exam with top marks."
+          },
+          {
+            "textEn": "You can have tea or coffee with your breakfast.",
+            "translations": {
+              "bn": "আপনি আপনার নাস্তার সাথে চা বা কফি নিতে পারেন।",
+              "hi": "आप अपने नाश्ते के साथ चाय या कॉफी ले सकते हैं।",
+              "es": "Puedes tomar té o café con tu desayuno."
+            },
+            "audioPhrase": "You can have tea or coffee with your breakfast."
+          }
+        ]
+      },
+      {
+        "title": "2. Subordinating Conjunctions (Because, Although, If, When)",
+        "explanation": "কারণ, শর্ত বা সময় প্রকাশ করতে প্রধান বাক্যের সাথে নির্ভরশীল বাক্য যুক্ত করে। Because (কারণ), Although (যদিও), If (যদি), When (যখন)।",
+        "formula": "Main Clause + Conjunction + Dependent Clause  OR  Conjunction + Dependent Clause, Main Clause",
+        "examples": [
+          {
+            "textEn": "We stayed indoors because the weather was freezing.",
+            "translations": {
+              "bn": "আমরা ঘরের ভেতরেই ছিলাম কারণ আবহাওয়া খুব ঠান্ডা ছিল।",
+              "hi": "हम घर के अंदर ही रहे क्योंकि मौसम बहुत ठंडा था।",
+              "es": "Nos quedamos en casa porque el clima estaba helado."
+            },
+            "audioPhrase": "We stayed indoors because the weather was freezing."
+          },
+          {
+            "textEn": "Although he was tired, he finished his assignment.",
+            "translations": {
+              "bn": "যদিও সে ক্লান্ত ছিল, সে তার অ্যাসাইনমেন্ট শেষ করেছিল।",
+              "hi": "यद्यपि वह थका हुआ था, फिर भी उसने अपना असाइनमेंट पूरा किया।",
+              "es": "Aunque estaba cansado, terminó su tarea."
+            },
+            "audioPhrase": "Although he was tired, he finished his assignment."
+          },
+          {
+            "textEn": "If you study daily, your English will improve rapidly.",
+            "translations": {
+              "bn": "তুমি যদি প্রতিদিন পড়াশোনা করো, তবে তোমার ইংরেজি দ্রুত উন্নত হবে।",
+              "hi": "यदि आप प्रतिदिन अध्ययन करते हैं, तो आपकी अंग्रेजी में तेजी से सुधार होगा।",
+              "es": "Si estudias a diario, tu inglés mejorará rápidamente."
+            },
+            "audioPhrase": "If you study daily, your English will improve rapidly."
+          }
+        ]
+      },
+      {
+        "title": "3. Correlative Conjunctions (Either...or, Neither...nor, Both...and)",
+        "explanation": "জোড়ায় জোড়ায় বসে দুটি উপাদানকে সংযুক্ত করে। Either...or (হয় এটি...না হয় ওটি), Neither...nor (এটিও না...ওটিও না), Both...and (উভয়ই)।",
+        "formula": "Either [Option A] or [Option B]  |  Neither [Option A] nor [Option B]",
+        "examples": [
+          {
+            "textEn": "Either John or Peter will host the morning show.",
+            "translations": {
+              "bn": "হয় জন না হয় পিটার সকালের শোর সঞ্চালনা করবে।",
+              "hi": "या तो जॉन या पीटर सुबह के शो की मेजबानी करेंगे।",
+              "es": "O bien John o bien Peter presentarán el programa matutino."
+            },
+            "audioPhrase": "Either John or Peter will host the morning show."
+          },
+          {
+            "textEn": "Neither the food nor the service was satisfactory.",
+            "translations": {
+              "bn": "খাবার বা সেবা কোনোটিই সন্তোষজনক ছিল না।",
+              "hi": "न तो खाना और न ही सेवा संतोषजनक थी।",
+              "es": "Ni la comida ni el servicio fueron satisfactorios."
+            },
+            "audioPhrase": "Neither the food nor the service was satisfactory."
+          },
+          {
+            "textEn": "She is both intelligent and hardworking.",
+            "translations": {
+              "bn": "সে বুদ্ধিমান এবং কঠোর পরিশ্রমী উভয়ই।",
+              "hi": "वह बुद्धिमान और मेहनती दोनों है।",
+              "es": "Ella es tanto inteligente como trabajadora."
+            },
+            "audioPhrase": "She is both intelligent and hardworking."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I wanted to go, but it rained",
+      "We stayed indoors because it was freezing",
+      "Either John or Peter, Neither food nor service"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Fill in the conjunction showing contrast: 'He is rich, ______ he is not happy.'",
+      "options": ["and", "but", "so", "or"],
+      "correctOptionIndex": 1,
+      "explanation": "'but' introduces contrast between being rich and not happy."
+    },
+    {
+      "id": "q2",
+      "prompt": "Choose the correct conjunction for cause: 'I ate sandwich ______ I was hungry.'",
+      "options": ["because", "although", "but", "or"],
+      "correctOptionIndex": 0,
+      "explanation": "'because' introduces the reason for eating."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete the correlative pair: 'Neither tea ______ coffee is available.'",
+      "options": ["or", "and", "nor", "so"],
+      "correctOptionIndex": 2,
+      "explanation": "'Neither' is always paired with 'nor'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Which conjunction expresses condition?",
+      "options": ["Because", "If", "So", "And"],
+      "correctOptionIndex": 1,
+      "explanation": "'If' introduces conditional clauses."
+    },
+    {
+      "id": "q5",
+      "prompt": "Select the correct result conjunction: 'It was raining, ______ we took an umbrella.'",
+      "options": ["because", "but", "although", "so"],
+      "correctOptionIndex": 3,
+      "explanation": "'so' shows the result of raining."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete: '______ he played well, his team lost the match.'",
+      "options": ["Although", "Because", "Or", "So"],
+      "correctOptionIndex": 0,
+      "explanation": "'Although' shows concession/contrast at the start of a sentence."
+    },
+    {
+      "id": "q7",
+      "prompt": "Fill in the blank: 'You can choose ______ red or blue.'",
+      "options": ["nor", "either", "and", "both"],
+      "correctOptionIndex": 1,
+      "explanation": "'either' pairs with 'or' when offering a choice."
+    },
+    {
+      "id": "q8",
+      "prompt": "Combine sentences: 'She likes singing. She likes dancing.'",
+      "options": ["She likes singing but dancing.", "She likes neither singing or dancing.", "She likes singing so dancing.", "She likes both singing and dancing."],
+      "correctOptionIndex": 3,
+      "explanation": "'both...and' combines two positive matching activities."
+    }
+  ]
+}

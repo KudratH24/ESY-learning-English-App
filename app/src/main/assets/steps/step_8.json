@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Adjectives Basics & Sentence Position (বিশেষণ ও বাক্যে এর অবস্থান)",
+        "explanation": "Adjective (বিশেষণ) কোনো Noun (বিশেষ্য) বা Pronoun এর দোষ, গুণ, অবস্থা বা আকার প্রকাশ করে। ইংরেজি বাক্যে Adjective সবসময় Noun এর পূর্বে বসে (a red car) অথবা Be-verb (is/am/are) এর পরে বসে (The car is red)।",
+        "formula": "Position 1: Adjective + Noun (a big house)  |  Position 2: Subject + Be-verb + Adjective (The house is big)",
+        "examples": [
+          {
+            "textEn": "It is a beautiful flower.",
+            "translations": {
+              "bn": "এটি একটি সুন্দর ফুল। ('beautiful' adjective)",
+              "hi": "यह एक सुंदर फूल है।",
+              "es": "Es una flor hermosa."
+            },
+            "audioPhrase": "It is a beautiful flower."
+          },
+          {
+            "textEn": "The car is very fast.",
+            "translations": {
+              "bn": "গাড়িটি খুব দ্রুতগামী।",
+              "hi": "कार बहुत तेज़ है।",
+              "es": "El coche es muy rápido."
+            },
+            "audioPhrase": "The car is very fast."
+          },
+          {
+            "textEn": "He wears a blue shirt.",
+            "translations": {
+              "bn": "সে একটি নীল শার্ট পরেন।",
+              "hi": "वह नीली कमीज पहनता है।",
+              "es": "Él lleva una camisa azul."
+            },
+            "audioPhrase": "He wears a blue shirt."
+          }
+        ]
+      },
+      {
+        "title": "2. Emotions & Feelings Adjectives (অনুভূতি প্রকাশকারী বিশেষণ)",
+        "explanation": "মানুষের মানসিক অবস্থা বা আবেগ প্রকাশের জন্য এই বিশেষণগুলো ব্যবহার করা হয় (happy, sad, excited, tired, angry, nervous, surprised, relaxed)।",
+        "formula": "Subject + be-verb + Emotion Adjective (I am happy / She feels tired)",
+        "examples": [
+          {
+            "textEn": "I am so happy today!",
+            "translations": {
+              "bn": "আমি আজ খুব খুশি!",
+              "hi": "मैं आज बहुत खुश हूँ!",
+              "es": "¡Estoy muy feliz hoy!"
+            },
+            "audioPhrase": "I am so happy today!"
+          },
+          {
+            "textEn": "She feels tired after work.",
+            "translations": {
+              "bn": "কাজের পর সে ক্লান্ত বোধ করে।",
+              "hi": "वह काम के बाद थकी हुई महसूस करती है।",
+              "es": "Ella se siente cansada después del trabajo."
+            },
+            "audioPhrase": "She feels tired after work."
+          },
+          {
+            "textEn": "We are excited about the vacation.",
+            "translations": {
+              "bn": "আমরা ছুটি নিয়ে রোমাঞ্চিত।",
+              "hi": "हम छुट्टियों को लेकर उत्साहित हैं।",
+              "es": "Estamos emocionados por las vacaciones."
+            },
+            "audioPhrase": "We are excited about the vacation."
+          }
+        ]
+      },
+      {
+        "title": "3. Colors & Physical Appearance (রং ও দৈহিক গড়ন প্রকাশকারী বিশেষণ)",
+        "explanation": "কোনো বস্তুর রং (red, green, blue, yellow, white, black) এবং আকার বা চেহারা (tall, short, big, small, young, old) প্রকাশ করতে Adjective ব্যবহার করা হয়।",
+        "formula": "Color / Appearance + Noun (a tall man, a green tree)",
+        "examples": [
+          {
+            "textEn": "A tall man is standing outside.",
+            "translations": {
+              "bn": "বাইরে একজন লম্বা লোক দাঁড়িয়ে আছেন।",
+              "hi": "एक लंबा आदमी बाहर खड़ा है।",
+              "es": "Un hombre alto está de pie afuera."
+            },
+            "audioPhrase": "A tall man is standing outside."
+          },
+          {
+            "textEn": "She has a bright red umbrella.",
+            "translations": {
+              "bn": "তার একটি উজ্জ্বল লাল ছাতা আছে।",
+              "hi": "उसके पास एक चमकदार लाल छाता है।",
+              "es": "Ella tiene un paraguas rojo brillante."
+            },
+            "audioPhrase": "She has a bright red umbrella."
+          },
+          {
+            "textEn": "This small cat is very cute.",
+            "translations": {
+              "bn": "এই ছোট বিড়ালটি খুব মিষ্টি।",
+              "hi": "यह छोटी बिल्ली बहुत प्यारी है।",
+              "es": "Este gato pequeño es muy lindo."
+            },
+            "audioPhrase": "This small cat is very cute."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "beautiful flower, fast car, blue shirt",
+      "I am happy, She feels tired, excited about vacation",
+      "tall man, bright red umbrella, small cat"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Where is an adjective placed when modifying a noun directly?",
+      "options": ["Before the noun", "After the noun", "At the end of the paragraph", "Before the verb only"],
+      "correctOptionIndex": 0,
+      "explanation": "In standard English, adjectives come before the noun they modify (e.g., 'a red car')."
+    },
+    {
+      "id": "q2",
+      "prompt": "Identify the adjective in: 'She bought a comfortable chair.'",
+      "options": ["bought", "chair", "she", "comfortable"],
+      "correctOptionIndex": 3,
+      "explanation": "'Comfortable' is the adjective describing the chair."
+    },
+    {
+      "id": "q3",
+      "prompt": "Which word describes an emotion?",
+      "options": ["tall", "heavy", "excited", "green"],
+      "correctOptionIndex": 2,
+      "explanation": "'Excited' is an adjective expressing emotion."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete the sentence: 'After running for an hour, I feel very ______.'",
+      "options": ["red", "tired", "tall", "fast"],
+      "correctOptionIndex": 1,
+      "explanation": "'Tired' is the appropriate physical state adjective after running."
+    },
+    {
+      "id": "q5",
+      "prompt": "Choose the correct sentence order:",
+      "options": ["I saw a yellow car.", "I saw a car yellow.", "I saw yellow a car.", "Car yellow I saw."],
+      "correctOptionIndex": 0,
+      "explanation": "Adjectives (yellow) precede the noun (car): 'a yellow car'."
+    },
+    {
+      "id": "q6",
+      "prompt": "What is the opposite adjective of 'tall'?",
+      "options": ["long", "small", "low", "short"],
+      "correctOptionIndex": 3,
+      "explanation": "'Short' is the direct antonym of 'tall' for height."
+    },
+    {
+      "id": "q7",
+      "prompt": "Complete: 'The sky is ______ on a sunny day.'",
+      "options": ["green", "red", "blue", "purple"],
+      "correctOptionIndex": 2,
+      "explanation": "'Blue' is the adjective describing the color of the clear sunny sky."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which option is an adjective of size?",
+      "options": ["sad", "huge", "happy", "angry"],
+      "correctOptionIndex": 1,
+      "explanation": "'Huge' is an adjective describing size."
+    }
+  ]
+}

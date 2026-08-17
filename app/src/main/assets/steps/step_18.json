@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Comparative Adjectives (দুইয়ের মধ্যে তুলনা)",
+        "explanation": "দুটি বস্তু বা ব্যক্তির মধ্যে তুলনা করতে Comparative Adjective ব্যবহৃত হয়। এক-syllable শব্দের সাথে -er + than যোগ হয় (tall → taller than)। দুই বা ততোধিক syllable শব্দের সাথে more + adjective + than যোগ হয় (more beautiful than)।",
+        "formula": "Short Adj: Adj + -er + than  |  Long Adj: more + Adj + than",
+        "examples": [
+          {
+            "textEn": "Mount Everest is higher than K2.",
+            "translations": {
+              "bn": "মাউন্ট এভারেস্ট কে-টু এর চেয়ে উঁচু।",
+              "hi": "माउंट एवरेस्ट K2 से ऊंचा है।",
+              "es": "El Monte Everest es más alto que el K2."
+            },
+            "audioPhrase": "Mount Everest is higher than K2."
+          },
+          {
+            "textEn": "This smartphone is more expensive than that laptop.",
+            "translations": {
+              "bn": "এই স্মার্টফোনটি ওই ল্যাপটপটির চেয়ে বেশি দামি।",
+              "hi": "यह स्मार्टफोन उस लैपटॉप से अधिक महंगा है।",
+              "es": "Este teléfono inteligente es más caro que esa computadora portátil."
+            },
+            "audioPhrase": "This smartphone is more expensive than that laptop."
+          },
+          {
+            "textEn": "A plane travels faster than a bullet train.",
+            "translations": {
+              "bn": "উড়োজাহাজ বুলেট ট্রেনের চেয়ে দ্রুত যাতায়াত করে।",
+              "hi": "हवाई जहाज बुलेट ट्रेन से तेज गति से चलता है।",
+              "es": "Un avión viaja más rápido que un tren bala."
+            },
+            "audioPhrase": "A plane travels faster than a bullet train."
+          }
+        ]
+      },
+      {
+        "title": "2. Superlative Adjectives (সবার মধ্যে সেরা/সর্বোচ্চ তুলনা)",
+        "explanation": "তিন বা তার বেশি বস্তু বা ব্যক্তির মধ্যে সেরা বা সর্বোচ্চ প্রকাশ করতে Superlative Adjective ব্যবহৃত হয়। এর আগে 'the' বসে। এক-syllable শব্দের শেষে -est যোগ হয় (the tallest)। বড় শব্দের আগে 'the most' যোগ হয় (the most famous)।",
+        "formula": "Short Adj: the + Adj + -est  |  Long Adj: the most + Adj",
+        "examples": [
+          {
+            "textEn": "The Pacific Ocean is the deepest ocean in the world.",
+            "translations": {
+              "bn": "প্রশান্ত মহাসাগর বিশ্বের গভীরতম মহাসাগর।",
+              "hi": "प्रशांत महासागर दुनिया का सबसे गहरा महासागर है।",
+              "es": "El Océano Pacífico es el océano más profundo del mundo."
+            },
+            "audioPhrase": "The Pacific Ocean is the deepest ocean in the world."
+          },
+          {
+            "textEn": "She is the most intelligent student in the classroom.",
+            "translations": {
+              "bn": "সে শ্রেণিকক্ষের সবচেয়ে বুদ্ধিমান শিক্ষার্থী।",
+              "hi": "वह कक्षा में सबसे बुद्धिमान छात्रा है।",
+              "es": "Ella es la estudiante más inteligente del aula."
+            },
+            "audioPhrase": "She is the most intelligent student in the classroom."
+          },
+          {
+            "textEn": "Cheetah is the fastest land animal on Earth.",
+            "translations": {
+              "bn": "চিতা পৃথিবীর দ্রুততম স্থলচর প্রাণী।",
+              "hi": "चीता पृथ्वी पर सबसे तेज़ ज़मीनी जानवर है।",
+              "es": "El guepardo es el animal terrestre más rápido de la Tierra."
+            },
+            "audioPhrase": "Cheetah is the fastest land animal on Earth."
+          }
+        ]
+      },
+      {
+        "title": "3. Irregular Comparatives & Superlatives (ব্যতিক্রমী তুলনামূলক রূপ)",
+        "explanation": "কিছু Adjective-এর রূপ নিয়ম মেনে পরিবর্তিত হয় না। সম্পূর্ণ নতুন রূপ ধারণ করে: Good → Better → Best, Bad → Worse → Worst, Far → Further → Furthest।",
+        "formula": "Good → Better → Best  |  Bad → Worse → Worst  |  Far → Further/Farther → Furthest",
+        "examples": [
+          {
+            "textEn": "Prevention is better than cure.",
+            "translations": {
+              "bn": "প্রতিকারের চেয়ে প্রতিরোধ ভালো।",
+              "hi": "इलाज से परहेज बेहतर है।",
+              "es": "Más vale prevenir que curar."
+            },
+            "audioPhrase": "Prevention is better than cure."
+          },
+          {
+            "textEn": "This is the best decision we have ever made.",
+            "translations": {
+              "bn": "এটি আমাদের নেওয়া সর্বকালের সেরা সিদ্ধান্ত।",
+              "hi": "यह हमारा अब तक का सबसे अच्छा फैसला है।",
+              "es": "Esta es la mejor decisión que hemos tomado."
+            },
+            "audioPhrase": "This is the best decision we have ever made."
+          },
+          {
+            "textEn": "Today's traffic is worse than yesterday's.",
+            "translations": {
+              "bn": "আজকের যানজট গতকালের চেয়েও খারাপ।",
+              "hi": "आज का ट्रैफिक कल से भी बुरा है।",
+              "es": "El tráfico de hoy es peor que el de ayer."
+            },
+            "audioPhrase": "Today's traffic is worse than yesterday's."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Everest is higher than K2, Smartphone is more expensive",
+      "Pacific is the deepest ocean, She is the most intelligent",
+      "Prevention is better than cure, Today's traffic is worse"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the comparative form of 'good'?",
+      "options": ["gooder", "better", "best", "more good"],
+      "correctOptionIndex": 1,
+      "explanation": "'good' is irregular; its comparative form is 'better'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'Jupiter is the ______ planet in the solar system.'",
+      "options": ["larger", "more large", "largest", "most large"],
+      "correctOptionIndex": 2,
+      "explanation": "Superlative of short adjective 'large' is 'largest'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct comparative sentence:",
+      "options": ["Gold is heavier than silver.", "Gold is more heavy than silver.", "Gold is heaviest than silver.", "Gold is heavyer than silver."],
+      "correctOptionIndex": 0,
+      "explanation": "'heavy' ends in 'y', drop 'y' and add '-ier' → 'heavier than'."
+    },
+    {
+      "id": "q4",
+      "prompt": "What word MUST precede superlative adjectives?",
+      "options": ["a", "an", "than", "the"],
+      "correctOptionIndex": 3,
+      "explanation": "Superlatives take the definite article 'the' (the best, the most beautiful)."
+    },
+    {
+      "id": "q5",
+      "prompt": "Select the correct superlative form for multi-syllable word 'popular':",
+      "options": ["popularer", "popularest", "the most popular", "the more popular"],
+      "correctOptionIndex": 2,
+      "explanation": "Long adjectives take 'the most' in superlative degree."
+    },
+    {
+      "id": "q6",
+      "prompt": "What is the comparative form of 'bad'?",
+      "options": ["badder", "baddest", "worse", "worst"],
+      "correctOptionIndex": 2,
+      "explanation": "'bad' is irregular; its comparative form is 'worse'."
+    },
+    {
+      "id": "q7",
+      "prompt": "Which word follows comparative adjectives in comparison sentences?",
+      "options": ["that", "than", "then", "from"],
+      "correctOptionIndex": 1,
+      "explanation": "'than' is used after comparative forms (taller than, better than)."
+    },
+    {
+      "id": "q8",
+      "prompt": "Complete: 'This puzzle is ______ than the previous one.'",
+      "options": ["more difficult", "difficultest", "difficulter", "most difficult"],
+      "correctOptionIndex": 0,
+      "explanation": "'difficult' is a long adjective, so comparative is 'more difficult'."
+    }
+  ]
+}

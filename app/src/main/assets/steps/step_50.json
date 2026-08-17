@@ -1,0 +1,231 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. 50-Step Grammar Core Comprehensive Summary (চূড়ান্ত ব্যাকরণ পর্যালোচনা)",
+        "explanation": "অভিনন্দন! আপনি ইংরেজি ব্যাকরণের ৫০টি স্টেপের সম্পূর্ণ কারিকুলাম সম্পন্ন করার চূড়ান্ত পরীক্ষার দ্বারপ্রান্তে পৌঁছেছেন। এই ধাপে Step 1 থেকে Step 49 পর্যন্তের সমস্ত ব্যাকরণ কাঠামোর ওপর ২৫টি প্রশ্ন নিয়ে চূড়ান্ত মূল্যায়ন তৈরি করা হয়েছে।",
+        "formula": "Foundations (1-10) + Sentence Building (11-20) + Intermediate (21-30) + Advanced (31-40) + Mastery (41-49)",
+        "examples": [
+          {
+            "textEn": "If I had known about the inversion rules, I would have scored higher.",
+            "translations": {
+              "bn": "আমি যদি ইনভার্সন নিয়মগুলো জানতাম, তবে আরও বেশি নম্বর পেতাম। (3rd Conditional)",
+              "hi": "यदि मुझे इनवर्जन के नियमों के बारे में पता होता, तो मैं अधिक अंक प्राप्त करता।",
+              "es": "Si hubiera sabido sobre las reglas de inversión, habría obtenido una puntuación más alta.",
+              "ar": "لو علمت بقواعد الانعكاس، لحصلت على درجة أعلى.",
+              "fr": "Si j'avais connu les règles d'inversion, j'aurais obtenu un meilleur score.",
+              "de": "Hätte ich von den Inversionsregeln gewusst, hätte ich eine höhere Punktzahl erzielt."
+            },
+            "audioPhrase": "If I had known about the inversion rules, I would have scored higher."
+          },
+          {
+            "textEn": "It is essential that every student master the 50-step grammar core.",
+            "translations": {
+              "bn": "এটি অত্যন্ত প্রয়োজনীয় যেন প্রতিটি শিক্ষার্থী ৫০-স্টেপের গ্রামার কোর আয়ত্ত করে। (Subjunctive)",
+              "hi": "यह आवश्यक है कि प्रत्येक छात्र 50-चरण के व्याकरण कोर में महारत हासिल करे।",
+              "es": "Es esencial que cada estudiante domine el núcleo gramatical de 50 pasos.",
+              "ar": "من الضروري أن يتقن كل طالب القواعد الأساسية المكونة من 50 خطوة.",
+              "fr": "Il est essentiel que chaque étudiant maîtrise le cœur de la grammaire en 50 étapes.",
+              "de": "Es ist unerlässlich, dass jeder Schüler den 50-stufigen Grammatik-Kern beherrscht."
+            },
+            "audioPhrase": "It is essential that every student master the 50-step grammar core."
+          },
+          {
+            "textEn": "Having completed all 50 steps, you are now ready for English fluency.",
+            "translations": {
+              "bn": "৫০টি স্টেপই সম্পন্ন করার পর, আপনি এখন ইংরেজিতে সাবলীলতার জন্য প্রস্তুত। (Participle Clause)",
+              "hi": "सभी 50 चरणों को पूरा करने के बाद, अब आप अंग्रेजी प्रवाह के लिए तैयार हैं।",
+              "es": "Habiendo completado los 50 pasos, ahora estás listo para la fluidez en inglés.",
+              "ar": "بعد إكمال جميع الخطوات الـ 50، أنت الآن جاهز لطلاقة اللغة الإنجليزية.",
+              "fr": "Ayant terminé les 50 étapes, vous êtes maintenant prêt pour la fluidité en anglais.",
+              "de": "Nachdem Sie alle 50 Schritte absolviert haben, sind Sie nun bereit für fließendes Englisch."
+            },
+            "audioPhrase": "Having completed all 50 steps, you are now ready for English fluency."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "If I had known inversion rules scored higher",
+      "Essential every student master 50 step core",
+      "Having completed all 50 steps ready fluency"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "[Step 3] Choose the correct indefinite article for vowel sound exception: 'She will arrive in ______ hour.'",
+      "options": ["a", "an", "the", "no article"],
+      "correctOptionIndex": 1,
+      "explanation": "'hour' begins with a silent 'h' vowel sound, so it takes 'an' ('an hour')."
+    },
+    {
+      "id": "q2",
+      "prompt": "[Step 6] Complete the Present Simple sentence: 'He ______ English every morning.'",
+      "options": ["study", "studying", "studies", "is study"],
+      "correctOptionIndex": 2,
+      "explanation": "Third-person singular 'He' takes 'studies' (y ➔ ies)."
+    },
+    {
+      "id": "q3",
+      "prompt": "[Step 9] Select the correct preposition of time: 'The concert starts ______ 7:00 PM ______ Friday.'",
+      "options": ["at, on", "in, at", "on, at", "at, in"],
+      "correctOptionIndex": 0,
+      "explanation": "Specific clock times take 'at' ('at 7:00 PM') and days take 'on' ('on Friday')."
+    },
+    {
+      "id": "q4",
+      "prompt": "[Step 11] Fill in the Present Continuous blank: 'Look! The kids ______ in the garden right now.'",
+      "options": ["play", "played", "playing", "are playing"],
+      "correctOptionIndex": 3,
+      "explanation": "Present Continuous active format: 'are playing'."
+    },
+    {
+      "id": "q5",
+      "prompt": "[Step 12] Choose the correct Past Simple verb: 'She ______ a new laptop yesterday.'",
+      "options": ["buy", "bought", "buys", "buying"],
+      "correctOptionIndex": 1,
+      "explanation": "'bought' is the irregular past simple form of 'buy'."
+    },
+    {
+      "id": "q6",
+      "prompt": "[Step 14] Select the modal verb for advice: 'You look exhausted; you ______ take a rest.'",
+      "options": ["must to", "can to", "should", "might to"],
+      "correctOptionIndex": 2,
+      "explanation": "'should' is used to offer advice without 'to'."
+    },
+    {
+      "id": "q7",
+      "prompt": "[Step 17] Fill in the conjunction: '______ it was raining heavily, he went for a walk.'",
+      "options": ["Although", "Because", "So", "Unless"],
+      "correctOptionIndex": 0,
+      "explanation": "'Although' introduces a clause of concession/contrast."
+    },
+    {
+      "id": "q8",
+      "prompt": "[Step 18] Choose the correct comparative form: 'Mount Everest is ______ than any other mountain.'",
+      "options": ["high", "more high", "highest", "higher"],
+      "correctOptionIndex": 3,
+      "explanation": "Comparative of short adjective 'high' is 'higher than'."
+    },
+    {
+      "id": "q9",
+      "prompt": "[Step 19] Fill in the Present Perfect blank: 'He ______ in London for five years.'",
+      "options": ["lives", "has lived", "lived", "is living"],
+      "correctOptionIndex": 1,
+      "explanation": "'has lived' with 'for five years' expresses Present Perfect duration."
+    },
+    {
+      "id": "q10",
+      "prompt": "[Step 22] Complete the Past Continuous sentence: 'I ______ a book when the phone rang.'",
+      "options": ["read", "am reading", "was reading", "have read"],
+      "correctOptionIndex": 2,
+      "explanation": "Interrupted past action uses Past Continuous ('was reading')."
+    },
+    {
+      "id": "q11",
+      "prompt": "[Step 25] Select the First Conditional formula: 'If it rains tomorrow, we ______ the match.'",
+      "options": ["will cancel", "cancelled", "would cancel", "would have cancelled"],
+      "correctOptionIndex": 0,
+      "explanation": "First Conditional: If + Present Simple, Will + Base Verb."
+    },
+    {
+      "id": "q12",
+      "prompt": "[Step 26] Complete the Second Conditional: 'If I were rich, I ______ a yacht.'",
+      "options": ["will buy", "bought", "buy", "would buy"],
+      "correctOptionIndex": 3,
+      "explanation": "Second Conditional: If + Simple Past (were), Would + Base Verb."
+    },
+    {
+      "id": "q13",
+      "prompt": "[Step 27] Select the Passive Voice form: 'The famous play ______ by Shakespeare in 1600.'",
+      "options": ["wrote", "was written", "is written", "was write"],
+      "correctOptionIndex": 1,
+      "explanation": "Past Passive uses 'was written'."
+    },
+    {
+      "id": "q14",
+      "prompt": "[Step 28] Complete the Reported Speech: 'He said, \"I am tired.\" ➔ He said that he ______ tired.'",
+      "options": ["is", "has been", "was", "would be"],
+      "correctOptionIndex": 2,
+      "explanation": "Present tense backshifts to Past Simple ('was')."
+    },
+    {
+      "id": "q15",
+      "prompt": "[Step 29] Choose the relative pronoun for person: 'The teacher ______ taught us grammar retired.'",
+      "options": ["who", "which", "whose", "where"],
+      "correctOptionIndex": 0,
+      "explanation": "'who' is used as the relative pronoun for people."
+    },
+    {
+      "id": "q16",
+      "prompt": "[Step 31] Fill in the Third Conditional blank: 'If I had known about the party, I ______.'",
+      "options": ["will come", "would come", "came", "would have come"],
+      "correctOptionIndex": 3,
+      "explanation": "Third Conditional main clause takes 'would have + V3'."
+    },
+    {
+      "id": "q17",
+      "prompt": "[Step 33] Select the deduction of high past certainty: 'The streets are wet; it ______ last night.'",
+      "options": ["should have rained", "must have rained", "can't have rained", "might rain"],
+      "correctOptionIndex": 1,
+      "explanation": "'must have rained' expresses past logical certainty."
+    },
+    {
+      "id": "q18",
+      "prompt": "[Step 34] Fill in the Passive Causative: 'I had my computer ______ by a professional.'",
+      "options": ["repair", "to repair", "repaired", "repairing"],
+      "correctOptionIndex": 2,
+      "explanation": "Passive Causative takes Past Participle V3 ('repaired')."
+    },
+    {
+      "id": "q19",
+      "prompt": "[Step 35] Complete after 'enjoy': 'She enjoys ______ historical fiction.'",
+      "options": ["reading", "to read", "read", "learned"],
+      "correctOptionIndex": 0,
+      "explanation": "'enjoy' is followed by a Gerund ('reading')."
+    },
+    {
+      "id": "q20",
+      "prompt": "[Step 39] Which sentence correctly places the pronoun object for a separable phrasal verb?",
+      "options": ["Turn off it.", "Turn off them.", "Turn off it please.", "Turn it off."],
+      "correctOptionIndex": 3,
+      "explanation": "Pronoun object MUST go inside a separable phrasal verb ('turn it off')."
+    },
+    {
+      "id": "q21",
+      "prompt": "[Step 41] Complete the negative inversion: 'Hardly ______ at the airport when the flight landed.'",
+      "options": ["I had arrived", "had I arrived", "did I arrived", "I arrived"],
+      "correctOptionIndex": 1,
+      "explanation": "'Hardly had I arrived...' is the correct inverted structure."
+    },
+    {
+      "id": "q22",
+      "prompt": "[Step 42] Choose the correct It-cleft sentence: '______ who solved the problem.'",
+      "options": ["It is Sarah", "What Sarah was", "It was Sarah", "There was Sarah"],
+      "correctOptionIndex": 2,
+      "explanation": "'It was Sarah who...' is the correct It-cleft structure for past time."
+    },
+    {
+      "id": "q23",
+      "prompt": "[Step 43] Select the Perfect Participle clause: '______ the report, she submitted it to the manager.'",
+      "options": ["Having completed", "Completing", "Completed", "Being complete"],
+      "correctOptionIndex": 0,
+      "explanation": "'Having completed...' expresses a prior finished action."
+    },
+    {
+      "id": "q24",
+      "prompt": "[Step 44] Fill in the Present Subjunctive blank: 'The doctor recommended that he ______ rest.'",
+      "options": ["rests", "rested", "is resting", "rest"],
+      "correctOptionIndex": 3,
+      "explanation": "Subjunctive mood uses the uninflected base verb ('rest') without '-s'."
+    },
+    {
+      "id": "q25",
+      "prompt": "[Step 48] Choose the inverted Third Conditional sentence:",
+      "options": ["If I had known, I came.", "Had I known about the emergency, I would have helped.", "Were I known, I would help.", "Should I known, I will help."],
+      "correctOptionIndex": 1,
+      "explanation": "'Had I known... I would have helped' is grammatically correct for inverted 3rd conditional."
+    }
+  ]
+}

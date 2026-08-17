@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. First Conditional Structure (প্রথম শর্তাধীন বাক্য)",
+        "explanation": "ভবিষ্যতে কোনো শর্ত পূরণ হলে তার সম্ভাব্য ফলাফল প্রকাশে First Conditional ব্যবহৃত হয়। If-clause এ Simple Present এবং Main-clause এ Will + Base Verb (V1) বসে।",
+        "formula": "If + Simple Present (V1), Subject + will + Verb(base)  (If it rains, I will stay home)",
+        "examples": [
+          {
+            "textEn": "If it rains tomorrow, we will cancel the picnic.",
+            "translations": {
+              "bn": "যদি আগামীকাল বৃষ্টি হয়, তবে আমরা পিকনিক বাতিল করব।",
+              "hi": "अगर कल बारिश होगी, तो हम पिकनिक रद्द कर देंगे।",
+              "es": "Si llueve mañana, cancelaremos el picnic.",
+              "ar": "إذا أمطرت غداً، فسنلغي النزهة.",
+              "fr": "S'il pleut demain, nous annulerons le pique-nique.",
+              "de": "Wenn es morgen regnet, werden wir das Picknick absagen."
+            },
+            "audioPhrase": "If it rains tomorrow, we will cancel the picnic."
+          },
+          {
+            "textEn": "If you study hard, you will pass the exam.",
+            "translations": {
+              "bn": "তুমি যদি মন দিয়ে পড়াশোনা করো, তবে তুমি পরীক্ষায় পাস করবে।",
+              "hi": "अगर तुम कड़ी पढ़ाई करोगे, तो तुम परीक्षा पास कर लोगे।",
+              "es": "Si estudias mucho, aprobarás el examen.",
+              "ar": "إذا درست بجد، فستنجح في الامتحان.",
+              "fr": "Si tu étudies dur, tu réussiras l'examen.",
+              "de": "Wenn du fleißig lernst, wirst du die Prüfung bestehen."
+            },
+            "audioPhrase": "If you study hard, you will pass the exam."
+          },
+          {
+            "textEn": "If he arrives early, we will go out for lunch.",
+            "translations": {
+              "bn": "সে যদি তাড়াতাড়ি পৌঁছায়, তবে আমরা বাইরে দুপুরের খাবার খেতে যাব।",
+              "hi": "यदि वह जल्दी आता है, तो हम दोपहर के भोजन के लिए बाहर जाएंगे।",
+              "es": "Si llega temprano, saldremos a almorzar.",
+              "ar": "إذا وصل باكراً، فسنخرج لتناول الغداء.",
+              "fr": "S'il arrive tôt, nous irons déjeuner dehors.",
+              "de": "Wenn er früh ankommt, gehen wir zum Mittagessen aus."
+            },
+            "audioPhrase": "If he arrives early, we will go out for lunch."
+          }
+        ]
+      },
+      {
+        "title": "2. Negative Conditionals & Unless (না-বোধক শর্ত ও 'Unless')",
+        "explanation": "If-clause-এ না-বোধক বাক্যে don't/doesn't বসে। এছাড়াও 'Unless' (যদি না) ব্যবহার করে না-বোধক শর্ত প্রকাশ করা যায় (Unless = If not)।",
+        "formula": "Unless + Simple Present (affirmative), Subject + will + Verb(base)",
+        "examples": [
+          {
+            "textEn": "If you don't hurry up, you will miss the bus.",
+            "translations": {
+              "bn": "তুমি যদি তাড়াতাড়ি না করো, তবে তুমি বাসটি মিস করবে।",
+              "hi": "अगर तुम जल्दी नहीं करोगे, तो तुम्हारी बस छूट जाएगी।",
+              "es": "Si no te das prisa, perderás el autobús.",
+              "ar": "إذا لم تسرع، فستفوتك الحافلة.",
+              "fr": "Si tu ne te dépêches pas, tu rateras le bus.",
+              "de": "Wenn du dich nicht beeilst, wirst du den Bus verpassen."
+            },
+            "audioPhrase": "If you don't hurry up, you will miss the bus."
+          },
+          {
+            "textEn": "Unless it rains, we will play the match.",
+            "translations": {
+              "bn": "যদি না বৃষ্টি হয়, তবে আমরা ম্যাচটি খেলব।",
+              "hi": "जब तक बारिश नहीं होगी, हम मैच खेलेंगे।",
+              "es": "A menos que llueva, jugaremos el partido.",
+              "ar": "ما لم تمطر، سنلعب المباراة.",
+              "fr": "À moins qu'il ne pleuve, nous jouerons le match.",
+              "de": "Wenn es nicht regnet, werden wir das Spiel spielen."
+            },
+            "audioPhrase": "Unless it rains, we will play the match."
+          },
+          {
+            "textEn": "If she doesn't call me, I won't go to her house.",
+            "translations": {
+              "bn": "সে যদি আমাকে কল না করে, তবে আমি তার বাড়ি যাব না।",
+              "hi": "अगर वह मुझे फोन नहीं करती है, तो मैं उसके घर नहीं जाऊंगा।",
+              "es": "Si ella no me llama, no iré a su casa.",
+              "ar": "إذا لم تتصل بي، لن أذهب إلى منزلها.",
+              "fr": "Si elle ne m'appelle pas, je n'irai pas chez elle.",
+              "de": "Wenn sie mich nicht anruft, gehe ich nicht zu ihr nach Hause."
+            },
+            "audioPhrase": "If she doesn't call me, I won't go to her house."
+          }
+        ]
+      },
+      {
+        "title": "3. Reversing Clause Order (ক্লজ-এর স্থান পরিবর্তন)",
+        "explanation": "Main-clause কে বাক্যের শুরুতে আনলে If-clause পরে বসে এবং মাঝে কমা (,) দেওয়ার প্রয়োজন হয় না।",
+        "formula": "Subject + will + Verb(base) + if + Simple Present",
+        "examples": [
+          {
+            "textEn": "I will buy a new phone if I get my salary today.",
+            "translations": {
+              "bn": "আমি আজ বেতন পেলে একটি নতুন ফোন কিনব।",
+              "hi": "अगर मुझे आज सैलरी मिल गई तो मैं नया फोन खरीदूंगा।",
+              "es": "Compraré un teléfono nuevo si recibo mi salario hoy.",
+              "ar": "سأشتري هاتفاً جديداً إذا حصلت على راتبي اليوم.",
+              "fr": "J'achèterai un nouveau téléphone si je reçois mon salaire aujourd'hui.",
+              "de": "Ich werde ein neues Telefon kaufen, wenn ich heute mein Gehalt bekomme."
+            },
+            "audioPhrase": "I will buy a new phone if I get my salary today."
+          },
+          {
+            "textEn": "She will be happy if you invite her to the party.",
+            "translations": {
+              "bn": "তুমি তাকে পার্টিতে আমন্ত্রণ জানালে সে খুশি হবে।",
+              "hi": "अगर आप उसे पार्टी में आमंत्रित करेंगे तो वह खुश होगी।",
+              "es": "Ella se alegrará si la invitas a la fiesta.",
+              "ar": "ستكون سعيدة إذا دعوتها إلى الحفلة.",
+              "fr": "Elle sera heureuse si vous l'invitez à la fête.",
+              "de": "Sie wird sich freuen, wenn du sie zur Party einlädst."
+            },
+            "audioPhrase": "She will be happy if you invite her to the party."
+          },
+          {
+            "textEn": "They will stay at home if the weather is bad.",
+            "translations": {
+              "bn": "আবহাওয়া খারাপ থাকলে তারা বাড়িতেই থাকবে।",
+              "hi": "मौसम खराब हुआ तो वे घर पर ही रहेंगे।",
+              "es": "Se quedarán en casa si el tiempo es malo.",
+              "ar": "سيبقون في المنزل إذا كان الطقس سيئاً.",
+              "fr": "Ils resteront à la maison si le temps est mauvais.",
+              "de": "Sie bleiben zu Hause, wenn das Wetter schlecht ist."
+            },
+            "audioPhrase": "They will stay at home if the weather is bad."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "If it rains tomorrow, Study hard pass exam",
+      "If you don't hurry miss bus, Unless it rains play match",
+      "Buy phone if I get salary, Happy if you invite her"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct formula for First Conditional Sentences:",
+      "options": ["If + Simple Past, Would + V1", "If + Simple Present, Will + Base Verb", "If + Past Perfect, Would have + V3", "If + Continuous, Was + V1"],
+      "correctOptionIndex": 1,
+      "explanation": "First Conditional: If + Simple Present (V1), Subject + will + Verb(base)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'If it ______ tomorrow, we will stay indoors.'",
+      "options": ["rains", "rained", "will rain", "raining"],
+      "correctOptionIndex": 0,
+      "explanation": "The If-clause takes Simple Present ('rains')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct main clause verb form: 'If you study hard, you ______ the test.'",
+      "options": ["passed", "pass", "will pass", "would pass"],
+      "correctOptionIndex": 2,
+      "explanation": "The main clause takes 'will + base verb' ('will pass')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct sentence with negative If-clause:",
+      "options": ["If you doesn't hurry, you will miss bus.", "If you don't hurrying, you will miss bus.", "If you will not hurry, you miss bus.", "If you don't hurry, you will miss the bus."],
+      "correctOptionIndex": 3,
+      "explanation": "'If you don't hurry, you will miss the bus' is grammatically correct."
+    },
+    {
+      "id": "q5",
+      "prompt": "Choose the sentence that correctly reverses clause order:",
+      "options": ["I buy laptop if I have money.", "I will buy a laptop if I have enough money.", "If I will buy laptop, I have money.", "I would buy laptop if I had money."],
+      "correctOptionIndex": 1,
+      "explanation": "'Main clause (will buy) + if + Simple Present (have)' does not require a comma."
+    },
+    {
+      "id": "q6",
+      "prompt": "Fill in the blank: 'I ______ you if I need any help.'",
+      "options": ["called", "call", "will call", "calling"],
+      "correctOptionIndex": 2,
+      "explanation": "Main clause takes 'will call'."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does First Conditional express?",
+      "options": ["A real and possible future condition and result", "An unreal past regret", "An impossible present condition", "A past habit"],
+      "correctOptionIndex": 0,
+      "explanation": "First Conditional expresses real and possible future situations."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence:",
+      "options": ["If he will come early, we go out.", "If he came early, we will go out.", "If he comes early, we went out.", "If he comes early, we will go out for lunch."],
+      "correctOptionIndex": 3,
+      "explanation": "'If + comes (present simple), will go out' follows First Conditional structure."
+    }
+  ]
+}

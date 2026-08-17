@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Present Perfect Continuous Structure (গঠন ও ব্যবহার)",
+        "explanation": "অতীতে শুরু হওয়া কোনো কাজ বা ঘটনা এখনও পর্যন্ত অবিরত চলছে বোঝাতে Present Perfect Continuous Tense ব্যবহৃত হয়। Subject অনুযায়ী have been/has been বসে এবং Verb-এর সাথে -ing যুক্ত হয়।",
+        "formula": "Subject + have/has been + Verb(-ing) + Object  (I have been reading / She has been working)",
+        "examples": [
+          {
+            "textEn": "I have been reading this book for two hours.",
+            "translations": {
+              "bn": "আমি দুই ঘণ্টা ধরে এই বইটি পড়ছি।",
+              "hi": "मैं दो घंटे से यह किताब पढ़ रहा हूँ।",
+              "es": "Llevo dos horas leyendo este libro.",
+              "ar": "أنا أقرأ هذا الكتاب منذ ساعتين.",
+              "fr": "J'ai lu ce livre pendant deux heures.",
+              "de": "Ich lese dieses Buch seit zwei Stunden."
+            },
+            "audioPhrase": "I have been reading this book for two hours."
+          },
+          {
+            "textEn": "She has been working at this firm since 2020.",
+            "translations": {
+              "bn": "সে ২০২০ সাল থেকে এই ফার্মে কাজ করছে।",
+              "hi": "वह 2020 से इस फर्म में काम कर रही है।",
+              "es": "Ella ha estado trabajando en esta empresa desde 2020.",
+              "ar": "هي تعمل في هذه الشركة منذ عام 2020.",
+              "fr": "Elle travaille dans cette entreprise depuis 2020.",
+              "de": "Sie arbeitet seit 2020 in dieser Firma."
+            },
+            "audioPhrase": "She has been working at this firm since 2020."
+          },
+          {
+            "textEn": "They have been playing cricket all afternoon.",
+            "translations": {
+              "bn": "তারা পুরো বিকাল জুড়ে ক্রিকেট খেলছে।",
+              "hi": "वे पूरी दोपहर क्रिकेट खेलते रहे हैं।",
+              "es": "Han estado jugando al cricket toda la tarde.",
+              "ar": "لقد كانوا يلعبون الكريكيت طوال بعد الظهر.",
+              "fr": "Ils ont joué au cricket tout l'après-midi.",
+              "de": "Sie haben den ganzen Nachmittag Cricket gespielt."
+            },
+            "audioPhrase": "They have been playing cricket all afternoon."
+          }
+        ]
+      },
+      {
+        "title": "2. Duration & Starting Point: For vs Since (সময়কাল ও প্রারম্ভবিন্দু)",
+        "explanation": "কাজের মোট সময় বা ব্যাপ্তি প্রকাশে 'for' (for 3 hours, for 10 days) এবং কাজ শুরুর নির্দিষ্ট সময় বোঝাতে 'since' (since morning, since Monday) বসে।",
+        "formula": "for + Period of time (duration)  |  since + Starting point of action",
+        "examples": [
+          {
+            "textEn": "It has been raining continuously since yesterday morning.",
+            "translations": {
+              "bn": "গতকাল সকাল থেকে টানা বৃষ্টি হচ্ছে।",
+              "hi": "कल सुबह से लगातार बारिश हो रही है।",
+              "es": "Ha estado lloviendo continuamente desde ayer por la mañana.",
+              "ar": "إنها تمطر باستمرار منذ صباح الأمس.",
+              "fr": "Il pleut continuellement depuis hier matin.",
+              "de": "Es regnet seit gestern Morgen ununterbrochen."
+            },
+            "audioPhrase": "It has been raining continuously since yesterday morning."
+          },
+          {
+            "textEn": "We have been living in New York for ten years.",
+            "translations": {
+              "bn": "আমরা দশ বছর ধরে নিউ ইয়র্কে বসবাস করছি।",
+              "hi": "हम दस साल से न्यूयॉर्क में रह रहे हैं।",
+              "es": "Llevamos diez años viviendo en Nueva York.",
+              "ar": "نحن نعيش في نيويورك منذ عشر سنوات.",
+              "fr": "Nous vivons à New York depuis dix ans.",
+              "de": "Wir leben seit zehn Jahren in New York."
+            },
+            "audioPhrase": "We have been living in New York for ten years."
+          },
+          {
+            "textEn": "How long have you been waiting here?",
+            "translations": {
+              "bn": "আপনি কতক্ষণ ধরে এখানে অপেক্ষা করছেন?",
+              "hi": "आप यहाँ कितनी देर से इंतज़ार कर रहे हैं?",
+              "es": "¿Cuánto tiempo llevas esperando aquí?",
+              "ar": "كم من الوقت وأنت تنتظر هنا؟",
+              "fr": "Depuis combien de temps attendez-vous ici?",
+              "de": "Wie lange warten Sie schon hier?"
+            },
+            "audioPhrase": "How long have you been waiting here?"
+          }
+        ]
+      },
+      {
+        "title": "3. Negative & Interrogative Forms (না-বোধক ও প্রশ্নবোধক)",
+        "explanation": "না-বোধক বাক্য তৈরি করতে haven't been / hasn't been এবং প্রশ্ন করতে Have / Has বাক্যের শুরুতে বসে।",
+        "formula": "Negative: Subject + haven't/hasn't been + V(-ing)  |  Question: Have/Has + Subject + been + V(-ing)?",
+        "examples": [
+          {
+            "textEn": "He hasn't been sleeping well for the past few days.",
+            "translations": {
+              "bn": "গত কয়েকদিন ধরে তার ভালো ঘুম হচ্ছে না।",
+              "hi": "पिछले कुछ दिनों से वह ठीक से सो नहीं पा रहा है।",
+              "es": "Él no ha estado durmiendo bien durante los últimos días.",
+              "ar": "لم ينَم بشكل جيد خلال الأيام القليلة الماضية.",
+              "fr": "Il n'a pas bien dormi ces derniers jours.",
+              "de": "Er hat in den letzten Tagen nicht gut geschlafen."
+            },
+            "audioPhrase": "He hasn't been sleeping well for the past few days."
+          },
+          {
+            "textEn": "Has she been preparing for the exam all week?",
+            "translations": {
+              "bn": "সে কি সারা সপ্তাহ ধরে পরীক্ষার প্রস্তুতি নিচ্ছে?",
+              "hi": "क्या वह पूरे हफ्ते परीक्षा की तैयारी करती रही है?",
+              "es": "¿Ha estado preparando el examen toda la semana?",
+              "ar": "هل كانت تستعد للاختبار طوال الأسبوع؟",
+              "fr": "A-t-elle préparé l'examen toute la semaine?",
+              "de": "Hat sie sich die ganze Woche auf die Prüfung vorbereitet?"
+            },
+            "audioPhrase": "Has she been preparing for the exam all week?"
+          },
+          {
+            "textEn": "Why have they been making so much noise?",
+            "translations": {
+              "bn": "তারা এত আওয়াজ করছে কেন?",
+              "hi": "वे इतना शोर क्यों मचा रहे हैं?",
+              "es": "¿Por qué han estado haciendo tanto ruido?",
+              "ar": "لماذا كانوا يحدثون كل ضجيج؟",
+              "fr": "Pourquoi ont-ils fait tant de bruit?",
+              "de": "Warum haben sie so viel Lärm gemacht?"
+            },
+            "audioPhrase": "Why have they been making so much noise?"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I have been reading for two hours, She has been working since 2020",
+      "Raining continuously since yesterday, Living for ten years",
+      "He hasn't been sleeping well, Has she been preparing all week"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Present Perfect Continuous Tense:",
+      "options": ["Subject + is/are + V-ing", "Subject + was/were + V-ing", "Subject + have/has been + V-ing", "Subject + had + V3"],
+      "correctOptionIndex": 2,
+      "explanation": "Formula: Subject + have/has been + Verb(-ing)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'He ______ in the office since 9 AM.'",
+      "options": ["has been working", "is working", "was working", "worked"],
+      "correctOptionIndex": 0,
+      "explanation": "'has been working' shows an action starting at 9 AM and continuing."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose between 'for' and 'since': 'They have been watching movie ______ three hours.'",
+      "options": ["since", "from", "during", "for"],
+      "correctOptionIndex": 3,
+      "explanation": "'for' is used for a duration (three hours)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Which phrase correctly uses 'since' for a starting point?",
+      "options": ["since 5 hours", "since 8 AM", "since two days", "since a long time"],
+      "correctOptionIndex": 1,
+      "explanation": "'since' requires a specific starting point like '8 AM'."
+    },
+    {
+      "id": "q5",
+      "prompt": "Form the question: '______ you been waiting for the bus long?'",
+      "options": ["Are", "Did", "Have", "Were"],
+      "correctOptionIndex": 2,
+      "explanation": "'Have' is the auxiliary verb for 'you' in Present Perfect Continuous questions."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct negative sentence:",
+      "options": ["She not has been sleeping.", "She is not been sleeping.", "She hasn't being sleeping.", "She hasn't been sleeping well lately."],
+      "correctOptionIndex": 3,
+      "explanation": "'hasn't been sleeping' is the correct negative structure."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does Present Perfect Continuous emphasize?",
+      "options": ["A completed action in past", "How long an action has been continuing up to now", "A future decision", "A general habit"],
+      "correctOptionIndex": 1,
+      "explanation": "It emphasizes the duration or continuity of an action starting in the past up to the present."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence:",
+      "options": ["They have been playing football since morning.", "They are playing football since morning.", "They played football since morning.", "They have playing football since morning."],
+      "correctOptionIndex": 0,
+      "explanation": "'have been playing' with 'since morning' is grammatically correct."
+    }
+  ]
+}

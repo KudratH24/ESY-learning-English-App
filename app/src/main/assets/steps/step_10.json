@@ -1,0 +1,220 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Tier 1 Foundations Master Review: Phonics & Greetings (ধারা ১ মূল পর্যালোচনা)",
+        "explanation": "এই সেকশনে Step 1 ও 2 এর বর্ণমালার ধ্বনি (Phonics), Vowel/Consonants এবং আনুষ্ঠানিক ও অনানুষ্ঠানিক অভিবাদন পুনরাবৃত্তি করা হয়েছে।",
+        "formula": "Alphabet Phonics + Greetings + Self Introduction",
+        "examples": [
+          {
+            "textEn": "Apple /æ/ vs Ball /b/",
+            "translations": {
+              "bn": "অ্যা - আপেল বনাম ব - বল",
+              "hi": "एप्पल बनाम बॉल",
+              "es": "Apple /æ/ vs Ball /b/"
+            },
+            "audioPhrase": "Apple, Ball"
+          },
+          {
+            "textEn": "Good morning! How do you do?",
+            "translations": {
+              "bn": "শুভ সকাল! আপনি কেমন আছেন? (আনুষ্ঠানিক)",
+              "hi": "सुप्रभात! आप कैसे हैं?",
+              "es": "¡Buenos días! ¿Cómo le va?"
+            },
+            "audioPhrase": "Good morning! How do you do?"
+          },
+          {
+            "textEn": "Nice to meet you. My name is Alex.",
+            "translations": {
+              "bn": "আপনার সাথে পরিচিত হয়ে ভালো লাগলো। আমার নাম অ্যালেক্স।",
+              "hi": "आपसे मिलकर अच्छा लगा। मेरा नाम एलेक्स है।",
+              "es": "Mucho gusto en conocerte. Mi nombre es Alex."
+            },
+            "audioPhrase": "Nice to meet you. My name is Alex."
+          }
+        ]
+      },
+      {
+        "title": "2. Tier 1 Foundations Master Review: Nouns, Articles, Pronouns & Numbers (ধারা ১ ব্যাকরণ ও সংখ্যা)",
+        "explanation": "Step 3, 4 ও 5 এর Noun, Article এর Vowel Sound Exception (an hour, a university), Subject/Object/Possessive Pronoun এবং সময় ও বারের ব্যবহার পুনরাবৃত্তি করুন।",
+        "formula": "Articles (a/an/the) + Pronouns + Numbers & Time",
+        "examples": [
+          {
+            "textEn": "An hour / A university / The sun",
+            "translations": {
+              "bn": "এক ঘণ্টা / একটি বিশ্ববিদ্যালয় / সূর্য",
+              "hi": "एक घंटा / एक विश्वविद्यालय / सूर्य",
+              "es": "Una hora / Una universidad / El sol"
+            },
+            "audioPhrase": "An hour, A university, The sun"
+          },
+          {
+            "textEn": "She gave me her book. The book is hers.",
+            "translations": {
+              "bn": "সে আমাকে তার বইটি দিয়েছে। বইটি তার।",
+              "hi": "उसने मुझे अपनी किताब दी। किताब उसकी है।",
+              "es": "Ella me dio su libro. El libro es suyo."
+            },
+            "audioPhrase": "She gave me her book. The book is hers."
+          },
+          {
+            "textEn": "The train leaves at half past ten on Monday.",
+            "translations": {
+              "bn": "ট্রেনটি সোমবারে সাড়ে দশটায় ছেড়ে যায়।",
+              "hi": "ट्रेन सोमवार को साढ़े दस बजे छूटती है।",
+              "es": "El tren sale a las diez y media el lunes."
+            },
+            "audioPhrase": "The train leaves at half past ten on Monday."
+          }
+        ]
+      },
+      {
+        "title": "3. Tier 1 Foundations Master Review: Verbs, Plurals, Adjectives & Prepositions",
+        "explanation": "Step 6, 7, 8 ও 9 এর Simple Present (s/es/do/does), Irregular Plurals (men, feet), Adjectives (happy, red) এবং Prepositions (in, on, at, under, behind) পর্যালোচনা।",
+        "formula": "Simple Present + Irregular Plurals + Adjectives + Prepositions",
+        "examples": [
+          {
+            "textEn": "He watches TV every night.",
+            "translations": {
+              "bn": "সে প্রতিদিন রাতে টিভি দেখে। (3rd person -es)",
+              "hi": "वह हर रात टीवी देखता है।",
+              "es": "Él ve la televisión todas las noches."
+            },
+            "audioPhrase": "He watches TV every night."
+          },
+          {
+            "textEn": "Child -> Children / Foot -> Feet",
+            "translations": {
+              "bn": "শিশু -> শিশুরা / পা -> দুপা (ব্যতিক্রমী বহুবচন)",
+              "hi": "बच्चा -> बच्चे / पैर -> पैर",
+              "es": "Niño -> Niños / Pie -> Pies"
+            },
+            "audioPhrase": "Child Children, Foot Feet"
+          },
+          {
+            "textEn": "The cat is sleeping under the table.",
+            "translations": {
+              "bn": "বিড়ালটি টেবিলের নিচে ঘুমাচ্ছে।",
+              "hi": "बिल्ली मेज के नीचे सो रही है।",
+              "es": "El gato está durmiendo debajo de la mesa."
+            },
+            "audioPhrase": "The cat is sleeping under the table."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Good morning, Nice to meet you, My name is Alex",
+      "An hour, A university, The sun, She gave me her book",
+      "He watches TV, Child Children, cat under table"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "[Step 1] How many Vowels are there in the English alphabet?",
+      "options": ["3", "7", "5", "21"],
+      "correctOptionIndex": 2,
+      "explanation": "There are 5 vowels in English: A, E, I, O, U."
+    },
+    {
+      "id": "q2",
+      "prompt": "[Step 2] Which response is polite when someone says 'Thank you'?",
+      "options": ["You're welcome", "Nice to meet you", "Good morning", "Goodbye"],
+      "correctOptionIndex": 0,
+      "explanation": "'You're welcome' is the standard polite response to 'Thank you'."
+    },
+    {
+      "id": "q3",
+      "prompt": "[Step 3] Choose the correct article for the word 'hour': ______ hour.",
+      "options": ["a", "the", "no article", "an"],
+      "correctOptionIndex": 3,
+      "explanation": "'Hour' begins with a silent H and vowel sound (/aʊər/), requiring 'an'."
+    },
+    {
+      "id": "q4",
+      "prompt": "[Step 3] Select the correct article before 'university': ______ university.",
+      "options": ["an", "a", "the", "some"],
+      "correctOptionIndex": 1,
+      "explanation": "'University' starts with a consonant sound (/juː/), taking 'a'."
+    },
+    {
+      "id": "q5",
+      "prompt": "[Step 4] Identify the correct Subject Pronoun: '______ went to the market.'",
+      "options": ["Him", "Them", "They", "His"],
+      "correctOptionIndex": 2,
+      "explanation": "'They' is the subject pronoun used as the subject of the clause."
+    },
+    {
+      "id": "q6",
+      "prompt": "[Step 4] Complete: 'This coat belongs to me. It is ______.'",
+      "options": ["mine", "my", "me", "myself"],
+      "correctOptionIndex": 0,
+      "explanation": "'Mine' is the possessive pronoun used independently."
+    },
+    {
+      "id": "q7",
+      "prompt": "[Step 5] Which preposition is used before specific days of the week?",
+      "options": ["in", "at", "by", "on"],
+      "correctOptionIndex": 3,
+      "explanation": "'On' is used before days of the week (on Friday)."
+    },
+    {
+      "id": "q8",
+      "prompt": "[Step 5] What time is 'half past nine'?",
+      "options": ["9:15", "9:30", "9:45", "10:30"],
+      "correctOptionIndex": 1,
+      "explanation": "'Half past nine' means 30 minutes past 9 (9:30)."
+    },
+    {
+      "id": "q9",
+      "prompt": "[Step 6] Choose the correct verb form: 'She ______ computer science.'",
+      "options": ["study", "studying", "studies", "is study"],
+      "correctOptionIndex": 2,
+      "explanation": "'She' is 3rd person singular, requiring 'studies' (-ies rule)."
+    },
+    {
+      "id": "q10",
+      "prompt": "[Step 6] Form the correct negative: 'He ______ smoke.'",
+      "options": ["doesn't", "don't", "not", "isn't"],
+      "correctOptionIndex": 0,
+      "explanation": "'Doesn't' is used for 3rd person singular negative in Simple Present."
+    },
+    {
+      "id": "q11",
+      "prompt": "[Step 7] What is the irregular plural form of 'child'?",
+      "options": ["childs", "childrens", "childes", "children"],
+      "correctOptionIndex": 3,
+      "explanation": "'Child' becomes 'children' in plural form."
+    },
+    {
+      "id": "q12",
+      "prompt": "[Step 7] Select the demonstrative for plural items near you:",
+      "options": ["this", "these", "that", "those"],
+      "correctOptionIndex": 1,
+      "explanation": "'These' is used for plural objects near the speaker."
+    },
+    {
+      "id": "q13",
+      "prompt": "[Step 8] Where is an adjective placed when modifying a noun in English?",
+      "options": ["after the noun", "at the end of the sentence", "before the noun", "after the verb only"],
+      "correctOptionIndex": 2,
+      "explanation": "Adjectives come before the noun they modify (e.g. 'a red car')."
+    },
+    {
+      "id": "q14",
+      "prompt": "[Step 9] Which preposition is used before specific clock times? 'Class begins ______ 10:00 AM.'",
+      "options": ["at", "on", "in", "during"],
+      "correctOptionIndex": 0,
+      "explanation": "'At' is used for specific clock times (at 10:00 AM)."
+    },
+    {
+      "id": "q15",
+      "prompt": "[Step 9] Complete: 'The cat is sleeping ______ the bed.'",
+      "options": ["above", "between", "on top of", "under"],
+      "correctOptionIndex": 3,
+      "explanation": "'Under' indicates beneath the bed."
+    }
+  ]
+}

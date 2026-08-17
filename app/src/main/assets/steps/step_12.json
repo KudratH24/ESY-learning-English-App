@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Past Simple Structure & Regular Verbs (অতীত কাল ও সাধারণ নিয়ম)",
+        "explanation": "অতীতে ঘটে যাওয়া নির্দিষ্ট কাজ বা ঘটনা প্রকাশ করতে Past Simple Tense ব্যবহার করা হয়। Regular Verb-এর শেষে -ed বা -d যোগ করে অতীত রূপ তৈরি করা হয়।",
+        "formula": "Subject + Verb(v2 / -ed) + Object  (worked, walked, played, visited)",
+        "examples": [
+          {
+            "textEn": "I walked to school yesterday morning.",
+            "translations": {
+              "bn": "আমি গতকাল সকালে হেঁটে স্কুলে গিয়েছিলাম।",
+              "hi": "मैं कल सुबह पैदल स्कूल गया था।",
+              "es": "Caminé a la escuela ayer por la mañana."
+            },
+            "audioPhrase": "I walked to school yesterday morning."
+          },
+          {
+            "textEn": "She played the piano at the concert last night.",
+            "translations": {
+              "bn": "সে গত রাতে কনসার্টে পিয়ানো বাজিয়েছিল।",
+              "hi": "उसने कल रात कॉन्सर्ट में पियानो बजाया था।",
+              "es": "Ella tocó el piano en el concierto anoche."
+            },
+            "audioPhrase": "She played the piano at the concert last night."
+          },
+          {
+            "textEn": "We visited our grandparents last weekend.",
+            "translations": {
+              "bn": "আমরা গত সপ্তাহে আমাদের দাদা-দাদিকে দেখতে গিয়েছিলাম।",
+              "hi": "हम पिछले सप्ताहांत अपने दादा-दादी से मिलने गए थे।",
+              "es": "Visitamos a nuestros abuelos el fin de semana pasado."
+            },
+            "audioPhrase": "We visited our grandparents last weekend."
+          }
+        ]
+      },
+      {
+        "title": "2. Irregular Verbs (ব্যতিক্রমী অনিয়মিত ক্রিয়া)",
+        "explanation": "Irregular Verb-এর সাথে -ed যোগ হয় না, বরং পুরো শব্দটির রূপ বদলে যায় (go → went, eat → ate, see → saw, buy → bought)।",
+        "formula": "Subject + Irregular Past Verb (v2) + Object  (go → went / eat → ate / buy → bought)",
+        "examples": [
+          {
+            "textEn": "They went to Paris two years ago.",
+            "translations": {
+              "bn": "তারা দুই বছর আগে প্যারিসে গিয়েছিল।",
+              "hi": "वे दो साल पहले पेरिस गए थे।",
+              "es": "Ellos fueron a París hace dos años."
+            },
+            "audioPhrase": "They went to Paris two years ago."
+          },
+          {
+            "textEn": "He bought a new car last month.",
+            "translations": {
+              "bn": "সে গত মাসে একটি নতুন গাড়ি কিনেছিল।",
+              "hi": "उसने पिछले महीने एक नई कार खरीदी।",
+              "es": "Él compró un coche nuevo el mes pasado."
+            },
+            "audioPhrase": "He bought a new car last month."
+          },
+          {
+            "textEn": "I saw a wonderful movie yesterday.",
+            "translations": {
+              "bn": "আমি গতকাল একটি দারুণ সিনেমা দেখেছিলাম।",
+              "hi": "मैंने कल एक बेहतरीन फिल्म देखी।",
+              "es": "Vi una película maravillosa ayer."
+            },
+            "audioPhrase": "I saw a wonderful movie yesterday."
+          }
+        ]
+      },
+      {
+        "title": "3. Past Simple Negatives & Questions with 'Did' (Did দিয়ে না-বোধক ও প্রশ্ন)",
+        "explanation": "Past Simple-এ না-বোধক বাক্য তৈরিতে 'did not (didn't)' এবং প্রশ্ন করতে 'Did' বাক্যের শুরুতে বসে। মনে রাখবেন: Did-এর পর Verb-এর বেস ফর্ম (V1) বসে।",
+        "formula": "Negative: Subject + didn't + Verb(v1)  |  Question: Did + Subject + Verb(v1)?",
+        "examples": [
+          {
+            "textEn": "She didn't call me last night.",
+            "translations": {
+              "bn": "সে গত রাতে আমাকে কল করেনি।",
+              "hi": "उसने कल रात मुझे फोन नहीं किया।",
+              "es": "Ella no me llamó anoche."
+            },
+            "audioPhrase": "She didn't call me last night."
+          },
+          {
+            "textEn": "Did you enjoy the trip to the mountains?",
+            "translations": {
+              "bn": "তুমি কি পাহাড়ের ভ্রমণটি উপভোগ করেছিলে?",
+              "hi": "क्या आपने पहाड़ों की यात्रा का आनंद लिया?",
+              "es": "¿Disfrutaste el viaje a las montañas?"
+            },
+            "audioPhrase": "Did you enjoy the trip to the mountains?"
+          },
+          {
+            "textEn": "What did you eat for breakfast this morning?",
+            "translations": {
+              "bn": "আজ সকালে তুমি প্রাতরাশে কী খেয়েছিলে?",
+              "hi": "आज सुबह आपने नाश्ते में क्या खाया?",
+              "es": "¿Qué comiste de desayuno esta mañana?"
+            },
+            "audioPhrase": "What did you eat for breakfast this morning?"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I walked to school, She played the piano",
+      "They went to Paris, He bought a new car",
+      "She didn't call me, Did you enjoy the trip"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the past simple form of the irregular verb 'go'?",
+      "options": ["went", "goed", "gone", "going"],
+      "correctOptionIndex": 0,
+      "explanation": "The past simple (V2) of 'go' is 'went'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Select the correct sentence in Past Simple:",
+      "options": ["I visit my uncle yesterday.", "I visiting my uncle yesterday.", "I visited my uncle yesterday.", "I will visit my uncle yesterday."],
+      "correctOptionIndex": 2,
+      "explanation": "'visited' is the past simple form of regular verb 'visit'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Fill in the blank: 'She ______ buy the ticket yesterday.'",
+      "options": ["don't", "doesn't", "wasn't", "didn't"],
+      "correctOptionIndex": 3,
+      "explanation": "'didn't' is used for negative sentences in Past Simple."
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose the correct rule for verb form after 'did': 'Did you ______ your homework?'",
+      "options": ["finished", "finish", "finishing", "finishes"],
+      "correctOptionIndex": 1,
+      "explanation": "After 'Did', the verb returns to its base form (V1 finish)."
+    },
+    {
+      "id": "q5",
+      "prompt": "What is the past simple form of 'buy'?",
+      "options": ["bought", "buyed", "buying", "buys"],
+      "correctOptionIndex": 0,
+      "explanation": "'buy' is an irregular verb and its past simple form is 'bought'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Form the question: '______ they watch the football match last night?'",
+      "options": ["Do", "Does", "Did", "Are"],
+      "correctOptionIndex": 2,
+      "explanation": "'Did' is the auxiliary verb for questions in Past Simple."
+    },
+    {
+      "id": "q7",
+      "prompt": "Which time expression indicates Past Simple?",
+      "options": ["right now", "tomorrow", "every day", "yesterday"],
+      "correctOptionIndex": 3,
+      "explanation": "'yesterday' points to completed past time."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the incorrect sentence:",
+      "options": ["He saw a movie.", "They didn't ate dinner.", "She went home.", "We played cricket."],
+      "correctOptionIndex": 1,
+      "explanation": "'They didn't ate' is incorrect because 'did' must be followed by base verb 'eat' (didn't eat)."
+    }
+  ]
+}

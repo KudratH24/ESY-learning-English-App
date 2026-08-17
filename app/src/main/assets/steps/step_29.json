@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Relative Pronouns for People & Things (Who, Which, That)",
+        "explanation": "ব্যক্তি বা বস্তুর অতিরিক্ত পরিচয় দিতে Relative Pronouns ব্যবহৃত হয়। ব্যক্তিবোধক বিশেষ্যের ক্ষেত্রে 'Who', বস্তু বা প্রাণীর ক্ষেত্রে 'Which' এবং ব্যক্তি ও বস্তু উভয়ের ক্ষেত্রে 'That' ব্যবহৃত হয়।",
+        "formula": "Person + WHO + Verb  |  Thing + WHICH/THAT + Verb",
+        "examples": [
+          {
+            "textEn": "The woman who lives next door is a talented doctor.",
+            "translations": {
+              "bn": "পাশে বসবাসকারী মহিলাটি একজন প্রতিভাবান ডাক্তার।",
+              "hi": "बगल में रहने वाली महिला एक प्रतिभाशाली डॉक्टर हैं।",
+              "es": "La mujer que vive al lado es una médica talentosa.",
+              "ar": "المرأة التي تعيش في البيت المجاور هي طبيبة موهوبة.",
+              "fr": "La femme qui habite à côté est un médecin talentueux.",
+              "de": "Die Frau, die nebenan wohnt, ist eine talentierte Ärztin."
+            },
+            "audioPhrase": "The woman who lives next door is a talented doctor."
+          },
+          {
+            "textEn": "The book which I bought yesterday is very informative.",
+            "translations": {
+              "bn": "গতকাল আমি যে বইটি কিনেছিলাম তা খুব তথ্যবহুল।",
+              "hi": "जो किताब मैंने कल खरीदी वह बहुत ज्ञानवर्धक है।",
+              "es": "El libro que compré ayer es muy informativo.",
+              "ar": "الكتاب الذي اشتريته أمس مفيد جداً.",
+              "fr": "Le livre que j'ai acheté hier est très informatif.",
+              "de": "Das Buch, das ich gestern gekauft habe, ist sehr informativ."
+            },
+            "audioPhrase": "The book which I bought yesterday is very informative."
+          },
+          {
+            "textEn": "This is the car that won the race.",
+            "translations": {
+              "bn": "এটি সেই গাড়িটি যেটি দৌড়ে জিতেছিল।",
+              "hi": "यह वही कार है जिसने दौड़ जीती थी।",
+              "es": "Este es el coche que ganó la carrera.",
+              "ar": "هذه هي السيارة التي فازت في السباق.",
+              "fr": "C'est la voiture qui a gagné la course.",
+              "de": "Das ist das Auto, das das Rennen gewonnen hat."
+            },
+            "audioPhrase": "This is the car that won the race."
+          }
+        ]
+      },
+      {
+        "title": "2. Possession & Location: Whose & Where (অধিকার ও স্থান)",
+        "explanation": "কারো মালিকানা বা অধিকার বোঝাতে 'Whose' (যার/যাদের) এবং কোনো স্থান নির্দেশ করতে 'Where' (যেখানে) ব্যবহৃত হয়।",
+        "formula": "Person + WHOSE + Noun  |  Place + WHERE + Subject + Verb",
+        "examples": [
+          {
+            "textEn": "I met a boy whose father is a famous scientist.",
+            "translations": {
+              "bn": "আমি একটি ছেলের সাথে দেখা করেছি যার বাবা একজন বিখ্যাত বিজ্ঞানী।",
+              "hi": "मैं एक लड़के से मिला जिसके पिता एक प्रसिद्ध वैज्ञानिक हैं।",
+              "es": "Conocí a un chico cuyo padre es un científico famoso.",
+              "ar": "التقيت بفتى والده عالم شهير.",
+              "fr": "J'ai rencontré un garçon dont le père est un célèbre scientifique.",
+              "de": "Ich habe einen Jungen getroffen, dessen Vater ein berühmter Wissenschaftler ist."
+            },
+            "audioPhrase": "I met a boy whose father is a famous scientist."
+          },
+          {
+            "textEn": "This is the restaurant where we celebrated his birthday.",
+            "translations": {
+              "bn": "এটি সেই রেস্তোরাঁ যেখানে আমরা তার জন্মদিন উদযাপন করেছিলাম।",
+              "hi": "यह वही रेस्तरां है जहां हमने उनका जन्मदिन मनाया था।",
+              "es": "Este es el restaurante donde celebramos su cumpleaños.",
+              "ar": "هذا هو المطعم الذي احتفلنا فيه بعيد ميلاده.",
+              "fr": "C'est le restaurant où nous avons fêté son anniversaire.",
+              "de": "Das ist das Restaurant, in dem wir seinen Geburtstag gefeiert haben."
+            },
+            "audioPhrase": "This is the restaurant where we celebrated his birthday."
+          },
+          {
+            "textEn": "We visited the town where my mother was born.",
+            "translations": {
+              "bn": "আমরা সেই শহরটি ঘুরে দেখেছিলাম যেখানে আমার মা জন্মগ্রহণ করেছিলেন।",
+              "hi": "हम उस शहर गए जहां मेरी मां का जन्म हुआ था।",
+              "es": "Visitamos el pueblo donde nació mi madre.",
+              "ar": "زرنا البلدة التي ولدت فيها أمي.",
+              "fr": "Nous avons visité la ville où ma mère est née.",
+              "de": "Wir haben die Stadt besucht, in der meine Mutter geboren wurde."
+            },
+            "audioPhrase": "We visited the town where my mother was born."
+          }
+        ]
+      },
+      {
+        "title": "3. Defining Relative Clauses (অত্যাবশ্যকীয় সম্পর্কযুক্ত বাক্যাংশ)",
+        "explanation": "Defining Relative Clause বাক্যের মূল বিষয়কে স্পষ্টভাবে চিহ্নিত করে। এগুলো বাদ দিলে বাক্যের অর্থ অসম্পূর্ণ থেকে যায়।",
+        "formula": "Noun + Relative Pronoun (who/which/that) + Rest of clause",
+        "examples": [
+          {
+            "textEn": "The student who score highest will win the scholarship.",
+            "translations": {
+              "bn": "যে শিক্ষার্থী সর্বোচ্চ নম্বর পাবে সে বৃত্তি জিতবে।",
+              "hi": "उच्चतम अंक प्राप्त करने वाले छात्र को छात्रवृत्ति मिलेगी।",
+              "es": "El estudiante que obtenga la puntuación más alta ganará la beca.",
+              "ar": "الطالب الذي يحصل على أعلى درجات سيفوز بالمنحة.",
+              "fr": "L'étudiant qui obtiendra la meilleure note remportera la bourse.",
+              "de": "Der Schüler, der die höchste Punktzahl erreicht, gewinnt das Stipendium."
+            },
+            "audioPhrase": "The student who score highest will win the scholarship."
+          },
+          {
+            "textEn": "I lost the keys that open the front door.",
+            "translations": {
+              "bn": "আমি সেই চাবিগুলো হারিয়ে ফেলেছি যেগুলো সামনের দরজা খোলে।",
+              "hi": "मैंने वे चाबियाँ खो दीं जो सामने के दरवाजे को खोलती हैं।",
+              "es": "Perdí las llaves que abren la puerta principal.",
+              "ar": "لقد فقدت المفاتيح التي تفتح الباب الأمامي.",
+              "fr": "J'ai perdu les clés qui ouvrent la porte d'entrée.",
+              "de": "Ich habe die Schlüssel verloren, die die Haustür öffnen."
+            },
+            "audioPhrase": "I lost the keys that open the front door."
+          },
+          {
+            "textEn": "The hotel which we chose had an ocean view.",
+            "translations": {
+              "bn": "আমরা যে হোটেলটি বেছে নিয়েছিলাম তাতে সমুদ্রের দৃশ্য ছিল।",
+              "hi": "हमने जो होटल चुना था उसमें से समुद्र का नजारा दिखता था।",
+              "es": "El hotel que elegimos tenía vistas al océano.",
+              "ar": "كان الفندق الذي اخترناه يطل على المحيط.",
+              "fr": "L'hôtel que nous avons choisi avait vue sur l'océan.",
+              "de": "Das Hotel, das wir ausgewählt haben, hatte Meerblick."
+            },
+            "audioPhrase": "The hotel which we chose had an ocean view."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Woman who lives next door, Book which I bought yesterday",
+      "Boy whose father is scientist, Restaurant where we celebrated",
+      "Student who score highest win, Keys that open front door"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which relative pronoun is used specifically for people?",
+      "options": ["Which", "Who", "Where", "Whose"],
+      "correctOptionIndex": 1,
+      "explanation": "'Who' is used to refer to people."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'The phone ______ I bought yesterday has a great camera.'",
+      "options": ["which", "who", "where", "whose"],
+      "correctOptionIndex": 0,
+      "explanation": "'which' or 'that' refers to objects like 'phone'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct pronoun for possession: 'That is the girl ______ cat was lost.'",
+      "options": ["who", "which", "whose", "where"],
+      "correctOptionIndex": 2,
+      "explanation": "'whose' indicates possession (her cat)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct relative clause sentence:",
+      "options": ["The laptop who I bought works perfectly.", "The laptop where I bought works perfectly.", "The laptop whose I bought works perfectly.", "The laptop that I bought last week works perfectly."],
+      "correctOptionIndex": 3,
+      "explanation": "'that' or 'which' is used for things like 'laptop'."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for places: 'This is the school ______ I studied as a child.'",
+      "options": ["who", "where", "which", "whose"],
+      "correctOptionIndex": 1,
+      "explanation": "'where' refers to locations and places."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete: 'The teacher ______ helped me was very patient.'",
+      "options": ["which", "where", "who", "whose"],
+      "correctOptionIndex": 2,
+      "explanation": "'who' refers to human subject 'teacher'."
+    },
+    {
+      "id": "q7",
+      "prompt": "Identify the pronoun for possession: 'A author ______ books sell millions is famous.'",
+      "options": ["whose", "who", "which", "where"],
+      "correctOptionIndex": 0,
+      "explanation": "'whose' shows ownership over 'books'."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which sentence correctly uses 'where'?",
+      "options": ["This is the hotel who we stayed.", "This is the hotel which we stayed.", "This is the hotel whose we stayed.", "This is the hotel where we stayed during summer."],
+      "correctOptionIndex": 3,
+      "explanation": "'where' is the relative adverb for location ('hotel where we stayed')."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Present Participle Clauses (-ing দিয়ে সময় ও কারণ প্রকাশ)",
+        "explanation": "একই Subject দুটি কাজ একটির পর একটি বা একই সাথে করলে সময় বা কারণসংক্রান্ত Adverbial Clause-কে সংক্ষেপ করে Present Participle (-ing) ক্লজ তৈরি করা হয়।",
+        "formula": "Verb(-ing) + Clause, Subject + Main Verb  (Feeling tired, she went to sleep)",
+        "examples": [
+          {
+            "textEn": "Feeling exhausted after the marathon, he slept for ten hours.",
+            "translations": {
+              "bn": "ম্যারাথনের পর ক্লান্ত বোধ করায় সে টানা দশ ঘণ্টা ঘুমিয়েছিল।",
+              "hi": "मैराथन के बाद थकान महसूस होने पर वह दस घंटे सोया।",
+              "es": "Sintiéndose exhausto después del maratón, durmió durante diez horas.",
+              "ar": "لشعوره بالإرهاق بعد الماراثون، نام لمدة عشر ساعات.",
+              "fr": "Se sentant épuisé après le marathon, il a dormi pendant dix heures.",
+              "de": "Da er sich nach dem Marathon erschöpft fühlte, schlief er zehn Stunden."
+            },
+            "audioPhrase": "Feeling exhausted after the marathon, he slept for ten hours."
+          },
+          {
+            "textEn": "Walking down the narrow street, I ran into an old classmate.",
+            "translations": {
+              "bn": "সরু রাস্তা দিয়ে হাঁটার সময় হঠাৎ আমার এক পুরোনো সহপাঠীর সাথে দেখা হয়ে গেল।",
+              "hi": "तंग गली में चलते हुए मेरी मुलाकात एक पुराने सहपाठी से हो गई।",
+              "es": "Caminando por la calle estrecha, me encontré con un antiguo compañero de clase.",
+              "ar": "أثناء المشي في الشارع الضيق، التتقيت بزميل دراسة قديم.",
+              "fr": "En marchant dans la rue étroite, je suis tombé sur un ancien camarade de classe.",
+              "de": "Als ich die schmale Straße entlangging, traf ich einen alten Mitschüler."
+            },
+            "audioPhrase": "Walking down the narrow street, I ran into an old classmate."
+          },
+          {
+            "textEn": "Not knowing the answer to the question, she remained completely silent.",
+            "translations": {
+              "bn": "প্রশ্নের উত্তর জানা না থাকায় সে পুরোপুরি চুপ রইল।",
+              "hi": "प्रश्न का उत्तर न जानने के कारण वह पूरी तरह चुप रही।",
+              "es": "Al no saber la respuesta a la pregunta, permaneció completamente en silencio.",
+              "ar": "لعدم معرفتها بإجابة السؤال، ظلت صامتة تمامًا.",
+              "fr": "Ne connaissant pas la réponse à la question, elle est restée totalement silencieuse.",
+              "de": "Da sie die Antwort auf die Frage nicht wusste, blieb sie völlig stumm."
+            },
+            "audioPhrase": "Not knowing the answer to the question, she remained completely silent."
+          }
+        ]
+      },
+      {
+        "title": "2. Past Participle Clauses (V3 দিয়ে Passive ভাব প্রকাশ)",
+        "explanation": "ক্লজটি যদি Passive অর্থ বহন করে (যেমন নির্মিত হয়েছিল, আহত হয়েছিল, প্রভাবিত হয়েছিল), তবে Past Participle (V3) দিয়ে শুরু হয়।",
+        "formula": "Past Participle (V3) + Clause, Subject + Main Verb  (Built in 1850, the building is historic)",
+        "examples": [
+          {
+            "textEn": "Built in the eighteenth century, the castle attracts thousands of tourists.",
+            "translations": {
+              "bn": "অষ্টাদশ শতাব্দীতে নির্মিত এই দুর্গটি হাজার হাজার পর্যটককে আকর্ষণ করে।",
+              "hi": "अठारहवीं शताब्दी में बना यह किला हजारों पर्यटकों को आकर्षित करता है।",
+              "es": "Construido en el siglo XVIII, el castillo atrae a miles de turistas.",
+              "ar": "تم بناؤها في القرن الثامن عشر، وتجذب القلعة آلاف السياح.",
+              "fr": "Construit au XVIIIe siècle, le château attire des milliers de touristes.",
+              "de": "Im 18. Jahrhundert erbaut, zieht die Burg Tausende von Touristen an."
+            },
+            "audioPhrase": "Built in the eighteenth century, the castle attracts thousands of tourists."
+          },
+          {
+            "textEn": "Shocked by the sudden announcement, the employees stood in disbelief.",
+            "translations": {
+              "bn": "আকস্মিক ঘোষণায় হতবাক হয়ে কর্মচারীরা অবিশ্বাসের সাথে দাঁড়িয়ে রইল।",
+              "hi": "अचानक हुई घोषणा से स्तब्ध कर्मचारी अविश्वास में खड़े रहे।",
+              "es": "Conmocionados por el anuncio repentino, los empleados se quedaron incrédulos.",
+              "ar": "منصدمين من الإعلان المفاجئ، وقف الموظفون في حالة ذهول.",
+              "fr": "Choqués par l'annonce soudaine, les employés sont restés incrédules.",
+              "de": "Schockiert von der plötzlichen Ankündigung standen die Mitarbeiter ungläubig da."
+            },
+            "audioPhrase": "Shocked by the sudden announcement, the employees stood in disbelief."
+          },
+          {
+            "textEn": "Written by a famous novelist, the book became an instant bestseller.",
+            "translations": {
+              "bn": "একজন বিখ্যাত ঔপন্যাসিক কর্তৃক লিখিত এই বইটি তাৎক্ষণিকভাবে বেস্টসেলার হয়ে উঠেছিল।",
+              "hi": "एक प्रसिद्ध उपन्यासकार द्वारा लिखी गई यह पुस्तक तुरंत बेस्टसेलर बन गई।",
+              "es": "Escrita por un famoso novelista, el libro se convirtió en un éxito de ventas instantáneo.",
+              "ar": "كتبه روائي شهير، وأصبح الكتاب الأكثر مبيعاً على الفور.",
+              "fr": "Écrit par un célèbre romancier, le livre est devenu un succès instantané.",
+              "de": "Von einem berühmten Romanautor geschrieben, wurde das Buch sofort zum Bestseller."
+            },
+            "audioPhrase": "Written by a famous novelist, the book became an instant bestseller."
+          }
+        ]
+      },
+      {
+        "title": "3. Perfect Participle Clauses (Having + V3 দ্বারা কাজ সম্পন্ন হওয়া প্রকাশ)",
+        "explanation": "একটি কাজ পুরোপুরি শেষ হওয়ার পর অন্য একটি কাজ শুরু হলে প্রথম কাজের জন্য 'Having + V3' (Active) অথবা 'Having been + V3' (Passive) বসে।",
+        "formula": "Having + Past Participle (V3), Subject + Main Verb  (Having finished the report, she left)",
+        "examples": [
+          {
+            "textEn": "Having completed all her assignments, she went out for dinner.",
+            "translations": {
+              "bn": "তার সমস্ত অ্যাসাইনমেন্ট সম্পন্ন করার পর সে রাতের খাবারের জন্য বাইরে গেল।",
+              "hi": "अपने सभी असाइनमेंट पूरे करने के बाद, वह रात के खाने के लिए बाहर चली गई।",
+              "es": "Habiendo completado todas sus tareas, salió a cenar.",
+              "ar": "بعد إكمال جميع واجباتها، خرجت لتناول العشاء.",
+              "fr": "Ayant terminé tous ses devoirs, elle est sortie diner.",
+              "de": "Nachdem sie alle ihre Aufgaben erledigt hatte, ging sie zum Abendessen aus."
+            },
+            "audioPhrase": "Having completed all her assignments, she went out for dinner."
+          },
+          {
+            "textEn": "Having been warned about the heavy traffic, they left home early.",
+            "translations": {
+              "bn": "তীব্র ট্রাফিক জ্যাম সম্পর্কে সতর্ক করা থাকায় তারা আগেই বাড়ি থেকে বের হয়েছিল।",
+              "hi": "भारी ट्रैफ़िक के बारे में चेतावनी दिए जाने पर, वे जल्दी घर से निकल गए।",
+              "es": "Habiendo sido advertidos sobre el tráfico pesado, salieron temprano de casa.",
+              "ar": "بعد تحذيرهم من الاختناق المروري الشديد، غادروا المنزل مبكراً.",
+              "fr": "Ayant été avertis de la circulation dense, ils ont quitté la maison tôt.",
+              "de": "Da sie vor dem starken Verkehr gewarnt worden waren, verließen sie das Haus früh."
+            },
+            "audioPhrase": "Having been warned about the heavy traffic, they left home early."
+          },
+          {
+            "textEn": "Having saved enough money, he finally bought his dream car.",
+            "translations": {
+              "bn": "পর্যাপ্ত টাকা জমিয়ে অবশেষে সে তার স্বপ্নের গাড়িটি কিনেছিল।",
+              "hi": "पर्याप्त पैसे बचाकर, उसने आखिरकार अपनी सपनों की कार खरीदी।",
+              "es": "Habiendo ahorrado suficiente dinero, finalmente compró el coche de sus sueños.",
+              "ar": "بعد ادخار ما يكفي من المال، اشترى أخيرًا سيارة أحلامه.",
+              "fr": "Ayant économisé suffisamment d'argent, il a enfin acheté la voiture de ses rêves.",
+              "de": "Nachdem er genug Geld gespart hatte, kaufte er sich endlich sein Traumauto."
+            },
+            "audioPhrase": "Having saved enough money, he finally bought his dream car."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Feeling exhausted slept ten hours, Walking narrow street classmate",
+      "Built eighteenth century castle, Shocked sudden announcement",
+      "Having completed assignments went dinner, Having been warned left early"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which participle clause correctly replaces 'Because he felt tired, he went to bed'?",
+      "options": [
+        "Felt tired, he went to bed.",
+        "Having feel tired, he went to bed.",
+        "Feeling tired, he went to bed.",
+        "To feel tired, he went to bed."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'Feeling tired' is a present participle clause expressing a reason."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for a passive participle clause: '______ in 1900, the old mansion needs restoration.'",
+      "options": [
+        "Building",
+        "Having build",
+        "Builds",
+        "Built"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'Built in 1900' is a past participle clause expressing a passive condition."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete the Perfect Participle sentence: '______ the exam, she felt immensely relieved.'",
+      "options": [
+        "Having passed",
+        "Pass",
+        "Passed",
+        "Being pass"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'Having passed' indicates that the action of passing was fully completed first."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct negative Present Participle clause:",
+      "options": [
+        "Knowing not address, I asked directions.",
+        "Not knowing the address, I asked for directions.",
+        "Not known the address, I asked directions.",
+        "No knowing address, I asked."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Not knowing the address...' places 'Not' before the -ing participle."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for a passive perfect participle: '______ about the hurricane, the residents evacuated.'",
+      "options": [
+        "Having warned",
+        "Warning",
+        "Having been warned",
+        "Been warned"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'Having been warned' expresses a completed passive action."
+    },
+    {
+      "id": "q6",
+      "prompt": "What is a crucial rule regarding the Subject of a Participle Clause?",
+      "options": [
+        "The subject must be plural",
+        "The participle clause must have its own separate subject",
+        "Participle clauses do not relate to subjects",
+        "The implicit subject of the participle clause MUST match the main clause subject"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "To avoid dangling participles, the subject of the participle clause must be identical to the main clause subject."
+    },
+    {
+      "id": "q7",
+      "prompt": "Choose the correct sentence:",
+      "options": [
+        "Arriving at the station, we saw the train leave.",
+        "Arriving at the station, the train had left.",
+        "Arriving station, train left.",
+        "Arrived at station, we leaving."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'Arriving at the station, we saw...' ensures 'we' is the agent doing the arriving."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct Past Participle clause sentence:",
+      "options": [
+        "Impression by performance, committee awarded prize.",
+        "Impressed by the performance, the committee awarded her the prize.",
+        "Impressing by performance, prize awarded.",
+        "Having impressed performance, prize won."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Impressed by the performance...' correctly modifies 'the committee'."
+    }
+  ]
+}

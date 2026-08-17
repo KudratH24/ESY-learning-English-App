@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Preferences & Strong Advice: Would rather & Had better",
+        "explanation": "পছন্দ প্রকাশ করতে 'would rather + Base Verb' এবং শক্ত বার্তা বা সতর্কতা দিতে 'had better + Base Verb' ব্যবহৃত হয়। এগুলোর পর 'to' বসে না।",
+        "formula": "Subject + would rather + V1 + THAN + V1  |  Subject + HAD BETTER + Base Verb (V1)",
+        "examples": [
+          {
+            "textEn": "I would rather stay home tonight than go to the loud party.",
+            "translations": {
+              "bn": "কোলাহলপূর্ণ পার্টিতে যাওয়ার চেয়ে আজ রাতে আমি বাড়িতে থাকাই বেশি পছন্দ করব।",
+              "hi": "शोरगुल वाली पार्टी में जाने के बजाय मैं आज रात घर पर ही रहना पसंद करूंगा।",
+              "es": "Preferiría quedarme en casa esta noche en lugar de ir a la ruidosa fiesta.",
+              "ar": "أفضل البقاء في البيت الليلة بدلاً من الذهاب إلى الحفلة الصاخبة.",
+              "fr": "Je préférerais rester à la maison ce soir plutôt que d'aller à la fête bruyante.",
+              "de": "Ich würde heute Abend lieber zu Hause bleiben, als auf die laute Party zu gehen."
+            },
+            "audioPhrase": "I would rather stay home tonight than go to the loud party."
+          },
+          {
+            "textEn": "You had better complete the urgent report before the manager arrives.",
+            "translations": {
+              "bn": "ম্যানেজার আসার আগেই তোমার জরুরি রিপোর্টটি সম্পন্ন করা উচিত (নতুবা সমস্যা হবে)।",
+              "hi": "मैनेजर के आने से पहले आपके लिए जरूरी रिपोर्ट पूरी कर लेना बेहतर होगा।",
+              "es": "Más vale que completes el informe urgente antes de que llegue el gerente.",
+              "ar": "من الأفضل لك أن تكمل التقرير العاجل قبل وصول المدير.",
+              "fr": "Vous feriez mieux de terminer le rapport urgent avant l'arrivée du manager.",
+              "de": "Sie schließen den dringenden Bericht besser ab, bevor der Manager eintrifft."
+            },
+            "audioPhrase": "You had better complete the urgent report before the manager arrives."
+          },
+          {
+            "textEn": "She would rather study online than travel to campus every day.",
+            "translations": {
+              "bn": "প্রতিদিন ক্যাম্পাসে যাতায়াত করার চেয়ে সে অনলাইনে পড়াশোনা করা বেশি পছন্দ করবে।",
+              "hi": "वह हर दिन कैंपस जाने के बजाय ऑनलाइन पढ़ाई करना पसंद करेगी।",
+              "es": "Preferiría estudiar en línea que viajar al campus todos los días.",
+              "ar": "هي تفضل الدراسة عبر الإنترنت على السفر إلى الحرم الجامعي كل يوم.",
+              "fr": "Elle préférerait étudier en ligne plutôt que de se rendre sur le campus tous les jours.",
+              "de": "Sie würde lieber online studieren, als jeden Tag zum Campus zu fahren."
+            },
+            "audioPhrase": "She would rather study online than travel to campus every day."
+          }
+        ]
+      },
+      {
+        "title": "2. Ellipsis & Reduced Adverbial Clauses (শব্দ সংক্ষেপণ ও সংক্ষিপ্ত ক্লজ)",
+        "explanation": "আনুষ্ঠানিক ও পরিমার্জিত ইংরেজিতে পুনরাবৃত্তি এড়াতে Subject ও Be-verb বাদ দেওয়া হয়। যেমন: 'When asked' (When he was asked), 'If necessary' (If it is necessary).",
+        "formula": "When / If / Although + Past Participle / Adjective  (When asked, he replied)",
+        "examples": [
+          {
+            "textEn": "When asked about his future plans, the director declined to comment.",
+            "translations": {
+              "bn": "ভবিষ্যতের পরিকল্পনা সম্পর্কে জিজ্ঞাসা করা হলে পরিচালক কোনো মন্তব্য করতে রাজি হননি।",
+              "hi": "भविष्य की योजनाओं के बारे में पूछे जाने पर, निदेशक ने टिप्पणी करने से इनकार कर दिया।",
+              "es": "Cuando se le preguntó sobre sus planes futuros, el director se negó a comentar.",
+              "ar": "عندما سُئل عن خططه المستقبلية، رفض المدير التعليق.",
+              "fr": "Interrogé sur ses projets d'avenir, le réalisateur a refusé de commenter.",
+              "de": "Befragt nach seinen Zukunftsplänen, lehnte der Regisseur einen Kommentar ab."
+            },
+            "audioPhrase": "When asked about his future plans, the director declined to comment."
+          },
+          {
+            "textEn": "If necessary, we can reschedule the appointment for next Monday.",
+            "translations": {
+              "bn": "প্রয়োজন হলে আমরা আগামী সোমবারের জন্য সাক্ষাৎকারটি পুনর্নির্ধারণ করতে পারি।",
+              "hi": "यदि आवश्यक हो, तो हम अगले सोमवार के लिए नियुक्ति का समय फिर से निर्धारित कर सकते हैं।",
+              "es": "Si es necesario, podemos reprogramar la cita para el próximo lunes.",
+              "ar": "إذا لزم الأمر، يمكننا إعادة تحديد موعد المقابلة يوم الاثنين المقبل.",
+              "fr": "Si nécessaire, nous pouvons reporter le rendez-vous au lundi prochain.",
+              "de": "Falls erforderlich, können wir den Termin auf nächsten Montag verschieben."
+            },
+            "audioPhrase": "If necessary, we can reschedule the appointment for next Monday."
+          },
+          {
+            "textEn": "Although injured during the match, the player refused to quit.",
+            "translations": {
+              "bn": "ম্যাচ চলাকালীন আহত হওয়া সত্ত্বেও খেলোয়াড়টি মাঠ ছাড়তে অস্বীকৃতি জানায়।",
+              "hi": "मैच के दौरान घायल होने के बावजूद खिलाड़ी ने हार मानने से इंकार कर दिया।",
+              "es": "Aunque lesionado durante el partido, el jugador se negó a rendirse.",
+              "ar": "على الرغم من إصابته أثناء المباراة، رفض اللاعب الاستسلام.",
+              "fr": "Bien que blessé pendant le match, le joueur a refusé d'abandonner.",
+              "de": "Obwohl er während des Spiels verletzt wurde, weigerte sich der Spieler aufzugeben."
+            },
+            "audioPhrase": "Although injured during the match, the player refused to quit."
+          }
+        ]
+      },
+      {
+        "title": "3. Formal Register vs Conversational Register (আনুষ্ঠানিক বনাম কথোপকথনের রীতি)",
+        "explanation": "আনুষ্ঠানিক লেখায় 'I am writing to inquire' বা 'Furthermore' বসে, যা কথ্য ইংরেজিতে 'Just checking in' বা 'Also' হিসেবে ব্যবহৃত হয়।",
+        "formula": "Formal: I am writing to inquire  |  Informal: Just checking to see if...",
+        "examples": [
+          {
+            "textEn": "Formal: I am writing to inquire about the status of my job application.",
+            "translations": {
+              "bn": "আনুষ্ঠানিক: আমি আমার চাকরির আবেদনের স্থিতি সম্পর্কে জানার জন্য লিখছি।",
+              "hi": "औपचारिक: मैं अपनी नौकरी के आवेदन की स्थिति के बारे में पूछताछ करने के लिए लिख रहा हूँ।",
+              "es": "Formal: Le escribo para consultar el estado de mi solicitud de empleo.",
+              "ar": "رسمي: أكتب للاستفسار عن حالة طلب الوظيفة الخاص بي.",
+              "fr": "Formel: Je vous écris pour me renseigner sur l'état de ma candidature.",
+              "de": "Formell: Ich schreibe Ihnen, um mich nach dem Status meiner Bewerbung zu erkundigen."
+            },
+            "audioPhrase": "I am writing to inquire about the status of my job application."
+          },
+          {
+            "textEn": "Informal: Hey, just checking in to see how my job application is going!",
+            "translations": {
+              "bn": "অনানুষ্ঠানিক: আরে, আমার চাকরির আবেদনের কী খবর জানার জন্য একটু মেসেজ দিলাম!",
+              "hi": "अनौपचारिक: अरे, बस यह देखने के लिए मैसेज किया कि मेरी नौकरी के आवेदन का क्या हुआ!",
+              "es": "Informal: ¡Hola, solo quería saber cómo va mi solicitud de empleo!",
+              "ar": "غير رسمي: مرحبًا، أردت فقط الاطمئنان على حالة طلب الوظيفة!",
+              "fr": "Informel: Salut, je voulais juste prendre des nouvelles de ma candidature!",
+              "de": "Informell: Hey, wollte nur kurz nachfragen, wie es mit meiner Bewerbung steht!"
+            },
+            "audioPhrase": "Hey just checking in to see how my job application is going!"
+          },
+          {
+            "textEn": "Formal: We regret to inform you that your application was unsuccessful.",
+            "translations": {
+              "bn": "আনুষ্ঠানিক: আমরা দুঃখের সাথে জানাচ্ছি যে আপনার আবেদনটি অকৃতকার্য হয়েছে।",
+              "hi": "औपचारिक: हमें आपको यह सूचित करते हुए खेद हो रहा है कि आपका आवेदन असफल रहा।",
+              "es": "Formal: Lamentamos informarle que su solicitud no tuvo éxito.",
+              "ar": "رسمي: نأسف لإبلاغكم بأن طلبكم لم يكلل بالنجاح.",
+              "fr": "Formel: Nous avons le regret de vous informer que votre candidature n'a pas été retenue.",
+              "de": "Formell: Wir bedauern Ihnen mitteilen zu müssen, dass Ihre Bewerbung erfolglos war."
+            },
+            "audioPhrase": "We regret to inform you that your application was unsuccessful."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Would rather stay home than go party, Had better complete report",
+      "When asked future plans declined, If necessary reschedule appointment",
+      "Formal writing to inquire status, Informal checking in see how going"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What form follows 'would rather' when expressing personal preference?",
+      "options": [
+        "Base verb V1 (go)",
+        "Infinitive with 'to' (to go)",
+        "Gerund (going)",
+        "Past participle (gone)"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'would rather' is followed directly by the base verb without 'to' ('would rather go')."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'You ______ check your answers before submitting the test.'",
+      "options": [
+        "had rather",
+        "would better",
+        "better to",
+        "had better"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'had better' expresses strong advice or urgent warning."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct sentence expressing preference:",
+      "options": [
+        "I would rather to stay home than going out.",
+        "I had rather staying home.",
+        "I would rather stay home than go out.",
+        "I would rather stay home to go out."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'I would rather stay home than go out' correctly uses bare infinitives on both sides of 'than'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct reduced adverbial clause (Ellipsis):",
+      "options": [
+        "When he asked, he answered.",
+        "When asked about the incident, he refused to comment.",
+        "When asking about incident, he refused.",
+        "When was asked, he refused."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'When asked...' is a reduced passive clause omitting 'he was'."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for formal register: 'I am writing to ______ about the scholarship.'",
+      "options": [
+        "ask informal",
+        "check in",
+        "find out casual",
+        "inquire"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'inquire' is the appropriate formal vocabulary in business writing."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the grammatically correct sentence using 'had better':",
+      "options": [
+        "You had better leave right now or you will miss the train.",
+        "You had better to leave now.",
+        "You have better leave now.",
+        "You had better leaving now."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'had better' takes a bare infinitive ('leave')."
+    },
+    {
+      "id": "q7",
+      "prompt": "What is 'Ellipsis' in advanced English grammar?",
+      "options": [
+        "A punctuation mark only",
+        "Omitting words from a clause when meaning is clear from context",
+        "Using passive voice in all sentences",
+        "Adding extra adjectives"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Ellipsis is the intentional omission of words (like subjects and auxiliary verbs) to make sentences concise."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the formal equivalent of 'Sorry, I can't come':",
+      "options": [
+        "Can't make it today.",
+        "No way I come.",
+        "I regret to inform you that I am unable to attend.",
+        "Sorry no show."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'I regret to inform you that I am unable to attend' is the standard formal register equivalent."
+    }
+  ]
+}

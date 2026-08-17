@@ -1,0 +1,3563 @@
+{
+  "id": "scenario_hotel",
+  "title": "How to Speak English at a Hotel",
+  "subtitle": "Learn how to check in, confirm reservations, ask about amenities, request room service, solve room issues, arrange late checkout, and settle your bill.",
+  "category": "Travel & Accommodation",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 40,
+  "iconName": "hotel",
+  "imageResName": "img_hotel_scenario",
+  "sortOrder": 3,
+  "prerequisiteScenarioId": "scenario_airport",
+  "content": {
+    "situationIntro": {
+      "title": "Hotel Arrival & Guest Services",
+      "location": "The Grand Horizon Hotel & Suites",
+      "description": "Staying at an international hotel requires knowing how to present your booking confirmation, inquire about complimentary breakfast, ask for Wi-Fi access codes, request extra room supplies, report maintenance problems, arrange seamless checkout, and settle your final bill.",
+      "communicationGoals": [
+        "Check in smoothly at reception and present your photo ID and reservation",
+        "Inquire about hotel amenities (Wi-Fi access, breakfast hours, gym, pool, shuttle)",
+        "Request extra room items (towels, extra pillows, iron, hair dryer, extra keycard)",
+        "Order room service and inquire about dining options and hours",
+        "Report room issues (air conditioning, hot water, noise, broken fixtures) politely and assertively",
+        "Request a late checkout or temporary luggage storage before departure",
+        "Review room charges, settle your final bill at reception, and request a receipt"
+      ],
+      "culturalTips": [
+        "In English-speaking hotels, standard check-in is typically around 3:00 PM and check-out is around 11:00 AM.",
+        "When reporting an issue with your room, state the problem clearly and politely: 'Excuse me, the air conditioning in room 402 doesn't seem to be working.'",
+        "Tipping hotel staff (porters/bellhops: $2–$5 per bag, housekeeping: $2–$5 per day) is customary in North America.",
+        "Always request a printed itemized receipt when checking out to verify all room, minibar, and incidental charges."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Checking In at Reception",
+        "exampleSentences": [
+          {
+            "textEn": "Good afternoon. I have a reservation under the name Rahman for three nights.",
+            "textBn": "শুভ অপরাহ্ন। রহমান নামে তিন রাতের জন্য একটি বুকিং আছে।",
+            "translations": {
+              "bn": "শুভ অপরাহ্ন। রহমান নামে তিন রাতের জন্য একটি বুকিং আছে।",
+              "hi": "अपराह्न शुभ। रहमान के नाम पर तीन रातों के लिए मेरा आरक्षण है।",
+              "es": "Buenas tardes. Tengo una reserva a nombre de Rahman por tres noches.",
+              "ar": "مساء الخير. لدي حجز باسم رحمان لمدة ثلاث ليالٍ.",
+              "fr": "Bonjour. J'ai une réservation au nom de Rahman pour trois nuits.",
+              "de": "Guten Tag. Ich habe eine Reservierung auf den Namen Rahman für drei Nächte."
+            }
+          },
+          {
+            "textEn": "Could I get a non-smoking room on a higher floor with a city view, please?",
+            "textBn": "আমি কি উঁচু তলায় শহরের দৃশ্যসহ একটি ধূমপানমুক্ত রুম পেতে পারি?",
+            "translations": {
+              "bn": "আমি কি উঁচু তলায় শহরের দৃশ্যসহ একটি ধূমপানমুক্ত রুম পেতে পারি?",
+              "hi": "क्या मुझे शहर के दृश्य के साथ ऊंची मंजिल पर धूम्रपान रहित कमरा मिल सकता है?",
+              "es": "¿Podría tener una habitación de no fumadores en un piso alto con vista a la ciudad?",
+              "ar": "هل يمكنني الحصول على غرفة لغير التدخين في طابق علوي تطل على المدينة؟",
+              "fr": "Puis-je avoir une chambre non-fumeur dans un étage élevé avec vue sur la ville?",
+              "de": "Könnte ich bitte ein Nichtraucherzimmer auf einer höheren Etage mit Stadtblick bekommen?"
+            }
+          },
+          {
+            "textEn": "Here is my passport and confirmation voucher.",
+            "textBn": "এখানে আমার পাসপোর্ট এবং নিশ্চিতকরণ ভাউচার রয়েছে।",
+            "translations": {
+              "bn": "এখানে আমার পাসপোর্ট এবং নিশ্চিতকরণ ভাউচার রয়েছে।",
+              "hi": "यहाँ मेरा पासपोर्ट और पुष्टिकरण वाउचर है।",
+              "es": "Aquí está mi pasaporte y el cupón de confirmación.",
+              "ar": "إليك جواز السفر وقسيمة التأكيد الخاصة بي.",
+              "fr": "Voici mon passeport et mon bon de confirmation.",
+              "de": "Hier sind mein Reisepass und mein Bestätigungsgutschein."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Inquiring About Amenities & Breakfast",
+        "exampleSentences": [
+          {
+            "textEn": "What time is breakfast served in the morning, and where is the dining hall?",
+            "textBn": "সকালে প্রাতরাশ কতটায় পরিবেশন করা হয় এবং ডাইনিং হল কোথায়?",
+            "translations": {
+              "bn": "সকালে প্রাতরাশ কতটায় পরিবেশন করা হয় এবং ডাইনিং হল কোথায়?",
+              "hi": "सुबह का नाश्ता कितने बजे परोसा जाता है और डाइनिंग हॉल कहां है?",
+              "es": "¿A qué hora se sirve el desayuno por la mañana y dónde está el comedor?",
+              "ar": "في أي وقت يُقدم الإفطار صباحاً وأين تقع صالة الطعام؟",
+              "fr": "À quelle heure le petit-déjeuner est-il servi le matin et où se trouve la salle à manger?",
+              "de": "Um wie viel Uhr wird morgens das Frühstück serviert und wo ist der Speisesaal?"
+            }
+          },
+          {
+            "textEn": "Is Wi-Fi included in the room rate, or is there an extra daily fee?",
+            "textBn": "ওয়াই-ফাই কি রুম ভাড়ার অন্তর্ভুক্ত, নাকি দৈনিক অতিরিক্ত চার্জ আছে?",
+            "translations": {
+              "bn": "ওয়াই-ফাই কি রুম ভাড়ার অন্তর্ভুক্ত, নাকি দৈনিক অতিরিক্ত চার্জ আছে?",
+              "hi": "क्या वाई-फाई कमरे के किराए में शामिल है, या कोई अतिरिक्त शुल्क है?",
+              "es": "¿El Wi-Fi está incluido en la tarifa de la habitación o hay un cargo adicional?",
+              "ar": "هل الواي فاي مشمول في سعر الغرفة أم أن هناك رسماً إضافياً؟",
+              "fr": "Le Wi-Fi est-il inclus dans le prix de la chambre ou y a-t-il des frais supplémentaires?",
+              "de": "Ist WLAN im Zimmerpreis enthalten oder fällt eine zusätzliche Gebühr an?"
+            }
+          },
+          {
+            "textEn": "What are the operating hours for the fitness center and swimming pool?",
+            "textBn": "ফিটনেস সেন্টার এবং সুইমিং পুলের খোলা থাকার সময়সূচী কত?",
+            "translations": {
+              "bn": "ফিটনেস সেন্টার এবং সুইমিং পুলের খোলা থাকার সময়সূচী কত?",
+              "hi": "फिटनेस सेंटर और स्विमिंग पूल का समय क्या है?",
+              "es": "¿Cuál es el horario de apertura del gimnasio y la piscina?",
+              "ar": "ما هي ساعات عمل مركز اللياقة البدنية وحمام السباحة؟",
+              "fr": "Quels sont les horaires d'ouverture du centre de remise en forme et de la piscine?",
+              "de": "Wie sind die Öffnungszeiten für das Fitnessstudio und den Pool?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Requesting Housekeeping Supplies",
+        "exampleSentences": [
+          {
+            "textEn": "Could housekeeping please send up two extra bath towels and an iron to room 512?",
+            "textBn": "হাউসকিপিং কি দয়া করে ৫০২ নম্বর রুমে দুটি অতিরিক্ত তোয়ালে ও একটি ইস্ত্রি পাঠাবে?",
+            "translations": {
+              "bn": "হাউসকিপিং কি দয়া করে ৫০২ নম্বর রুমে দুটি অতিরিক্ত তোয়ালে ও একটি ইস্ত্রি পাঠাবে?",
+              "hi": "क्या हाउसकीपिंग कमरा 512 में दो अतिरिक्त तौलिए और एक प्रेस भेज सकती है?",
+              "es": "¿Podría la camarera de pisos enviar dos toallas de baño extra y una plancha a la habitación 512?",
+              "ar": "هل يمكن لخدمة الغرف إرسال منشفتين إضافيتين ومكواة إلى الغرفة 512؟",
+              "fr": "Le service d'étage peut-il envoyer deux serviettes de bain supplémentaires et un fer à repasser à la chambre 512?",
+              "de": "Könnte der Reinigungsservice bitte zwei zusätzliche Handtücher und ein Bügeleisen auf Zimmer 512 bringen?"
+            }
+          },
+          {
+            "textEn": "Could I have an extra key card for my roommate?",
+            "textBn": "আমি কি আমার রুমমেটের জন্য একটি অতিরিক্ত চাবি কার্ড পেতে পারি?",
+            "translations": {
+              "bn": "আমি কি আমার রুমমেটের জন্য একটি অতিরিক্ত চাবি কার্ড পেতে পারি?",
+              "hi": "क्या मुझे अपने रूममेट के लिए एक अतिरिक्त कुंजी कार्ड मिल सकता है?",
+              "es": "¿Podría tener una tarjeta de llave adicional para mi compañero de habitación?",
+              "ar": "هل يمكنني الحصول على بطاقة مفتاح إضافية لزميلي في الغرفة؟",
+              "fr": "Puis-je avoir une carte-clé supplémentaire pour mon colocataire?",
+              "de": "Könnte ich eine zusätzliche Schlüsselkarte für meinen Zimmergenossen haben?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Ordering Room Service",
+        "exampleSentences": [
+          {
+            "textEn": "I'd like to order a club sandwich and an iced tea for room 305.",
+            "textBn": "আমি ৩০৫ নম্বর রুমের জন্য একটি ক্লাব স্যান্ডউইচ ও একটি আইসড টি অর্ডার করতে চাই।",
+            "translations": {
+              "bn": "আমি ৩০৫ নম্বর রুমের জন্য একটি ক্লাব স্যান্ডউইচ ও একটি আইসড টি অর্ডার করতে চাই।",
+              "hi": "मैं कमरा 305 के लिए एक क्लब सैंडविच और एक आइस टी ऑर्डर करना चाहता हूं।",
+              "es": "Me gustaría pedir un sándwich club y un té helado para la habitación 305.",
+              "ar": "أود طلب شطيرة كلوب وشاي مثلج للغرفة 305.",
+              "fr": "Je voudrais commander un club sandwich et un thé glacé pour la chambre 305.",
+              "de": "Ich möchte ein Club-Sandwich und einen Eistee für Zimmer 305 bestellen."
+            }
+          },
+          {
+            "textEn": "How long will room service delivery take?",
+            "textBn": "রুম সার্ভিস ডেলিভারি আসতে কতক্ষণ সময় লাগবে?",
+            "translations": {
+              "bn": "রুম সার্ভিস ডেলিভারি আসতে কতক্ষণ সময় লাগবে?",
+              "hi": "रूम सर्विस डिलीवरी में कितना समय लगेगा?",
+              "es": "¿Cuánto tiempo tardará el servicio de habitaciones?",
+              "ar": "كم من الوقت يستغرق توصيل خدمة الغرف؟",
+              "fr": "Combien de temps prendra la livraison du service d'étage?",
+              "de": "Wie lange dauert die Lieferung des Zimmerservice?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Reporting Room & Maintenance Issues",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, the air conditioning in room 410 isn't cooling properly.",
+            "textBn": "ক্ষমা করবেন, ৪১০ নম্বর রুমের এয়ার কন্ডিশনার সঠিকভাবে ঠান্ডা হচ্ছে না।",
+            "translations": {
+              "bn": "ক্ষমা করবেন, ৪১০ নম্বর রুমের এয়ার কন্ডিশনার সঠিকভাবে ঠান্ডা হচ্ছে না।",
+              "hi": "माफ कीजिए, कमरा 410 का एयर कंडीशनर ठीक से ठंडा नहीं कर रहा है।",
+              "es": "Disculpe, el aire acondicionado de la habitación 410 no enfría bien.",
+              "ar": "معذرة، التكييف في الغرفة 410 لا يبرد بشكل صحيح.",
+              "fr": "Excusez-moi, la climatisation de la chambre 410 ne refroidit pas correctement.",
+              "de": "Entschuldigung, die Klimaanlage in Zimmer 410 kühlt nicht richtig."
+            }
+          },
+          {
+            "textEn": "The shower hot water is not working. Could maintenance take a look?",
+            "textBn": "ঝরনার গরম পানি কাজ করছে না। মেইনটেন্যান্স কি একটু দেখতে পারবে?",
+            "translations": {
+              "bn": "ঝরনার গরম পানি কাজ করছে না। মেইনটেন্যান্স কি একটু দেখতে পারবে?",
+              "hi": "शावर का गर्म पानी काम नहीं कर रहा है। क्या मेंटेनेंस देख सकता है?",
+              "es": "El agua caliente de la ducha no funciona. ¿Podría echar un vistazo mantenimiento?",
+              "ar": "الماء الساخن في الدش لا يعمل. هل يمكن للصيانة إلقاء نظرة؟",
+              "fr": "L'eau chaude de la douche ne fonctionne pas. Le service d'entretien peut-il regarder?",
+              "de": "Das heiße Wasser in der Dusche funktioniert nicht. Könnte die Wartung mal nachsehen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Checking Out & Settling the Bill",
+        "exampleSentences": [
+          {
+            "textEn": "Good morning. I'm checking out of room 402.",
+            "textBn": "শুভ সকাল। আমি ৪০২ নম্বর রুম থেকে চেক আউট করছি।",
+            "translations": {
+              "bn": "শুভ সকাল। আমি ৪০২ নম্বর রুম থেকে চেক আউট করছি।",
+              "hi": "शुभ प्रभात। मैं कमरा 402 से चेक आउट कर रहा हूं।",
+              "es": "Buenos días. Voy a dejar la habitación 402.",
+              "ar": "صباح الخير. أنا أغادر الغرفة 402.",
+              "fr": "Bonjour. Je quitte la chambre 402.",
+              "de": "Guten Morgen. Ich checke aus Zimmer 402 aus."
+            }
+          },
+          {
+            "textEn": "Could I store my bags here until my flight departs at 6:00 PM?",
+            "textBn": "সন্ধ্যা ৬টায় ফ্লাইট ছাড়ার আগে পর্যন্ত কি ব্যাগগুলো এখানে রাখা যাবে?",
+            "translations": {
+              "bn": "সন্ধ্যা ৬টায় ফ্লাইট ছাড়ার আগে পর্যন্ত কি ব্যাগগুলো এখানে রাখা যাবে?",
+              "hi": "क्या मैं शाम 6:00 बजे अपनी उड़ान से पहले यहां अपना सामान रख सकता हूं?",
+              "es": "¿Puedo guardar mis maletas aquí hasta que salga mi vuelo a las 6:00 PM?",
+              "ar": "هل يمكنني تخزين حقائبي هنا حتى تغادر رحلتي في الساعة 6:00 مساءً؟",
+              "fr": "Puis-je laisser mes bagages ici jusqu'au départ de mon vol à 18h00?",
+              "de": "Kann ich meine Taschen hier aufbewahren, bis mein Flug um 18:00 Uhr abfliegt?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "hv1",
+        "word": "Reservation",
+        "ipa": "/ˌrez.ɚˈveɪ.ʃən/",
+        "meaning": "An arrangement to have a hotel room held for your use in advance.",
+        "exampleSentence": "I confirmed my hotel reservation online before travelling.",
+        "translations": {
+          "bn": "হোটেল বুকিং (সংরক্ষণ)",
+          "hi": "आरक्षण (रिजर्वेशन)",
+          "es": "Reserva",
+          "ar": "حجز",
+          "fr": "Réservation",
+          "de": "Reservierung"
+        }
+      },
+      {
+        "id": "hv2",
+        "word": "Check-in",
+        "ipa": "/ˈtʃek.ɪn/",
+        "meaning": "The procedure of registering arrival at the hotel front desk.",
+        "exampleSentence": "Standard hotel check-in begins at 3:00 PM.",
+        "translations": {
+          "bn": "চেক-ইন (উপস্থিতি নিবন্ধন)",
+          "hi": "चेक-इन (आगमन पंजीकरण)",
+          "es": "Registro de entrada",
+          "ar": "تسجيل الوصول",
+          "fr": "Enregistrement",
+          "de": "Anmeldung / Check-in"
+        }
+      },
+      {
+        "id": "hv3",
+        "word": "Check-out",
+        "ipa": "/ˈtʃek.aʊt/",
+        "meaning": "The process of settling charges and returning room keys upon departure.",
+        "exampleSentence": "Check-out time is strictly 11:00 AM tomorrow.",
+        "translations": {
+          "bn": "চেক-আউট (প্রস্থান)",
+          "hi": "चेक-आउट (प्रस्थान)",
+          "es": "Registro de salida",
+          "ar": "تسجيل المغادرة",
+          "fr": "Départ / Check-out",
+          "de": "Abreise / Check-out"
+        }
+      },
+      {
+        "id": "hv4",
+        "word": "Amenities",
+        "ipa": "/əˈmen.ə.t̬iz/",
+        "meaning": "Desirable or useful features of a hotel (Wi-Fi, pool, gym, spa).",
+        "exampleSentence": "The hotel amenities include a 24-hour fitness center and free Wi-Fi.",
+        "translations": {
+          "bn": "সুযোগ-সুবিধা (অ্যামেনিটিজ)",
+          "hi": "सुविधाएं",
+          "es": "Comodidades / Servicios",
+          "ar": "وسائل الراحة",
+          "fr": "Équipements et services",
+          "de": "Ausstattung / Annehmlichkeiten"
+        }
+      },
+      {
+        "id": "hv5",
+        "word": "Deposit",
+        "ipa": "/dɪˈpɑː.zɪt/",
+        "meaning": "A sum of money held on credit card to cover potential damages or incidental charges.",
+        "exampleSentence": "The front desk requires a $100 security deposit upon arrival.",
+        "translations": {
+          "bn": "জামানত (ডিপোজিট)",
+          "hi": "जमानत राशि (डिपॉजिट)",
+          "es": "Depósito de garantía",
+          "ar": "وديعة تأمين",
+          "fr": "Caution / Dépôt de garantie",
+          "de": "Kaution / Kaution hinterlegen"
+        }
+      },
+      {
+        "id": "hv6",
+        "word": "Keycard",
+        "ipa": "/ˈkiː.kɑːrd/",
+        "meaning": "A plastic electronic card used to open hotel room doors and operate elevators.",
+        "exampleSentence": "Tap your keycard against the reader to unlock your door.",
+        "translations": {
+          "bn": "ডিজিটাল চাবি কার্ড",
+          "hi": "कुंजी कार्ड",
+          "es": "Tarjeta llave",
+          "ar": "بطاقة المفتاح",
+          "fr": "Carte-clé",
+          "de": "Schlüsselkarte"
+        }
+      },
+      {
+        "id": "hv7",
+        "word": "Housekeeping",
+        "ipa": "/ˈhaʊsˌkiː.pɪŋ/",
+        "meaning": "The hotel department responsible for cleaning and servicing rooms.",
+        "exampleSentence": "Please call housekeeping if you need extra towels or pillows.",
+        "translations": {
+          "bn": "হাউসকিপিং (রুম পরিচ্ছন্নতা বিভাগ)",
+          "hi": "हाउसकीपिंग (सफाई विभाग)",
+          "es": "Servicio de limpieza",
+          "ar": "خدمة تنظيف الغرف",
+          "fr": "Service d'étage / Ménage",
+          "de": "Zimmerreinigung / Housekeeping"
+        }
+      },
+      {
+        "id": "hv8",
+        "word": "Concierge",
+        "ipa": "/kɑːn.siˈerʒ/",
+        "meaning": "A hotel employee who assists guests with restaurant reservations, tour bookings, and city tips.",
+        "exampleSentence": "The concierge helped us book tickets for the museum exhibition.",
+        "translations": {
+          "bn": "কনসিয়ার্জ (অতিথি সহায়তা কর্মী)",
+          "hi": "कंसीयर्ज (सहायक)",
+          "es": "Conserje",
+          "ar": "مكتب الإرشادات / الكونسيرج",
+          "fr": "Concierge",
+          "de": "Concierge / Rezeptionist"
+        }
+      },
+      {
+        "id": "hv9",
+        "word": "Valet",
+        "ipa": "/vælˈeɪ/",
+        "meaning": "A staff member who parks guest vehicles or attends to luggage services.",
+        "exampleSentence": "Leave your keys with the valet in front of the main entrance.",
+        "translations": {
+          "bn": "ভ্যালে (গাড়ি পার্কিং কর্মী)",
+          "hi": "वैलेट (गाड़ी पार्किंग परिचर)",
+          "es": "Aparcacoches / Valet",
+          "ar": "خدمة صف السيارات",
+          "fr": "Voiturier",
+          "de": "Parkservice / Valet"
+        }
+      },
+      {
+        "id": "hv10",
+        "word": "Minibar",
+        "ipa": "/ˈmɪn.i.bɑːr/",
+        "meaning": "A small refrigerator in a hotel room filled with drinks and snacks for purchase.",
+        "exampleSentence": "Snacks inside the minibar carry additional itemized charges.",
+        "translations": {
+          "bn": "মিনিবার (রুমের ছোট ফ্রিজ)",
+          "hi": "मिनीबार",
+          "es": "Minibar",
+          "ar": "ثلاجة صغيرة",
+          "fr": "Minibar",
+          "de": "Minibar"
+        }
+      },
+      {
+        "id": "hv11",
+        "word": "Room Service",
+        "ipa": "/ˈruːm ˌsɝː.vɪs/",
+        "meaning": "Food and beverages served directly to guest rooms by hotel staff.",
+        "exampleSentence": "We ordered breakfast through room service this morning.",
+        "translations": {
+          "bn": "রুম সার্ভিস (রুমে খাবার পরিবেশন)",
+          "hi": "रूम सर्विस",
+          "es": "Servicio de habitaciones",
+          "ar": "خدمة الغرف",
+          "fr": "Service en chambre",
+          "de": "Zimmerservice"
+        }
+      },
+      {
+        "id": "hv12",
+        "word": "Complimentary",
+        "ipa": "/ˌkɑːm.pləˈmen.t̬ɚ.i/",
+        "meaning": "Provided free of charge as a hotel courtesy.",
+        "exampleSentence": "The hotel offers complimentary bottled water and breakfast.",
+        "translations": {
+          "bn": "বিনামূল্যে প্রদত্ত (কমপ্লিমেন্টারি)",
+          "hi": "मुफ़्त / मानार्थ",
+          "es": "Cortesía / Gratuito",
+          "ar": "مجاني",
+          "fr": "Offert / En libre accès",
+          "de": "Kostenlos / Gratis"
+        }
+      },
+      {
+        "id": "hv13",
+        "word": "Front Desk",
+        "ipa": "/ˈfrʌnt ˌdesk/",
+        "meaning": "The main reception counter in a hotel lobby.",
+        "exampleSentence": "You can pick up extra maps at the front desk.",
+        "translations": {
+          "bn": "ফ্রন্ট ডায়াল / অভ্যর্থনা কাউন্টার",
+          "hi": "रिसेप्शन काउंटर / फ्रंट डेस्क",
+          "es": "Recepción",
+          "ar": "مكتب الاستقبال",
+          "fr": "Réception / Accueil",
+          "de": "Rezeption / Empfang"
+        }
+      },
+      {
+        "id": "hv14",
+        "word": "Wake-up Call",
+        "ipa": "/ˈweɪk.ʌp ˌkɑːl/",
+        "meaning": "A telephone call arranged with reception to wake you at a specified morning time.",
+        "exampleSentence": "I requested a wake-up call for 6:00 AM tomorrow.",
+        "translations": {
+          "bn": "ওয়েইক-আপ কল (ঘুম থেকে তোলার কল)",
+          "hi": "वेक-अप कॉल",
+          "es": "Llamada de despierto",
+          "ar": "مکالمة إيقاظ",
+          "fr": "Service de réveil téléphonique",
+          "de": "Weckruf"
+        }
+      },
+      {
+        "id": "hv15",
+        "word": "Late Check-out",
+        "ipa": "/leɪt ˈtʃek.aʊt/",
+        "meaning": "An agreement permitting a guest to leave their room past the standard departure time.",
+        "exampleSentence": "The receptionist granted us a late check-out until 2:00 PM.",
+        "translations": {
+          "bn": "দেরিতে চেক-আউট (লেট চেক-আউট)",
+          "hi": "देर से चेक-आउट",
+          "es": "Salida tardía",
+          "ar": "تسجيل مغادرة متأخر",
+          "fr": "Départ tardif",
+          "de": "Späterer Check-out"
+        }
+      },
+      {
+        "id": "hv16",
+        "word": "Luggage Storage",
+        "ipa": "/ˈlʌɡ.ɪdʒ ˌstɔːr.ɪdʒ/",
+        "meaning": "A secure hotel holding area where guests can store bags before check-in or after check-out.",
+        "exampleSentence": "We left our bags in luggage storage while exploring the museum.",
+        "translations": {
+          "bn": "লগেজ রাখার স্থান",
+          "hi": "सामान रखने की जगह",
+          "es": "Consigna de equipaje",
+          "ar": "مخزن الأمتعة",
+          "fr": "Consigne à bagages",
+          "de": "Gepäckaufbewahrung"
+        }
+      },
+      {
+        "id": "hv17",
+        "word": "Room Upgrade",
+        "ipa": "/ruːm ˈʌp.ɡreɪd/",
+        "meaning": "A move to a superior category of room, often complimentary for loyal guests.",
+        "exampleSentence": "We received a complimentary room upgrade to a ocean-view suite.",
+        "translations": {
+          "bn": "রুম আপগ্রেড (উন্নত রুমে স্থানান্তর)",
+          "hi": "कमरा अपग्रेड",
+          "es": "Mejora de habitación",
+          "ar": "ترقية الغرفة",
+          "fr": "Surclassement de chambre",
+          "de": "Zimmer-Upgrade"
+        }
+      },
+      {
+        "id": "hv18",
+        "word": "Adjoining Rooms",
+        "ipa": "/əˈdʒɔɪ.nɪŋ ˌruːmz/",
+        "meaning": "Two hotel rooms next to each other, sometimes connected by an interior private door.",
+        "exampleSentence": "Families travelling with children often request adjoining rooms.",
+        "translations": {
+          "bn": "সংযুক্ত পাশাপাশি রুম",
+          "hi": "आपस में जुड़े कमरे",
+          "es": "Habitaciones comunicadas",
+          "ar": "غرف متصلة",
+          "fr": "Chambres communicantes",
+          "de": "Zimmer mit Verbindungstür"
+        }
+      },
+      {
+        "id": "hv19",
+        "word": "Shuttle Service",
+        "ipa": "/ˈʃʌt̬.əl ˌsɝː.vɪs/",
+        "meaning": "A scheduled bus or van transportation between hotel, airport, or city center.",
+        "exampleSentence": "The hotel runs a complimentary shuttle service to the airport every hour.",
+        "translations": {
+          "bn": "হোটেল শাটল বাস সেবা",
+          "hi": "शटल सेवा",
+          "es": "Servicio de transporte / Lanzadera",
+          "ar": "خدمة الحافلات المكوكية",
+          "fr": "Navette gratuite",
+          "de": "Shuttle-Service"
+        }
+      },
+      {
+        "id": "hv20",
+        "word": "Vending Machine",
+        "ipa": "/ˈven.dɪŋ məˌʃiːn/",
+        "meaning": "An automated machine dispensing snacks and soft drinks in hotel hallways.",
+        "exampleSentence": "There is a soda vending machine near the elevator on floor 4.",
+        "translations": {
+          "bn": "ভেন্ডিং মেশিন (স্বয়ংক্রিয় পানীয় বিক্রেতা)",
+          "hi": "वेंडिंग मशीन",
+          "es": "Máquina expendedora",
+          "ar": "آلة البيع الذاتي",
+          "fr": "Distributeur automatique",
+          "de": "Getränkeautomat"
+        }
+      },
+      {
+        "id": "hv21",
+        "word": "Rollaway Bed",
+        "ipa": "/ˈroʊl.ə.weɪ ˌbed/",
+        "meaning": "A portable folding bed brought to guest rooms to accommodate extra persons.",
+        "exampleSentence": "We requested a rollaway bed for our third family member.",
+        "translations": {
+          "bn": "রোলঅ্যাওয়ে অতিরিক্ত ভাঁজ করা বেড",
+          "hi": "रोलअवे अतिरिक्त बिस्तर",
+          "es": "Cama supletoria / Plegable",
+          "ar": "سرير إضافي قابل للطي",
+          "fr": "Lit d'appoint pliant",
+          "de": "Zustellbett / Klappbett"
+        }
+      },
+      {
+        "id": "hv22",
+        "word": "Safe Deposit Box",
+        "ipa": "/seɪf dɪˈpɑː.zɪt ˌbɑːks/",
+        "meaning": "A secure lockbox in room closets for storing passports, cash, and valuables.",
+        "exampleSentence": "Store your travel documents inside the room safe deposit box.",
+        "translations": {
+          "bn": "রুমের ডিজিটাল ইন-রুম সেফ",
+          "hi": "सुरक्षित तिजोरी",
+          "es": "Caja fuerte",
+          "ar": "صندوق أمانات",
+          "fr": "Coffre-fort de chambre",
+          "de": "Zimmersafe"
+        }
+      },
+      {
+        "id": "hv23",
+        "word": "Laundry Service",
+        "ipa": "/ˈlɑːn.dri ˌsɝː.vɪs/",
+        "meaning": "Professional clothes washing, dry cleaning, and ironing provided by hotel.",
+        "exampleSentence": "Fill out the laundry ticket and leave your bag for morning pickup.",
+        "translations": {
+          "bn": "লন্ড্রি কাপড় ধোয়ার সেবা",
+          "hi": "लॉन्ड्री सेवा",
+          "es": "Servicio de lavandería",
+          "ar": "خدمة الغسيل",
+          "fr": "Service de blanchisserie",
+          "de": "Wäscheservice"
+        }
+      },
+      {
+        "id": "hv24",
+        "word": "Incidental Charges",
+        "ipa": "/ˌɪn.səˈden.t̬əl ˈtʃɑːr.dʒɪz/",
+        "meaning": "Extra costs incurred during a hotel stay such as minibar, phone calls, or movie rentals.",
+        "exampleSentence": "Your credit card pre-authorization covers incidental charges.",
+        "translations": {
+          "bn": "আনুষঙ্গিক অতিরিক্ত খরচ (ইনসিডেনটালস)",
+          "hi": "आकस्मिक शुल्क",
+          "es": "Gastos imprevistos / Incidentales",
+          "ar": "رسوم إضافية عارضة",
+          "fr": "Frais annexes / Frais d'incidents",
+          "de": "Nebenkosten"
+        }
+      },
+      {
+        "id": "hv25",
+        "word": "Extended Stay",
+        "ipa": "/ɪkˈsten.dɪd ˌsteɪ/",
+        "meaning": "A prolonged hotel lodging arrangement usually lasting more than a week.",
+        "exampleSentence": "Long-term business travelers often arrange an extended stay discount.",
+        "translations": {
+          "bn": "দীর্ঘমেয়াদী থাকার চুক্তি",
+          "hi": "लंबा प्रवास",
+          "es": "Estancia prolongada",
+          "ar": "إقامة ممتدة",
+          "fr": "Séjour prolongé",
+          "de": "Langzeitaufenthalt"
+        }
+      },
+      {
+        "id": "hv26",
+        "word": "House Rules",
+        "ipa": "/ˈhaʊs ˌruːlz/",
+        "meaning": "Specific regulations set by hotel management regarding noise, smoking, and visitors.",
+        "exampleSentence": "Please read the hotel house rules located on the back of your room door.",
+        "translations": {
+          "bn": "হোটেলের সাধারণ নিয়মাবলী",
+          "hi": "होटल के नियम",
+          "es": "Normas de la casa / Reglas del hotel",
+          "ar": "قواعد الفندق",
+          "fr": "Règlement intérieur",
+          "de": "Hausordnung"
+        }
+      },
+      {
+        "id": "hv27",
+        "word": "Registration Form",
+        "ipa": "/ˌredʒ.əˈstreɪ.ʃən ˌfɔːrm/",
+        "meaning": "An official paper or digital document completed by guests at check-in.",
+        "exampleSentence": "Please verify your address and sign the registration form.",
+        "translations": {
+          "bn": "নিবন্ধন ফর্ম",
+          "hi": "पंजीकरण फॉर्म",
+          "es": "Formulario de registro",
+          "ar": "استمارة التسجيل",
+          "fr": "Fiche d'inscription",
+          "de": "Meldeschein / Registrierungsformular"
+        }
+      },
+      {
+        "id": "hv28",
+        "word": "Do Not Disturb",
+        "ipa": "/duː nɑːt dɪˈstɝːb/",
+        "meaning": "A door hanger sign requesting privacy from housekeeping staff.",
+        "exampleSentence": "Hang the 'Do Not Disturb' sign on your door handle if you are sleeping.",
+        "translations": {
+          "bn": "বিরক্ত করবেন না (ডু নট ডিস্টার্ব)",
+          "hi": "परेशान न करें",
+          "es": "No molestar",
+          "ar": "رجاءً عدم الإزعاج",
+          "fr": "Ne pas deranger",
+          "de": "Bitte nicht stören"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "he1",
+        "expression": "Could I check in now, please?",
+        "contextNote": "Polite request to start check-in upon arrival.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি কি এখন চেক-ইন করতে পারি?",
+          "hi": "क्या मैं अभी चेक-इन कर सकता हूं?",
+          "es": "¿Podría hacer el registro de entrada ahora, por favor?",
+          "ar": "هل يمكنني تسجيل الوصول الآن، من فضلك؟",
+          "fr": "Puis-je m'enregistrer maintenant, s'il vous plaît?",
+          "de": "Könnte ich bitte jetzt einchecken?"
+        }
+      },
+      {
+        "id": "he2",
+        "expression": "Is breakfast included in my booking?",
+        "contextNote": "Clarifying meal inclusion.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার বুকিংয়ে কি সকালের নাস্তা অন্তর্ভুক্ত?",
+          "hi": "क्या मेरी बुकिंग में नाश्ता शामिल है?",
+          "es": "¿El desayuno está incluido en mi reserva?",
+          "ar": "هل الإفطار مشمول في حجزي؟",
+          "fr": "Le petit-déjeuner est-il inclus dans ma réservation?",
+          "de": "Ist das Frühstück in meiner Buchung enthalten?"
+        }
+      },
+      {
+        "id": "he3",
+        "expression": "What is the password for the Wi-Fi network?",
+        "contextNote": "Asking for internet access details.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ওয়াই-ফাই নেটওয়ার্কের পাসওয়ার্ড কী?",
+          "hi": "वाई-फाई नेटवर्क का पासवर्ड क्या है?",
+          "es": "¿Cuál es la contraseña de la red Wi-Fi?",
+          "ar": "ما هي كلمة المرور لشبكة الواي فاي؟",
+          "fr": "Quel est le mot de passe du réseau Wi-Fi?",
+          "de": "Wie lautet das Passwort für das WLAN-Netzwerk?"
+        }
+      },
+      {
+        "id": "he4",
+        "expression": "Could we have two extra pillows, please?",
+        "contextNote": "Requesting extra bed supplies.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমাদের কি দুটি অতিরিক্ত বালিশ দেওয়া যাবে?",
+          "hi": "क्या हमें दो अतिरिक्त तकिए मिल सकते हैं?",
+          "es": "¿Podríamos tener dos almohadas extra, por favor?",
+          "ar": "هل يمكننا الحصول على وسادتين إضافيتين، من فضلك؟",
+          "fr": "Pourrions-nous avoir deux oreillers supplémentaires, s'il vous plaît?",
+          "de": "Könnten wir bitte zwei zusätzliche Kissen haben?"
+        }
+      },
+      {
+        "id": "he5",
+        "expression": "Excuse me, the air conditioner in room 304 isn't working.",
+        "contextNote": "Reporting a broken room fixture politely.",
+        "politenessLevel": "Polite Assertive",
+        "translations": {
+          "bn": "ক্ষমা করবেন, ৩০৪ নম্বর রুমের এয়ার কন্ডিশনার কাজ করছে না।",
+          "hi": "माफ कीजिए, कमरा 304 का एयर कंडीशनर काम नहीं कर रहा है।",
+          "es": "Disculpe, el aire acondicionado de la habitación 304 no funciona.",
+          "ar": "معذرة، مكيف الهواء في الغرفة 304 لا يعمل.",
+          "fr": "Excusez-moi, le climatiseur de la chambre 304 ne fonctionne pas.",
+          "de": "Entschuldigung, die Klimaanlage in Zimmer 304 funktioniert nicht."
+        }
+      },
+      {
+        "id": "he6",
+        "expression": "Could I arrange a late check-out for 1:00 PM tomorrow?",
+        "contextNote": "Requesting departure time extension.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি কি আগামীকাল বেলা ১টায় দেরিতে চেক-আউটের ব্যবস্থা করতে পারি?",
+          "hi": "क्या मैं कल दोपहर 1:00 बजे देर से चेक-आउट की व्यवस्था कर सकता हूं?",
+          "es": "¿Podría organizar un registro de salida tardío para la 1:00 PM de mañana?",
+          "ar": "هل يمكنني ترتيب تسجيل مغادرة متأخر الساعة 1:00 ظهر غد؟",
+          "fr": "Puis-je organiser un départ tardif pour 13h00 demain?",
+          "de": "Könnte ich bitte einen späten Check-out für morgen 13:00 Uhr vereinbaren?"
+        }
+      },
+      {
+        "id": "he7",
+        "expression": "Could you please store our luggage until our evening flight?",
+        "contextNote": "Asking for bag holding after checkout.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "সন্ধ্যার ফ্লাইটের আগে পর্যন্ত কি আমাদের লগেজগুলো এখানে রাখতে পারবেন?",
+          "hi": "क्या आप कृपया हमारी शाम की उड़ान तक हमारा सामान रख सकते हैं?",
+          "es": "¿Podría guardar nuestro equipaje hasta nuestro vuelo de la noche, por favor?",
+          "ar": "هل يمكنك تخزين أمتعتنا حتى رحلتنا المسائية من فضلك؟",
+          "fr": "Pourriez-vous s'il vous plaît garder nos bagages jusqu'à notre vol du soir?",
+          "de": "Könnten Sie bitte unser Gepäck bis zu unserem Abendflug aufbewahren?"
+        }
+      },
+      {
+        "id": "he8",
+        "expression": "I would like an itemized copy of my bill, please.",
+        "contextNote": "Requesting detailed invoice printout.",
+        "politenessLevel": "Formal Polite",
+        "translations": {
+          "bn": "আমি আমার বিলের বিস্তারিত আইটেমাইজড কপি চাই।",
+          "hi": "मुझे अपने बिल की विस्तृत प्रति चाहिए।",
+          "es": "Me gustaría una copia detallada de mi factura, por favor.",
+          "ar": "أود الحصول على نسخة مفصلة من فواتيري، من فضلك.",
+          "fr": "Je voudrais une copie détaillée de ma facture, s'il vous plaît.",
+          "de": "Ich hätte gerne eine detaillierte Kopie meiner Rechnung, bitte."
+        }
+      },
+      {
+        "id": "he9",
+        "expression": "Could you call a taxi to take us to the airport?",
+        "contextNote": "Requesting transport assistance from front desk.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমাদের বিমানবন্দরে নিয়ে যাওয়ার জন্য কি একটি ট্যাক্সি ডেকে দিতে পারবেন?",
+          "hi": "क्या आप हमें हवाई अड्डे ले जाने के लिए एक टैक्सी बुला सकते हैं?",
+          "es": "¿Podría llamar a un taxi para que nos lleve al aeropuerto?",
+          "ar": "هل يمكنك الاتصال بلسيارة أجرة لتأخذنا إلى المطار؟",
+          "fr": "Pourriez-vous appeler un taxi pour nous emmener à l'aéroport?",
+          "de": "Könnten Sie ein Taxi rufen, das uns zum Flughafen bringt?"
+        }
+      },
+      {
+        "id": "he10",
+        "expression": "Is there an iron and ironing board in the room?",
+        "contextNote": "Inquiring about laundry appliances.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "রুমের ভেতর কি আয়রন ও ইস্ত্রি করার বোর্ড আছে?",
+          "hi": "क्या कमरे में प्रेस और इस्त्री बोर्ड है?",
+          "es": "¿Hay una plancha y una tabla de planchar en la habitación?",
+          "ar": "هل توجد مكواة وطاولة مكواة في الغرفة؟",
+          "fr": "Y a-t-il un fer et une planche à repasser dans la chambre?",
+          "de": "Gibt es ein Bügeleisen und ein Bügelbrett im Zimmer?"
+        }
+      },
+      {
+        "id": "he11",
+        "expression": "Could we move to a quieter room, away from the elevator?",
+        "contextNote": "Requesting room relocation due to noise.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমরা কি লিফট থেকে দূরে একটি শান্ত রুমে যেতে পারি?",
+          "hi": "क्या हम लिफ्ट से दूर किसी शांत कमरे में शिफ्ट हो सकते हैं?",
+          "es": "¿Podríamos cambiarnos a una habitación más tranquila, lejos del ascensor?",
+          "ar": "هل يمكننا الانتقال إلى غرفة أكثر هدوءاً بعيداً عن المصعد؟",
+          "fr": "Pourrions-nous emménager dans une chambre plus calme, loin de l'ascenseur?",
+          "de": "Könnten wir in ein ruhigeres Zimmer abseits des Aufzugs umziehen?"
+        }
+      },
+      {
+        "id": "he12",
+        "expression": "What time does the hotel main entrance close at night?",
+        "contextNote": "Asking about late night access.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "রাতে হোটেলের মূল ফটক কতটায় বন্ধ হয়?",
+          "hi": "रात में होटल का मुख्य द्वार कितने बजे बंद होता है?",
+          "es": "¿A qué hora se cierra la entrada principal del hotel por la noche?",
+          "ar": "في أي وقت يغلق المدخل الرئيسي للفندق ليلاً؟",
+          "fr": "À quelle heure l'entrée principale de l'hôtel ferme-t-elle la nuit?",
+          "de": "Wann schließt der Haupteingang des Hotels nachts?"
+        }
+      },
+      {
+        "id": "he13",
+        "expression": "Could you please schedule a wake-up call for 6:30 AM?",
+        "contextNote": "Arranging morning wake up call.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "সকাল সাড়ে ৬টায় একটি ওয়েইক-আপ কল সিডিউল করে দেবেন?",
+          "hi": "क्या आप सुबह 6:30 बजे के लिए वेक-अप कॉल का समय निर्धारित कर सकते हैं?",
+          "es": "¿Podría programar una llamada de despierto para las 6:30 AM, por favor?",
+          "ar": "هل يمكنك جدولة مكالمة إيقاظ في الساعة 6:30 صباحاً؟",
+          "fr": "Pourriez-vous s'il vous plaît programmer un réveil pour 6h30?",
+          "de": "Könnten Sie bitte einen Weckruf für 6:30 Uhr einrichten?"
+        }
+      },
+      {
+        "id": "he14",
+        "expression": "We would like to request an extra rollaway bed for our room.",
+        "contextNote": "Ordering additional bed for extra guest.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমরা আমাদের রুমের জন্য একটি অতিরিক্ত রোলঅ্যাওয়ে বেড চাই।",
+          "hi": "हम अपने कमरे के लिए एक अतिरिक्त रोलअवे बिस्तर का अनुरोध करना चाहते हैं।",
+          "es": "Nos gustaría solicitar una cama plegable adicional para nuestra habitación.",
+          "ar": "نود طلب سرير إضافي قابل للطي لغرفتنا.",
+          "fr": "Nous aimerions demander un lit d'appoint pliant supplémentaire pour notre chambre.",
+          "de": "Wir möchten ein zusätzliches Zustellbett für unser Zimmer anfordern."
+        }
+      },
+      {
+        "id": "he15",
+        "expression": "Where can I find the nearest ATM or bank currency exchange?",
+        "contextNote": "Asking for local banking instructions.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "কাছাকাছি এটিএম বা ব্যাংক মুদ্রা বিনিময় কেন্দ্র কোথায় পাওয়া যাবে?",
+          "hi": "निकटतम एटीएम या मुद्रा विनिमय केंद्र कहाँ मिलेगा?",
+          "es": "¿Dónde puedo encontrar el ATM o cambio de moneda más cercano?",
+          "ar": "أين يمكنني العثور على أقرب جهاز صراف آلي أو مكتب صرافة؟",
+          "fr": "Où puis-je trouver le distributeur automatique ou le bureau de change le plus proche?",
+          "de": "Wo finde ich den nächsten Geldautomaten oder eine Wechselstube?"
+        }
+      },
+      {
+        "id": "he16",
+        "expression": "Could you explain this charge on my final bill?",
+        "contextNote": "Inquiring about unexpected charges during checkout.",
+        "politenessLevel": "Polite Assertive",
+        "translations": {
+          "bn": "আমার চূড়ান্ত বিলে এই চার্জের বিষয়টি একটু ব্যাখ্যা করবেন?",
+          "hi": "क्या आप मेरे अंतिम बिल पर इस शुल्क को समझा सकते हैं?",
+          "es": "¿Podría explicar este cargo en mi factura final?",
+          "ar": "هل يمكنك توضيح هذا الرسم على فاتورتي النهائية؟",
+          "fr": "Pourriez-vous expliquer ce frais sur ma facture finale?",
+          "de": "Könnten Sie diesen Betrag auf meiner Rechnungsabrechnung erklären?"
+        }
+      },
+      {
+        "id": "he17",
+        "expression": "I have already paid for this reservation online.",
+        "contextNote": "Clarifying advance online payment.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি এই বুকিংয়ের টাকা আগেই অনলাইনে প্রদান করেছি।",
+          "hi": "मैंने इस बुकिंग का भुगतान पहले ही ऑनलाइन कर दिया है।",
+          "es": "Ya pagué esta reserva en línea.",
+          "ar": "لقد دفعت بالفعل مقابل هذا الحجز عبر الإنترنت.",
+          "fr": "J'ai déjà payé cette réservation en ligne.",
+          "de": "Ich habe diese Buchung bereits online bezahlt."
+        }
+      },
+      {
+        "id": "he18",
+        "expression": "Is there a safe box inside the room for personal valuables?",
+        "contextNote": "Checking in-room security amenity.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ব্যক্তিগত মূল্যবান জিনিসের জন্য রুমের ভেতর কি সেফ বক্স আছে?",
+          "hi": "क्या कीमती सामान के लिए कमरे में तिजोरी है?",
+          "es": "¿Hay una caja fuerte en la habitación para objetos de valor?",
+          "ar": "هل توجد خزنة داخل الغرفة للمقتنيات الشخصية القيمة؟",
+          "fr": "Y a-t-il un coffre-fort dans la chambre pour les objets de valeur?",
+          "de": "Gibt es im Zimmer einen Safe für persönliche Wertsachen?"
+        }
+      },
+      {
+        "id": "he19",
+        "expression": "Could we get extra shampoo and soap delivered to room 208?",
+        "contextNote": "Asking for extra toiletries.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "২০৮ নম্বর রুমে কি অতিরিক্ত শ্যাম্পু ও সাবান পৌঁছে দেওয়া যাবে?",
+          "hi": "क्या कमरा 208 में अतिरिक्त शैम्पू और साबुन भेजा जा सकता है?",
+          "es": "¿Podrían entregar champú y jabón extra a la habitación 208?",
+          "ar": "هل يمكننا الحصول على شامبو وصابون إضافي للغرفة 208؟",
+          "fr": "Pourrions-nous avoir du shampoing et du savon supplémentaires à la chambre 208?",
+          "de": "Könnten wir zusätzliches Shampoo und Seife auf Zimmer 208 bekommen?"
+        }
+      },
+      {
+        "id": "he20",
+        "expression": "Does the hotel provide free shuttle transportation to the station?",
+        "contextNote": "Inquiring about hotel transit perks.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "হোটেল কি স্টেশনে বিনামূল্যে শাটল পরিবহন সরবরাহ করে?",
+          "hi": "क्या होटल स्टेशन के लिए मुफ्त शटल परिवहन प्रदान करता है?",
+          "es": "¿El hotel ofrece transporte gratuito en lanzadera a la estación?",
+          "ar": "هل يوفر الفندق خدمة نقل مجانية إلى المحطة؟",
+          "fr": "L'hôtel propose-t-il un service de navette gratuit vers la gare?",
+          "de": "Bietet das Hotel einen kostenlosen Shuttle-Transport zum Bahnhof an?"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "I have a reservation under the name + [Name]",
+        "usageExplanation": "Standard formula for stating your booking upon arriving at reception.",
+        "examples": [
+          {
+            "textEn": "I have a reservation under the name Miller for two nights.",
+            "textBn": "আমার মিলার নামে দুই রাতের জন্য একটি বুকিং আছে।",
+            "translations": {
+              "bn": "আমার মিলার নামে দুই রাতের জন্য একটি বুকিং আছে।",
+              "hi": "मेरे पास दो रातों के लिए मिलर के नाम से एक आरक्षण है।",
+              "es": "Tengo una reserva a nombre de Miller por dos noches.",
+              "ar": "لدي حجز باسم ميلر لمدة ليلتين.",
+              "fr": "J'ai une réservation au nom de Miller pour deux nuits.",
+              "de": "Ich habe eine Reservierung auf den Namen Miller für zwei Nächte."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could I / we have + [Item / Service] + please?",
+        "usageExplanation": "Polite modal structure for asking for extra towels, keycards, or late checkout.",
+        "examples": [
+          {
+            "textEn": "Could we have two extra bath towels, please?",
+            "textBn": "আমাদের কি দুটি অতিরিক্ত তোয়ালে দেওয়া যাবে?",
+            "translations": {
+              "bn": "আমাদের কি দুটি অতিরিক্ত তোয়ালে দেওয়া যাবে?",
+              "hi": "क्या हमें दो अतिरिक्त तौलिए मिल सकते हैं?",
+              "es": "¿Podríamos tener dos toallas de baño extra, por favor?",
+              "ar": "هل يمكننا الحصول على منشفتين إضافيتين، من فضلك؟",
+              "fr": "Pourrions-nous avoir deux serviettes de bain supplémentaires, s'il vous plaît?",
+              "de": "Könnten wir bitte zwei zusätzliche Handtücher haben?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is + [Amenity / Service] + included in + [Room Rate / Booking]?",
+        "usageExplanation": "Asking whether breakfast, Wi-Fi, or parking is free.",
+        "examples": [
+          {
+            "textEn": "Is continental breakfast included in our room rate?",
+            "textBn": "কন্টিনেন্টাল ব্রেকফাস্ট কি আমাদের রুমের ভাড়ায় অন্তর্ভুক্ত?",
+            "translations": {
+              "bn": "কন্টিনেন্টাল ব্রেকফাস্ট কি আমাদের রুমের ভাড়ায় অন্তর্ভুক্ত?",
+              "hi": "क्या महाद्वीपीय नाश्ता हमारे कमरे के किराए में शामिल है?",
+              "es": "¿El desayuno continental está incluido en nuestra tarifa de habitación?",
+              "ar": "هل الإفطار القاري مشمول في سعر غرفتنا؟",
+              "fr": "Le petit-déjeuner continental est-il inclus dans le prix de notre chambre?",
+              "de": "Ist das kontinentale Frühstück in unserem Zimmerpreis enthalten?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Excuse me, the + [Item / Appliance] + in room + [Number] + isn't working.",
+        "usageExplanation": "Polite assertiveness pattern for reporting AC, shower, or TV malfunctions.",
+        "examples": [
+          {
+            "textEn": "Excuse me, the air conditioner in room 405 isn't working.",
+            "textBn": "ক্ষমা করবেন, ৪০৫ নম্বর রুমের এয়ার কন্ডিশনার কাজ করছে না।",
+            "translations": {
+              "bn": "ক্ষমা করবেন, ৪০৫ নম্বর রুমের এয়ার কন্ডিশনার কাজ করছে না।",
+              "hi": "माफ कीजिए, कमरा 405 का एयर कंडीशनर काम नहीं कर रहा है।",
+              "es": "Disculpe, el aire acondicionado de la habitación 405 no funciona.",
+              "ar": "معذرة، مكيف الهواء في الغرفة 405 لا يعمل.",
+              "fr": "Excusez-moi, le climatiseur de la chambre 405 ne fonctionne pas.",
+              "de": "Entschuldigung, die Klimaanlage in Zimmer 405 funktioniert nicht."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could housekeeping send up + [Supplies] + to room + [Number]?",
+        "usageExplanation": "Requesting amenities to be brought upstairs by staff.",
+        "examples": [
+          {
+            "textEn": "Could housekeeping send up an iron to room 210?",
+            "textBn": "হাউসকিপিং কি ২১০ নম্বর রুমে একটি ইস্ত্রি পাঠাতে পারবে?",
+            "translations": {
+              "bn": "হাউসকিপিং কি ২১০ নম্বর রুমে একটি ইস্ত্রি পাঠাতে পারবে?",
+              "hi": "क्या हाउसकीपिंग कमरा 210 में एक प्रेस भेज सकती है?",
+              "es": "¿Podría la camarera de pisos enviar una plancha a la habitación 210?",
+              "ar": "هل يمكن لخدمة الغرف إرسال مكواة إلى الغرفة 210؟",
+              "fr": "Le service d'étage peut-il envoyer un fer à repasser à la chambre 210?",
+              "de": "Könnte der Reinigungsservice ein Bügeleisen auf Zimmer 210 bringen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could I arrange + [Late Check-out / Wake-up Call] + for + [Time]?",
+        "usageExplanation": "Scheduling front desk timing requests.",
+        "examples": [
+          {
+            "textEn": "Could I arrange a wake-up call for 7:00 AM?",
+            "textBn": "আমি কি সকাল ৭টায় ওয়েইক-আপ কলের ব্যবস্থা করতে পারি?",
+            "translations": {
+              "bn": "আমি কি সকাল ৭টায় ওয়েইক-আপ কলের ব্যবস্থা করতে পারি?",
+              "hi": "क्या मैं सुबह 7:00 बजे के लिए वेक-अप कॉल का समय तय कर सकता हूं?",
+              "es": "¿Podría programar una llamada de despierto para las 7:00 AM?",
+              "ar": "هل يمكنني ترتيب مكالمة إيقاظ الساعة 7:00 صباحاً؟",
+              "fr": "Puis-je organiser un réveil pour 7h00?",
+              "de": "Könnte ich bitte einen Weckruf für 7:00 Uhr einrichten?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please store + [Bags / Luggage] + until + [Time]?",
+        "usageExplanation": "Arranging temporary luggage storage at front desk after checkout.",
+        "examples": [
+          {
+            "textEn": "Could you please store our luggage until 5:00 PM?",
+            "textBn": "বিকেল ৫টা পর্যন্ত কি আমাদের লগেজগুলো এখানে রাখতে পারবেন?",
+            "translations": {
+              "bn": "বিকেল ৫টা পর্যন্ত কি আমাদের লগেজগুলো এখানে রাখতে পারবেন?",
+              "hi": "क्या आप शाम 5:00 बजे तक हमारा सामान रख सकते हैं?",
+              "es": "¿Podría guardar nuestro equipaje hasta las 5:00 PM, por favor?",
+              "ar": "هل يمكنك تخزين أمتعتنا حتى الساعة 5:00 مساءً من فضلك؟",
+              "fr": "Pourriez-vous s'il vous plaît garder nos bagages jusqu'à 17h00?",
+              "de": "Könnten Sie bitte unser Gepäck bis 17:00 Uhr aufbewahren?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What time is + [Meal / Service] + served in + [Location]?",
+        "usageExplanation": "Inquiring about hotel operating schedules.",
+        "examples": [
+          {
+            "textEn": "What time is breakfast served in the main restaurant?",
+            "textBn": "মূল রেস্তোরাঁয় সকালের প্রাতরাশ কতটায় পরিবেশন করা হয়?",
+            "translations": {
+              "bn": "মূল রেস্তোরাঁয় সকালের প্রাতরাশ কতটায় পরিবেশন করা হয়?",
+              "hi": "मुख्य रेस्तरां में सुबह का नाश्ता किस समय परोसा जाता है?",
+              "es": "¿A qué hora se sirve el desayuno en el restaurante principal?",
+              "ar": "في أي وقت يُقدم الإفطار في المطعم الرئيسي؟",
+              "fr": "À quelle heure le petit-déjeuner est-il servi dans le restaurant principal?",
+              "de": "Wann wird das Frühstück im Hauptrestaurant serviert?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could I get a room on + [Higher / Quiet Floor] + with + [View]?",
+        "usageExplanation": "Expressing room location preferences during check-in.",
+        "examples": [
+          {
+            "textEn": "Could I get a room on a high floor with a sea view?",
+            "textBn": "আমি কি সমুদ্রের দৃশ্যসহ ওপরের তলার একটি রুম পেতে পারি?",
+            "translations": {
+              "bn": "আমি কি সমুদ্রের দৃশ্যসহ ওপরের তলার একটি রুম পেতে পারি?",
+              "hi": "क्या मुझे समुद्र के दृश्य के साथ ऊंची मंजिल पर कमरा मिल सकता है?",
+              "es": "¿Podría tener una habitación en un piso alto con vista al mar?",
+              "ar": "هل يمكنني الحصول على غرفة في طابق علوي تطل على البحر؟",
+              "fr": "Puis-je avoir une chambre à un étage élevé avec vue sur la mer?",
+              "de": "Könnte ich ein Zimmer auf einer höheren Etage mit Meerblick bekommen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I'd like to order + [Dish / Item] + for room + [Number]",
+        "usageExplanation": "Ordering room service over telephone.",
+        "examples": [
+          {
+            "textEn": "I'd like to order hot coffee and pancakes for room 108.",
+            "textBn": "আমি ১০৮ নম্বর রুমের জন্য গরম কফি ও প্যানকেক অর্ডার করতে চাই।",
+            "translations": {
+              "bn": "আমি ১০৮ নম্বর রুমের জন্য গরম কফি ও প্যানকেক অর্ডার করতে চাই।",
+              "hi": "मैं कमरा 108 के लिए गर्म कॉफी और पैनकेक ऑर्डर करना चाहता हूं।",
+              "es": "Me gustaría pedir café caliente y tortitas para la habitación 108.",
+              "ar": "أود طلب قهوة ساخنة وفطائر للغرفة 108.",
+              "fr": "Je voudrais commander du café chaud et des pancakes pour la chambre 108.",
+              "de": "Ich möchte heißen Kaffee und Pfannkuchen für Zimmer 108 bestellen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you call + [Taxi / Shuttle] + for + [Number] people to + [Destination]?",
+        "usageExplanation": "Asking desk clerk to arrange ground transport.",
+        "examples": [
+          {
+            "textEn": "Could you call a taxi for three people to the museum?",
+            "textBn": "জাদুঘরে যাওয়ার জন্য কি তিনজনের একটি ট্যাক্সি ডেকে দিতে পারবেন?",
+            "translations": {
+              "bn": "জাদুঘরে যাওয়ার জন্য কি তিনজনের একটি ট্যাক্সি ডেকে দিতে পারবেন?",
+              "hi": "क्या आप संग्रहालय जाने के लिए तीन लोगों के लिए टैक्सी बुला सकते हैं?",
+              "es": "¿Podría llamar a un taxi para tres personas para ir al museo?",
+              "ar": "هل يمكنك الاتصال بسيارة أجرة لثلاثة أشخاص إلى المتحف؟",
+              "fr": "Pourriez-vous appeler un taxi pour trois personnes à destination du musée?",
+              "de": "Könnten Sie ein Taxi für drei Personen zum Museum rufen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "We are ready to check out of room + [Number]",
+        "usageExplanation": "Standard opening line for departure at reception counter.",
+        "examples": [
+          {
+            "textEn": "We are ready to check out of room 512.",
+            "textBn": "আমরা ৫১২ নম্বর রুম থেকে চেক-আউট করতে প্রস্তুত।",
+            "translations": {
+              "bn": "আমরা ৫১২ নম্বর রুম থেকে চেক-আউট করতে প্রস্তুত।",
+              "hi": "हम कमरा 512 से चेक-आउट करने के लिए तैयार हैं।",
+              "es": "Estamos listos para hacer el registro de salida de la habitación 512.",
+              "ar": "نحن مستعدون لتسجيل المغادرة من الغرفة 512.",
+              "fr": "Nous sommes prêts à quitter la chambre 512.",
+              "de": "Wir sind bereit, aus Zimmer 512 auszuchecken."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could I get an extra + [Item] + for room + [Number]?",
+        "usageExplanation": "Requesting additional supplies such as blanket or room key.",
+        "examples": [
+          {
+            "textEn": "Could I get an extra blanket for room 204?",
+            "textBn": "২০৪ নম্বর রুমের জন্য কি একটি অতিরিক্ত কম্বল পাওয়া যাবে?",
+            "translations": {
+              "bn": "২০৪ নম্বর রুমের জন্য কি একটি অতিরিক্ত কম্বল পাওয়া যাবে?",
+              "hi": "क्या मुझे कमरा 204 के लिए एक अतिरिक्त कंबल मिल सकता है?",
+              "es": "¿Podría obtener una manta extra para la habitación 204?",
+              "ar": "هل يمكنني الحصول على بطانية إضافية للغرفة 204؟",
+              "fr": "Puis-je avoir une couverture supplémentaire pour la chambre 204?",
+              "de": "Könnte ich eine zusätzliche Decke für Zimmer 204 bekommen?"
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "hsb1",
+        "prompt": "Construct a polite request to check in under your name.",
+        "scrambledChunks": [
+          "I have a reservation",
+          "under the name Rahman",
+          "for three nights,",
+          "please."
+        ],
+        "correctSentence": "I have a reservation under the name Rahman for three nights, please.",
+        "nativeHint": {
+          "bn": "রহমান নামে তিন রাতের জন্য একটি বুকিং আছে।",
+          "hi": "रहमान के नाम पर तीन रातों के लिए मेरा आरक्षण है।",
+          "es": "Tengo una reserva a nombre de Rahman por tres noches.",
+          "ar": "لدي حجز باسم رحمان لمدة ثلاث ليالٍ.",
+          "fr": "J'ai une réservation au nom de Rahman pour trois nuits.",
+          "de": "Ich habe eine Reservierung auf den Namen Rahman für drei Nächte."
+        }
+      },
+      {
+        "id": "hsb2",
+        "prompt": "Ask if breakfast is included in your room booking.",
+        "scrambledChunks": [
+          "Is continental breakfast",
+          "included in",
+          "our room rate,",
+          "please?"
+        ],
+        "correctSentence": "Is continental breakfast included in our room rate, please?",
+        "nativeHint": {
+          "bn": "আমাদের ভাড়ায় কি নাস্তা অন্তর্ভুক্ত?",
+          "hi": "क्या हमारे कमरे के किराए में नाश्ता शामिल है?",
+          "es": "¿El desayuno está incluido en nuestra tarifa?",
+          "ar": "هل الإفطار مشمول في سعر غرفتنا؟",
+          "fr": "Le petit-déjeuner est-il inclus dans notre tarif?",
+          "de": "Ist das Frühstück in unserem Tarif enthalten?"
+        }
+      },
+      {
+        "id": "hsb3",
+        "prompt": "Request two extra bath towels from housekeeping.",
+        "scrambledChunks": [
+          "Could housekeeping",
+          "send up two",
+          "extra bath towels",
+          "to room 402?"
+        ],
+        "correctSentence": "Could housekeeping send up two extra bath towels to room 402?",
+        "nativeHint": {
+          "bn": "৪০২ নম্বর রুমে দুটি তোয়ালে পাঠানো যাবে?",
+          "hi": "क्या हाउसकीपिंग कमरा 402 में दो तौलिए भेज सकती है?",
+          "es": "¿Podría la camarera enviar dos toallas a la habitación 402?",
+          "ar": "هل يمكن لخدمة الغرف إرسال منشفتين للغرفة 402؟",
+          "fr": "Le service d'étage peut-il envoyer deux serviettes à la chambre 402?",
+          "de": "Könnte der Reinigungsservice zwei Handtücher auf Zimmer 402 bringen?"
+        }
+      },
+      {
+        "id": "hsb4",
+        "prompt": "Report that the room air conditioner is not working.",
+        "scrambledChunks": [
+          "The air conditioning",
+          "in room 305",
+          "is not working",
+          "properly."
+        ],
+        "correctSentence": "The air conditioning in room 305 is not working properly.",
+        "nativeHint": {
+          "bn": "৩০৫ নম্বর রুমের এসি ঠিকমত কাজ করছে না।",
+          "hi": "कमरा 305 का एसी ठीक से काम नहीं कर रहा है।",
+          "es": "El aire acondicionado de la habitación 305 no funciona bien.",
+          "ar": "التكييف في الغرفة 305 لا يعمل بشكل صحيح.",
+          "fr": "La climatisation de la chambre 305 ne fonctionne pas correctement.",
+          "de": "Die Klimaanlage in Zimmer 305 funktioniert nicht richtig."
+        }
+      },
+      {
+        "id": "hsb5",
+        "prompt": "Request a late check-out for 1:00 PM tomorrow.",
+        "scrambledChunks": [
+          "Could we arrange",
+          "a late check-out",
+          "until 1:00 PM",
+          "tomorrow?"
+        ],
+        "correctSentence": "Could we arrange a late check-out until 1:00 PM tomorrow?",
+        "nativeHint": {
+          "bn": "আগামীকাল ১টা পর্যন্ত লেট চেকআউটের ব্যবস্থা করা যাবে?",
+          "hi": "क्या हम कल दोपहर 1:00 बजे तक देर से चेक-आउट की व्यवस्था कर सकते हैं?",
+          "es": "¿Podríamos organizar un registro de salida tardío hasta la 1:00 PM de mañana?",
+          "ar": "هل يمكننا ترتيب تسجيل مغادرة متأخر حتى الساعة 1:00 ظهر غد؟",
+          "fr": "Pourrions-nous organiser un départ tardif jusqu'à 13h00 demain?",
+          "de": "Könnten wir einen späten Check-out bis morgen 13:00 Uhr vereinbaren?"
+        }
+      },
+      {
+        "id": "hsb6",
+        "prompt": "Ask front desk to store your luggage after checkout.",
+        "scrambledChunks": [
+          "Could you store",
+          "our luggage here",
+          "until our evening flight",
+          "departs?"
+        ],
+        "correctSentence": "Could you store our luggage here until our evening flight departs?",
+        "nativeHint": {
+          "bn": "সন্ধ্যার ফ্লাইট ছাড়ার আগে পর্যন্ত লগেজগুলো রাখা যাবে?",
+          "hi": "क्या आप शाम की उड़ान तक हमारा सामान यहाँ रख सकते हैं?",
+          "es": "¿Podría guardar nuestro equipaje aquí hasta que salga nuestro vuelo de la noche?",
+          "ar": "هل يمكنك تخزين أمتعتنا هنا حتى تغادر رحلتنا المسائية؟",
+          "fr": "Pourriez-vous garder nos bagages ici jusqu'au départ de notre vol du soir?",
+          "de": "Könnten Sie unser Gepäck hier aufbewahren, bis unser Abendflug abfliegt?"
+        }
+      },
+      {
+        "id": "hsb7",
+        "prompt": "Order hot coffee and toast via room service.",
+        "scrambledChunks": [
+          "I would like to order",
+          "hot coffee and toast",
+          "for room 204,",
+          "please."
+        ],
+        "correctSentence": "I would like to order hot coffee and toast for room 204, please.",
+        "nativeHint": {
+          "bn": "আমি ২০৪ নম্বর রুমের জন্য কফি ও টোস্ট অর্ডার করতে চাই।",
+          "hi": "मैं कमरा 204 के लिए गर्म कॉफी और टोस्ट ऑर्डर करना चाहता हूं।",
+          "es": "Me gustaría pedir café caliente y tostadas para la habitación 204, por favor.",
+          "ar": "أود طلب قهوة ساخنة وتوست للغرفة 204، من فضلك.",
+          "fr": "Je voudrais commander du café chaud et du pain grillé pour la chambre 204, s'il vous plaît.",
+          "de": "Ich möchte heißen Kaffee und Toast für Zimmer 204 bestellen, bitte."
+        }
+      },
+      {
+        "id": "hsb8",
+        "prompt": "Inquire about Wi-Fi login password.",
+        "scrambledChunks": [
+          "What is the password",
+          "to access the hotel",
+          "guest Wi-Fi network,",
+          "please?"
+        ],
+        "correctSentence": "What is the password to access the hotel guest Wi-Fi network, please?",
+        "nativeHint": {
+          "bn": "হোটেলের ওয়াই-ফাই পাসওয়ার্ড কী?",
+          "hi": "होटल के वाई-फाई नेटवर्क का पासवर्ड क्या है?",
+          "es": "¿Cuál es la contraseña para acceder a la red Wi-Fi de huéspedes?",
+          "ar": "ما هي كلمة المرور للوصول إلى شبكة الواي فاي للضيوف؟",
+          "fr": "Quel est le mot de passe pour accéder au réseau Wi-Fi des clients?",
+          "de": "Wie lautet das Passwort für das Gäste-WLAN des Hotels?"
+        }
+      },
+      {
+        "id": "hsb9",
+        "prompt": "Ask for a non-smoking room on a higher floor.",
+        "scrambledChunks": [
+          "Could I request",
+          "a non-smoking room",
+          "on a high floor,",
+          "please?"
+        ],
+        "correctSentence": "Could I request a non-smoking room on a high floor, please?",
+        "nativeHint": {
+          "bn": "উঁচু তলায় ধূমপানমুক্ত রুম কি অনুরোধ করা যাবে?",
+          "hi": "क्या मैं ऊंची मंजिल पर धूम्रपान रहित कमरे का अनुरोध कर सकता हूं?",
+          "es": "¿Podría solicitar una habitación de no fumadores en un piso alto, por favor?",
+          "ar": "هل يمكنني طلب غرفة لغير التدخين في طابق علوي، من فضلك؟",
+          "fr": "Puis-je demander une chambre non-fumeur à un étage élevé, s'il vous plaît?",
+          "de": "Könnte ich bitte ein Nichtraucherzimmer auf einer höheren Etage anfordern?"
+        }
+      },
+      {
+        "id": "hsb10",
+        "prompt": "Request taxi dispatch to the airport.",
+        "scrambledChunks": [
+          "Could front desk",
+          "call a taxi for us",
+          "to go to the airport",
+          "right now?"
+        ],
+        "correctSentence": "Could front desk call a taxi for us to go to the airport right now?",
+        "nativeHint": {
+          "bn": "ফ্রন্ট ডায়াল কি এখন বিমানবন্দরে যাওয়ার জন্য ট্যাক্সি ডাকতে পারবে?",
+          "hi": "क्या फ्रंट डेस्क अभी हवाई अड्डे जाने के लिए हमारे लिए टैक्सी बुला सकता है?",
+          "es": "¿Podría la recepción llamar a un taxi para ir al aeropuerto ahora mismo?",
+          "ar": "هل يمكن لمكتب الاستقبال الاتصال بسيارة أجرة لنا للذهاب إلى المطار الآن؟",
+          "fr": "La réception peut-elle nous appeler un taxi pour aller à l'aéroport dès maintenant?",
+          "de": "Könnte die Rezeption jetzt ein Taxi für uns zum Flughafen rufen?"
+        }
+      },
+      {
+        "id": "hsb11",
+        "prompt": "Ask for an itemized final bill receipt.",
+        "scrambledChunks": [
+          "Could I get",
+          "a printed itemized receipt",
+          "for my room account,",
+          "please?"
+        ],
+        "correctSentence": "Could I get a printed itemized receipt for my room account, please?",
+        "nativeHint": {
+          "bn": "আমি কি প্রিন্ট করা বিস্তারিত রসিদ পেতে পারি?",
+          "hi": "क्या मुझे मेरे कमरे के खाते के लिए एक विस्तृत रसीद मिल सकती है?",
+          "es": "¿Podría obtener un recibo detallado impreso de mi cuenta de habitación?",
+          "ar": "هل يمكنني الحصول على إيصال مفصل مطبوع لحساب غرفتي؟",
+          "fr": "Puis-je avoir un reçu imprimé détaillé pour le compte de ma chambre?",
+          "de": "Könnte ich bitte eine ausgedruckte detaillierte Quittung für mein Zimmerkonto bekommen?"
+        }
+      },
+      {
+        "id": "hsb12",
+        "prompt": "Schedule a morning wake-up telephone call.",
+        "scrambledChunks": [
+          "Could you schedule",
+          "a wake-up call for me",
+          "at 6:30 AM tomorrow",
+          "morning?"
+        ],
+        "correctSentence": "Could you schedule a wake-up call for me at 6:30 AM tomorrow morning?",
+        "nativeHint": {
+          "bn": "কাল সকাল সাড়ে ৬টায় ওয়েইক-আপ কল দেবেন?",
+          "hi": "क्या आप कल सुबह 6:30 बजे मेरे लिए वेक-अप कॉल तय कर सकते हैं?",
+          "es": "¿Podría programar una llamada de despierto para mí a las 6:30 AM mañana por la mañana?",
+          "ar": "هل يمكنك جدولة مكالمة إيقاظ لي في الساعة 6:30 صباح غد؟",
+          "fr": "Pourriez-vous programmer un réveil pour moi à 6h30 demain matin?",
+          "de": "Könnten Sie bitte morgen früh um 6:30 Uhr einen Weckruf für mich einrichten?"
+        }
+      },
+      {
+        "id": "hsb13",
+        "prompt": "Inquire about fitness center operating hours.",
+        "scrambledChunks": [
+          "What are the opening hours",
+          "for the gym and swimming pool",
+          "located on the third floor",
+          "today?"
+        ],
+        "correctSentence": "What are the opening hours for the gym and swimming pool located on the third floor today?",
+        "nativeHint": {
+          "bn": "আজ সুইমিং পুল এবং জিমের সময়সূচী কত?",
+          "hi": "आज तीसरी मंजिल पर जिम और स्विमिंग पूल का समय क्या है?",
+          "es": "¿Cuáles son los horarios de apertura del gimnasio y la piscina del tercer piso hoy?",
+          "ar": "ما هي ساعات فتح الصالة الرياضية وحمام السباحة في الطابق الثالث اليوم؟",
+          "fr": "Quels sont les horaires d'ouverture de la salle de sport et de la piscine situées au troisième étage aujourd'hui?",
+          "de": "Wie sind heute die Öffnungszeiten für das Fitnessstudio und den Pool im dritten Stock?"
+        }
+      },
+      {
+        "id": "hsb14",
+        "prompt": "Ask for an extra room key card for family.",
+        "scrambledChunks": [
+          "Could I have",
+          "an extra keycard",
+          "for my spouse,",
+          "please?"
+        ],
+        "correctSentence": "Could I have an extra keycard for my spouse, please?",
+        "nativeHint": {
+          "bn": "আমার স্ত্রীর জন্য অতিরিক্ত চাবি কার্ড পাওয়া যাবে?",
+          "hi": "क्या मुझे अपने जीवनसाथी के लिए एक अतिरिक्त कुंजी कार्ड मिल सकता है?",
+          "es": "¿Podría tener una tarjeta llave extra para mi cónyuge, por favor?",
+          "ar": "هل يمكنني الحصول على بطاقة مفتاح إضافية لزوجتي، من فضلك؟",
+          "fr": "Puis-je avoir une carte-clé supplémentaire pour mon conjoint, s'il vous plaît?",
+          "de": "Könnte ich bitte eine zusätzliche Schlüsselkarte für meinen Ehepartner haben?"
+        }
+      },
+      {
+        "id": "hsb15",
+        "prompt": "Report hot water plumbing issue in room bathroom.",
+        "scrambledChunks": [
+          "There is no hot water",
+          "in the bathroom shower",
+          "of room 510",
+          "this morning."
+        ],
+        "correctSentence": "There is no hot water in the bathroom shower of room 510 this morning.",
+        "nativeHint": {
+          "bn": "আজ সকালে ৫১০ নম্বর রুমের ঝরনায় গরম পানি নেই।",
+          "hi": "आज सुबह कमरा 510 के शावर में गर्म पानी नहीं है।",
+          "es": "No hay agua caliente en la ducha del baño de la habitación 510 esta mañana.",
+          "ar": "لا يوجد ماء ساخن في دش الحمام في الغرفة 510 هذا الصباح.",
+          "fr": "Il n'y a pas d'eau chaude dans la douche de la chambre 510 ce matin.",
+          "de": "Heute Morgen gibt es kein heißes Wasser in der Dusche von Zimmer 510."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["cold", "clean", "working"],
+        "patternReference": "There is no + [Item] + in + [Location]"
+      },
+      {
+        "id": "hsb16",
+        "prompt": "Ask the concierge for a nearby seafood restaurant recommendation.",
+        "scrambledChunks": [
+          "Could you recommend",
+          "a good local seafood",
+          "restaurant nearby?"
+        ],
+        "correctSentence": "Could you recommend a good local seafood restaurant nearby?",
+        "nativeHint": {
+          "bn": "কাছাকাছি ভালো কোনো সামুদ্রিক খাবারের রেস্তোরাঁ সাজেস্ট করতে পারেন?",
+          "hi": "क्या आप पास में किसी अच्छे स्थानीय समुद्री भोजन रेस्तरां की सिफारिश कर सकते हैं?",
+          "es": "¿Podría recomendar un buen restaurante de mariscos local cerca?",
+          "ar": "هل يمكنك التوصية بمطعم مأكولات بحرية محلي جيد قريب؟",
+          "fr": "Pourriez-vous recommander un bon restaurant de fruits de mer à proximité ?",
+          "de": "Könnten Sie ein gutes lokales Fischrestaurant in der Nähe empfehlen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["food", "hotel", "find"],
+        "patternReference": "Could you recommend a + [Adjective] + [Place] + nearby?"
+      },
+      {
+        "id": "hsb17",
+        "prompt": "Request an iron and ironing board sent to your room.",
+        "scrambledChunks": [
+          "We would like to request",
+          "an iron and ironing board",
+          "sent to our room."
+        ],
+        "correctSentence": "We would like to request an iron and ironing board sent to our room.",
+        "nativeHint": {
+          "bn": "আমাদের রুমে একটি ইস্ত্রি এবং ইস্ত্রি বোর্ড পাঠানোর অনুরোধ করতে চাই।",
+          "hi": "हम अपने कमरे में एक इस्त्री और इस्त्री बोर्ड भेजने का अनुरोध करना चाहते हैं।",
+          "es": "Nos gustaría solicitar que envíen una plancha y una tabla de planchar a nuestra habitación.",
+          "ar": "نود طلب إرسال مكواة وطاولة كي إلى غرفتنا.",
+          "fr": "Nous aimerions demander qu'un fer et une planche à repasser soient envoyés dans notre chambre.",
+          "de": "Wir möchten darum bitten, dass ein Bügeleisen und ein Bügelbrett auf unser Zimmer gebracht werden."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["towel", "desk", "bring"],
+        "patternReference": "We would like to request + [Items] + sent to + [Location]"
+      },
+      {
+        "id": "hsb18",
+        "prompt": "Ask about early morning airport shuttle availability.",
+        "scrambledChunks": [
+          "Is there an airport",
+          "shuttle service available",
+          "early tomorrow morning?"
+        ],
+        "correctSentence": "Is there an airport shuttle service available early tomorrow morning?",
+        "nativeHint": {
+          "bn": "কাল খুব সকালে কি কোনো এয়ারপোর্ট শাটল সার্ভিস পাওয়া যাবে?",
+          "hi": "क्या कल सुबह जल्दी कोई एयरपोर्ट शटल सेवा उपलब्ध है?",
+          "es": "¿Hay un servicio de transporte al aeropuerto disponible mañana temprano?",
+          "ar": "هل تتوفر خدمة نقل مكوكية إلى المطار في الصباح الباكر غداً؟",
+          "fr": "Y a-t-il une navette pour l'aéroport disponible tôt demain matin ?",
+          "de": "Gibt es morgen früh einen Flughafen-Shuttle-Service?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["bus", "taxi", "car"],
+        "patternReference": "Is there a + [Service] + available + [Time]?"
+      },
+      {
+        "id": "hsb19",
+        "prompt": "Request bellhop assistance carrying bags to the lobby.",
+        "scrambledChunks": [
+          "Could someone please help",
+          "carry our luggage down",
+          "to the lobby?"
+        ],
+        "correctSentence": "Could someone please help carry our luggage down to the lobby?",
+        "nativeHint": {
+          "bn": "লবিতে আমাদের লাগেজ নামিয়ে নিতে কেউ কি সাহায্য করতে পারবেন?",
+          "hi": "क्या कोई हमारा सामान नीचे लॉबी में ले जाने में मदद कर सकता है?",
+          "es": "¿Podría alguien ayudar a bajar nuestro equipaje al vestíbulo, por favor?",
+          "ar": "هل يمكن لأحد المساعدة في نقل أمتعتنا إلى الردهة من فضلك؟",
+          "fr": "Quelqu'un pourrait-il nous aider à descendre nos bagages dans le hall ?",
+          "de": "Könnte bitte jemand helfen, unser Gepäck in die Lobby hinunterzutragen?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["bags", "take", "elevator"],
+        "patternReference": "Could someone please help + [Verb] + [Item] + to + [Location]?"
+      },
+      {
+        "id": "hsb20",
+        "prompt": "Politely dispute minibar charges on final checkout bill.",
+        "scrambledChunks": [
+          "Could you please check",
+          "the minibar charges because",
+          "we did not consume anything?"
+        ],
+        "correctSentence": "Could you please check the minibar charges because we did not consume anything?",
+        "nativeHint": {
+          "bn": "আমরা মিনিবার থেকে কিছু নিইনি, অনুগ্রহ করে চার্জগুলো চেক করবেন কি?",
+          "hi": "क्या आप कृपया मिनीबार शुल्क की जांच कर सकते हैं क्योंकि हमने कुछ भी उपयोग नहीं किया है?",
+          "es": "¿Podría revisar los cargos del minibar porque no hemos consumido nada?",
+          "ar": "هل يمكنك التحقق من رسوم الميني بار لأننا لم نستهلك أي شيء؟",
+          "fr": "Pourriez-vous vérifier les frais du minibar car nous n'avons rien consommé ?",
+          "de": "Könnten Sie bitte die Minibar-Gebühren überprüfen, da wir nichts verbraucht haben?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["bill", "drink", "wrong"],
+        "patternReference": "Could you please check + [Item] + because + [Reason]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "hd1",
+        "contextTitle": "Check-in at Reception",
+        "lines": [
+          {
+            "speaker": "Receptionist",
+            "textEn": "Good afternoon! Welcome to Grand Horizon Hotel. How can I help you today?",
+            "translations": {
+              "bn": "শুভ অপরাহ্ন! গ্র্যান্ড হরাইজন হোটেলে স্বাগতম। আজ আপনাকে কীভাবে সাহায্য করতে পারি?",
+              "hi": "अपराह्न शुभ! ग्रैंड होराइजन होटल में आपका स्वागत है। आज मैं आपकी क्या मदद कर सकता हूं?",
+              "es": "¡Buenas tardes! Bienvenido al Grand Horizon Hotel. ¿Cómo puedo ayudarle hoy?",
+              "ar": "مساء الخير! مرحباً بكم في فندق غراند هورايزون. كيف يمكنني مساعدتك اليوم؟",
+              "fr": "Bonjour! Bienvenue à l'hôtel Grand Horizon. Comment puis-je vous aider aujourd'hui?",
+              "de": "Guten Tag! Willkommen im Grand Horizon Hotel. Wie kann ich Ihnen heute helfen?"
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Hello! I have a reservation under the name Rahman for three nights.",
+            "translations": {
+              "bn": "হ্যালো! রহমান নামে তিন রাতের জন্য আমার একটি বুকিং আছে।",
+              "hi": "नमस्ते! रहमान के नाम पर तीन रातों के लिए मेरा आरक्षण है।",
+              "es": "¡Hola! Tengo una reserva a nombre de Rahman por tres noches.",
+              "ar": "مرحباً! لدي حجز باسم رحمان لمدة ثلاث ليالٍ.",
+              "fr": "Bonjour! J'ai une réservation au nom de Rahman pour trois nuits.",
+              "de": "Hallo! Ich habe eine Reservierung auf den Namen Rahman für drei Nächte."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Certainly! May I please see your passport and credit card for the security deposit?",
+            "translations": {
+              "bn": "অবশ্যই! জামানতের জন্য আমি কি আপনার পাসপোর্ট ও ক্রেডিট কার্ডটি দেখতে পারি?",
+              "hi": "निश्चित रूप से! क्या मैं सुरक्षा जमा के लिए आपका पासपोर्ट और क्रेडिट कार्ड देख सकता हूं?",
+              "es": "¡Por supuesto! ¿Puedo ver su pasaporte y tarjeta de crédito para el depósito de garantía?",
+              "ar": "بالتأكيد! هل يمكنني رؤية جواز سفرك وبطاقتك الائتمانية لوديعة التأمين؟",
+              "fr": "Certainement! Puis-je voir votre passeport et votre carte de crédit pour la caution?",
+              "de": "Sicher! Kann ich bitte Ihren Reisepass und Ihre Kreditkarte für die Kaution sehen?"
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Here you go. Could we request a non-smoking room on a higher floor?",
+            "translations": {
+              "bn": "এই যে নিন। আমরা কি উঁচু তলার একটি ধূমপানমুক্ত রুম অনুরোধ করতে পারি?",
+              "hi": "यह लीजिए। क्या हम ऊंची मंजिल पर धूम्रपान रहित कमरे का अनुरोध कर सकते हैं?",
+              "es": "Aquí tiene. ¿Podríamos solicitar una habitación de no fumadores en un piso alto?",
+              "ar": "تفضل. هل يمكننا طلب غرفة لغير التدخين في طابق علوي؟",
+              "fr": "Voilà. Pourrions-nous demander une chambre non-fumeur à un étage élevé?",
+              "de": "Hier bitte. Könnten wir ein Nichtraucherzimmer auf einer höheren Etage anfordern?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Yes! Room 512 is available on the 5th floor. Here is your keycard.",
+            "translations": {
+              "bn": "হ্যাঁ! ৫ম তলায় ৫১২ নম্বর রুম খালি আছে। এই নিন আপনার চাবি কার্ড।",
+              "hi": "हाँ! 5वीं मंजिल पर कमरा 512 उपलब्ध है। यह आपका कुंजी कार्ड है।",
+              "es": "¡Sí! La habitación 512 está disponible en el 5º piso. Aquí está su tarjeta llave.",
+              "ar": "نعم! الغرفة 512 متاحة في الطابق الخامس. إليك بطاقة المفتاح الخاص بك.",
+              "fr": "Oui! La chambre 512 est disponible au 5ème étage. Voici votre carte-clé.",
+              "de": "Ja! Zimmer 512 ist im 5. Stock verfügbar. Hier ist Ihre Schlüsselkarte."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "hd2",
+        "contextTitle": "Inquiring About Amenities",
+        "lines": [
+          {
+            "speaker": "Guest",
+            "textEn": "Excuse me, what time is breakfast served in the dining hall tomorrow?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আগামীকাল ডাইনিং হলে নাস্তা কতটায় পরিবেশন করা হবে?",
+              "hi": "माफ कीजिए, कल डाइनिंग हॉल में नाश्ता कितने बजे परोसा जाएगा?",
+              "es": "Disculpe, ¿a qué hora se sirve el desayuno en el comedor mañana?",
+              "ar": "معذرة، في أي وقت يُقدم الإفطار في صالة الطعام غداً؟",
+              "fr": "Excusez-moi, à quelle heure le petit-déjeuner est-il servi dans la salle à manger demain?",
+              "de": "Entschuldigung, um wie viel Uhr wird morgen das Frühstück im Speisesaal serviert?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Breakfast buffet is served daily from 6:30 AM to 10:30 AM on the 1st floor.",
+            "translations": {
+              "bn": "প্রতিদিন সকাল সাড়ে ৬টা থেকে ১০টা ৩০ মিনিট পর্যন্ত ১ম তলায় বুফে নাস্তা পরিবেশন করা হয়।",
+              "hi": "नाश्ता बफे प्रतिदिन सुबह 6:30 से 10:30 बजे तक पहली मंजिल पर परोसा जाता है।",
+              "es": "El desayuno bufé se sirve diariamente de 6:30 AM a 10:30 AM en el primer piso.",
+              "ar": "يُقدم بوفيه الإفطار يومياً من الساعة 6:30 صباحاً حتى 10:30 صباحاً في الطابق الأول.",
+              "fr": "Le buffet du petit-déjeuner est servi tous les jours de 6h30 à 10h30 au 1er étage.",
+              "de": "Das Frühstücksbuffet wird täglich von 6:30 bis 10:30 Uhr im 1. Stock serviert."
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Great! And what is the Wi-Fi password for guests?",
+            "translations": {
+              "bn": "চমৎকার! আর অতিথিদের ওয়াই-ফাই পাসওয়ার্ড কী?",
+              "hi": "बहुत बढ़िया! और मेहमानों के लिए वाई-फाई पासवर्ड क्या है?",
+              "es": "¡Genial! ¿Y cuál es la contraseña de Wi-Fi para huéspedes?",
+              "ar": "رائع! وما هي كلمة مرور الواي فاي للضيوف؟",
+              "fr": "Super! Et quel est le mot de passe Wi-Fi pour les clients?",
+              "de": "Toll! Und wie lautet das WLAN-Passwort für Gäste?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "The network is 'GrandGuest' and the password is on your keycard jacket.",
+            "translations": {
+              "bn": "নেটওয়ার্কটি হলো 'GrandGuest' এবং পাসওয়ার্ডটি আপনার কি-কার্ডের কাভারে দেওয়া আছে।",
+              "hi": "नेटवर्क 'GrandGuest' है और पासवर्ड आपके की-कार्ड कवर पर है।",
+              "es": "La red es 'GrandGuest' y la contraseña está en la funda de su tarjeta llave.",
+              "ar": "الشبكة هي 'GrandGuest' وكلمة المرور موجودة غلاف بطاقة المفتاح.",
+              "fr": "Le réseau est 'GrandGuest' et le mot de passe est sur la pochette de votre carte-clé.",
+              "de": "Das Netzwerk heißt 'GrandGuest' und das Passwort steht auf der Hülle Ihrer Schlüsselkarte."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "hd3",
+        "contextTitle": "Requesting Housekeeping Supplies",
+        "lines": [
+          {
+            "speaker": "Guest",
+            "textEn": "Hello, front desk? Could housekeeping please bring extra bath towels to room 512?",
+            "translations": {
+              "bn": "হ্যালো, ফ্রন্ট ডেক্স? হাউসকিপিং কি ৫১২ নম্বর রুমে অতিরিক্ত তোয়ালে নিয়ে আসতে পারবে?",
+              "hi": "हेलो, फ्रंट डेस्क? क्या हाउसकीपिंग कमरा 512 में अतिरिक्त तौलिए ला सकती है?",
+              "es": "Hola, ¿recepción? ¿Podría la camarera llevar toallas de baño extra a la habitación 512?",
+              "ar": "مرحباً، مكتب الاستقبال؟ هل يمكن لخدمة الغرف إحضار مناشف إضافية إلى الغرفة 512؟",
+              "fr": "Bonjour, la réception? Le service d'étage peut-il apporter des serviettes supplémentaires à la chambre 512?",
+              "de": "Hallo, Rezeption? Könnte der Reinigungsservice bitte zusätzliche Handtücher auf Zimmer 512 bringen?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Of course! How many towels do you need?",
+            "translations": {
+              "bn": "অবশ্যই! আপনার কয়টি তোয়ালে লাগবে?",
+              "hi": "बिल्कुल! आपको कितने तौलियों की आवश्यकता है?",
+              "es": "¡Por supuesto! ¿Cuántas toallas necesita?",
+              "ar": "بالتأكيد! كم منشفة تحتاج؟",
+              "fr": "Bien sûr! De combien de serviettes avez-vous besoin?",
+              "de": "Natürlich! Wie viele Handtücher benötigen Sie?"
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Two bath towels and an extra set of toiletries, please.",
+            "textBn": "দয়া করে দুটি তোয়ালে এবং একটি অতিরিক্ত প্রসাধন সামগ্রী সেট দিন।",
+            "translations": {
+              "bn": "দয়া করে দুটি তোয়ালে এবং একটি অতিরিক্ত প্রসাধন সামগ্রী সেট দিন।",
+              "hi": "कृपया दो तौलिए और प्रसाधन सामग्री का एक अतिरिक्त सेट।",
+              "es": "Dos toallas de baño y un juego extra de artículos de aseo, por favor.",
+              "ar": "منشفتان ومجموعة إضافية من أدوات العناية الشخصية، من فضلك.",
+              "fr": "Deux serviettes de bain et un ensemble supplémentaire d'articles de toilette, s'il vous plaît.",
+              "de": "Zwei Handtücher und ein zusätzliches Set Pflegeprodukte, bitte."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "We will have housekeeper bring those up within 10 minutes.",
+            "translations": {
+              "bn": "হাউসকিপার ১০ মিনিটের মধ্যে সেগুলো ওপরে পৌঁছে দেবেন।",
+              "hi": "हाउसकीपर 10 मिनट के भीतर उन्हें ऊपर पहुँचा देगा।",
+              "es": "La camarera de pisos los llevará en 10 minutos.",
+              "ar": "سيقوم موظف خدمة الغرف بإحضارها خلال 10 دقائق.",
+              "fr": "La gouvernante les apportera dans les 10 minutes.",
+              "de": "Der Reinigungsservice wird diese innerhalb von 10 Minuten nach oben bringen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "hd4",
+        "contextTitle": "Reporting Room Issue",
+        "lines": [
+          {
+            "speaker": "Guest",
+            "textEn": "Good evening. The air conditioning unit in room 512 is making noise and not cooling.",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা। ৫১২ নম্বর রুমের এসি শব্দ করছে এবং ঠান্ডা করছে না।",
+              "hi": "शुभ संध्या। कमरा 512 का एयर कंडीशनर शोर कर रहा है और ठंडा नहीं हो रहा है।",
+              "es": "Buenas noches. El aire acondicionado de la habitación 512 hace ruido y no enfría.",
+              "ar": "مساء الخير. وحدة تكييف الهواء في الغرفة 512 تُصدر ضوضاء ولا تبرد.",
+              "fr": "Bonsoir. Le climatiseur de la chambre 512 fait du bruit et ne refroidit pas.",
+              "de": "Guten Abend. Die Klimaanlage in Zimmer 512 macht Geräusche und kühlt nicht."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "I am so sorry for the inconvenience! I will dispatch maintenance immediately.",
+            "translations": {
+              "bn": "সাময়িক অসুবিধার জন্য অত্যন্ত দুঃখিত! আমি এখনই মেইনটেন্যান্স টিমকে পাঠাচ্ছি।",
+              "hi": "असुविधा के लिए मुझे खेद है! मैं तुरंत रखरखाव टीम भेज रहा हूं।",
+              "es": "¡Siento mucho la molestia! Enviaré a mantenimiento de inmediato.",
+              "ar": "أنا آسف جداً لهذا الإزعاج! سأرسل فريق الصيانة على الفور.",
+              "fr": "Je suis désolé pour le désagrément! Je vais envoyer la maintenance immédiatement.",
+              "de": "Es tut mir leid für die Unannehmlichkeiten! Ich werde sofort den Wartungsdienst schicken."
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Thank you. If it cannot be fixed, can we switch to another room?",
+            "translations": {
+              "bn": "ধন্যবাদ। এটি ঠিক না হলে আমরা কি অন্য রুমে পরিবর্তন হতে পারি?",
+              "hi": "धन्यवाद। यदि यह ठीक नहीं हो सकता है, तो क्या हम दूसरे कमरे में शिफ्ट हो सकते हैं?",
+              "es": "Gracias. Si no se puede arreglar, ¿podemos cambiarnos a otra habitación?",
+              "ar": "شكراً لك. إذا تعذر إصلاحها، هل يمكننا الانتقال إلى غرفة أخرى؟",
+              "fr": "Merci. Si cela ne peut pas être réparé, pouvons-nous changer de chambre?",
+              "de": "Vielen Dank. Falls es nicht repariert werden kann, können wir in ein anderes Zimmer umziehen?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Absolutely! If technician cannot resolve it quickly, we will upgrade your room.",
+            "translations": {
+              "bn": "অবশ্যই! টেকনিশিয়ান দ্রুত সমাধান করতে না পারলে আমরা আপনার রুমটি আপগ্রেড করে দেব।",
+              "hi": "बिल्कुल! यदि तकनीशियन इसे जल्दी हल नहीं कर सकता है, तो हम आपका कमरा अपग्रेड कर देंगे।",
+              "es": "¡Absolutamente! Si el técnico no puede resolverlo rápidamente, le mejoraremos la habitación.",
+              "ar": "بالتأكيد! إذا تعذر على الفني حلها بسرعة، سنقوم بترقية غرفتك.",
+              "fr": "Absolument! Si le technicien ne peut pas le résoudre rapidement, nous surclasserons votre chambre.",
+              "de": "Absolut! Wenn der Techniker es nicht schnell beheben kann, werden wir Ihr Zimmer upgraden."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "hd5",
+        "contextTitle": "Ordering Room Service",
+        "lines": [
+          {
+            "speaker": "Room Service",
+            "textEn": "Room Service department, this is David speaking. How may I fulfill your order?",
+            "translations": {
+              "bn": "রুম সার্ভিস বিভাগ, ডেভিড বলছি। আপনার কি খাবার লাগবে?",
+              "hi": "रूम सर्विस विभाग, मैं डेव बोल रहा हूं। आपका ऑर्डर क्या है?",
+              "es": "Servicio de habitaciones, habla David. ¿Cómo puedo atender su pedido?",
+              "ar": "قسم خدمة الغرف، معك ديفيد. كيف يمكنني تلبية طلبك؟",
+              "fr": "Service en chambre, David à l'appareil. Comment puis-je prendre votre commande?",
+              "de": "Zimmerservice, hier spricht David. Wie kann ich Ihre Bestellung entgegennehmen?"
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "I would like to order one grilled chicken sandwich and an orange juice for room 512.",
+            "translations": {
+              "bn": "আমি ৫১২ নম্বর রুমের জন্য একটি গ্রিল্ড চিকেন স্যান্ডউইচ এবং একটি অরেঞ্জ জুস অর্ডার করতে চাই।",
+              "hi": "मैं कमरा 512 के लिए एक ग्रिल्ड चिकन सैंडविच और एक ऑरेंज जूस ऑर्डर करना चाहता हूं।",
+              "es": "Me gustaría pedir un sándwich de pollo a la plancha y un jugo de naranja para la habitación 512.",
+              "ar": "أود طلب شطيرة دجاج مشوي وعصير برتقال للغرفة 512.",
+              "fr": "Je voudrais commander un sandwich au poulet grillé et un jus d'orange pour la chambre 512.",
+              "de": "Ich möchte ein gegrilltes Hähnchen-Sandwich und einen Orangensaft für Zimmer 512 bestellen."
+            }
+          },
+          {
+            "speaker": "Room Service",
+            "textEn": "Would you like french fries or side salad with your sandwich?",
+            "translations": {
+              "bn": "স্যান্ডউইচের সাথে আপনি কি ফ্রেঞ্চ ফ্রাই নাকি সাইড স্যালাড চান?",
+              "hi": "क्या आप अपने सैंडविच के साथ फ्रेंच फ्राइज या साइड सलाद लेना पसंद करेंगे?",
+              "es": "¿Desea papas fritas o ensalada como acompañamiento?",
+              "ar": "هل ترغب في بطاطس مقلية أم سلطة جانبية مع الشطيرة؟",
+              "fr": "Souhaitez-vous des frites ou une salade en accompagnement?",
+              "de": "Möchten Sie Pommes Frites oder einen Beilagensalat zu Ihrem Sandwich?"
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "French fries, please. How long will delivery take?",
+            "translations": {
+              "bn": "ফ্রেঞ্চ ফ্রাই দিন। আসতে কত সময় লাগবে?",
+              "hi": "फ्रेंच फ्राइज, कृपया। डिलीवरी में कितना समय लगेगा?",
+              "es": "Papas fritas, por favor. ¿Cuánto tardará la entrega?",
+              "ar": "بطاطس مقلية من فضلك. كم من الوقت سيستغرق التوصيل؟",
+              "fr": "Des frites, s'il vous plaît. Combien de temps prendra la livraison?",
+              "de": "Pommes Frites, bitte. Wie lange dauert die Lieferung?"
+            }
+          },
+          {
+            "speaker": "Room Service",
+            "textEn": "Your meal will be served in approximately 25 minutes. It will be charged to your room bill.",
+            "translations": {
+              "bn": "আপনার খাবার প্রায় ২৫ মিনিটের মধ্যে পৌঁছে যাবে। এটি আপনার রুমের বিলে যোগ করা হবে।",
+              "hi": "आपका भोजन लगभग 25 मिनट में परोस दिया जाएगा। इसका शुल्क आपके कमरे के बिल में जोड़ा जाएगा।",
+              "es": "Su comida se servirá en unos 25 minutos. Se cargará a la cuenta de su habitación.",
+              "ar": "سيتم تقديم وجبتك خلال 25 دقيقة تقريباً. سيتم تحميلها على فاتورة غرفتك.",
+              "fr": "Votre repas sera servi dans environ 25 minutes. Il sera facturé sur votre chambre.",
+              "de": "Ihre Mahlzeit wird in etwa 25 Minuten serviert. Es wird auf Ihre Zimmerrechnung gesetzt."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "hd6",
+        "contextTitle": "Requesting Late Check-out",
+        "lines": [
+          {
+            "speaker": "Guest",
+            "textEn": "Good morning. My flight leaves late tonight. Could I arrange a late check-out?",
+            "translations": {
+              "bn": "শুভ সকাল। আমার ফ্লাইট আজকে অনেক দেরিতে। আমি কি দেরিতে চেক-আউটের ব্যবস্থা করতে পারি?",
+              "hi": "शुभ प्रभात। मेरी उड़ान आज रात देर से है। क्या मैं देर से चेक-आउट का अनुरोध कर सकता हूं?",
+              "es": "Buenos días. Mi vuelo sale tarde esta noche. ¿Podría organizar una salida tardía?",
+              "ar": "صباح الخير. رحلتي تغادر في وقت متأخر من الليلة. هل يمكنني ترتيب تسجيل مغادرة متأخر؟",
+              "fr": "Bonjour. Mon vol part tard ce soir. Puis-je organiser un départ tardif?",
+              "de": "Guten Morgen. Mein Flug geht heute Abend spät. Könnte ich einen späten Check-out vereinbaren?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Standard check-out is 11:00 AM. We can extend your stay until 1:00 PM free of charge.",
+            "translations": {
+              "bn": "সাধারণ চেক-আউট বেলা ১১টা। আমরা বিনামূল্যে বেলা ১টা পর্যন্ত আপনার থাকার মেয়াদ বাড়াতে পারি।",
+              "hi": "मानक चेक-आउट सुबह 11:00 बजे है। हम मुफ्त में दोपहर 1:00 बजे तक आपका समय बढ़ा सकते हैं।",
+              "es": "La Salida estándar es a las 11:00 AM. Podemos extender su estancia hasta la 1:00 PM sin cargo.",
+              "ar": "تسجيل المغادرة القياسي هو 11:00 صباحاً. يمكننا تمديد إقامتك حتى 1:00 ظهر مجاناً.",
+              "fr": "Le départ standard est à 11h00. Nous pouvons prolonger votre séjour jusqu'à 13h00 gratuitement.",
+              "de": "Der reguläre Check-out ist um 11:00 Uhr. Wir können Ihren Aufenthalt kostenlos bis 13:00 Uhr verlängern."
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "That is wonderful! Can we store our bags at the hotel after 1:00 PM?",
+            "translations": {
+              "bn": "দারুণ! দুপুর ১টার পর কি আমরা আমাদের ব্যাগগুলো হোটেলে জমা রাখতে পারব?",
+              "hi": "यह बहुत बढ़िया है! क्या हम दोपहर 1:00 बजे के बाद होटल में अपना सामान जमा कर सकते हैं?",
+              "es": "¡Eso es maravilloso! ¿Podemos guardar nuestras maletas en el hotel después de la 1:00 PM?",
+              "ar": "هذا رائع! هل يمكننا تخزين حقائبنا في الفندق بعد الساعة 1:00 ظهراً؟",
+              "fr": "C'est merveilleux! Pouvons-nous laisser nos bagages à l'hôtel après 13h00?",
+              "de": "Das ist wunderbar! Können wir unsere Taschen nach 13:00 Uhr im Hotel aufbewahren?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Yes, our concierge will tag your luggage and store it safely until you return.",
+            "translations": {
+              "bn": "হ্যাঁ, আমাদের কনসিয়ার্জ আপনার লগেজে ট্যাগ লাগিয়ে নিরাপদে জমা রাখবে।",
+              "hi": "हाँ, हमारा कंसीयर्ज आपके सामान पर टैग लगाएगा और आपके लौटने तक सुरक्षित रखेगा।",
+              "es": "Sí, nuestro conserje etiquetará su equipaje y lo guardará de forma segura hasta que regrese.",
+              "ar": "نعم، سيقوم الكونسيرج بوضع علامة على أمتعتك وتخزينها بآمان حتى عودتك.",
+              "fr": "Oui, notre concierge étiquettera vos bagages et les gardera en sécurité jusqu'à votre retour.",
+              "de": "Ja, unser Concierge wird Ihr Gepäck kennzeichnen und sicher aufbewahren, bis Sie zurückkehren."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "hd7",
+        "contextTitle": "Check-out and Final Settlement",
+        "lines": [
+          {
+            "speaker": "Receptionist",
+            "textEn": "Good morning, sir. Are you checking out of room 512 today?",
+            "translations": {
+              "bn": "শুভ সকাল, স্যার। আপনি কি আজ ৫১২ নম্বর রুম থেকে চেক-আউট করছেন?",
+              "hi": "शुभ प्रभात, सर। क्या आप आज कमरा 512 से चेक-आउट कर रहे हैं?",
+              "es": "Buenos días, señor. ¿Deja hoy la habitación 512?",
+              "ar": "صباح الخير يا سيدي. هل تغادر الغرفة 512 اليوم؟",
+              "fr": "Bonjour monsieur. Quittez-vous la chambre 512 aujourd'hui?",
+              "de": "Guten Morgen, mein Herr. Checken Sie heute aus Zimmer 512 aus?"
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Yes. Here are the keycards. Did we have any minibar charges?",
+            "translations": {
+              "bn": "হ্যাঁ। এই নিন কি-কার্ডগুলো। মিনিবারের কি কোনো খরচ ছিল?",
+              "hi": "हाँ। ये रहे की-कार्ड। क्या मिनीबार का कोई शुल्क था?",
+              "es": "Sí. Aquí están las tarjetas llave. ¿Tuvimos algún cargo de minibar?",
+              "ar": "نعم. تفضل بطاقات المفاتيح. هل كان لدينا أي رسوم للثلاجة الصغيرة؟",
+              "fr": "Oui. Voici les cartes-clés. Avons-nous eu des frais de minibar?",
+              "de": "Ja. Hier sind die Schlüsselkarten. Hatten wir Minibar-Gebühren?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "No minibar items were used. Your total balance is $450 including room tax.",
+            "translations": {
+              "bn": "মিনিবারের কোনো জিনিস ব্যবহার করা হয়নি। ট্যাক্সসহ মোট বিল ৪৫০ ডলার।",
+              "hi": "मिनीबार की किसी वस्तु का उपयोग नहीं किया गया था। टैक्स सहित आपका कुल बिल $450 है।",
+              "es": "No se consumió nada del minibar. Su saldo total es de $450 incluyendo impuestos.",
+              "ar": "لم يتم استخدام أي عناصر من الثلاجة الصغيرة. إجمالي رصيدك هو 450 دولاراً شاملة الضريبة.",
+              "fr": "Aucun article du minibar n'a été utilisé. Votre solde total est de 450 $ taxes incluses.",
+              "de": "Es wurden keine Minibar-Artikel verwendet. Ihr Gesamtbetrag beträgt 450 $ inklusive Steuern."
+            }
+          },
+          {
+            "speaker": "Guest",
+            "textEn": "Perfect. I will pay with Visa. Could I get a printed invoice receipt?",
+            "translations": {
+              "bn": "পারফেক্ট। আমি ভিসা কার্ডে বিল দেব। আমি কি একটি প্রিন্ট করা ইনভয়েস পেতে পারি?",
+              "hi": "उत्कृष्ट। मैं वीज़ा से भुगतान करूंगा। क्या मुझे एक मुद्रित रसीद मिल सकती है?",
+              "es": "Perfecto. Pagaré con Visa. ¿Podría obtener una factura impresa?",
+              "ar": "ممتاز. سأدفع ببطاقة فيزا. هل يمكنني الحصول على فاتورة مطبوعة؟",
+              "fr": "Parfait. Je vais payer par Visa. Puis-je avoir une facture imprimée?",
+              "de": "Perfekt. Ich bezahle mit Visa. Könnte ich bitte eine ausgedruckte Rechnung bekommen?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Here is your receipt and card slip. Thank you for staying with Grand Horizon!",
+            "translations": {
+              "bn": "এই নিন আপনার রসিদ ও কার্ড স্লিপ। গ্র্যান্ড হরাইজনে থাকার জন্য ধন্যবাদ!",
+              "hi": "यह आपकी रसीद और कार्ड स्लिप है। ग्रैंड होराइजन में ठहरने के लिए धन्यवाद!",
+              "es": "Aquí tiene su recibo y el comprobante de la tarjeta. ¡Gracias por alojarse en el Grand Horizon!",
+              "ar": "إليك الإيصال وقسيمة البطاقة. شكراً لإقامتك في غراند هورايزون!",
+              "fr": "Voici votre reçu et votre ticket de carte. Merci d'avoir séjourné au Grand Horizon!",
+              "de": "Hier sind Ihre Quittung und der Kartenbeleg. Vielen Dank für Ihren Aufenthalt im Grand Horizon!"
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "hls1",
+        "instruction": "Practice saying your check-in reservation request clearly.",
+        "targetPhraseEn": "I have a reservation under the name Rahman for three nights.",
+        "phoneticHint": "aɪ hæv ə ˌrez.ɚˈveɪ.ʃən ˈʌn.dɚ ðə neɪm ˈrɑː.mɑːn fɔːr θriː naɪts",
+        "translations": {
+          "bn": "রহমান নামে তিন রাতের জন্য একটি বুকিং আছে।",
+          "hi": "रहमान के नाम पर तीन रातों के लिए मेरा आरक्षण है।",
+          "es": "Tengo una reserva a nombre de Rahman por tres noches.",
+          "ar": "لدي حجز باسم رحمان لمدة ثلاث ليالٍ.",
+          "fr": "J'ai une réservation au nom de Rahman pour trois nuits.",
+          "de": "Ich habe eine Reservierung auf den Namen Rahman für drei Nächte."
+        }
+      },
+      {
+        "id": "hls2",
+        "instruction": "Practice asking for room Wi-Fi details politely.",
+        "targetPhraseEn": "What is the password for the hotel guest Wi-Fi network?",
+        "phoneticHint": "wɑːt ɪz ðə ˈpæs.wɝːd fɔːr ðə hoʊˈtel ɡest ˈwaɪ.faɪ ˈnet.wɝːk",
+        "translations": {
+          "bn": "হোটেলের অতিথি ওয়াই-ফাই নেটওয়ার্কের পাসওয়ার্ড কী?",
+          "hi": "होटल के वाई-फाई का पासवर्ड क्या है?",
+          "es": "¿Cuál es la contraseña del Wi-Fi de huéspedes del hotel?",
+          "ar": "ما هي كلمة المرور لشبكة الواي فاي للضيوف في الفندق؟",
+          "fr": "Quel est le mot de passe du réseau Wi-Fi des clients?",
+          "de": "Wie lautet das Passwort für das Gäste-WLAN des Hotels?"
+        }
+      },
+      {
+        "id": "hls3",
+        "instruction": "Practice requesting housekeeping towels politely.",
+        "targetPhraseEn": "Could housekeeping please send up two extra bath towels to room 512?",
+        "phoneticHint": "kʊd ˈhaʊsˌkiː.pɪŋ pliːz send ʌp tuː ˈek.strə bæθ ˈtaʊ.əlz tuː ruːm faɪv ˈtwelv",
+        "translations": {
+          "bn": "হাউসকিপিং কি ৫১২ নম্বর রুমে দুটি তোয়ালে পাঠাতে পারবে?",
+          "hi": "क्या हाउसकीपिंग कमरा 512 में दो तौलिए भेज सकती है?",
+          "es": "¿Podría la camarera enviar dos toallas a la habitación 512?",
+          "ar": "هل يمكن لخدمة الغرف إرسال منشفتين إضافيتين للغرفة 512؟",
+          "fr": "Le service d'étage peut-il envoyer deux serviettes à la chambre 512?",
+          "de": "Könnte der Reinigungsservice zwei Handtücher auf Zimmer 512 bringen?"
+        }
+      },
+      {
+        "id": "hls4",
+        "instruction": "Practice reporting air conditioning malfunction assertively.",
+        "targetPhraseEn": "Excuse me, the air conditioning in room 402 is not working properly.",
+        "phoneticHint": "ɪkˈskjuːz miː ðə er kənˈdɪʃ.ən.ɪŋ ɪn ruːm fɔːr oʊ tuː ɪz nɑːt ˈwɝː.kɪŋ ˈprɑː.pɚ.li",
+        "translations": {
+          "bn": "ক্ষমা করবেন, ৪০২ নম্বর রুমের এসি ঠিকভাবে কাজ করছে না।",
+          "hi": "माफ कीजिए, कमरा 402 का एसी ठीक से काम नहीं कर रहा है।",
+          "es": "Disculpe, el aire acondicionado de la habitación 402 no funciona bien.",
+          "ar": "معذرة، التكييف في الغرفة 402 لا يعمل بشكل صحيح.",
+          "fr": "Excusez-moi, la climatisation de la chambre 402 ne fonctionne pas correctement.",
+          "de": "Entschuldigung, die Klimaanlage in Zimmer 402 funktioniert nicht richtig."
+        }
+      },
+      {
+        "id": "hls5",
+        "instruction": "Practice requesting a late check-out time.",
+        "targetPhraseEn": "Could we arrange a late check-out until 1:00 PM tomorrow?",
+        "phoneticHint": "kʊd wiː əˈreɪndʒ ə leɪt ˈtʃek.aʊt ənˈtɪl wʌn piː em təˈmɑː.roʊ",
+        "translations": {
+          "bn": "আগামীকাল ১টা পর্যন্ত দেরিতে চেক-আউটের ব্যবস্থা করা যাবে?",
+          "hi": "क्या हम कल 1:00 बजे तक देर से चेक-आउट की व्यवस्था कर सकते हैं?",
+          "es": "¿Podríamos organizar un registro de salida tardío hasta la 1:00 PM de mañana?",
+          "ar": "هل يمكننا ترتيب تسجيل مغادرة متأخر حتى 1:00 ظهر غد؟",
+          "fr": "Pourrions-nous organiser un départ tardif jusqu'à 13h00 demain?",
+          "de": "Könnten wir einen späten Check-out bis morgen 13:00 Uhr vereinbaren?"
+        }
+      },
+      {
+        "id": "hls6",
+        "instruction": "Practice requesting temporary bag storage at reception.",
+        "targetPhraseEn": "Could you please store our luggage until our flight departs this evening?",
+        "phoneticHint": "kʊd juː pliːz stɔːr aʊɚ ˈlʌɡ.ɪdʒ ənˈtɪl aʊɚ flaɪt dɪˈpɑːrts ðɪs ˈiːv.nɪŋ",
+        "translations": {
+          "bn": "আজ সন্ধ্যায় ফ্লাইট ছাড়ার আগে পর্যন্ত লগেজ জমা রাখা যাবে?",
+          "hi": "क्या आप आज शाम उड़ान तक हमारा सामान रख सकते हैं?",
+          "es": "¿Podría guardar nuestro equipaje hasta que salga nuestro vuelo esta noche?",
+          "ar": "هل يمكنك تخزين أمتعتنا حتى تغادر رحلتنا هذا المساء؟",
+          "fr": "Pourriez-vous garder nos bagages jusqu'au départ de notre vol ce soir?",
+          "de": "Könnten Sie unser Gepäck aufbewahren, bis unser Flug heute Abend abfliegt?"
+        }
+      },
+      {
+        "id": "hls7",
+        "instruction": "Practice ordering room service breakfast items.",
+        "targetPhraseEn": "I would like to order hot coffee and pancakes for room 305.",
+        "phoneticHint": "aɪ wʊd laɪk tuː ˈɔːr.dɚ hɑːt ˈkɑː.fi ænd ˈpæn.keɪks fɔːr ruːm θriː oʊ faɪv",
+        "translations": {
+          "bn": "আমি ৩০৫ নম্বর রুমের জন্য কফি ও প্যানকেক অর্ডার করতে চাই।",
+          "hi": "मैं कमरा 305 के लिए कॉफी और पैनकेक ऑर्डर करना चाहता हूं।",
+          "es": "Me gustaría pedir café caliente y tortitas para la habitación 305.",
+          "ar": "أود طلب قهوة ساخنة وفطائر للغرفة 305.",
+          "fr": "Je voudrais commander du café chaud et des pancakes pour la chambre 305.",
+          "de": "Ich möchte heißen Kaffee und Pfannkuchen für Zimmer 305 bestellen."
+        }
+      },
+      {
+        "id": "hls8",
+        "instruction": "Practice requesting a printed itemized receipt.",
+        "targetPhraseEn": "Could I get a printed itemized receipt for my room account, please?",
+        "phoneticHint": "kʊd aɪ ɡet ə ˈprɪn.t̬ɪd ˈaɪ.t̬ə.maɪzd rɪˈsiːt fɔːr maɪ ruːm əˈkaʊnt pliːz",
+        "translations": {
+          "bn": "আমি কি প্রিন্ট করা বিস্তারিত রসিদ পেতে পারি?",
+          "hi": "क्या मुझे अपने कमरे के खाते के लिए एक विस्तृत रसीद मिल सकती है?",
+          "es": "¿Podría obtener un recibo detallado impreso de mi cuenta de habitación?",
+          "ar": "هل يمكنني الحصول على إيصال مفصل مطبوع لحساب غرفتي؟",
+          "fr": "Puis-je avoir un reçu imprimé détaillé pour le compte de ma chambre?",
+          "de": "Könnte ich bitte eine ausgedruckte detaillierte Quittung für mein Zimmerkonto bekommen?"
+        }
+      },
+      {
+        "id": "hls9",
+        "instruction": "Practice asking about hotel breakfast operating hours.",
+        "targetPhraseEn": "What time is breakfast served in the restaurant tomorrow morning?",
+        "phoneticHint": "wɑːt taɪm ɪz ˈbrek.fəst sɝːvd ɪn ðə ˈres.tə.rɑːnt təˈmɑː.roʊ ˈmɔːr.nɪŋ",
+        "translations": {
+          "bn": "কাল সকালে রেস্তোরাঁয় প্রাতরাশ কতটায় দেওয়া হবে?",
+          "hi": "कल सुबह रेस्तरां में नाश्ता कितने बजे परोसा जाएगा?",
+          "es": "¿A qué hora se sirve el desayuno en el restaurante mañana por la mañana?",
+          "ar": "في أي وقت يُقدم الإفطار في المطعم صباح غد؟",
+          "fr": "À quelle heure le petit-déjeuner est-il servi au restaurant demain matin?",
+          "de": "Wann wird morgen früh das Frühstück im Restaurant serviert?"
+        }
+      },
+      {
+        "id": "hls10",
+        "instruction": "Practice requesting an extra key card at check-in.",
+        "targetPhraseEn": "Could I get an extra room keycard for my travelling partner?",
+        "phoneticHint": "kʊd aɪ ɡet ən ˈek.strə ruːm ˈkiː.kɑːrd fɔːr maɪ ˈtræv.əl.ɪŋ ˈpɑːrt.nɚ",
+        "translations": {
+          "bn": "আমার সফরসঙ্গীর জন্য একটি অতিরিক্ত কি-কার্ড পেতে পারি?",
+          "hi": "क्या मुझे अपने साथी के लिए एक अतिरिक्त रूम की-कार्ड मिल सकता है?",
+          "es": "¿Podría obtener una tarjeta llave extra para mi compañero de viaje?",
+          "ar": "هل يمكنني الحصول على بطاقة مفتاح إضافية لشريكي في السفر؟",
+          "fr": "Puis-je avoir une carte-clé supplémentaire pour mon compagnon de voyage?",
+          "de": "Könnte ich eine zusätzliche Schlüsselkarte für meinen Reisepartner bekommen?"
+        }
+      },
+      {
+        "id": "hls11",
+        "instruction": "Practice asking for an iron and ironing board.",
+        "targetPhraseEn": "Could housekeeping please send up an iron and ironing board to room 208?",
+        "phoneticHint": "kʊd ˈhaʊsˌkiː.pɪŋ pliːz send ʌp ən aɪɚn ænd ˈaɪɚ.nɪŋ bɔːrd tuː ruːm tuː oʊ eɪt",
+        "translations": {
+          "bn": "২০৮ নম্বর রুমে কি ইস্ত্রি এবং ইস্ত্রি বোর্ড দেওয়া যাবে?",
+          "hi": "क्या हाउसकीपिंग कमरा 208 में एक प्रेस और इस्त्री बोर्ड भेज सकती है?",
+          "es": "¿Podría la camarera enviar una plancha y una tabla a la habitación 208?",
+          "ar": "هل يمكن لخدمة الغرف إرسال مكواة وطاولة مكواة إلى الغرفة 208؟",
+          "fr": "Le service d'étage peut-il envoyer un fer et une planche à repasser à la chambre 208?",
+          "de": "Könnte der Reinigungsservice ein Bügeleisen und ein Bügelbrett auf Zimmer 208 bringen?"
+        }
+      },
+      {
+        "id": "hls12",
+        "instruction": "Practice stating non-smoking room preference.",
+        "targetPhraseEn": "Could I please request a non-smoking room away from the elevator?",
+        "phoneticHint": "kʊd aɪ pliːz rɪˈkwest ə nɑːn ˈsmoʊ.kɪŋ ruːm əˈweɪ frʌm ðə ˈel.ə.veɪ.t̬ɚ",
+        "translations": {
+          "bn": "আমি কি লিফট থেকে দূরে ধূমপানমুক্ত রুম অনুরোধ করতে পারি?",
+          "hi": "क्या मैं लिफ्ट से दूर धूम्रपान रहित कमरे का अनुरोध कर सकता हूं?",
+          "es": "¿Podría solicitar una habitación de no fumadores lejos del ascensor?",
+          "ar": "هل يمكنني طلب غرفة لغير التدخين بعيداً عن المصعد؟",
+          "fr": "Puis-je demander une chambre non-fumeur éloignée de l'ascenseur?",
+          "de": "Könnte ich bitte ein Nichtraucherzimmer abseits des Aufzugs anfordern?"
+        }
+      },
+      {
+        "id": "hls13",
+        "instruction": "Practice scheduling taxi pick up.",
+        "targetPhraseEn": "Could reception call a taxi to take us to the train station?",
+        "phoneticHint": "kʊd rɪˈsep.ʃən kɑːl ə ˈtæk.si tuː teɪk ʌs tuː ðə treɪn ˈsteɪ.ʃən",
+        "translations": {
+          "bn": "স্টেশনে যাওয়ার জন্য রিসেপশন কি একটি ট্যাক্সি ডেকে দেবে?",
+          "hi": "क्या रिसेप्शन हमें ट्रेन स्टेशन ले जाने के लिए टैक्सी बुला सकता है?",
+          "es": "¿Podría la recepción llamar a un taxi para llevarnos a la estación de tren?",
+          "ar": "هل يمكن للمكتب الاستقبال الاتصال بسيارة أجرة لتأخذنا إلى محطة القطار؟",
+          "fr": "La réception peut-elle appeler un taxi pour nous emmener à la gare?",
+          "de": "Könnte die Rezeption ein Taxi rufen, das uns zum Bahnhof bringt?"
+        }
+      },
+      {
+        "id": "hls14",
+        "instruction": "Practice clarifying pre-paid reservation status.",
+        "targetPhraseEn": "I have already pre-paid for this reservation online.",
+        "phoneticHint": "aɪ hæv ɑːlˈred.i priː peɪd fɔːr ðɪs ˌrez.ɚˈveɪ.ʃən ˈɑːn.laɪn",
+        "translations": {
+          "bn": "আমি এই বুকিংয়ের টাকা আগেই অন-লাইনে প্রদান করেছি।",
+          "hi": "मैंने ऑनलाइन इस बुकिंग का भुगतान पहले ही कर दिया है।",
+          "es": "Ya pagué por adelantado esta reserva en línea.",
+          "ar": "لقد قمت بالفعل بالدفع المسبق لهذا الحجز عبر الإنترنت.",
+          "fr": "J'ai déjà prépayé cette réservation en ligne.",
+          "de": "Ich habe diese Buchung bereits online im Voraus bezahlt."
+        }
+      },
+      {
+        "id": "hls15",
+        "instruction": "Practice reporting hot water bathroom failure.",
+        "targetPhraseEn": "The shower in room 410 has no hot water running.",
+        "phoneticHint": "ðə ˈʃaʊ.ɚ ɪn ruːm fɔːr ten hæz noʊ hɑːt ˈwɑː.t̬ɚ ˈrʌn.ɪŋ",
+        "translations": {
+          "bn": "৪১০ নম্বর রুমের ঝরনায় গরম পানি আসছে না।",
+          "hi": "कमरा 410 के शावर में गर्म पानी नहीं आ रहा है।",
+          "es": "La ducha de la habitación 410 no tiene agua caliente.",
+          "ar": "الدش في الغرفة 410 لا يحتوي على ماء ساخن.",
+          "fr": "La douche de la chambre 410 n'a pas d'eau chaude.",
+          "de": "Die Dusche in Zimmer 410 hat kein heißes Wasser."
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "hmcq1",
+        "prompt": "What is the polite way to ask for extra towels from reception?",
+        "options": [
+          "Bring me towels right now!",
+          "Could housekeeping please send up extra bath towels to room 512?",
+          "Where are towels hidden?",
+          "I take all towels from laundry."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Could housekeeping please send up...' is the standard polite modal phrasing."
+      },
+      {
+        "id": "hmcq2",
+        "prompt": "What does 'complimentary breakfast' mean at a hotel?",
+        "options": [
+          "Breakfast that costs double price",
+          "Breakfast provided free of charge",
+          "Breakfast served in your car",
+          "Breakfast available only at midnight"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Complimentary' means provided free of charge as a hotel courtesy."
+      },
+      {
+        "id": "hmcq3",
+        "prompt": "How do you politely report a broken air conditioner in room 304?",
+        "options": [
+          "Your hotel is bad!",
+          "Excuse me, the air conditioning in room 304 isn't working properly.",
+          "Give me money back for weather.",
+          "AC is cold."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "State the location and issue clearly using 'Excuse me, [appliance] in room [X] isn't working properly'."
+      },
+      {
+        "id": "hmcq4",
+        "prompt": "What should you ask if you want to leave your room after 11:00 AM standard departure?",
+        "options": [
+          "Could I arrange a late check-out for 1:00 PM?",
+          "Can I sleep here forever?",
+          "I am staying no pay.",
+          "Where is key?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Late check-out' is the official phrase for extending departure time."
+      },
+      {
+        "id": "hmcq5",
+        "prompt": "What is a 'keycard' used for in modern hotels?",
+        "options": [
+          "Unlocking room doors and operating guest elevators",
+          "Ordering food from outside restaurants",
+          "Paying taxes at the airport",
+          "Opening street parking meters"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Keycards electronically unlock room doors and enable elevator floor buttons."
+      },
+      {
+        "id": "hmcq6",
+        "prompt": "What should you ask at reception if you want your bags stored after checking out?",
+        "options": [
+          "Throw my bags outside.",
+          "Could you please store our luggage until our evening flight?",
+          "I leave bags in elevator.",
+          "Give bags to strangers."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Store our luggage' refers to using the hotel's secure holding service."
+      },
+      {
+        "id": "hmcq7",
+        "prompt": "Which expression is used to check if internet is free?",
+        "options": [
+          "Is Wi-Fi included in the room rate?",
+          "Is internet fast like rocket?",
+          "Where is computer tower?",
+          "Do you have Wi-Fi cable?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Is Wi-Fi included in the room rate?' clarifies if there are add-on internet fees."
+      },
+      {
+        "id": "hmcq8",
+        "prompt": "What is the role of a hotel 'concierge'?",
+        "options": [
+          "Assisting guests with local tours, bookings, and recommendations",
+          "Cooking food in the main kitchen",
+          "Cleaning the swimming pool filters",
+          "Driving the city bus"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The concierge provides guest assistance for tickets, reservations, and recommendations."
+      },
+      {
+        "id": "hmcq9",
+        "prompt": "What is an 'incidental charge' on a hotel invoice?",
+        "options": [
+          "Extra expenses like minibar items, phone calls, or room service",
+          "The main monthly building tax",
+          "The plane ticket price",
+          "Free water bottle cost"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Incidental charges are extra personal expenses added to your room tab."
+      },
+      {
+        "id": "hmcq10",
+        "prompt": "How do you request a telephone alarm call for the morning?",
+        "options": [
+          "Could you schedule a wake-up call for 6:30 AM?",
+          "Shout outside my door tomorrow.",
+          "Call me every five minutes.",
+          "Set alarm clock on roof."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Wake-up call' is the standard hotel term for a scheduled morning phone call."
+      },
+      {
+        "id": "hmcq11",
+        "prompt": "What does a 'Do Not Disturb' sign mean when placed on your door handle?",
+        "options": [
+          "Housekeeping should clean room immediately",
+          "Staff should not knock or enter the room",
+          "Room is empty and available for rent",
+          "Breakfast is ready inside"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Do Not Disturb' alerts staff to respect guest privacy and refrain from entering."
+      },
+      {
+        "id": "hmcq12",
+        "prompt": "What should you present at check-in alongside photo ID?",
+        "options": [
+          "Your reservation confirmation voucher",
+          "Your library card",
+          "Your driver license from high school",
+          "A handwritten note"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Presenting your confirmation voucher speeds up finding your booking."
+      },
+      {
+        "id": "hmcq13",
+        "prompt": "What are 'adjoining rooms'?",
+        "options": [
+          "Two hotel rooms located next to each other",
+          "Rooms located in different buildings",
+          "Rooms reserved for hotel staff only",
+          "Outdoor garden gazebos"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Adjoining rooms are adjacent rooms next door to each other."
+      },
+      {
+        "id": "hmcq14",
+        "prompt": "What is a 'minibar' in a hotel room?",
+        "options": [
+          "A small refrigerator stocked with beverages and snacks for purchase",
+          "A full cocktail bar in the lobby",
+          "A toy box for kids",
+          "A small sink for washing hands"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Minibars are small in-room fridges containing drinks and snacks billed per item."
+      },
+      {
+        "id": "hmcq15",
+        "prompt": "How do you ask for a printed record of your room payments upon departure?",
+        "options": [
+          "Could I get a printed itemized receipt, please?",
+          "Give me napkin with numbers.",
+          "I don't need paper.",
+          "Write bill on card."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Itemized receipt' provides a detailed list of all room fees and incidental charges."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "hfib1",
+        "sentenceWithBlank": "I have a reservation ___ the name Miller for three nights.",
+        "options": [
+          "under",
+          "by",
+          "for",
+          "with"
+        ],
+        "correctAnswer": "under",
+        "explanation": "The idiom for hotel reservations is 'under the name of [Person]'."
+      },
+      {
+        "id": "hfib2",
+        "sentenceWithBlank": "Is continental breakfast ___ in the room rate?",
+        "options": [
+          "included",
+          "added",
+          "charged",
+          "joined"
+        ],
+        "correctAnswer": "included",
+        "explanation": "'Included in' specifies that the fee covers the service."
+      },
+      {
+        "id": "hfib3",
+        "sentenceWithBlank": "Could housekeeping please send ___ two extra bath towels?",
+        "options": [
+          "up",
+          "on",
+          "over",
+          "at"
+        ],
+        "correctAnswer": "up",
+        "explanation": "'Send up' is the phrasal verb for bringing items upstairs to a guest room."
+      },
+      {
+        "id": "hfib4",
+        "sentenceWithBlank": "The air conditioning in room 304 isn't ___ properly.",
+        "options": [
+          "working",
+          "doing",
+          "making",
+          "fixing"
+        ],
+        "correctAnswer": "working",
+        "explanation": "'Working properly' is standard for appliance functionality."
+      },
+      {
+        "id": "hfib5",
+        "sentenceWithBlank": "Could we arrange a ___ check-out until 1:00 PM tomorrow?",
+        "options": [
+          "late",
+          "slow",
+          "delay",
+          "behind"
+        ],
+        "correctAnswer": "late",
+        "explanation": "'Late check-out' is the fixed collocation for extending departure time."
+      },
+      {
+        "id": "hfib6",
+        "sentenceWithBlank": "You can store your bags in the luggage ___ room.",
+        "options": [
+          "storage",
+          "closet",
+          "drawer",
+          "box"
+        ],
+        "correctAnswer": "storage",
+        "explanation": "'Luggage storage' is the standard facility name in hotels."
+      },
+      {
+        "id": "hfib7",
+        "sentenceWithBlank": "Tap your keycard ___ the electronic reader to unlock your room.",
+        "options": [
+          "against",
+          "into",
+          "over",
+          "upon"
+        ],
+        "correctAnswer": "against",
+        "explanation": "'Tap against' describes holding an RFID keycard near a door sensor."
+      },
+      {
+        "id": "hfib8",
+        "sentenceWithBlank": "I would like to order room service ___ room 402.",
+        "options": [
+          "for",
+          "to",
+          "at",
+          "in"
+        ],
+        "correctAnswer": "for",
+        "explanation": "'Order [item] for room [number]' is correct preposition usage."
+      },
+      {
+        "id": "hfib9",
+        "sentenceWithBlank": "The front desk requires a security ___ upon check-in.",
+        "options": [
+          "deposit",
+          "receipt",
+          "discount",
+          "bill"
+        ],
+        "correctAnswer": "deposit",
+        "explanation": "A 'security deposit' covers potential incidental charges."
+      },
+      {
+        "id": "hfib10",
+        "sentenceWithBlank": "Could you schedule a ___ call for 6:00 AM tomorrow morning?",
+        "options": [
+          "wake-up",
+          "morning",
+          "alarm",
+          "dial"
+        ],
+        "correctAnswer": "wake-up",
+        "explanation": "'Wake-up call' is the official hotel telephone alert service."
+      },
+      {
+        "id": "hfib11",
+        "sentenceWithBlank": "Please sign your name on the guest registration ___.",
+        "options": [
+          "form",
+          "ticket",
+          "page",
+          "card"
+        ],
+        "correctAnswer": "form",
+        "explanation": "'Registration form' is the official paper or digital document at check-in."
+      },
+      {
+        "id": "hfib12",
+        "sentenceWithBlank": "The hotel offers a complimentary ___ service to the international airport.",
+        "options": [
+          "shuttle",
+          "taxi",
+          "train",
+          "metro"
+        ],
+        "correctAnswer": "shuttle",
+        "explanation": "'Shuttle service' refers to dedicated hotel passenger transport."
+      },
+      {
+        "id": "hfib13",
+        "sentenceWithBlank": "I would like an itemized ___ of my final room charges.",
+        "options": [
+          "receipt",
+          "paper",
+          "note",
+          "ticket"
+        ],
+        "correctAnswer": "receipt",
+        "explanation": "An 'itemized receipt' breaks down all costs clearly."
+      },
+      {
+        "id": "hfib14",
+        "sentenceWithBlank": "We requested a non-smoking room on a ___ floor.",
+        "options": [
+          "higher",
+          "tall",
+          "climb",
+          "peak"
+        ],
+        "correctAnswer": "higher",
+        "explanation": "'Higher floor' refers to upper levels of a hotel building."
+      },
+      {
+        "id": "hfib15",
+        "sentenceWithBlank": "Hang the 'Do Not ___' sign on your handle if you need privacy.",
+        "options": [
+          "Disturb",
+          "Bother",
+          "Enter",
+          "Touch"
+        ],
+        "correctAnswer": "Disturb",
+        "explanation": "'Do Not Disturb' is the international standard door sign text."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "has1",
+        "prompt": "Arrange the tokens to state your hotel reservation at check-in:",
+        "scrambledTokens": [
+          "reservation",
+          "name",
+          "I",
+          "a",
+          "have",
+          "under",
+          "Miller.",
+          "the"
+        ],
+        "correctSentence": "I have a reservation under the name Miller.",
+        "explanation": "Subject (I) + verb (have) + object (a reservation) + prepositional phrase (under the name Miller)."
+      },
+      {
+        "id": "has2",
+        "prompt": "Arrange the tokens to ask if breakfast is included:",
+        "scrambledTokens": [
+          "is",
+          "included",
+          "breakfast",
+          "rate?",
+          "in",
+          "the",
+          "room"
+        ],
+        "correctSentence": "Is breakfast included in the room rate?",
+        "explanation": "Verb (Is) + subject (breakfast) + participle (included) + preposition phrase (in the room rate)."
+      },
+      {
+        "id": "has3",
+        "prompt": "Arrange the tokens to request extra towels from housekeeping:",
+        "scrambledTokens": [
+          "housekeeping",
+          "towels?",
+          "send",
+          "extra",
+          "Could",
+          "up"
+        ],
+        "correctSentence": "Could housekeeping send up extra towels?",
+        "explanation": "Modal (Could) + subject (housekeeping) + phrasal verb (send up) + object (extra towels)."
+      },
+      {
+        "id": "has4",
+        "prompt": "Arrange the tokens to report a broken air conditioner:",
+        "scrambledTokens": [
+          "air",
+          "working.",
+          "The",
+          "is",
+          "conditioning",
+          "not"
+        ],
+        "correctSentence": "The air conditioning is not working.",
+        "explanation": "Subject (The air conditioning) + auxiliary (is) + negative (not) + verb (working)."
+      },
+      {
+        "id": "has5",
+        "prompt": "Arrange the tokens to request a late check-out:",
+        "scrambledTokens": [
+          "arrange",
+          "a",
+          "check-out?",
+          "we",
+          "Could",
+          "late"
+        ],
+        "correctSentence": "Could we arrange a late check-out?",
+        "explanation": "Modal (Could) + subject (we) + verb (arrange) + object (a late check-out)."
+      },
+      {
+        "id": "has6",
+        "prompt": "Arrange the tokens to ask for Wi-Fi access password:",
+        "scrambledTokens": [
+          "password",
+          "What",
+          "Wi-Fi?",
+          "is",
+          "the",
+          "for"
+        ],
+        "correctSentence": "What is the password for Wi-Fi?",
+        "explanation": "Question word (What) + verb (is) + subject (the password) + phrase (for Wi-Fi)."
+      },
+      {
+        "id": "has7",
+        "prompt": "Arrange the tokens to ask for luggage storage service:",
+        "scrambledTokens": [
+          "luggage",
+          "you",
+          "store",
+          "our",
+          "Could",
+          "here?"
+        ],
+        "correctSentence": "Could you store our luggage here?",
+        "explanation": "Modal (Could) + subject (you) + verb (store) + object (our luggage) + adverb (here)."
+      },
+      {
+        "id": "has8",
+        "prompt": "Arrange the tokens to order room service dinner:",
+        "scrambledTokens": [
+          "like",
+          "order",
+          "food",
+          "I",
+          "would",
+          "to",
+          "room 305."
+        ],
+        "correctSentence": "I would like to order food room 305.",
+        "explanation": "Subject (I) + modal (would like to) + verb (order) + object (food room 305)."
+      },
+      {
+        "id": "has9",
+        "prompt": "Arrange the tokens to ask for a wake-up call:",
+        "scrambledTokens": [
+          "wake-up",
+          "a",
+          "schedule",
+          "Could",
+          "call?",
+          "you"
+        ],
+        "correctSentence": "Could you schedule a wake-up call?",
+        "explanation": "Modal (Could) + subject (you) + verb (schedule) + object (a wake-up call)."
+      },
+      {
+        "id": "has10",
+        "prompt": "Arrange the tokens to ask for an extra room keycard:",
+        "scrambledTokens": [
+          "keycard?",
+          "Could",
+          "an",
+          "get",
+          "extra",
+          "I"
+        ],
+        "correctSentence": "Could I get an extra keycard?",
+        "explanation": "Modal (Could) + subject (I) + verb (get) + object (an extra keycard)."
+      },
+      {
+        "id": "has11",
+        "prompt": "Arrange the tokens to request a printed receipt upon checkout:",
+        "scrambledTokens": [
+          "itemized",
+          "printed",
+          "I",
+          "get",
+          "receipt?",
+          "Could",
+          "a"
+        ],
+        "correctSentence": "Could I get a printed itemized receipt?",
+        "explanation": "Modal (Could) + subject (I) + verb (get) + object (a printed itemized receipt)."
+      },
+      {
+        "id": "has12",
+        "prompt": "Arrange the tokens to ask for taxi dispatch to the airport:",
+        "scrambledTokens": [
+          "a",
+          "call",
+          "desk",
+          "taxi?",
+          "Could",
+          "front"
+        ],
+        "correctSentence": "Could front desk call a taxi?",
+        "explanation": "Modal (Could) + subject (front desk) + verb (call) + object (a taxi)."
+      },
+      {
+        "id": "has13",
+        "prompt": "Arrange the tokens to request a non-smoking high floor room:",
+        "scrambledTokens": [
+          "non-smoking",
+          "a",
+          "room",
+          "floor.",
+          "high",
+          "on",
+          "I",
+          "need"
+        ],
+        "correctSentence": "I need a non-smoking room on high floor.",
+        "explanation": "Subject (I) + verb (need) + object (a non-smoking room) + prepositional phrase (on high floor)."
+      },
+      {
+        "id": "has14",
+        "prompt": "Arrange the tokens to report no hot water in the shower:",
+        "scrambledTokens": [
+          "hot",
+          "is",
+          "water",
+          "no",
+          "There",
+          "running."
+        ],
+        "correctSentence": "There is no hot water running.",
+        "explanation": "Expletive (There) + verb (is) + subject phrase (no hot water running)."
+      },
+      {
+        "id": "has15",
+        "prompt": "Arrange the tokens to ask for an extra rollaway bed:",
+        "scrambledTokens": [
+          "bed",
+          "rollaway",
+          "an",
+          "extra",
+          "request",
+          "We",
+          "need."
+        ],
+        "correctSentence": "We request an extra rollaway bed need.",
+        "explanation": "Subject (We) + verb (request) + object (an extra rollaway bed need)."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "hrlr1",
+        "situationPrompt": "The receptionist says: 'Welcome! Do you have a reservation with us tonight?'",
+        "partnerStatement": "Welcome! Do you have a reservation with us tonight?",
+        "responseOptions": [
+          "Yes, I have a reservation under the name Rahman for three nights.",
+          "I like hotels very much.",
+          "Give me bed key now.",
+          "No food tonight."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your reservation status and the booking name clearly upon arrival."
+      },
+      {
+        "id": "hrlr2",
+        "situationPrompt": "The clerk asks: 'May I please see your passport and credit card for the deposit?'",
+        "partnerStatement": "May I please see your passport and credit card for the deposit?",
+        "responseOptions": [
+          "Here is my passport and card. Is the deposit refundable?",
+          "Why do you need money?",
+          "I have no documents.",
+          "Take my photo."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Handing over documents politely while asking about deposit refundability is optimal."
+      },
+      {
+        "id": "hrlr3",
+        "situationPrompt": "You notice your AC is blowing warm air. You call reception.",
+        "partnerStatement": "Front desk, how may I assist you?",
+        "responseOptions": [
+          "Excuse me, the air conditioning in room 402 is blowing warm air. Could maintenance check it?",
+          "Your AC is horrible!",
+          "I am freezing in here.",
+          "Fix everything."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your room number, the specific issue, and request maintenance politely."
+      },
+      {
+        "id": "hrlr4",
+        "situationPrompt": "You need extra towels in your room in the evening.",
+        "partnerStatement": "Housekeeping, how can I help you?",
+        "responseOptions": [
+          "Could you please send up two extra bath towels to room 305?",
+          "Give me towels immediately!",
+          "Where is laundry?",
+          "Clean room now."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Polite modal 'Could you please send up...' with your room number is standard."
+      },
+      {
+        "id": "hrlr5",
+        "situationPrompt": "You want to check out at 1:00 PM instead of 11:00 AM.",
+        "partnerStatement": "Front desk. How can I assist you?",
+        "responseOptions": [
+          "Could I arrange a late check-out for 1:00 PM tomorrow?",
+          "I am leaving whenever I want.",
+          "11:00 AM is too early.",
+          "Key is in room."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask to arrange a 'late check-out' specifying your target time."
+      },
+      {
+        "id": "hrlr6",
+        "situationPrompt": "You want to leave your heavy bags at the hotel after checking out.",
+        "partnerStatement": "Are you checking out of room 204 today, sir?",
+        "responseOptions": [
+          "Yes. Could you please store our luggage here until our evening flight?",
+          "I drop bags on floor.",
+          "Keep my bags forever.",
+          "No check out."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request luggage storage service until your flight departure time."
+      },
+      {
+        "id": "hrlr7",
+        "situationPrompt": "You call room service to order breakfast.",
+        "partnerStatement": "Room service. What would you like to order today?",
+        "responseOptions": [
+          "I would like to order hot coffee and an omelet for room 512, please.",
+          "Bring food fast.",
+          "What is menu?",
+          "I am hungry human."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Specify your items, room number, and use polite phrasing ('I would like to order...')."
+      },
+      {
+        "id": "hrlr8",
+        "situationPrompt": "You need to know the Wi-Fi password upon arriving in your room.",
+        "partnerStatement": "Front desk. Is there anything else you need?",
+        "responseOptions": [
+          "Could you please tell me the Wi-Fi password for guests?",
+          "Give me internet cable.",
+          "Wi-Fi slow.",
+          "Phone is broken."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask for the Wi-Fi network password."
+      },
+      {
+        "id": "hrlr9",
+        "situationPrompt": "You want a room on an upper floor with a ocean view.",
+        "partnerStatement": "What kind of room would you prefer for your stay?",
+        "responseOptions": [
+          "Could I get a non-smoking room on a high floor with an ocean view, please?",
+          "Top room now.",
+          "Any bed is fine.",
+          "I want president suite for cheap."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Specify non-smoking preference, floor level, and desired view politely."
+      },
+      {
+        "id": "hrlr10",
+        "situationPrompt": "You see an unfamiliar $25 charge on your checkout invoice.",
+        "partnerStatement": "Your total bill comes to $380, sir.",
+        "responseOptions": [
+          "Could you please explain this $25 incidental charge on my bill?",
+          "You cheated me!",
+          "I pay no money.",
+          "Receipt is wrong."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask the desk agent to explain the specific itemized line charge."
+      },
+      {
+        "id": "hrlr11",
+        "situationPrompt": "You need a wake-up call for an early morning flight.",
+        "partnerStatement": "Front desk. How can I help you set up your morning?",
+        "responseOptions": [
+          "Could you please schedule a wake-up call for 5:30 AM tomorrow?",
+          "Call me early.",
+          "Alarm sound loud.",
+          "Wake me up when sun comes."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request a 'wake-up call' specifying the exact time."
+      },
+      {
+        "id": "hrlr12",
+        "situationPrompt": "The front desk clerk asks how you want to pay for your final bill.",
+        "partnerStatement": "How will you be paying for your stay today?",
+        "responseOptions": [
+          "I will pay with Visa credit card. Could I get an itemized receipt?",
+          "No pay today.",
+          "Card is in room.",
+          "Paper money only."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your payment method and request your itemized receipt."
+      },
+      {
+        "id": "hrlr13",
+        "situationPrompt": "You need an extra key card because your roommate is arriving separately.",
+        "partnerStatement": "Here is your keycard for room 308.",
+        "responseOptions": [
+          "Thank you! Could I get a second keycard for my travelling partner?",
+          "I need 10 keys.",
+          "Key is small.",
+          "Don't lose key."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask for an extra keycard for your roommate/partner."
+      },
+      {
+        "id": "hrlr14",
+        "situationPrompt": "You need a taxi to get to the airport right away.",
+        "partnerStatement": "Is there anything else I can arrange for your departure?",
+        "responseOptions": [
+          "Could you please call a taxi to take us to the airport right now?",
+          "Drive my car.",
+          "Where is bus?",
+          "Flight is late."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request the desk agent to call/dispatch a taxi to the airport."
+      },
+      {
+        "id": "hrlr15",
+        "situationPrompt": "The hot water in your room shower stops running.",
+        "partnerStatement": "Front desk maintenance line. How can we help?",
+        "responseOptions": [
+          "Hello, there is no hot water in the shower of room 410.",
+          "Shower cold!",
+          "Fix pipe immediately!",
+          "Water is blue."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State the problem clearly ('no hot water in shower') with your room number."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "hmc1",
+        "incorrectPhrase": "❌ Bring me room towels right now.",
+        "naturalPhrase": "✅ Could housekeeping please send up extra towels to room 512?",
+        "explanation": "Imperative commands sound aggressive to hotel staff. Use modal requests ('Could housekeeping please...')."
+      },
+      {
+        "id": "hmc2",
+        "incorrectPhrase": "❌ I have booking on Miller.",
+        "naturalPhrase": "✅ I have a reservation under the name Miller.",
+        "explanation": "Use 'reservation under the name' when checking in at hotel front desk."
+      },
+      {
+        "id": "hmc3",
+        "incorrectPhrase": "❌ Give me internet password code.",
+        "naturalPhrase": "✅ Could you please tell me the Wi-Fi password?",
+        "explanation": "Always frame requests with 'Could you please...' for polite customer service interactions."
+      },
+      {
+        "id": "hmc4",
+        "incorrectPhrase": "❌ AC is bad in my room.",
+        "naturalPhrase": "✅ Excuse me, the air conditioning in room 304 isn't working properly.",
+        "explanation": "Specify your room number and describe the problem politely using 'isn't working properly'."
+      },
+      {
+        "id": "hmc5",
+        "incorrectPhrase": "❌ I go room late today.",
+        "naturalPhrase": "✅ Could I arrange a late check-out for 1:00 PM?",
+        "explanation": "Use the official hotel term 'late check-out' when requesting delayed departure."
+      },
+      {
+        "id": "hmc6",
+        "incorrectPhrase": "❌ Keep my luggage bags on floor.",
+        "naturalPhrase": "✅ Could you please store our luggage until our evening flight?",
+        "explanation": "Use 'store our luggage' when requesting hotel holding service."
+      },
+      {
+        "id": "hmc7",
+        "incorrectPhrase": "❌ I want eat sandwich in bed.",
+        "naturalPhrase": "✅ I'd like to order a sandwich through room service, please.",
+        "explanation": "Use 'order through room service' for in-room food delivery."
+      },
+      {
+        "id": "hmc8",
+        "incorrectPhrase": "❌ Is breakfast no money?",
+        "naturalPhrase": "✅ Is breakfast included in the room rate?",
+        "explanation": "Ask 'Is [meal] included in the room rate?' to check if it's free."
+      },
+      {
+        "id": "hmc9",
+        "incorrectPhrase": "❌ Wake me up morning phone call.",
+        "naturalPhrase": "✅ Could you schedule a wake-up call for 6:30 AM?",
+        "explanation": "The proper hotel terminology is 'wake-up call'."
+      },
+      {
+        "id": "hmc10",
+        "incorrectPhrase": "❌ Give paper bill with numbers.",
+        "naturalPhrase": "✅ Could I get a printed itemized receipt, please?",
+        "explanation": "'Itemized receipt' is the proper phrase for detailed breakdown invoices."
+      },
+      {
+        "id": "hmc11",
+        "incorrectPhrase": "❌ I pay credit card now.",
+        "naturalPhrase": "✅ I will pay by credit card, please.",
+        "explanation": "Use 'pay by credit card' or 'pay with Visa'."
+      },
+      {
+        "id": "hmc12",
+        "incorrectPhrase": "❌ Give extra key for room.",
+        "naturalPhrase": "✅ Could I get an extra keycard, please?",
+        "explanation": "Hotel door access devices are called 'keycards'."
+      },
+      {
+        "id": "hmc13",
+        "incorrectPhrase": "❌ Call car for airport.",
+        "naturalPhrase": "✅ Could reception call a taxi to the airport for us?",
+        "explanation": "Use 'call a taxi' or 'arrange a shuttle' when requesting transport."
+      },
+      {
+        "id": "hmc14",
+        "incorrectPhrase": "❌ Shower water no hot.",
+        "naturalPhrase": "✅ There is no hot water running in the shower.",
+        "explanation": "Use complete grammatical sentences when describing maintenance issues."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "State booking names clearly using 'I have a reservation under the name [Name]'",
+        "Use polite modal phrasing: 'Could housekeeping send up...', 'Could I arrange...'",
+        "Clarify meal inclusions using 'Is breakfast included in the room rate?'",
+        "Report room issues politely specifying room number and problem details",
+        "Utilize hotel holding services using 'Could you store our luggage until [Time]?'"
+      ],
+      "essentialVocabularyRecap": [
+        "Reservation",
+        "Check-in",
+        "Check-out",
+        "Amenities",
+        "Keycard",
+        "Housekeeping",
+        "Concierge",
+        "Minibar",
+        "Room Service",
+        "Complimentary",
+        "Late Check-out",
+        "Luggage Storage",
+        "Incidental Charges",
+        "Shuttle Service"
+      ],
+      "topExpressionsRecap": [
+        "I have a reservation under the name...",
+        "Is breakfast included in my booking?",
+        "Could housekeeping send up extra towels to room...",
+        "Excuse me, the air conditioning isn't working properly.",
+        "Could I arrange a late check-out for 1:00 PM?",
+        "Could you store our luggage until our flight departs?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Hotel Final Mastery Test",
+      "description": "Demonstrate complete English fluency across all real-life hotel scenarios.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_h1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You arrive at the hotel front desk to check in.",
+          "partnerStatement": "Receptionist: 'Welcome to Grand Horizon! How may I help you check in today?'",
+          "prompt": "State that you have a booking under the name 'Rahman' for three nights.",
+          "expectedAnswer": "I have a reservation under the name Rahman for three nights.",
+          "acceptedVariants": [
+            "I have a reservation under the name Rahman for three nights",
+            "I have a booking under the name Rahman for three nights",
+            "I have a reservation for three nights under the name Rahman"
+          ],
+          "requiredKeywords": [
+            "reservation",
+            "Rahman"
+          ],
+          "explanation": "State your booking name and duration clearly using 'reservation under the name...'.",
+          "nativeHint": {
+            "bn": "রহমান নামে তিন রাতের জন্য একটি বুকিং আছে বলুন।",
+            "hi": "रहमान के नाम पर तीन रातों के लिए आरक्षण की बात कहें।",
+            "es": "Diga que tiene una reserva a nombre de Rahman por tres noches.",
+            "ar": "اذكر أن لديك حجساً باسم رحمان لمدة ثلاث ليالٍ.",
+            "fr": "Dites que vous avez une réservation au nom de Rahman pour trois nuits.",
+            "de": "Sagen Sie, dass Sie eine Reservierung auf den Namen Rahman für drei Nächte haben."
+          }
+        },
+        {
+          "id": "fmt_h2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You need extra towels in your hotel room.",
+          "partnerStatement": "Housekeeping operator: 'Housekeeping department, how can we assist you?'",
+          "prompt": "Politely ask housekeeping to send two bath towels to room 512.",
+          "expectedAnswer": "Could housekeeping please send up two bath towels to room 512?",
+          "acceptedVariants": [
+            "Could housekeeping please send up two bath towels to room 512",
+            "Could you send two extra towels to room 512",
+            "Please send two towels to room 512"
+          ],
+          "requiredKeywords": [
+            "towels",
+            "512"
+          ],
+          "explanation": "Use 'Could housekeeping send up...' with quantity and room number.",
+          "nativeHint": {
+            "bn": "৫১২ নম্বর রুমে দুটি তোয়ালে পাঠাতে বলুন।",
+            "hi": "कमरा 512 में दो तौलिए भेजने के लिए कहें।",
+            "es": "Pida dos toallas para la habitación 512.",
+            "ar": "اطلب منشفتين للغرفة 512.",
+            "fr": "Demandez deux serviettes pour la chambre 512.",
+            "de": "Bitten Sie um zwei Handtücher für Zimmer 512."
+          }
+        },
+        {
+          "id": "fmt_h3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The AC in your room is blowing warm air.",
+          "partnerStatement": "Receptionist: 'Front desk, how can I help you?'",
+          "prompt": "Politely report that the air conditioning in room 402 is not working.",
+          "expectedAnswer": "Excuse me, the air conditioning in room 402 is not working properly.",
+          "acceptedVariants": [
+            "Excuse me, the air conditioning in room 402 is not working properly",
+            "The AC in room 402 is not working",
+            "The air conditioner in room 402 is not working"
+          ],
+          "requiredKeywords": [
+            "air conditioning",
+            "402"
+          ],
+          "explanation": "Use polite assertiveness specifying room number and problem.",
+          "nativeHint": {
+            "bn": "৪০২ নম্বর রুমের এসি কাজ করছে না তা জানান।",
+            "hi": "बताएं कि कमरा 402 का एसी काम नहीं कर रहा है।",
+            "es": "Informe que el aire acondicionado de la habitación 402 no funciona.",
+            "ar": "أبلغ أن التكييف في الغرفة 402 لا يعمل.",
+            "fr": "Signalez que la climatisation de la chambre 402 ne fonctionne pas.",
+            "de": "Melden Sie, dass die Klimaanlage in Zimmer 402 nicht funktioniert."
+          }
+        },
+        {
+          "id": "fmt_h4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "Your flight is late tonight and you want to leave your room at 1:00 PM.",
+          "partnerStatement": "Front desk: 'How can I assist your check-out process?'",
+          "prompt": "Ask if you can arrange a late check-out until 1:00 PM.",
+          "expectedAnswer": "Could I arrange a late check-out for 1:00 PM tomorrow?",
+          "acceptedVariants": [
+            "Could I arrange a late check-out for 1:00 PM tomorrow",
+            "Could we get a late check-out until 1:00 PM",
+            "Can I have a late check-out until 1:00 PM"
+          ],
+          "requiredKeywords": [
+            "late check-out",
+            "1:00"
+          ],
+          "explanation": "Use the term 'late check-out' specifying the time.",
+          "nativeHint": {
+            "bn": "দুপুর ১টা পর্যন্ত দেরিতে চেক-আউটের অনুমতি চান।",
+            "hi": "दोपहर 1:00 बजे तक देर से चेक-आउट का अनुरोध करें।",
+            "es": "Pida un registro de salida tardío hasta la 1:00 PM.",
+            "ar": "اطلب تسجيل مغادرة متأخر حتى الساعة 1:00 ظهراً.",
+            "fr": "Demandez un départ tardif jusqu'à 13h00.",
+            "de": "Bitten Sie um einen späten Check-out bis 13:00 Uhr."
+          }
+        },
+        {
+          "id": "fmt_h5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Which item is free of charge when labeled 'complimentary' in a hotel?",
+          "options": [
+            "Bottled water in room",
+            "Minibar champagne",
+            "Pay-per-view movies",
+            "Long distance phone calls"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Complimentary' items (like free bottled water) are provided at no extra cost.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What should you ask at reception if you want your bags stored after checking out?",
+          "options": [
+            "Could you please store our luggage until our evening flight?",
+            "Leave my bags in the lobby hallway.",
+            "I drop bags outside on sidewalk.",
+            "Give my bags to taxi driver."
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Store our luggage' refers to using the hotel's secure holding service.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "How do you ask if Wi-Fi has additional fees?",
+          "options": [
+            "Is Wi-Fi included in the room rate?",
+            "Do you sell internet cables?",
+            "Is computer fast?",
+            "Where is phone line?"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Included in the room rate' clarifies if a amenity is free or billed extra.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I have a reservation ___ the name Miller for three nights.",
+          "options": [
+            "under",
+            "by",
+            "on",
+            "for"
+          ],
+          "correctAnswer": "under",
+          "explanation": "'Under the name of' is the correct prepositional idiom.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Could housekeeping please send ___ two extra bath towels?",
+          "options": [
+            "up",
+            "out",
+            "over",
+            "in"
+          ],
+          "correctAnswer": "up",
+          "explanation": "'Send up' is the phrasal verb for bringing items to upper guest rooms.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The front desk agent requires a credit card security ___ upon arrival.",
+          "options": [
+            "deposit",
+            "receipt",
+            "discount",
+            "bill"
+          ],
+          "correctAnswer": "deposit",
+          "explanation": "A 'security deposit' covers potential incidental charges.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state your reservation at check-in:",
+          "scrambledTokens": [
+            "reservation",
+            "have",
+            "I",
+            "a",
+            "name",
+            "under",
+            "Miller.",
+            "the"
+          ],
+          "correctSentence": "I have a reservation under the name Miller.",
+          "explanation": "Subject + verb + object + preposition phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for extra towels:",
+          "scrambledTokens": [
+            "housekeeping",
+            "send",
+            "Could",
+            "up",
+            "extra",
+            "towels?"
+          ],
+          "correctSentence": "Could housekeeping send up extra towels?",
+          "explanation": "Modal + subject + phrasal verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request a late check-out:",
+          "scrambledTokens": [
+            "we",
+            "late",
+            "arrange",
+            "a",
+            "Could",
+            "check-out?"
+          ],
+          "correctSentence": "Could we arrange a late check-out?",
+          "explanation": "Modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'Do Not Disturb' door sign communicate to hotel staff?",
+          "options": [
+            "Respect guest privacy and do not enter or knock",
+            "Clean the room immediately",
+            "Room is available for new guests",
+            "Deliver room service food"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Do Not Disturb' alerts staff to respect guest privacy.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'incidental charge' on your final checkout bill?",
+          "options": [
+            "Extra personal costs like minibar items or room service",
+            "The main room tax",
+            "The plane flight ticket",
+            "Free lobby coffee"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Incidental charges are extra personal expenses incurred during your stay.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "You can store your bags in the hotel luggage ___ after checking out.",
+          "options": [
+            "storage",
+            "drawer",
+            "shelf",
+            "box"
+          ],
+          "correctAnswer": "storage",
+          "explanation": "'Luggage storage' is the standard hotel facility name.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Could you please schedule a ___ call for 6:30 AM tomorrow?",
+          "options": [
+            "wake-up",
+            "alarm",
+            "morning",
+            "phone"
+          ],
+          "correctAnswer": "wake-up",
+          "explanation": "'Wake-up call' is the standard hotel alert service.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for the Wi-Fi password:",
+          "scrambledTokens": [
+            "the",
+            "is",
+            "What",
+            "password",
+            "Wi-Fi?",
+            "for"
+          ],
+          "correctSentence": "What is the password for Wi-Fi?",
+          "explanation": "Question word + verb + subject + preposition phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request luggage storage service:",
+          "scrambledTokens": [
+            "our",
+            "you",
+            "store",
+            "Could",
+            "luggage",
+            "here?"
+          ],
+          "correctSentence": "Could you store our luggage here?",
+          "explanation": "Modal + subject + verb + object + adverb.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'keycard' used for in modern hotels?",
+          "options": [
+            "Unlocking room doors and operating guest elevators",
+            "Buying items in local shops",
+            "Paying airport taxes",
+            "Opening street parking meters"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Keycards electronically unlock room doors and enable elevator floors.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is the main role of a hotel concierge?",
+          "options": [
+            "Assisting guests with local tours, bookings, and recommendations",
+            "Cleaning guest room bathrooms",
+            "Cooking dinner in restaurant",
+            "Driving public buses"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "The concierge provides guest assistance for tickets, reservations, and recommendations.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I would like an itemized ___ of my room charges upon departure.",
+          "options": [
+            "receipt",
+            "form",
+            "ticket",
+            "note"
+          ],
+          "correctAnswer": "receipt",
+          "explanation": "An 'itemized receipt' breaks down all costs clearly.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The air conditioning in room 304 is not working ___.",
+          "options": [
+            "properly",
+            "nicely",
+            "good",
+            "fine"
+          ],
+          "correctAnswer": "properly",
+          "explanation": "'Working properly' is standard for appliance functionality.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to report a broken air conditioner:",
+          "scrambledTokens": [
+            "is",
+            "air",
+            "conditioning",
+            "not",
+            "working.",
+            "The"
+          ],
+          "correctSentence": "The air conditioning is not working.",
+          "explanation": "Subject + auxiliary + negative + verb.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request an itemized receipt:",
+          "scrambledTokens": [
+            "itemized",
+            "get",
+            "a",
+            "receipt?",
+            "Could",
+            "printed",
+            "I"
+          ],
+          "correctSentence": "Could I get a printed itemized receipt?",
+          "explanation": "Modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What are 'adjoining rooms' in a hotel?",
+          "options": [
+            "Two rooms located next to each other",
+            "Rooms in different buildings",
+            "Rooms reserved for staff",
+            "Outdoor tents"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Adjoining rooms are adjacent rooms next door to each other.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'rollaway bed' provide for hotel guests?",
+          "options": [
+            "An extra portable bed brought to the room for additional guests",
+            "A rolling desk for laptops",
+            "A moving sofa",
+            "A baby stroller"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "A rollaway bed is a folding portable bed added to guest rooms.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_h28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Please sign your name on the guest registration ___ at check-in.",
+          "options": [
+            "form",
+            "card",
+            "sheet",
+            "ticket"
+          ],
+          "correctAnswer": "form",
+          "explanation": "'Registration form' is the official check-in document.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

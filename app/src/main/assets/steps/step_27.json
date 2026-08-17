@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Present Simple Passive Voice (বর্তমান কর্মবাচ্য)",
+        "explanation": "যে বাক্যে কাজের কর্তার (Doer) চেয়ে কাজ (Action) বা বস্তু (Object) বেশি গুরুত্বপূর্ণ, সেখানে Passive Voice ব্যবহৃত হয়। Present Simple Passive-এর গঠন: Object + am/is/are + Verb-এর ৩য় রূপ (V3)।",
+        "formula": "Object + am/is/are + Verb(V3) + (by + Agent)  (English is spoken worldwide)",
+        "examples": [
+          {
+            "textEn": "English is spoken by millions of people worldwide.",
+            "translations": {
+              "bn": "বিশ্বজুড়ে লাখ লাখ মানুষ ইংরেজি ভাষায় কথা বলে (ইংরেজি ভাষা বলা হয়)।",
+              "hi": "दुनिया भर में लाखों लोगों द्वारा अंग्रेजी बोली जाती है।",
+              "es": "El inglés es hablado por millones de personas en todo el mundo.",
+              "ar": "يتحدث الإنجليزية ملايين الأشخاص حول العالم.",
+              "fr": "L'anglais est parlé par des millions de personnes dans le monde entier.",
+              "de": "Englisch wird von Millionen von Menschen weltweit gesprochen."
+            },
+            "audioPhrase": "English is spoken by millions of people worldwide."
+          },
+          {
+            "textEn": "Fresh vegetables are delivered to the market every morning.",
+            "translations": {
+              "bn": "প্রতিদিন সকালে বাজারে তাজা শাকসবজি সরবরাহ করা হয়।",
+              "hi": "रोजाना सुबह बाजार में ताजी सब्जियां पहुंचाई जाती हैं।",
+              "es": "Se entregan verduras frescas al mercado cada mañana.",
+              "ar": "تيم تسليم الخضار الطازجة إلى السوق كل صباح.",
+              "fr": "Des légumes frais sont livrés au marché chaque matin.",
+              "de": "Jeden Morgen werden frische Gemüse auf den Markt geliefert."
+            },
+            "audioPhrase": "Fresh vegetables are delivered to the market every morning."
+          },
+          {
+            "textEn": "Thousands of emails are sent across the company daily.",
+            "translations": {
+              "bn": "প্রতিদিন কোম্পানিময় হাজার হাজার ইমেইল পাঠানো হয়।",
+              "hi": "कंपनी में रोजाना हजारों ईमेल भेजे जाते हैं।",
+              "es": "Se envían miles de correos electrónicos en la empresa a diario.",
+              "ar": "يتم إرسال آلاف الرسائل الإلكترونية في الشركة يومياً.",
+              "fr": "Des milliers d'e-mails sont envoyés chaque jour dans l'entreprise.",
+              "de": "Täglich werden im Unternehmen Tausende von E-Mails versendet."
+            },
+            "audioPhrase": "Thousands of emails are sent across the company daily."
+          }
+        ]
+      },
+      {
+        "title": "2. Past Simple Passive Voice (অতীত কর্মবাচ্য)",
+        "explanation": "অতীতে কোনো কাজ করা হয়েছিল বোঝাতে Past Simple Passive ব্যবহৃত হয়। গঠন: Object + was/were + Verb-এর ৩য় রূপ (V3)।",
+        "formula": "Object + was/were + Verb(V3) + (by + Agent)  (The bridge was built in 1995)",
+        "examples": [
+          {
+            "textEn": "The Taj Mahal was built in the 17th century.",
+            "translations": {
+              "bn": "সপ্তদশ শতাব্দীতে তাজমহল নির্মিত হয়েছিল।",
+              "hi": "ताजमहल का निर्माण 17वीं शताब्दी में हुआ था।",
+              "es": "El Taj Mahal fue construido en el siglo XVII.",
+              "ar": "تم بناء تمثال تاج محل في القرن السابع عشر.",
+              "fr": "Le Taj Mahal a été construit au XVIIe siècle.",
+              "de": "Das Taj Mahal wurde im 17. Jahrhundert erbaut."
+            },
+            "audioPhrase": "The Taj Mahal was built in the 17th century."
+          },
+          {
+            "textEn": "This famous novel was written by Charles Dickens.",
+            "translations": {
+              "bn": "এই বিখ্যাত উপন্যাসটি চার্লস ডিকেন্স লিখেছিলেন।",
+              "hi": "यह प्रसिद्ध उपन्यास चार्ल्स डिकेंस द्वारा लिखा गया था।",
+              "es": "Esta famosa novela fue escrita por Charles Dickens.",
+              "ar": "كُتبت هذه الرواية الشهيرة بواسطة تشارلز ديكنز.",
+              "fr": "Ce célèbre roman a été écrit par Charles Dickens.",
+              "de": "Dieser berühmte Roman wurde von Charles Dickens geschrieben."
+            },
+            "audioPhrase": "This famous novel was written by Charles Dickens."
+          },
+          {
+            "textEn": "The broken windows were repaired yesterday afternoon.",
+            "translations": {
+              "bn": "গতকাল বিকালে ভাঙা জানালাগুলো মেরামত করা হয়েছিল।",
+              "hi": "कल दोपहर टूटी खिड़कियों की मरम्मत की गई।",
+              "es": "Las ventanas rotas fueron reparadas ayer por la tarde.",
+              "ar": "تم إصلاح النوافذ المكسورة بعد ظهر الأمس.",
+              "fr": "Les fenêtres cassées ont été réparées hier après-midi.",
+              "de": "Die zerbrochenen Fenster wurden gestern Nachmittag repariert."
+            },
+            "audioPhrase": "The broken windows were repaired yesterday afternoon."
+          }
+        ]
+      },
+      {
+        "title": "3. Active vs Passive Conversion & 'By' Preposition (কর্মবাচ্যে 'by' এর ব্যবহার)",
+        "explanation": "Active বাক্যকে Passive এ রূপান্তরের সময় Active-এর Object টি Passive-এর Subject হয় এবং কর্তার আগে 'by' বসে।",
+        "formula": "Active: Subject + Verb + Object  ➔  Passive: Object + Be-verb + V3 + by + Subject",
+        "examples": [
+          {
+            "textEn": "Active: Shakespeare wrote Hamlet. ➔ Passive: Hamlet was written by Shakespeare.",
+            "translations": {
+              "bn": "অ্যাক্টিভ: শেক্সপিয়ার হ্যামলেট লিখেছিলেন। ➔ প্যাসিভ: হ্যামলেট শেক্সপিয়ার কর্তৃক লিখিত হয়েছিল।",
+              "hi": "एक्टिव: शेक्सपियर ने हैमलेट लिखा। ➔ पैसिव: हैमलेट शेक्सपियर द्वारा लिखा गया था।",
+              "es": "Activa: Shakespeare escribió Hamlet. ➔ Pasiva: Hamlet fue escrito por Shakespeare.",
+              "ar": "المبني للمعلوم: كتب شكسبير هاملت. ➔ المبني للمجهول: كُتبت هاملت بواسطة شكسبير.",
+              "fr": "Actif: Shakespeare a écrit Hamlet. ➔ Passif: Hamlet a été écrit par Shakespeare.",
+              "de": "Aktiv: Shakespeare schrieb Hamlet. ➔ Passiv: Hamlet wurde von Shakespeare geschrieben."
+            },
+            "audioPhrase": "Hamlet was written by Shakespeare."
+          },
+          {
+            "textEn": "Active: The chef cooks delicious meals. ➔ Passive: Delicious meals are cooked by the chef.",
+            "translations": {
+              "bn": "অ্যাক্টিভ: শেফ সুস্বাদু খাবার রান্না করেন। ➔ প্যাসিভ: শেফ দ্বারা সুস্বাদু খাবার রান্না করা হয়।",
+              "hi": "एक्टिव: शेफ स्वादिष्ट खाना बनाता है। ➔ पैसिव: शेफ द्वारा स्वादिष्ट खाना बनाया जाता है।",
+              "es": "Activa: El chef cocina deliciosas comidas. ➔ Pasiva: El chef cocina deliciosas comidas.",
+              "ar": "المبني للمعلوم: يطبخ الطاهي وجبات لديدة. ➔ المبني للمجهول: تُطبخ الوجبات اللذيذة بواسطة الطاهي.",
+              "fr": "Actif: Le chef cuisine de délicieux repas. ➔ Passif: De délicieux repas sont cuisinés par le chef.",
+              "de": "Aktiv: Der Koch kocht köstliche Mahlzeiten. ➔ Passiv: Köstliche Mahlzeiten werden vom Koch gekocht."
+            },
+            "audioPhrase": "Delicious meals are cooked by the chef."
+          },
+          {
+            "textEn": "Active: Someone stole my wallet. ➔ Passive: My wallet was stolen.",
+            "translations": {
+              "bn": "অ্যাক্টিভ: কেউ আমার ওয়ালেট চুরি করেছিল। ➔ প্যাসিভ: আমার ওয়ালেট চুরি হয়ে গিয়েছিল।",
+              "hi": "एक्टिव: किसी ने मेरा बटुआ चुरा लिया। ➔ पैसिव: मेरा बटुआ चोरी हो गया था।",
+              "es": "Activa: Alguien robó mi cartera. ➔ Pasiva: Mi cartera fue robada.",
+              "ar": "المبني للمعلوم: سرق أحدهم محفظتي. ➔ المبني للمجهول: سُرقت محفظتي.",
+              "fr": "Actif: Quelqu'un a volé mon portefeuille. ➔ Passif: Mon portefeuille a été volé.",
+              "de": "Aktiv: Jemand hat mein Portemonnaie gestohlen. ➔ Passiv: Mein Portemonnaie wurde gestohlen."
+            },
+            "audioPhrase": "My wallet was stolen."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "English is spoken worldwide, Fresh vegetables are delivered",
+      "Taj Mahal built 17th century, Novel written by Dickens",
+      "Hamlet written by Shakespeare, My wallet was stolen"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Present Simple Passive:",
+      "options": ["Subject + was + V1", "Object + am/is/are + V3", "Subject + will be + V-ing", "Object + has + V1"],
+      "correctOptionIndex": 1,
+      "explanation": "Present Simple Passive formula: Object + am/is/are + Past Participle (V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for Past Passive: 'The ancient castle ______ in 1450.'",
+      "options": ["was built", "is build", "was building", "built"],
+      "correctOptionIndex": 0,
+      "explanation": "'was built' represents Past Simple Passive."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct verb form: 'All reports ______ by the manager every Friday.'",
+      "options": ["is review", "were review", "are reviewed", "reviewed"],
+      "correctOptionIndex": 2,
+      "explanation": "Plural subject 'All reports' in Present Passive takes 'are reviewed'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct Passive sentence:",
+      "options": ["John painted house yesterday.", "The house painted by John yesterday.", "The house is painted by John yesterday.", "The house was painted by John yesterday."],
+      "correctOptionIndex": 3,
+      "explanation": "'The house was painted by John yesterday' correctly uses Past Passive."
+    },
+    {
+      "id": "q5",
+      "prompt": "What is emphasized in Passive Voice sentences?",
+      "options": ["The person doing the action", "The main action or object receiving the action", "The future time", "The cause of action"],
+      "correctOptionIndex": 1,
+      "explanation": "Passive Voice focuses on the object or action receiving the effect rather than the doer."
+    },
+    {
+      "id": "q6",
+      "prompt": "Which preposition introduces the agent (doer) in Passive Voice?",
+      "options": ["with", "for", "by", "from"],
+      "correctOptionIndex": 2,
+      "explanation": "'by' is used to introduce the agent in passive sentences (e.g. written by John)."
+    },
+    {
+      "id": "q7",
+      "prompt": "Convert Active to Passive: 'The football broke the window.'",
+      "options": ["The window was broken by the football.", "The window breaks by the football.", "The football was broken the window.", "The window is broke by football."],
+      "correctOptionIndex": 0,
+      "explanation": "'The window was broken by the football' is the correct passive transformation."
+    },
+    {
+      "id": "q8",
+      "prompt": "Complete: 'The telephone ______ by Alexander Graham Bell.'",
+      "options": ["invents", "is inventing", "was invent", "was invented"],
+      "correctOptionIndex": 3,
+      "explanation": "'was invented' is the Past Simple Passive verb phrase."
+    }
+  ]
+}

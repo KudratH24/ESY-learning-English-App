@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Contrast & Concession Connectors (সত্ত্বেও ও বিপরীত ভাব প্রকাশ)",
+        "explanation": "'In spite of' বা 'Despite'-এর পর Noun বা Verb-ing বসে, কিন্তু 'Nevertheless' বা 'However' দুটি স্বাধীন বাক্যকে বৈপরীত্য বোঝাতে যুক্ত করে।",
+        "formula": "In spite of / Despite + Noun/V-ing  |  Sentence. Nevertheless, Sentence.",
+        "examples": [
+          {
+            "textEn": "Despite the heavy rain, the football match continued without interruption.",
+            "translations": {
+              "bn": "প্রবল বৃষ্টি সত্ত্বেও কোনো বাধা ছাড়াই ফুটবল ম্যাচটি চলতে লাগল।",
+              "hi": "भारी बारिश के बावजूद फुटबॉल मैच बिना किसी रुकावट के जारी रहा।",
+              "es": "A pesar de la fuerte lluvia, el partido de fútbol continuó sin interrupción.",
+              "ar": "على الرغم من المطر الغزير، استمرت مباراة كرة القدم دون انقطاع.",
+              "fr": "Malgré la forte pluie, le match de football s'est poursuivi sans interruption.",
+              "de": "Trotz des starken Regens wurde das Fußballspiel ohne Unterbrechung fortgesetzt."
+            },
+            "audioPhrase": "Despite the heavy rain, the football match continued without interruption."
+          },
+          {
+            "textEn": "The proposal was risky. Nevertheless, the board decided to approve it.",
+            "translations": {
+              "bn": "প্রস্তাবটি ঝুঁকিপূর্ণ ছিল। তা সত্ত্বেও বোর্ড এটি অনুমোদন করার সিদ্ধান্ত নেয়।",
+              "hi": "प्रस्ताव जोखिम भरा था। फिर भी बोर्ड ने इसे मंजूरी देने का फैसला किया।",
+              "es": "La propuesta era arriesgada. Sin embargo, la junta decidió aprobarla.",
+              "ar": "كان المقترح محفوفاً بالمخاطر. ومع ذلك، قرر المجلس الموافقة عليه.",
+              "fr": "La proposition était risquée. Néanmoins, le conseil a décidé de l'approuver.",
+              "de": "Der Vorschlag war risant. Dennoch beschloss der Vorstand, ihn zu genehmigen."
+            },
+            "audioPhrase": "The proposal was risky. Nevertheless, the board decided to approve it."
+          },
+          {
+            "textEn": "In spite of working late into the night, she woke up early for her meeting.",
+            "translations": {
+              "bn": "রাত গভীর পর্যন্ত কাজ করা সত্ত্বেও সে মিটিংয়ের জন্য সকালেই ঘুম থেকে উঠেছিল।",
+              "hi": "देर रात तक काम करने के बावजूद वह अपनी मीटिंग के लिए जल्दी उठ गई।",
+              "es": "A pesar de trabajar hasta tarde en la noche, se levantó temprano para su reunión.",
+              "ar": "على الرغم من العمل حتى وقت متأخر من الليل، استيقظت مبكراً لحضور اجتماعها.",
+              "fr": "Malgré son travail tardif dans la nuit, elle s'est levée tôt pour sa réunion.",
+              "de": "Trotz ihrer späten Arbeit in der Nacht stand sie früh für ihr Treffen auf."
+            },
+            "audioPhrase": "In spite of working late into the night, she woke up early for her meeting."
+          }
+        ]
+      },
+      {
+        "title": "2. Addition & Result Markers (অতিরিক্ত তথ্য ও ফলাফল যুক্তকরণ)",
+        "explanation": "অতিরিক্ত যুক্তি দিতে 'Furthermore', 'Moreover' এবং ফলাফল প্রকাশ করতে 'Consequently', 'Therefore', 'As a result' ব্যবহৃত হয়।",
+        "formula": "Sentence 1. Furthermore / Moreover, Sentence 2.  |  Sentence 1. Consequently, Sentence 2.",
+        "examples": [
+          {
+            "textEn": "The new laptop is lightweight; furthermore, its battery life is exceptional.",
+            "translations": {
+              "bn": "নতুন ল্যাপটপটি হালকা ওজনের; তাছাড়া এর ব্যাটারি লাইফও অসাধারণ।",
+              "hi": "नया लैपटॉप हल्का है; इसके अलावा, इसकी बैटरी लाइफ असाधारण है।",
+              "es": "El nuevo portátil es ligero; además, la duración de su batería es excepcional.",
+              "ar": "الكمبيوتر المحمول الجديد خفيف الوزن؛ وعلاوة على ذلك، فإن عمر بطاريته استثنائي.",
+              "fr": "Le nouvel ordinateur portable est léger; de plus, la durée de sa batterie est exceptionnelle.",
+              "de": "Das neue Laptop ist leicht; darüber hinaus ist seine Akkulaufzeit außergewöhnlich."
+            },
+            "audioPhrase": "The new laptop is lightweight; furthermore, its battery life is exceptional."
+          },
+          {
+            "textEn": "He failed to submit the report on time; consequently, he lost the client.",
+            "translations": {
+              "bn": "সে যথাসময়ে রিপোর্ট জমা দিতে ব্যর্থ হয়েছিল; ফলে সে ক্লায়েন্টটিকে হারিয়ে ফেলেছিল।",
+              "hi": "वह समय पर रिपोर्ट जमा करने में विफल रहा; परिणामस्वरूप, उसने ग्राहक को खो दिया।",
+              "es": "No entregó el informe a tiempo; en consecuencia, perdió al cliente.",
+              "ar": "فشل في تقديم التقرير في الوقت المحدد؛ ونتيجة لذلك، فقد العميل.",
+              "fr": "Il n'a pas soumis le rapport à temps; par conséquent, il a perdu le client.",
+              "de": "Er hat den Bericht nicht pünktlich eingereicht; folglich verlor er den Kunden."
+            },
+            "audioPhrase": "He failed to submit the report on time; consequently, he lost the client."
+          },
+          {
+            "textEn": "She has extensive industry experience; moreover, she speaks three languages.",
+            "translations": {
+              "bn": "তার ব্যাপক শিল্পের অভিজ্ঞতা রয়েছে; অধিকন্তু সে তিনটি ভাষায় কথা বলে।",
+              "hi": "उसके पास व्यापक उद्योग का अनुभव है; इसके अलावा, वह तीन भाषाएं बोलती है।",
+              "es": "Tiene una amplia experiencia en la industria; además, habla tres idiomas.",
+              "ar": "لديها خبرة واسعة في الصناعة؛ فضلاً عن ذلك، تتحدث ثلاث لغات.",
+              "fr": "Elle a une vaste expérience de l'industrie; de plus, elle parle trois langues.",
+              "de": "Sie verfügt über umfangreiche Branchenerfahrung; außerdem spricht sie drei Sprachen."
+            },
+            "audioPhrase": "She has extensive industry experience; moreover, she speaks three languages."
+          }
+        ]
+      },
+      {
+        "title": "3. Reformulation & Transition Markers (পুনর্ব্যাক্তকরণ ও সারাংশ)",
+        "explanation": "আগের বক্তব্যকে ভিন্ন ভাষায় স্পষ্ট করতে 'In other words', বিপরীত দাবি খণ্ডন করতে 'On the contrary', এবং ইতি টানতে 'To sum up' বসে।",
+        "formula": "Sentence. In other words, Clause.  |  Not X. On the contrary, Y.",
+        "examples": [
+          {
+            "textEn": "He did not dislike the movie; on the contrary, he found it fascinating.",
+            "translations": {
+              "bn": "সে সিনেমাটি অপছন্দ করেনি; বরং বিপরীতভাবে, সে এটিকে বেশ আকর্ষণীয় মনে করেছিল।",
+              "hi": "उसे फिल्म नापसंद नहीं थी; इसके विपरीत, उसे यह आकर्षक लगी।",
+              "es": "No le disgustó la película; al contrario, la encontró fascinante.",
+              "ar": "لم يكره الفيلم؛ بل على العكس من ذلك، وجده رائعاً.",
+              "fr": "Il n'a pas détesté le film; au contraire, il l'a trouvé fascinant.",
+              "de": "Er mochte den Film nicht missfallen; im Gegenteil, er fand ihn faszinierend."
+            },
+            "audioPhrase": "He did not dislike the movie; on the contrary, he found it fascinating."
+          },
+          {
+            "textEn": "The company is expanding rapidly; in other words, profit has doubled.",
+            "translations": {
+              "bn": "কোম্পানিটি দ্রুত সম্প্রসারিত হচ্ছে; অন্য কথায়, লাভ দ্বিগুণ হয়ে গেছে।",
+              "hi": "कंपनी तेजी से विस्तार कर रही है; दूसरे शब्दों में, मुनाफा दोगुना हो गया है।",
+              "es": "La empresa se está expandiendo rápidamente; en otras palabras, los beneficios se han duplicado.",
+              "ar": "الشركة تتوسع بسرعة؛ بعبارة أخرى، تضاعفت الأرباح.",
+              "fr": "L'entreprise s'agrandit rapidement; en d'autres termes, les bénéfices ont doublé.",
+              "de": "Das Unternehmen expandiert schnell; mit anderen Worten, der Gewinn hat sich verdoppelt."
+            },
+            "audioPhrase": "The company is expanding rapidly; in other words, profit has doubled."
+          },
+          {
+            "textEn": "To sum up, consistent practice is the key to mastering any language.",
+            "translations": {
+              "bn": "সংক্ষেপে বলতে গেলে, যেকোনো ভাষায় দক্ষতা অর্জনের চাবিকাঠি হলো ধারাবাহিক অনুশীলন।",
+              "hi": "संक्षेप में कहें तो, निरंतर अभ्यास ही किसी भी भाषा में महारत हासिल करने की कुंजी है।",
+              "es": "En resumen, la práctica constante es la clave para dominar cualquier idioma.",
+              "ar": "باختصار، الممارسة المستمرة هي المفتاح لإتقان أي لغة.",
+              "fr": "Pour résumer, la pratique constante est la clé pour maîtriser n'importe quelle langue.",
+              "de": "Zusammenfassend ist konsequentes Üben der Schlüssel zur Beherrschung jeder Sprache."
+            },
+            "audioPhrase": "To sum up, consistent practice is the key to mastering any language."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Despite heavy rain match continued, Proposal risky nevertheless approved",
+      "Laptop lightweight furthermore battery life, Failed submit report consequently lost",
+      "Did not dislike movie on the contrary, To sum up consistent practice key"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What follows 'Despite' or 'In spite of' in a sentence?",
+      "options": [
+        "A full subject-verb clause",
+        "A noun, noun phrase, or gerund (-ing)",
+        "An base verb (V1)",
+        "An infinitive (to + V1)"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Despite' and 'In spite of' must be followed by a noun phrase or a gerund, not a full subject-verb clause."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: '______ the bad weather, we decided to go hiking.'",
+      "options": [
+        "Although",
+        "However",
+        "Even",
+        "Despite"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'Despite' is followed directly by the noun phrase 'the bad weather'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct addition connector: 'The product is high quality; ______, it is affordable.'",
+      "options": [
+        "furthermore",
+        "despite",
+        "in spite of",
+        "because"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'furthermore' adds additional supporting information."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete for result: 'He missed the deadline; ______, his contract was cancelled.'",
+      "options": [
+        "whereas",
+        "although",
+        "consequently",
+        "on the contrary"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'consequently' expresses the logical result or consequence."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'She didn't fail the test; ______, she got the highest score.'",
+      "options": [
+        "despite",
+        "although",
+        "because",
+        "on the contrary"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'on the contrary' introduces a statement contradicting the previous negative sentence."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence using 'Nevertheless':",
+      "options": [
+        "Nevertheless the rain, we went out.",
+        "The task was difficult. Nevertheless, they succeeded.",
+        "Although the task was difficult nevertheless they succeeded.",
+        "Nevertheless working hard, he failed."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Nevertheless' is a transition adverb linking two independent sentences."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does 'In other words' signal in writing?",
+      "options": [
+        "A restatement or clarification of the previous idea",
+        "A sudden contrast",
+        "A cause and effect relation",
+        "A conclusion of the entire essay"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'In other words' clarifies or rephrases the preceding point."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence using 'Despite':",
+      "options": [
+        "Despite it rained, we enjoyed.",
+        "Despite of the rain, we enjoyed.",
+        "Despite the rain, we enjoyed the trip.",
+        "Despite raining heavy, enjoyed."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'Despite the rain...' correctly uses a noun phrase without 'of'."
+    }
+  ]
+}

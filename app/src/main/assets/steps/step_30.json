@@ -1,0 +1,247 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Tier 3 Review: Continuous & Perfect Tenses (Steps 21–24)",
+        "explanation": "Present Perfect Continuous (have/has been + V-ing), Past Continuous (was/were + V-ing), Past Perfect (had + V3), এবং Future Continuous (will be + V-ing)-এর পুনরালোচনা।",
+        "formula": "Pres Perf Cont | Past Cont | Past Perfect | Future Cont",
+        "examples": [
+          {
+            "textEn": "Present Perfect Continuous: I have been studying English for three hours.",
+            "translations": {
+              "bn": "আমি তিন ঘণ্টা ধরে ইংরেজি পড়ছি।",
+              "hi": "मैं तीन घंटे से अंग्रेजी पढ़ रहा हूँ।",
+              "es": "Llevo tres horas estudiando inglés.",
+              "ar": "أنا أدرس الإنجليزية منذ ثلاث ساعات.",
+              "fr": "J'étudie l'anglais depuis trois heures.",
+              "de": "Ich lerne seit drei Stunden Englisch."
+            },
+            "audioPhrase": "I have been studying English for three hours."
+          },
+          {
+            "textEn": "Past Perfect: The train had left before we reached the station.",
+            "translations": {
+              "bn": "আমরা পৌঁছানোর আগেই ট্রেনটি ছেড়ে দিয়েছিল।",
+              "hi": "हमारे पहुंचने से पहले ट्रेन छूट चुकी थी।",
+              "es": "El tren se había ido antes de que llegáramos.",
+              "ar": "كان القطار قد غادر قبل أن نصل.",
+              "fr": "Le train était parti avant notre arrivée.",
+              "de": "Der Zug war abgefahren, bevor wir ankamen."
+            },
+            "audioPhrase": "The train had left before we reached the station."
+          },
+          {
+            "textEn": "Future Continuous: This time tomorrow, we will be flying to Paris.",
+            "translations": {
+              "bn": "আগামীকাল এই সময়ে আমরা প্যারিস উড়ে যাব।",
+              "hi": "कल इस समय हम पेरिस की उड़ान भर रहे होंगे।",
+              "es": "Mañana a esta hora estaremos volando a París.",
+              "ar": "في مثل هذا الوقت غداً، سنكون مسافرين إلى باريس.",
+              "fr": "Demain à cette heure-ci, nous volerons vers Paris.",
+              "de": "Morgen um diese Zeit werden wir nach Paris fliegen."
+            },
+            "audioPhrase": "This time tomorrow, we will be flying to Paris."
+          }
+        ]
+      },
+      {
+        "title": "2. Tier 3 Review: Conditionals & Passive Voice (Steps 25–27)",
+        "explanation": "First Conditional (If + Present, Will + V1), Second Conditional (If + Past, Would + V1), এবং Passive Voice (am/is/are/was/were + V3)-এর পর্যালোচনা।",
+        "formula": "First Cond (real) | Second Cond (unreal) | Passive (Be + V3)",
+        "examples": [
+          {
+            "textEn": "First Conditional: If you study hard, you will pass the exam.",
+            "translations": {
+              "bn": "মন দিয়ে পড়াশোনা করলে তুমি পরীক্ষায় পাস করবে।",
+              "hi": "अगर तुम पढ़ाई करोगे तो पास हो जाओगे।",
+              "es": "Si estudias mucho, aprobarás el examen.",
+              "ar": "إذا درست بجد، فستنجح في الامتحان.",
+              "fr": "Si tu étudies dur, tu réussiras l'examen.",
+              "de": "Wenn du fleißig lernst, wirst du bestehen."
+            },
+            "audioPhrase": "If you study hard, you will pass the exam."
+          },
+          {
+            "textEn": "Second Conditional: If I were you, I would accept the job offer.",
+            "translations": {
+              "bn": "আমি তোমার জায়গায় হলে অফারটি গ্রহণ করতাম।",
+              "hi": "अगर मैं आपकी जगह होता, तो नौकरी स्वीकार कर लेता।",
+              "es": "Si fuera tú, aceptaría la oferta de trabajo.",
+              "ar": "لو كنت مكانك، لقبلت العرض.",
+              "fr": "Si j'étais vous, j'accepterais l'offre d'emploi.",
+              "de": "Wenn ich du wäre, würde ich das Angebot annehmen."
+            },
+            "audioPhrase": "If I were you, I would accept the job offer."
+          },
+          {
+            "textEn": "Passive Voice: The Taj Mahal was built in the 17th century.",
+            "translations": {
+              "bn": "১৭ শতকে তাজমহল নির্মিত হয়েছিল।",
+              "hi": "ताजमहल का निर्माण 17वीं शताब्दी में हुआ था।",
+              "es": "El Taj Mahal fue construido en el siglo XVII.",
+              "ar": "تم بناء تاج محل في القرن السابع عشر.",
+              "fr": "Le Taj Mahal a été construit au XVIIe siècle.",
+              "de": "Das Taj Mahal wurde im 17. Jahrhundert erbaut."
+            },
+            "audioPhrase": "The Taj Mahal was built in the 17th century."
+          }
+        ]
+      },
+      {
+        "title": "3. Tier 3 Review: Reported Speech & Relative Clauses (Steps 28–29)",
+        "explanation": "Reported speech-এ Tense Backshift এবং Relative Pronouns (Who, Which, That, Whose, Where)-এর সারসংক্ষেপ।",
+        "formula": "Reported Speech (said that...) | Relative Pronouns (who/which/whose/where)",
+        "examples": [
+          {
+            "textEn": "Reported Speech: He told me that he was moving to London.",
+            "translations": {
+              "bn": "সে আমাকে বলেছিল যে সে লন্ডনে চলে যাচ্ছে।",
+              "hi": "उसने मुझसे कहा कि वह लंदन जा रहा है।",
+              "es": "Me dijo que se mudaba a Londres.",
+              "ar": "أخبرني أنه ينتقل إلى لندن.",
+              "fr": "Il m'a dit qu'il déménageait à Londres.",
+              "de": "Er sagte mir, dass er nach London ziehe."
+            },
+            "audioPhrase": "He told me that he was moving to London."
+          },
+          {
+            "textEn": "Relative Clause: The doctor who treated me was very kind.",
+            "translations": {
+              "bn": "যে ডাক্তার আমার চিকিৎসা করেছিলেন তিনি খুব দয়ালু ছিলেন।",
+              "hi": "जिस डॉक्टर ने मेरा इलाज किया वह बहुत दयालु थे।",
+              "es": "El médico que me atendió fue muy amable.",
+              "ar": "الطبيب الذي عالجني كان لطيفاً جداً.",
+              "fr": "Le médecin qui m'a soigné était très gentil.",
+              "de": "Der Arzt, der mich behandelt hat, war sehr nett."
+            },
+            "audioPhrase": "The doctor who treated me was very kind."
+          },
+          {
+            "textEn": "Relative Location: This is the museum where we saw ancient artifacts.",
+            "translations": {
+              "bn": "এটি সেই জাদুঘর যেখানে আমরা প্রাচীন নিদর্শন দেখেছিলাম।",
+              "hi": "यह वही संग्रहालय है जहाँ हमने प्राचीन वस्तुएँ देखी थीं।",
+              "es": "Este es el museo donde vimos artefactos antiguos.",
+              "ar": "هذا هو المتحف الذي رأينا فيه الآثار القديمة.",
+              "fr": "C'est le musée où nous avons vu des objets anciens.",
+              "de": "Das ist das Museum, in dem wir alte Artefakte gesehen haben."
+            },
+            "audioPhrase": "This is the museum where we saw ancient artifacts."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Studying English three hours, Train had left before reached",
+      "If study hard pass exam, If I were you accept job",
+      "Taj Mahal built 17th century, Doctor who treated me kind"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "[Step 21] Select the Present Perfect Continuous formula:",
+      "options": ["Subject + was/were + V-ing", "Subject + had + V3", "Subject + have/has been + V-ing", "Subject + will be + V-ing"],
+      "correctOptionIndex": 2,
+      "explanation": "Formula: Subject + have/has been + Verb(-ing)."
+    },
+    {
+      "id": "q2",
+      "prompt": "[Step 21] Fill in the duration phrase: 'I have been studying ______ three hours.'",
+      "options": ["since", "from", "during", "for"],
+      "correctOptionIndex": 3,
+      "explanation": "'for' is used for a duration (three hours)."
+    },
+    {
+      "id": "q3",
+      "prompt": "[Step 22] Complete the Past Continuous action: 'At 9 PM yesterday, I ______ for the exam.'",
+      "options": ["study", "was studying", "have studied", "will study"],
+      "correctOptionIndex": 1,
+      "explanation": "'was studying' represents continuous action at a past specific moment."
+    },
+    {
+      "id": "q4",
+      "prompt": "[Step 22] Complete the interrupted past sentence: 'He was taking a shower ______'",
+      "options": ["when the phone rang.", "while phone is ringing.", "since phone rang.", "already phone rang."],
+      "correctOptionIndex": 0,
+      "explanation": "'when the phone rang' interrupts the ongoing Past Continuous action."
+    },
+    {
+      "id": "q5",
+      "prompt": "[Step 23] Identify the earlier past action: 'When we reached the station, the train ______.'",
+      "options": ["had left", "has left", "leaves", "will leave"],
+      "correctOptionIndex": 0,
+      "explanation": "'had left' indicates the earlier action in Past Perfect."
+    },
+    {
+      "id": "q6",
+      "prompt": "[Step 23] What is the formula for Past Perfect Tense?",
+      "options": ["Subject + have + V3", "Subject + did + V1", "Subject + was + V-ing", "Subject + had + V3"],
+      "correctOptionIndex": 3,
+      "explanation": "Past Perfect formula is Subject + had + Past Participle (V3)."
+    },
+    {
+      "id": "q7",
+      "prompt": "[Step 24] Complete the Future Continuous sentence: 'Tomorrow at 10 AM, she ______ her exam.'",
+      "options": ["will take", "will be taking", "is taking", "took"],
+      "correctOptionIndex": 1,
+      "explanation": "'will be taking' represents continuous action at a future time."
+    },
+    {
+      "id": "q8",
+      "prompt": "[Step 24] Complete: 'This time next week, we ______ on the beach.'",
+      "options": ["relaxes", "relaxed", "will be relaxing", "are relax"],
+      "correctOptionIndex": 2,
+      "explanation": "'will be relaxing' is Future Continuous."
+    },
+    {
+      "id": "q9",
+      "prompt": "[Step 25] What is the formula for First Conditional Sentences?",
+      "options": ["If + Simple Past, Would + V1", "If + Simple Present, Will + Base Verb", "If + Past Perfect, Would have + V3", "If + Present, Would + V1"],
+      "correctOptionIndex": 1,
+      "explanation": "First Conditional: If + Simple Present, Subject + will + Base Verb."
+    },
+    {
+      "id": "q10",
+      "prompt": "[Step 25] Fill in the blank: 'If it ______, we will stay home.'",
+      "options": ["rains", "rained", "will rain", "raining"],
+      "correctOptionIndex": 0,
+      "explanation": "The If-clause takes Simple Present ('rains')."
+    },
+    {
+      "id": "q11",
+      "prompt": "[Step 26] Choose the correct advice sentence with Second Conditional:",
+      "options": ["If I am you, I will accept.", "If I was you, I will accept.", "If I were you, I would accept the offer.", "If I be you, I accept."],
+      "correctOptionIndex": 2,
+      "explanation": "'If I were you, I would accept...' is the hypothetical advice structure."
+    },
+    {
+      "id": "q12",
+      "prompt": "[Step 26] Select the formula for Second Conditional:",
+      "options": ["If + Present, Will + V1", "If + Past, Will + V1", "If + Had + V3, Would + V1", "If + Simple Past, Would + Base Verb"],
+      "correctOptionIndex": 3,
+      "explanation": "Second Conditional: If + Simple Past, Subject + would + Base Verb."
+    },
+    {
+      "id": "q13",
+      "prompt": "[Step 27] Identify the Present Passive sentence:",
+      "options": ["People speak English.", "English is spoken worldwide.", "English spoke worldwide.", "English will speak worldwide."],
+      "correctOptionIndex": 1,
+      "explanation": "'is spoken' is the Present Passive structure."
+    },
+    {
+      "id": "q14",
+      "prompt": "[Step 28] Convert Direct 'I am happy' to Reported Speech:",
+      "options": ["He said that he was happy.", "He said that he is happy.", "He told he will happy.", "He says he is happy."],
+      "correctOptionIndex": 0,
+      "explanation": "'am' backshifts to 'was' in Reported Speech."
+    },
+    {
+      "id": "q15",
+      "prompt": "[Step 29] Which relative pronoun is used specifically for people?",
+      "options": ["Which", "Where", "Who", "Whose"],
+      "correctOptionIndex": 2,
+      "explanation": "'Who' refers to people in relative clauses."
+    }
+  ]
+}

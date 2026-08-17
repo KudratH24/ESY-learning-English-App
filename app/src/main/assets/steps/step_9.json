@@ -1,0 +1,180 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Prepositions of Time: AT, ON, IN (সময়ের অব্যয়)",
+        "explanation": "Preposition of Time সময়ের সম্পর্ক নির্দেশ করে। 'AT' নির্দিষ্ট ঘড়ির সময় বা উৎসবে (at 5 PM, at Christmas), 'ON' নির্দিষ্ট বার ও তারিখে (on Monday, on May 15th), 'IN' দীর্ঘ সময়, মাস, বছর বা ঋতুতে (in July, in 2026, in summer) বসে।",
+        "formula": "AT (precise time)  |  ON (days/dates)  |  IN (months/years/seasons)",
+        "examples": [
+          {
+            "textEn": "The train arrives at 6:30 PM.",
+            "translations": {
+              "bn": "ট্রেনটি সন্ধ্যা ৬:৩০ টায় পৌঁছাবে। ('at' ঘড়ির সময়ের পূর্বে)",
+              "hi": "ट्रेन शाम 6:30 बजे आती है।",
+              "es": "El tren llega a las 6:30 PM."
+            },
+            "audioPhrase": "The train arrives at 6:30 PM."
+          },
+          {
+            "textEn": "We don't work on Sundays.",
+            "translations": {
+              "bn": "আমরা রবিবারে কাজ করি না। ('on' বারের পূর্বে)",
+              "hi": "हम रविवार को काम नहीं करते।",
+              "es": "No trabajamos los domingos."
+            },
+            "audioPhrase": "We don't work on Sundays."
+          },
+          {
+            "textEn": "It is cold in December.",
+            "translations": {
+              "bn": "ডিসেম্বর মাসে ঠান্ডা থাকে। ('in' মাসের পূর্বে)",
+              "hi": "दिसंबर में ठंड होती है।",
+              "es": "Hace frío en diciembre."
+            },
+            "audioPhrase": "It is cold in December."
+          }
+        ]
+      },
+      {
+        "title": "2. Prepositions of Place: AT, ON, IN (স্থানের অব্যয়)",
+        "explanation": "Preposition of Place স্থানের সম্পর্ক নির্দেশ করে। 'IN' আবদ্ধ স্থান বা শহর/দেশে (in the room, in Dhaka), 'ON' কোনো তলে/পৃষ্ঠের ওপর (on the table, on the wall), 'AT' নির্দিষ্ট স্থানে (at the station, at school) বসে।",
+        "formula": "IN (enclosed space/city)  |  ON (surface)  |  AT (specific spot/point)",
+        "examples": [
+          {
+            "textEn": "The keys are on the table.",
+            "translations": {
+              "bn": "চাবিগুলো টেবিলের ওপর আছে। ('on' পৃষ্ঠের ওপর)",
+              "hi": "चबी मेज पर है।",
+              "es": "Las llaves están sobre la mesa."
+            },
+            "audioPhrase": "The keys are on the table."
+          },
+          {
+            "textEn": "He lives in Dhaka, Bangladesh.",
+            "translations": {
+              "bn": "সে বাংলাদেশের ঢাকায় বসবাস করে। ('in' শহরের আগে)",
+              "hi": "वह ढाका, बांग्लादेश में रहता है।",
+              "es": "Él vive en Daca, Bangladés."
+            },
+            "audioPhrase": "He lives in Dhaka, Bangladesh."
+          },
+          {
+            "textEn": "I am standing at the bus stop.",
+            "translations": {
+              "bn": "আমি বাস স্টপে দাঁড়িয়ে আছি। ('at' নির্দিষ্ট স্থান)",
+              "hi": "मैं बस स्टैंड पर खड़ा हूँ।",
+              "es": "Estoy de pie en la parada de autobús."
+            },
+            "audioPhrase": "I am standing at the bus stop."
+          }
+        ]
+      },
+      {
+        "title": "3. Spatial & Directional Prepositions (অবস্থান ও দিক নির্দেশক অব্যয়)",
+        "explanation": "বস্তুর পারস্পরিক অবস্থান বোঝাতে এই Preposition গুলো ব্যবহৃত হয়: 'under' (নিচে), 'behind' (পিছনে), 'in front of' (সামনে), 'next to' (পাশে), 'between' (দুইয়ের মাঝে)।",
+        "formula": "under / behind / in front of / next to / between",
+        "examples": [
+          {
+            "textEn": "The cat is sleeping under the bed.",
+            "translations": {
+              "bn": "বিড়ালটি বিছানার নিচে ঘুমাচ্ছে।",
+              "hi": "बिल्ली बिस्तर के नीचे सो रही है।",
+              "es": "El gato está durmiendo debajo de la cama."
+            },
+            "audioPhrase": "The cat is sleeping under the bed."
+          },
+          {
+            "textEn": "The park is behind the school.",
+            "translations": {
+              "bn": "পার্কটি স্কুলের পিছনে অবস্থিত।",
+              "hi": "पार्क स्कूल के पीछे है।",
+              "es": "El parque está detrás de la escuela."
+            },
+            "audioPhrase": "The park is behind the school."
+          },
+          {
+            "textEn": "Sit next to me.",
+            "translations": {
+              "bn": "আমার পাশে বসো।",
+              "hi": "मेरे बगल में बैठो।",
+              "es": "Siéntate al lado mío."
+            },
+            "audioPhrase": "Sit next to me."
+          },
+          {
+            "textEn": "The shop is between the bank and the pharmacy.",
+            "translations": {
+              "bn": "দোকানটি ব্যাংক ও ফার্মেসির মাঝে অবস্থিত।",
+              "hi": "दुकान बैंक और फार्मेसी के बीच में है।",
+              "es": "La tienda está entre el banco y la farmacia."
+            },
+            "audioPhrase": "The shop is between the bank and the pharmacy."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "at 6:30 PM, on Sundays, in December",
+      "on the table, in Dhaka, at the bus stop",
+      "under the bed, behind the school, next to me, between bank and pharmacy"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Choose the correct preposition of time: 'The concert starts ______ 8:00 PM.'",
+      "options": ["in", "on", "by", "at"],
+      "correctOptionIndex": 3,
+      "explanation": "'At' is used for exact clock times (at 8:00 PM)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Which preposition is used for months? 'My birthday is ______ October.'",
+      "options": ["in", "on", "at", "to"],
+      "correctOptionIndex": 0,
+      "explanation": "'In' is used for months of the year (in October)."
+    },
+    {
+      "id": "q3",
+      "prompt": "Select the correct preposition of place: 'Put the book ______ the table.'",
+      "options": ["at", "in", "on", "into"],
+      "correctOptionIndex": 2,
+      "explanation": "'On' is used for surfaces (on the table)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete: 'He is waiting ______ the entrance.'",
+      "options": ["in", "at", "on", "from"],
+      "correctOptionIndex": 1,
+      "explanation": "'At' is used for specific locations (at the entrance)."
+    },
+    {
+      "id": "q5",
+      "prompt": "Which spatial preposition means 'beneath something'?",
+      "options": ["above", "next to", "in front of", "under"],
+      "correctOptionIndex": 3,
+      "explanation": "'Under' means beneath or below something."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete: 'She sits ______ her two best friends.'",
+      "options": ["between", "among", "behind", "on"],
+      "correctOptionIndex": 0,
+      "explanation": "'Between' is used when positioned in the middle of two entities."
+    },
+    {
+      "id": "q7",
+      "prompt": "Choose the correct preposition for days: 'We go to church ______ Sunday.'",
+      "options": ["at", "in", "on", "during"],
+      "correctOptionIndex": 2,
+      "explanation": "'On' is used for specific days of the week (on Sunday)."
+    },
+    {
+      "id": "q8",
+      "prompt": "Complete: 'The car is parked ______ the building.'",
+      "options": ["between", "in front of", "under", "in"],
+      "correctOptionIndex": 1,
+      "explanation": "'In front of' indicates position directly ahead of the building."
+    }
+  ]
+}

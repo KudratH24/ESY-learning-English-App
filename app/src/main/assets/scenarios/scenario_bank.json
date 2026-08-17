@@ -1,0 +1,3494 @@
+{
+  "id": "scenario_bank",
+  "title": "How to Speak English at a Bank",
+  "subtitle": "Learn how to open checking or savings accounts, deposit and withdraw cash, inquire about maintenance fees, request official statements, report card or ATM issues, and process wire transfers.",
+  "category": "Finance & Services",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 35,
+  "iconName": "account_balance",
+  "imageResName": "img_bank_scenario",
+  "sortOrder": 6,
+  "prerequisiteScenarioId": "scenario_doctor",
+  "content": {
+    "situationIntro": {
+      "title": "Bank Accounts & Financial Transactions",
+      "location": "First International Bank & Local Branch",
+      "description": "Navigating financial transactions in English requires knowing how to ask for customer assistance, open checking or savings accounts, inquire about required identity documents and minimum balance rules, make cash deposits or withdrawals, request printed bank statements, report swallowed ATM cards, and handle international wire transfers.",
+      "communicationGoals": [
+        "Ask a bank customer service officer for assistance upon entering a branch",
+        "Inquire about opening checking or savings accounts and required identity documents",
+        "Ask about monthly account maintenance fees, minimum balance requirements, and interest rates",
+        "Make cash deposits or cash withdrawals at a bank teller window",
+        "Request printed official bank account statements for visa or tax records",
+        "Report lost, stolen, or swallowed ATM debit cards and request card replacements",
+        "Inquire about international wire transfer procedures, processing fees, and delivery times"
+      ],
+      "culturalTips": [
+        "Take a numbered queue ticket when entering a busy bank branch and wait for your number to be called.",
+        "Always carry two government-issued photo IDs and proof of address (such as a utility bill) when opening a new account.",
+        "Never share your 4-digit card PIN or online banking password with anyone over the counter or telephone.",
+        "Verify all transaction amounts and obtain a printed receipt before stepping away from the teller window."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Asking for Assistance & Branch Entry",
+        "exampleSentences": [
+          {
+            "textEn": "Good morning! I would like to speak with a customer service representative about opening an account.",
+            "textBn": "শুভ সকাল! আমি অ্যাকাউন্ট খোলার বিষয়ে একজন কাস্টমার সার্ভিস প্রতিনিধির সাথে কথা বলতে চাই।",
+            "translations": {
+              "bn": "শুভ সকাল! আমি অ্যাকাউন্ট খোলার বিষয়ে একজন কাস্টমার সার্ভিস প্রতিনিধির সাথে কথা বলতে চাই।",
+              "hi": "शुभ प्रभात! मैं खाता खोलने के बारे में ग्राहक सेवा प्रतिनिधि से बात करना चाहता हूं।",
+              "es": "¡Buenos días! Me gustaría hablar con un representante de atención al cliente sobre la apertura de una cuenta.",
+              "ar": "صباح الخير! أود التحدث مع ممثل خدمة العملاء حول فتح حساب.",
+              "fr": "Bonjour! Je voudrais parler à un représentant du service client pour ouvrir un compte.",
+              "de": "Guten Morgen! Ich möchte mit einem Kundendienstmitarbeiter über die Eröffnung eines Kontos sprechen."
+            }
+          },
+          {
+            "textEn": "Could you please tell me which counter handles international wire transfers?",
+            "textBn": "কোন কাউন্টারে আন্তর্জাতিক ওয়্যার ট্রান্সফার করা হয় তা কি একটু বলবেন?",
+            "translations": {
+              "bn": "কোন কাউন্টারে আন্তর্জাতিক ওয়্যার ট্রান্সফার করা হয় তা কি একটু বলবেন?",
+              "hi": "क्या आप कृपया मुझे बता सकते हैं कि कौन सा काउंटर अंतरराष्ट्रीय वायर ट्रांसफर संभालता है?",
+              "es": "¿Podría decirme qué mostrador gestiona las transferencias bancarias internacionales?",
+              "ar": "هل يمكنك إخباري بأي مكتب يتعامل مع التحويلات السلكية الدولية؟",
+              "fr": "Pourriez-vous me dire quel guichet s'occupe des virements internationaux?",
+              "de": "Könnten Sie mir bitte sagen, welcher Schalter internationale Auslandsüberweisungen bearbeitet?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Opening Checking & Savings Accounts",
+        "exampleSentences": [
+          {
+            "textEn": "I'd like to open a checking account and a high-interest savings account today.",
+            "textBn": "আমি আজ একটি চেকিং অ্যাকাউন্ট এবং একটি উচ্চ-সুদের সেভিংস অ্যাকাউন্ট খুলতে চাই।",
+            "translations": {
+              "bn": "আমি আজ একটি চেকিং অ্যাকাউন্ট এবং একটি উচ্চ-সুদের সেভিংস অ্যাকাউন্ট খুলতে চাই।",
+              "hi": "मैं आज एक चेकिंग खाता और एक उच्च-ब्याज बचत खाता खोलना चाहता हूं।",
+              "es": "Me gustaría abrir una cuenta corriente y una cuenta de ahorros de alto interés hoy.",
+              "ar": "أود فتح حساب جاري وحساب توفير بفائدة عالية اليوم.",
+              "fr": "Je voudrais ouvrir un compte courant et un compte d'épargne à taux élevé aujourd'hui.",
+              "de": "Ich möchte heute ein Girokonto und ein hochverzinsliches Sparkonto eröffnen."
+            }
+          },
+          {
+            "textEn": "What identity documents are required to open a new bank account?",
+            "textBn": "নতুন ব্যাঙ্ক অ্যাকাউন্ট খোলার জন্য কী কী পরিচয়পত্রের নথি প্রয়োজন?",
+            "translations": {
+              "bn": "নতুন ব্যাঙ্ক অ্যাকাউন্ট খোলার জন্য কী কী পরিচয়পত্রের নথি প্রয়োজন?",
+              "hi": "नया बैंक खाता खोलने के लिए कौन से पहचान दस्तावेजों की आवश्यकता है?",
+              "es": "¿Qué documentos de identidad se requieren para abrir una nueva cuenta bancaria?",
+              "ar": "ما هي وثائق الهوية المطلوبة لفتح حساب بنكي جديد؟",
+              "fr": "Quels documents d'identité sont requis pour ouvrir un nouveau compte bancaire?",
+              "de": "Welche Ausweisdokumente sind erforderlich, um ein neues Bankkonto zu eröffnen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Inquiring About Fees & Minimum Balance",
+        "exampleSentences": [
+          {
+            "textEn": "Is there a monthly maintenance fee for maintaining this checking account?",
+            "textBn": "এই চেকিং অ্যাকাউন্ট বজায় রাখার জন্য কি কোনো মাসিক রক্ষণাবেক্ষণ ফি আছে?",
+            "translations": {
+              "bn": "এই চেকিং অ্যাকাউন্ট বজায় রাখার জন্য কি কোনো মাসিক রক্ষণাবেক্ষণ ফি আছে?",
+              "hi": "क्या इस चेकिंग खाते को बनाए रखने के लिए कोई मासिक रखरखाव शुल्क है?",
+              "es": "¿Hay una tarifa mensual de mantenimiento para mantener esta cuenta corriente?",
+              "ar": "هل هناك رسوم صيانة شهرية للحفاظ على هذا الحساب الجاري؟",
+              "fr": "Y a-t-il des frais de tenue de compte mensuels pour maintenir ce compte courant?",
+              "de": "Gibt es eine monatliche Kontoführungsgebühr für dieses Girokonto?"
+            }
+          },
+          {
+            "textEn": "What is the minimum balance required to avoid penalty fees?",
+            "textBn": "জরিমানা ফি এড়াতে ন্যূনতম কত ব্যালেন্স রাখা প্রয়োজন?",
+            "translations": {
+              "bn": "জরিমানা ফি এড়াতে ন্যূনতম কত ব্যালেন্স রাখা প্রয়োজন?",
+              "hi": "पेनल्टी शुल्क से बचने के लिए न्यूनतम कितनी राशि आवश्यक है?",
+              "es": "¿Cuál es el saldo mínimo requerido para evitar cargos por penalización?",
+              "ar": "ما هو الحد الأدنى للرصيد المطلوب لتجنب رسوم الغرامة؟",
+              "fr": "Quel est le solde minimum requis pour éviter les frais de pénalité?",
+              "de": "Wie hoch ist das erforderliche Mindestguthaben, um Strafgebühren zu vermeiden?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Cash Deposits & Withdrawals at Teller",
+        "exampleSentences": [
+          {
+            "textEn": "I would like to deposit five hundred dollars into my savings account.",
+            "textBn": "আমি আমার সেভিংস অ্যাকাউন্টে পাঁচশত ডলার জমা দিতে চাই।",
+            "translations": {
+              "bn": "আমি আমার সেভিংস অ্যাকাউন্টে পাঁচশত ডলার জমা দিতে চাই।",
+              "hi": "मैं अपने बचत खाते में पांच सौ डॉलर जमा करना चाहता हूं।",
+              "es": "Me gustaría depositar quinientos dólares en mi cuenta de ahorros.",
+              "ar": "أود إيداع خمسمائة دولار في حساب التوفير الخاص بي.",
+              "fr": "Je voudrais déposer cinq cents dollars sur mon compte d'épargne.",
+              "de": "Ich möchte fünfhundert Dollar auf mein Sparkonto einzahlen."
+            }
+          },
+          {
+            "textEn": "I need to withdraw two hundred dollars in cash from my account, please.",
+            "textBn": "আমার অ্যাকাউন্ট থেকে নগদ দুইশত ডলার উত্তোলন করা প্রয়োজন।",
+            "translations": {
+              "bn": "আমার অ্যাকাউন্ট থেকে নগদ দুইশত ডলার উত্তোলন করা প্রয়োজন।",
+              "hi": "मुझे अपने खाते से नकद दो सौ डॉलर निकालने की आवश्यकता है।",
+              "es": "Necesito retirar doscientos dólares en efectivo de mi cuenta, por favor.",
+              "ar": "أحتاج إلى سحب مائتي دولار نقداً من حسابي، من فضلك.",
+              "fr": "Je dois retirer deux cents dollars en espèces de mon compte, s'il vous plaît.",
+              "de": "Ich muss bitte zweihundert Dollar Bargeld von meinem Konto abheben."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Reporting Card Issues & ATM Problems",
+        "exampleSentences": [
+          {
+            "textEn": "My debit card was swallowed by the ATM machine outside your branch.",
+            "textBn": "আপনার শাখার বাইরের এটিএম বুথটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+            "translations": {
+              "bn": "আপনার শাখার বাইরের এটিএম বুথটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+              "hi": "मेरी शाखा के बाहर एटीएम मशीन द्वारा मेरा डेबिट कार्ड निगल लिया गया था।",
+              "es": "Mi tarjeta de débito fue tragada por el cajero automático fuera de su sucursal.",
+              "ar": "تم ابتلاع بطاقة الخصم الخاصة بي بواسطة جهاز الصراف الآلي خارج فرعكم.",
+              "fr": "Ma carte de débit a été avalée par le distributeur automatique à l'extérieur de votre agence.",
+              "de": "Meine Debitkarte wurde vom Geldautomaten vor Ihrer Filiale eingezogen."
+            }
+          },
+          {
+            "textEn": "I need to report a lost debit card and order a replacement card immediately.",
+            "textBn": "আমার একটি হারিয়ে যাওয়া ডেবিট কার্ডের রিপোর্ট করতে হবে এবং অবিলম্বে একটি নতুন কার্ডের অর্ডার দিতে হবে।",
+            "translations": {
+              "bn": "আমার একটি হারিয়ে যাওয়া ডেবিট কার্ডের রিপোর্ট করতে হবে এবং অবিলম্বে একটি নতুন কার্ডের অর্ডার দিতে হবে।",
+              "hi": "मुझे खोए हुए डेबिट कार्ड की रिपोर्ट करनी है और तुरंत एक नया कार्ड ऑर्डर करना है।",
+              "es": "Necesito reportar una tarjeta de débito perdida y solicitar una de reemplazo inmediatamente.",
+              "ar": "أحتاج إلى الإبلاغ عن بطاقة خصم مفقودة وطلب بطاقة بديلة فوراً.",
+              "fr": "Je dois signaler une carte de débit perdue et commander une carte de remplacement immédiatement.",
+              "de": "Ich muss eine verlorene Debitkarte melden und sofort eine Ersatzkarte bestellen."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Bank Statements & Wire Transfers",
+        "exampleSentences": [
+          {
+            "textEn": "Could you please print an official bank statement for the last three months?",
+            "textBn": "গত তিন মাসের একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট প্রিন্ট করে দেবেন?",
+            "translations": {
+              "bn": "গত তিন মাসের একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট প্রিন্ট করে দেবেন?",
+              "hi": "क्या आप पिछले तीन महीनों के लिए एक आधिकारिक बैंक विवरण प्रिंट कर सकते हैं?",
+              "es": "¿Podría imprimir un extracto bancario oficial de los últimos tres meses, por favor?",
+              "ar": "هل يمكنك طباعة كشف حساب بنكي رسمي للأشهر الثلاثة الماضية من فضلك؟",
+              "fr": "Pourriez-vous imprimer un relevé bancaire officiel pour les trois derniers mois?",
+              "de": "Könnten Sie bitte einen offiziellen Kontoauszug für die letzten drei Monate ausdrucken?"
+            }
+          },
+          {
+            "textEn": "How long does an international bank wire transfer take to reach the destination?",
+            "textBn": "একটি আন্তর্জাতিক ব্যাঙ্ক ওয়্যার ট্রান্সফার গন্তব্যে পৌঁছাতে কত সময় নেয়?",
+            "translations": {
+              "bn": "একটি আন্তর্জাতিক ব্যাঙ্ক ওয়্যার ট্রান্সফার গন্তব্যে পৌঁছাতে কত সময় নেয়?",
+              "hi": "एक अंतरराष्ट्रीय बैंक वायर ट्रांसफर को गंतव्य तक पहुंचने में कितना समय लगता है?",
+              "es": "¿Cuánto tiempo tarda una transferencia bancaria internacional en llegar al destino?",
+              "ar": "كم من الوقت يستغرق التحويل البنكي الدولي للوصول إلى الوجهة؟",
+              "fr": "Combien de temps prend un virement bancaire international pour arriver à destination?",
+              "de": "Wie lange dauert eine Auslandsüberweisung, bis sie am Zielort eintrifft?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "bv1",
+        "word": "Account",
+        "ipa": "/əˈkaʊnt/",
+        "meaning": "A financial arrangement with a bank to hold and manage money.",
+        "exampleSentence": "I opened a new bank account at the downtown branch.",
+        "translations": {
+          "bn": "অ্যালাউন্ট (ব্যাঙ্ক হিসাব)",
+          "hi": "अकाउंट (बैंक खाता)",
+          "es": "Cuenta bancaria",
+          "ar": "حساب بنكي",
+          "fr": "Compte bancaire",
+          "de": "Bankkonto"
+        }
+      },
+      {
+        "id": "bv2",
+        "word": "Savings Account",
+        "ipa": "/ˈseɪ.vɪŋz əˈkaʊnt/",
+        "meaning": "An interest-bearing bank account used to accumulate funds over time.",
+        "exampleSentence": "Deposit excess salary into your high-yield savings account.",
+        "translations": {
+          "bn": "সেভিংস অ্যাকাউন্ট (সঞ্চয়ী হিসাব)",
+          "hi": "बचत खाता (सेविंग्स अकाउंट)",
+          "es": "Cuenta de ahorros",
+          "ar": "حساب توفير",
+          "fr": "Compte d'épargne",
+          "de": "Sparkonto"
+        }
+      },
+      {
+        "id": "bv3",
+        "word": "Checking Account",
+        "ipa": "/ˈtʃek.ɪŋ əˈkaʊnt/",
+        "meaning": "A transactional bank account allowing frequent deposits and withdrawals by debit card or check.",
+        "exampleSentence": "Use your checking account for daily shopping transactions.",
+        "translations": {
+          "bn": "চেকিং অ্যাকাউন্ট (চলতি হিসাব)",
+          "hi": "चालू खाता / चेकिंग अकाउंट",
+          "es": "Cuenta corriente",
+          "ar": "حساب جاري",
+          "fr": "Compte courant",
+          "de": "Girokonto"
+        }
+      },
+      {
+        "id": "bv4",
+        "word": "Deposit",
+        "ipa": "/dɪˈpɑː.zɪt/",
+        "meaning": "To pay money into a bank account.",
+        "exampleSentence": "I would like to deposit five hundred cash into my account.",
+        "translations": {
+          "bn": "জমা দেওয়া (ডিপোজিট)",
+          "hi": "जमा करना (डिपॉजिट)",
+          "es": "Depósito / Depositar",
+          "ar": "إيداع بنكي",
+          "fr": "Dépôt / Déposer",
+          "de": "Einzahlung / Einzahlen"
+        }
+      },
+      {
+        "id": "bv5",
+        "word": "Withdrawal",
+        "ipa": "/wɪðˈdrɑː.əl/",
+        "meaning": "The act of taking money out of a bank account.",
+        "exampleSentence": "The daily cash withdrawal limit at the ATM is five hundred dollars.",
+        "translations": {
+          "bn": "টাকা উত্তোলন (উইথড্রয়াল)",
+          "hi": "निकासी (विड्रॉल)",
+          "es": "Retiro de efectivo",
+          "ar": "سحب نقدية",
+          "fr": "Retrait d'argent",
+          "de": "Abhebung / Auszahlung"
+        }
+      },
+      {
+        "id": "bv6",
+        "word": "Balance",
+        "ipa": "/ˈbæl.əns/",
+        "meaning": "The amount of money remaining in a financial account.",
+        "exampleSentence": "Check your account balance at the ATM machine.",
+        "translations": {
+          "bn": "ব্যালেন্স (হিসাবে থাকা মোট টাকা)",
+          "hi": "शेष राशि (बैलेंस)",
+          "es": "Saldo disponible",
+          "ar": "رصيد الحساب",
+          "fr": "Solde du compte",
+          "de": "Kontostand / Guthaben"
+        }
+      },
+      {
+        "id": "bv7",
+        "word": "Maintenance Fee",
+        "ipa": "/ˈmeɪn.tən.əns fiː/",
+        "meaning": "A recurring service charge levied by a bank for account administration.",
+        "exampleSentence": "Maintain a minimum balance to waive the monthly maintenance fee.",
+        "translations": {
+          "bn": "রক্ষণাবেক্ষণ ফি (মেনটেনেন্স ফি)",
+          "hi": "रखरखाव शुल्क (मेंटेनेंस फीस)",
+          "es": "Tarifa de mantenimiento",
+          "ar": "رسوم صيانة الحساب",
+          "fr": "Frais de tenue de compte",
+          "de": "Kontoführungsgebühr"
+        }
+      },
+      {
+        "id": "bv8",
+        "word": "Bank Statement",
+        "ipa": "/bæŋk ˈsteɪt.mənt/",
+        "meaning": "An official summary of all financial transactions over a specific period.",
+        "exampleSentence": "I need a printed bank statement for my visa application.",
+        "translations": {
+          "bn": "ব্যাঙ্ক স্টেটমেন্ট (লেনদেনের বিবরণী)",
+          "hi": "बैंक विवरण (स्टेटमेंट)",
+          "es": "Extracto bancario",
+          "ar": "كشف حساب بنكي",
+          "fr": "Relevé bancaire",
+          "de": "Kontoauszug"
+        }
+      },
+      {
+        "id": "bv9",
+        "word": "Transaction",
+        "ipa": "/trænˈzæk.ʃən/",
+        "meaning": "An instance of buying, selling, depositing, or transferring funds.",
+        "exampleSentence": "Review your recent debit card transactions online.",
+        "translations": {
+          "bn": "লেনদেন (ট্রানজ্যাকশন)",
+          "hi": "लेन-देन (ट्रांजैक्शन)",
+          "es": "Transacción bancaria",
+          "ar": "معاملة بنكية",
+          "fr": "Transaction bancaire",
+          "de": "Transaktion / Überweisung"
+        }
+      },
+      {
+        "id": "bv10",
+        "word": "Wire Transfer",
+        "ipa": "/waɪr trænˈsfɝː/",
+        "meaning": "An electronic transfer of funds across different banks or countries.",
+        "exampleSentence": "Send money abroad using an international wire transfer.",
+        "translations": {
+          "bn": "ওয়্যার ট্রান্সফার (ইলেক্ট্রনিক ফান্ড ট্রান্সফার)",
+          "hi": "वायर ट्रांसफर (ऑनलाइन पैसा भेजना)",
+          "es": "Transferencia bancaria / Giro",
+          "ar": "تحويل سلكي / بنكي",
+          "fr": "Virement bancaire",
+          "de": "Banküberweisung / Auslandsüberweisung"
+        }
+      },
+      {
+        "id": "bv11",
+        "word": "ATM",
+        "ipa": "/ˌeɪ.tiːˈem/",
+        "meaning": "Automated Teller Machine used for self-service banking transactions.",
+        "exampleSentence": "Withdraw cash quickly from the local ATM machine.",
+        "translations": {
+          "bn": "এটিএম (টাকা তোলার বুথ)",
+          "hi": "एटीएम मशीन",
+          "es": "Cajero automático",
+          "ar": "جهاز الصراف الآلي",
+          "fr": "Distributeur automatique de billets (DAB)",
+          "de": "Geldautomat / Bankautomat"
+        }
+      },
+      {
+        "id": "bv12",
+        "word": "Debit Card",
+        "ipa": "/ˈdeb.ɪt kɑːrd/",
+        "meaning": "A plastic payment card deducting money directly from a checking account.",
+        "exampleSentence": "Swipe your debit card at the checkout counter.",
+        "translations": {
+          "bn": "ডেবিট কার্ড",
+          "hi": "डेबिट कार्ड",
+          "es": "Tarjeta de débito",
+          "ar": "بطاقة خصم مباشر",
+          "fr": "Carte de débit",
+          "de": "Debitkarte / EC-Karte"
+        }
+      },
+      {
+        "id": "bv13",
+        "word": "PIN",
+        "ipa": "/pɪn/",
+        "meaning": "Personal Identification Number used to authenticate card transactions.",
+        "exampleSentence": "Enter your 4-digit secret PIN at the ATM terminal.",
+        "translations": {
+          "bn": "পিন নম্বর (গোপন নম্বর)",
+          "hi": "पिन नंबर",
+          "es": "Número PIN de seguridad",
+          "ar": "رمز التعريف الشخصي (PIN)",
+          "fr": "Code PIN confidentiel",
+          "de": "PIN-Nummer / Geheimzahl"
+        }
+      },
+      {
+        "id": "bv14",
+        "word": "Branch",
+        "ipa": "/bræntʃ/",
+        "meaning": "A local office building of a financial bank company.",
+        "exampleSentence": "Visit the main branch downtown to open your account.",
+        "translations": {
+          "bn": "শাখা (ব্রাঞ্চ)",
+          "hi": "बैंक शाखा (ब्रांच)",
+          "es": "Sucursal bancaria",
+          "ar": "فرع بنكي",
+          "fr": "Agence bancaire",
+          "de": "Bankfiliale"
+        }
+      },
+      {
+        "id": "bv15",
+        "word": "Identification",
+        "ipa": "/aɪˌden.t̬ə.fəˈkeɪ.ʃən/",
+        "meaning": "Official identity documents like a passport or driver's license.",
+        "exampleSentence": "Present valid government identification at the teller counter.",
+        "translations": {
+          "bn": "পরিচয়পত্র (আইডি)",
+          "hi": "पहचान पत्र (आईडी)",
+          "es": "Identificación oficial",
+          "ar": "وثيقة إثبات شخصية",
+          "fr": "Pièce d'identité",
+          "de": "Ausweis / Identitätsnachweis"
+        }
+      },
+      {
+        "id": "bv16",
+        "word": "Minimum Balance",
+        "ipa": "/ˈmɪn.ə.məm ˈbæl.əns/",
+        "meaning": "The lowest amount required in an account to avoid monthly service fees.",
+        "exampleSentence": "Keep a minimum balance of one hundred dollars in your account.",
+        "translations": {
+          "bn": "ন্যূনতম ব্যালেন্স (মিনিমাম ব্যালেন্স)",
+          "hi": "न्यूनतम शेष राशि (मिनिमम बैलेंस)",
+          "es": "Saldo mínimo requerido",
+          "ar": "الحد الأدنى للرصيد",
+          "fr": "Solde minimum obligatoire",
+          "de": "Mindestguthaben"
+        }
+      },
+      {
+        "id": "bv17",
+        "word": "Interest Rate",
+        "ipa": "/ˈɪn.trɪst reɪt/",
+        "meaning": "The percentage rate paid by a bank on savings balance earnings.",
+        "exampleSentence": "This savings account pays a 3% annual interest rate.",
+        "translations": {
+          "bn": "সুদের হার (ইন্টারেস্ট রেট)",
+          "hi": "ब्याज दर",
+          "es": "Tasa de interés",
+          "ar": "نسبة الفائدة",
+          "fr": "Taux d'intérêt",
+          "de": "Zinssatz"
+        }
+      },
+      {
+        "id": "bv18",
+        "word": "Teller",
+        "ipa": "/ˈtel.ɚ/",
+        "meaning": "A bank employee who deals directly with customer money transactions.",
+        "exampleSentence": "Hand your cash deposit envelope to the bank teller.",
+        "translations": {
+          "bn": "ব্যাঙ্ক ক্যাশিয়ার (টেলার)",
+          "hi": "बैंक टेलर / कैशियर",
+          "es": "Cajero del banco",
+          "ar": "صراف البنك",
+          "fr": "Guichetier / Caissier",
+          "de": "Bankkassierer / Teller"
+        }
+      },
+      {
+        "id": "bv19",
+        "word": "Overdraft",
+        "ipa": "/ˈoʊ.vɚ.dræft/",
+        "meaning": "A deficit in a bank account caused by drawing more money than is held.",
+        "exampleSentence": "Overdraft protection prevents transaction declines when balance is low.",
+        "translations": {
+          "bn": "ওভারড্রাফট (জমা অতিরিক্ত টাকা তোলা)",
+          "hi": "ओवरड्राफ्ट",
+          "es": "Sobregiro bancario",
+          "ar": "سحب على المكشوف",
+          "fr": "Découvert bancaire",
+          "de": "Kontoüberziehung / Dispo"
+        }
+      },
+      {
+        "id": "bv20",
+        "word": "Direct Deposit",
+        "ipa": "/daɪˈrekt dɪˈpɑː.zɪt/",
+        "meaning": "Electronic payment of salary directly into a recipient's bank account.",
+        "exampleSentence": "My employer pays my salary via monthly direct deposit.",
+        "translations": {
+          "bn": "ডাইরেক্ট ডিপোজিট (সরাসরি ব্যাংকে জমা)",
+          "hi": "डायरेक्ट डिपॉजिट",
+          "es": "Depósito directo",
+          "ar": "إيداع مباشر للراتب",
+          "fr": "Dépôt direct / Virement de salaire",
+          "de": "Direkteinzahlung / Gehaltsüberweisung"
+        }
+      },
+      {
+        "id": "bv21",
+        "word": "Receipt",
+        "ipa": "/rɪˈsiːt/",
+        "meaning": "A printed document acknowledging money received or withdrawn.",
+        "exampleSentence": "Always collect your ATM transaction receipt.",
+        "translations": {
+          "bn": "রসিদ (রিসিপ্ট)",
+          "hi": "रसीद (रसीद)",
+          "es": "Comprobante / Recibo",
+          "ar": "إيصال استلام",
+          "fr": "Reçu / Comprobant",
+          "de": "Quittung / Beleg"
+        }
+      },
+      {
+        "id": "bv22",
+        "word": "Account Number",
+        "ipa": "/əˈkaʊnt ˈnʌm.bɚ/",
+        "meaning": "A unique sequence of numbers identifying a specific bank account.",
+        "exampleSentence": "Write your checking account number on the deposit slip.",
+        "translations": {
+          "bn": "অ্যাকাউন্ট নম্বর (হিসাব নম্বর)",
+          "hi": "खाता संख्या (अकाउंट नंबर)",
+          "es": "Número de cuenta",
+          "ar": "رقم الحساب",
+          "fr": "Numéro de compte",
+          "de": "Kontonummer"
+        }
+      },
+      {
+        "id": "bv23",
+        "word": "Swift Code",
+        "ipa": "/swɪft koʊd/",
+        "meaning": "A standard international bank identifier code used in wire transfers.",
+        "exampleSentence": "Provide the bank's SWIFT code for international transfers.",
+        "translations": {
+          "bn": "সুইফট কোড (আন্তর্জাতিক ব্যাঙ্ক কোড)",
+          "hi": "स्वीफ्ट कोड",
+          "es": "Código SWIFT / BIC",
+          "ar": "رمز سويفت (SWIFT)",
+          "fr": "Code SWIFT / BIC",
+          "de": "SWIFT-Code / BIC"
+        }
+      },
+      {
+        "id": "bv24",
+        "word": "Currency Exchange",
+        "ipa": "/ˈkɝː.ən.si ɪksˈtʃeɪndʒ/",
+        "meaning": "Trading the money of one country for the money of another.",
+        "exampleSentence": "Exchange foreign euros for US dollars at the airport branch.",
+        "translations": {
+          "bn": "মুদ্রা বিনিময় (কারেন্সি এক্সচেঞ্জ)",
+          "hi": "मुद्रा विनिमय (करेंसी एक्सचेंज)",
+          "es": "Cambio de divisas",
+          "ar": "صرف العملات الأجنبية",
+          "fr": "Change de devises",
+          "de": "Währungsumtausch / Sorten"
+        }
+      },
+      {
+        "id": "bv25",
+        "word": "Remittance",
+        "ipa": "/rɪˈmɪt.əns/",
+        "meaning": "A sum of money sent as payment or gift across long distances.",
+        "exampleSentence": "Receive overseas family remittance directly into your account.",
+        "translations": {
+          "bn": "রেমিট্যান্স (বিদেশী টাকা প্রেরণ)",
+          "hi": "रेमिटेंस (विदेश से भेजा गया पैसा)",
+          "es": "Remesa de dinero",
+          "ar": "حوالة مالية",
+          "fr": "Remise d'argent / Envoi de fonds",
+          "de": "Geldüberweisung / Remisse"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "be1",
+        "expression": "Good morning! I'd like to open a checking account, please.",
+        "contextNote": "Polite initial opening statement at bank customer service desk.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "শুভ সকাল! আমি একটি চেকিং অ্যাকাউন্ট খুলতে চাই।",
+          "hi": "शुभ प्रभात! मैं एक चेকিং खाता खोलना चाहता हूं।",
+          "es": "¡Buenos días! Me gustaría abrir una cuenta corriente, por favor.",
+          "ar": "صباح الخير! أود فتح حساب جاري، من فضلك.",
+          "fr": "Bonjour! Je voudrais ouvrir un compte courant, s'il vous plaît.",
+          "de": "Guten Morgen! Ich möchte bitte ein Girokonto eröffnen."
+        }
+      },
+      {
+        "id": "be2",
+        "expression": "What documents do I need to open a savings account?",
+        "contextNote": "Inquiring about required identity paperwork.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "সেভিংস অ্যাকাউন্ট খোলার জন্য আমার কী কী কাগজপত্রের প্রয়োজন?",
+          "hi": "बचत खाता खोलने के लिए मुझे कौन से दस्तावेजों की आवश्यकता है?",
+          "es": "¿Qué documentos necesito para abrir una cuenta de ahorros?",
+          "ar": "ما هي المستندات التي أحتاجها لفتح حساب توفير؟",
+          "fr": "Quels documents me faut-il pour ouvrir un compte d'épargne?",
+          "de": "Welche Dokumente brauche ich, um ein Sparkonto zu eröffnen?"
+        }
+      },
+      {
+        "id": "be3",
+        "expression": "Is there a monthly maintenance fee for this checking account?",
+        "contextNote": "Asking customer service officer about recurring bank fees.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই চেকিং অ্যাকাউন্ট বজায় রাখার জন্য কি কোনো মাসিক চার্জ আছে?",
+          "hi": "क्या इस चेকিং खाते के लिए कोई मासिक रखरखाव शुल्क है?",
+          "es": "¿Hay una tarifa mensual de mantenimiento para esta cuenta corriente?",
+          "ar": "هل هناك رسوم صيانة شهرية لهذا الحساب الجاري؟",
+          "fr": "Y a-t-il des frais de tenue de compte mensuels pour ce compte courant?",
+          "de": "Gibt es eine monatliche Kontoführungsgebühr für dieses Girokonto?"
+        }
+      },
+      {
+        "id": "be4",
+        "expression": "I'd like to make a cash deposit of five hundred dollars into my account.",
+        "contextNote": "Teller counter cash deposit instruction.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি আমার অ্যাকাউন্টে নগদ পাঁচশত ডলার জমা দিতে চাই।",
+          "hi": "मैं अपने खाते में पांच सौ डॉलर नकद जमा करना चाहता हूं।",
+          "es": "Me gustaría hacer un depósito en efectivo de quinientos dólares en mi cuenta.",
+          "ar": "أود إيداع خمسمائة دولار نقداً في حسابي.",
+          "fr": "Je voudrais faire un dépôt en espèces de cinq cents dollars sur mon compte.",
+          "de": "Ich möchte eine Barzahlung von fünfhundert Dollar auf mein Konto vornehmen."
+        }
+      },
+      {
+        "id": "be5",
+        "expression": "I need to withdraw three hundred dollars in cash, please.",
+        "contextNote": "Requesting cash withdrawal at teller window.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার নগদ ৩০০ ডলার উত্তোলন করা প্রয়োজন।",
+          "hi": "मुझे नकद तीन सौ डॉलर निकालने की आवश्यकता है।",
+          "es": "Necesito retirar trescientos dólares en efectivo, por favor.",
+          "ar": "أحتاج إلى سحب ثلاثمائة دولار نقداً، من فضلك.",
+          "fr": "Je dois retirer trois cents dollars en espèces, s'il vous plaît.",
+          "de": "Ich muss bitte dreihundert Dollar Bargeld abheben."
+        }
+      },
+      {
+        "id": "be6",
+        "expression": "My debit card was swallowed by your ATM machine.",
+        "contextNote": "Reporting ATM technical machine card capture.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আপনার এটিএম মেশিনটি আমার ডেবিট কার্ড আটকে রেখেছে।",
+          "hi": "आपकी एटीएम मशीन द्वारा मेरा डेबिट कार्ड निगल लिया गया था।",
+          "es": "Mi tarjeta de débito fue tragada por su cajero automático.",
+          "ar": "تم ابتلاع بطاقة الخصم الخاصة بي بواسطة جهاز الصراف الآلي الخاص بكم.",
+          "fr": "Ma carte de débit a été avalée par votre distributeur automatique.",
+          "de": "Meine Debitkarte wurde von Ihrem Geldautomaten eingezogen."
+        }
+      },
+      {
+        "id": "be7",
+        "expression": "I'd like to cancel my lost card and request a replacement card.",
+        "contextNote": "Reporting lost card and requesting replacement.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি আমার হারিয়ে যাওয়া কার্ডটি বাতিল করতে এবং একটি নতুন কার্ডের জন্য আবেদন করতে চাই।",
+          "hi": "मैं अपना खोया हुआ कार्ड रद्द करना चाहता हूं और एक नया कार्ड मांगना चाहता हूं।",
+          "es": "Me gustaría cancelar mi tarjeta perdida y solicitar una de reemplazo.",
+          "ar": "أود إلغاء بطاقتي المفقودة وطلب بطاقة بديلة.",
+          "fr": "Je voudrais annuler ma carte perdue et demander une carte de remplacement.",
+          "de": "Ich möchte meine verlorene Karte sperren und eine Ersatzkarte anfordern."
+        }
+      },
+      {
+        "id": "be8",
+        "expression": "Could you please print an official bank statement for the last three months?",
+        "contextNote": "Requesting official printed transaction record.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "গত তিন মাসের একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট কি প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप कृपया पिछले तीन महीनों के लिए एक आधिकारिक बैंक विवरण प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un extracto bancario oficial de los últimos tres meses, por favor?",
+          "ar": "هل يمكنك طباعة كشف حساب بنكي رسمي للأشهر الثلاثة الماضية من فضلك؟",
+          "fr": "Pourriez-vous imprimer un relevé bancaire officiel pour les trois derniers mois, s'il vous plaît?",
+          "de": "Könnten Sie bitte einen offiziellen Kontoauszug für die letzten drei Monate ausdrucken?"
+        }
+      },
+      {
+        "id": "be9",
+        "expression": "How long does an international wire transfer take to arrive?",
+        "contextNote": "Inquiring about foreign remittance timeline.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "একটি আন্তর্জাতিক ওয়্যার ট্রান্সফার পৌঁছাতে কত সময় লাগে?",
+          "hi": "एक अंतरराष्ट्रीय वायर ट्रांसफर पहुंचने में कितना समय लगता है?",
+          "es": "¿Cuánto tiempo tarda en llegar una transferencia bancaria internacional?",
+          "ar": "كم من الوقت يستغرق وصول التحويل البنكي الدولي؟",
+          "fr": "Combien de temps prend un virement bancaire international pour arriver?",
+          "de": "Wie lange dauert es, bis eine Auslandsüberweisung eintrifft?"
+        }
+      },
+      {
+        "id": "be10",
+        "expression": "What is the fee for sending money overseas?",
+        "contextNote": "Asking service cost for foreign funds transfer.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "বিদেশে টাকা পাঠানোর সার্ভিস ফি কত?",
+          "hi": "विदेश में पैसा भेजने के लिए शुल्क क्या है?",
+          "es": "¿Cuál es la tarifa por enviar dinero al extranjero?",
+          "ar": "ما هي رسوم إرسال الأموال إلى الخارج؟",
+          "fr": "Quels sont les frais pour envoyer de l'argent à l'étranger?",
+          "de": "Wie hoch ist die Gebühr für Geldüberweisungen ins Ausland?"
+        }
+      },
+      {
+        "id": "be11",
+        "expression": "What is the daily cash withdrawal limit at your ATM?",
+        "contextNote": "Inquiring about ATM maximum daily limit.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আপনার এটিএম এ দৈনন্দিন সর্বোচ্চ টাকা তোলার সীমা কত?",
+          "hi": "आपके एटीएम में दैनिक नकद निकासी सीमा क्या है?",
+          "es": "¿Cuál es el límite diario de retiro de efectivo en su cajero automático?",
+          "ar": "ما هو الحد اليومي لسحب النقدية من جهاز الصراف الآلي؟",
+          "fr": "Quel est le plafond quotidien de retrait d'espèces au distributeur?",
+          "de": "Wie hoch ist das tägliche Bargeld-Abhebungslimit am Geldautomaten?"
+        }
+      },
+      {
+        "id": "be12",
+        "expression": "Could you help me activate online banking for my account?",
+        "contextNote": "Requesting help with digital mobile app setup.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার অ্যাকাউন্টের জন্য অনলাইন ব্যাঙ্কিং চালু করতে কি সাহায্য করবেন?",
+          "hi": "क्या आप मेरे खाते के लिए ऑनलाइन बैंकिंग सक्रिय करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a activar la banca en línea para mi cuenta?",
+          "ar": "هل يمكنك مساعدتي في تفعيل المصرفية عبر الإنترنت لحسابي؟",
+          "fr": "Pourriez-vous m'aider à activer les services bancaires en ligne pour mon compte?",
+          "de": "Könnten Sie mir helfen, Online-Banking für mein Konto zu aktivieren?"
+        }
+      },
+      {
+        "id": "be13",
+        "expression": "I noticed an unknown charge on my bank statement.",
+        "contextNote": "Reporting suspicious fee or transaction discrepancy.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি আমার ব্যাঙ্ক স্টেটমেন্টে একটি অজানা চার্জ দেখতে পেয়েছি।",
+          "hi": "मैंने अपने बैंक विवरण पर एक अज्ञात शुल्क देखा।",
+          "es": "Noté un cargo desconocido en mi extracto bancario.",
+          "ar": "لاحظت رسوماً غير معروفة في كشف حسابي البنكي.",
+          "fr": "J'ai remarqué des frais inconnus sur mon relevé bancaire.",
+          "de": "Ich habe eine unbekannte Abbuchung auf meinem Kontoauszug bemerkt."
+        }
+      },
+      {
+        "id": "be14",
+        "expression": "Could you tell me the routing number and SWIFT code for this branch?",
+        "contextNote": "Asking for bank transfer identification codes.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই শাখার রাউটিং নম্বর এবং সুইফট কোডটি কি বলা যাবে?",
+          "hi": "क्या आप मुझे इस शाखा का रूटिंग नंबर और स्विफ्ट कोड बता सकते हैं?",
+          "es": "¿Podría decirme el número de ruta y el código SWIFT de esta sucursal?",
+          "ar": "هل يمكنك إخباري برقم التوجيه ورمز سويفت لهذا الفرع؟",
+          "fr": "Pourriez-vous me donner le numéro d'acheminement et le code SWIFT de cette agence?",
+          "de": "Könnten Sie mir bitte die Bankleitzahl und den SWIFT-Code dieser Filiale nennen?"
+        }
+      },
+      {
+        "id": "be15",
+        "expression": "What is the annual interest rate for this savings plan?",
+        "contextNote": "Inquiring about savings return percentage.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই সেভিংস প্ল্যানের বার্ষিক সুদের হার কত?",
+          "hi": "इस बचत योजना के लिए वार्षिक ब्याज दर क्या है?",
+          "es": "¿Cuál es la tasa de interés anual para este plan de ahorro?",
+          "ar": "ما هي نسبة الفائدة السنوية لخطة التوفير هذه؟",
+          "fr": "Quel est le taux d'intérêt annuel pour ce plan d'épargne?",
+          "de": "Wie hoch ist der jährliche Zinssatz für diesen Sparplan?"
+        }
+      },
+      {
+        "id": "be16",
+        "expression": "I would like to order a printed checkbook for my checking account.",
+        "contextNote": "Requesting physical checkbook issuing.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি আমার চেকিং অ্যাকাউন্টের জন্য একটি চেক বই অর্ডার দিতে চাই।",
+          "hi": "मैं अपने चेकिंग खाते के लिए एक चेकबुक ऑर्डर करना चाहता हूं।",
+          "es": "Me gustaría pedir un talonario de cheques para mi cuenta corriente.",
+          "ar": "أود طلب دفتر شيكات لحسابي الجاري.",
+          "fr": "Je voudrais commander un chéquier pour mon compte courant.",
+          "de": "Ich möchte ein Scheckheft für mein Girokonto bestellen."
+        }
+      },
+      {
+        "id": "be17",
+        "expression": "Can I exchange foreign euros into US dollars here?",
+        "contextNote": "Inquiring about currency exchange services.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি কি এখানে বিদেশী ইউরো মার্কিন ডলারে ভাঙাতে পারি?",
+          "hi": "क्या मैं यहाँ विदेशी यूरो को अमेरिकी डॉलर में बदल सकता हूँ?",
+          "es": "¿Puedo cambiar euros extranjeros a dólares estadounidenses aquí?",
+          "ar": "هل يمكنني استبدال اليورو بالدولار الأمريكي هنا؟",
+          "fr": "Puis-je échanger des euros contre des dollars américains ici?",
+          "de": "Kann ich hier Euro in US-Dollar umtauschen?"
+        }
+      },
+      {
+        "id": "be18",
+        "expression": "Please transfer two hundred dollars from my savings to checking.",
+        "contextNote": "Instructing teller for internal account transfer.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "দয়া করে আমার সেভিংস থেকে চেকিং অ্যাকাউন্টে দুইশত ডলার ট্রান্সফার করুন।",
+          "hi": "कृपया मेरी बचत से चेकिंग में दो सौ डॉलर ट्रांसफर करें।",
+          "es": "Por favor transfiera doscientos dólares de mis ahorros a mi cuenta corriente.",
+          "ar": "يرجى تحويل مائتي دولار من حساب التوفير إلى الحساب الجاري.",
+          "fr": "Veuillez transférer deux cents dollars de mes épargnes vers mon compte courant.",
+          "de": "Bitte überweisen Sie zweihundert Dollar von meinem Sparkonto auf mein Girokonto."
+        }
+      },
+      {
+        "id": "be19",
+        "expression": "Is there a minimum deposit required to open the account today?",
+        "contextNote": "Asking initial funding required for new account.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আজ অ্যাকাউন্ট খুলতে কি কোনো ন্যূনতম ডিপোজিট প্রয়োজন?",
+          "hi": "क्या आज खाता खोलने के लिए न्यूनतम जमा राशि की आवश्यकता है?",
+          "es": "¿Hay un depósito mínimo requerido para abrir la cuenta hoy?",
+          "ar": "هل هناك حد أدنى للإيداع مطلوب لفتح الحساب اليوم؟",
+          "fr": "Y a-t-il un dépôt minimum requis pour ouvrir le compte aujourd'hui?",
+          "de": "Ist heute eine Mindesteinzahlung erforderlich, um das Konto zu eröffnen?"
+        }
+      },
+      {
+        "id": "be20",
+        "expression": "Thank you for your assistance. Have a wonderful afternoon!",
+        "contextNote": "Polite closing remark when finishing bank visit.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আপনার সাহায্যের জন্য ধন্যবাদ। আপনার দিনটি শুভ হোক!",
+          "hi": "आपकी सहायता के लिए धन्यवाद। आपका दिन शुभ हो!",
+          "es": "Gracias por su ayuda. ¡Que tenga una excelente tarde!",
+          "ar": "شكراً لك على مساعدتك. أتمنى لك نهاراً سعيداً!",
+          "fr": "Merci pour votre aide. Passez une excellente après-midi!",
+          "de": "Vielen Dank für Ihre Hilfe. Ich wünsche Ihnen einen schönen Nachmittag!"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "I'd like to open a + [Checking / Savings] + account",
+        "usageExplanation": "Standard formula for opening new accounts at a bank desk.",
+        "examples": [
+          {
+            "textEn": "I'd like to open a checking account, please.",
+            "textBn": "আমি একটি চেকিং অ্যাকাউন্ট খুলতে চাই।",
+            "translations": {
+              "bn": "আমি একটি চেকিং অ্যাকাউন্ট খুলতে চাই।",
+              "hi": "मैं एक चेकिंग खाता खोलना चाहता हूं।",
+              "es": "Me gustaría abrir una cuenta corriente, por favor.",
+              "ar": "أود فتح حساب جاري، من فضلك.",
+              "fr": "Je voudrais ouvrir un compte courant, s'il vous plaît.",
+              "de": "Ich möchte bitte ein Girokonto eröffnen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What documents do I need to + [Action]?",
+        "usageExplanation": "Asking for required paperwork for banking procedures.",
+        "examples": [
+          {
+            "textEn": "What documents do I need to open a savings account?",
+            "textBn": "সেভিংস অ্যাকাউন্ট খোলার জন্য আমার কী কী কাগজের প্রয়োজন?",
+            "translations": {
+              "bn": "সেভিংস অ্যাকাউন্ট খোলার জন্য আমার কী কী কাগজের প্রয়োজন?",
+              "hi": "बचत खाता खोलने के लिए मुझे कौन से दस्तावेजों की आवश्यकता है?",
+              "es": "¿Qué documentos necesito para abrir una cuenta de ahorros?",
+              "ar": "ما هي المستندات التي أحتاجها لفتح حساب توفير؟",
+              "fr": "Quels documents me faut-il pour ouvrir un compte d'épargne?",
+              "de": "Welche Dokumente brauche ich, um ein Sparkonto zu eröffnen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is there a fee for + [Banking Action / Service]?",
+        "usageExplanation": "Inquiring about charges associated with bank services.",
+        "examples": [
+          {
+            "textEn": "Is there a fee for issuing a new debit card?",
+            "textBn": "নতুন ডেবিট কার্ড ইস্যু করার জন্য কি কোনো ফি আছে?",
+            "translations": {
+              "bn": "নতুন ডেবিট কার্ড ইস্যু করার জন্য কি কোনো ফি আছে?",
+              "hi": "क्या नया डेबिट कार्ड जारी करने के लिए कोई शुल्क है?",
+              "es": "¿Hay una tarifa por emitir una nueva tarjeta de débito?",
+              "ar": "هل هناك رسوم لإصدار بطاقة خصم جديدة؟",
+              "fr": "Y a-t-il des frais pour émettre une nouvelle carte de débit?",
+              "de": "Gibt es eine Gebühr für die Ausstellung einer neuen Debitkarte?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I'd like to deposit + [Amount] + into my + [Account Type]",
+        "usageExplanation": "Giving deposit instructions to bank teller counter.",
+        "examples": [
+          {
+            "textEn": "I'd like to deposit five hundred dollars into my savings account.",
+            "textBn": "আমি আমার সেভিংস অ্যাকাউন্টে পাঁচশত ডলার জমা দিতে চাই।",
+            "translations": {
+              "bn": "আমি আমার সেভিংস অ্যাকাউন্টে পাঁচশত ডলার জমা দিতে চাই।",
+              "hi": "मैं अपने बचत खाते में पांच सौ डॉलर जमा करना चाहता हूं।",
+              "es": "Me gustaría depositar quinientos dólares en mi cuenta de ahorros.",
+              "ar": "أود إيداع خمسمائة دولار في حساب التوفير الخاص بي.",
+              "fr": "Je voudrais déposer cinq cents dollars sur mon compte d'épargne.",
+              "de": "Ich möchte fünfhundert Dollar auf mein Sparkonto einzahlen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I need to withdraw + [Amount] + in cash from my account",
+        "usageExplanation": "Requesting cash withdrawal at teller window.",
+        "examples": [
+          {
+            "textEn": "I need to withdraw two hundred dollars in cash from my account.",
+            "textBn": "আমার অ্যাকাউন্ট থেকে নগদ দুইশত ডলার উত্তোলন করা প্রয়োজন।",
+            "translations": {
+              "bn": "আমার অ্যাকাউন্ট থেকে নগদ দুইশত ডলার উত্তোলন করা প্রয়োজন।",
+              "hi": "मुझे अपने खाते से नकद दो सौ डॉलर निकालने की आवश्यकता है।",
+              "es": "Necesito retirar doscientos dólares en efectivo de mi cuenta.",
+              "ar": "أحتاج إلى سحب مائتي دولار نقداً من حسابي.",
+              "fr": "Je dois retirer deux cents dollars en espèces de mon compte.",
+              "de": "Ich muss zweihundert Dollar Bargeld von meinem Konto abheben."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How long does + [Transaction Type] + take?",
+        "usageExplanation": "Asking processing time for transfers or checks.",
+        "examples": [
+          {
+            "textEn": "How long does an international wire transfer take?",
+            "textBn": "একটি আন্তর্জাতিক ওয়্যার ট্রান্সফার হতে কত সময় লাগে?",
+            "translations": {
+              "bn": "একটি আন্তর্জাতিক ওয়্যার ট্রান্সফার হতে কত সময় লাগে?",
+              "hi": "एक अंतरराष्ट्रीय वायर ट्रांसफर में कितना समय लगता है?",
+              "es": "¿Cuánto tiempo tarda una transferencia bancaria internacional?",
+              "ar": "كم من الوقت يستغرق التحويل البنكي الدولي؟",
+              "fr": "Combien de temps prend un virement bancaire international?",
+              "de": "Wie lange dauert eine Auslandsüberweisung?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please print + [Document Type] + for my account?",
+        "usageExplanation": "Asking customer service officer to print official statements or receipts.",
+        "examples": [
+          {
+            "textEn": "Could you please print an official bank statement for my account?",
+            "textBn": "আমার অ্যাকাউন্টের জন্য একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট প্রিন্ট করে দেবেন?",
+            "translations": {
+              "bn": "আমার অ্যাকাউন্টের জন্য একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট প্রিন্ট করে দেবেন?",
+              "hi": "क्या आप मेरे खाते के लिए एक आधिकारिक बैंक विवरण प्रिंट कर सकते हैं?",
+              "es": "¿Podría imprimir un extracto bancario oficial para mi cuenta, por favor?",
+              "ar": "هل يمكنك طباعة كشف حساب بنكي رسمي لحسابي من فضلك؟",
+              "fr": "Pourriez-vous imprimer un relevé bancaire officiel pour mon compte?",
+              "de": "Könnten Sie bitte einen offiziellen Kontoauszug für mein Konto ausdrucken?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "My debit card was + [Problem / State]",
+        "usageExplanation": "Reporting debit card issues (swallowed, lost, damaged).",
+        "examples": [
+          {
+            "textEn": "My debit card was swallowed by the ATM machine.",
+            "textBn": "এটিএম মেশিনটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+            "translations": {
+              "bn": "এটিএম মেশিনটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+              "hi": "एटीएम मशीन द्वारा मेरा डेबिट कार्ड निगल लिया गया था।",
+              "es": "Mi tarjeta de débito fue tragada por el cajero automático.",
+              "ar": "تم ابتلاع بطاقة الخصم الخاصة بي بواسطة جهاز الصراف الآلي.",
+              "fr": "Ma carte de débit a été avalée par le distributeur automatique.",
+              "de": "Meine Debitkarte wurde vom Geldautomaten eingezogen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What is the minimum balance required for + [Account Type]?",
+        "usageExplanation": "Inquiring about mandatory account balance minimums.",
+        "examples": [
+          {
+            "textEn": "What is the minimum balance required for this checking account?",
+            "textBn": "এই চেকিং অ্যাকাউন্টের জন্য ন্যূনতম কত ব্যালেন্স রাখা প্রয়োজন?",
+            "translations": {
+              "bn": "এই চেকিং অ্যাকাউন্টের জন্য ন্যূনতম কত ব্যালেন্স রাখা প্রয়োজন?",
+              "hi": "इस चेकिंग खाते के लिए न्यूनतम आवश्यक शेष राशि क्या है?",
+              "es": "¿Cuál es el saldo mínimo requerido para esta cuenta corriente?",
+              "ar": "ما هو الحد الأدنى للرصيد المطلوب لهذا الحساب الجاري؟",
+              "fr": "Quel est le solde minimum requis pour ce compte courant?",
+              "de": "Wie hoch ist das erforderliche Mindestguthaben für dieses Girokonto?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you tell me the SWIFT code for + [Branch Name]?",
+        "usageExplanation": "Asking for wire transfer branch identifiers.",
+        "examples": [
+          {
+            "textEn": "Could you tell me the SWIFT code for this branch?",
+            "textBn": "এই শাখার সুইফট কোডটি কি আমাকে বলা যাবে?",
+            "translations": {
+              "bn": "এই শাখার সুইফট কোডটি কি আমাকে বলা যাবে?",
+              "hi": "क्या आप मुझे इस शाखा का स्विफ्ट कोड बता सकते हैं?",
+              "es": "¿Podría decirme el código SWIFT de esta sucursal?",
+              "ar": "هل يمكنك إخباري برمز سويفت لهذا الفرع؟",
+              "fr": "Pourriez-vous me donner le code SWIFT de cette agence?",
+              "de": "Könnten Sie mir bitte den SWIFT-Code dieser Filiale nennen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Please transfer + [Amount] + from + [Source] + to + [Destination]",
+        "usageExplanation": "Directing internal money movements between accounts.",
+        "examples": [
+          {
+            "textEn": "Please transfer two hundred dollars from my savings to checking.",
+            "textBn": "আমার সেভিংস থেকে চেকিং অ্যাকাউন্টে ২০০ ডলার ট্রান্সফার করুন।",
+            "translations": {
+              "bn": "আমার সেভিংস থেকে চেকিং অ্যাকাউন্টে ২০০ ডলার ট্রান্সফার করুন।",
+              "hi": "कृपया मेरी बचत से चेकिंग में दो सौ डॉलर ट्रांसफर करें।",
+              "es": "Por favor transfiera doscientos dólares de mis ahorros a mi cuenta corriente.",
+              "ar": "يرجى تحويل مائتي دولار من حساب التوفير إلى الحساب الجاري.",
+              "fr": "Veuillez transférer deux cents dollars de mes épargnes vers mon compte courant.",
+              "de": "Bitte überweisen Sie zweihundert Dollar von meinem Sparkonto auf mein Girokonto."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What is the daily withdrawal limit at + [Location / ATM]?",
+        "usageExplanation": "Asking daily maximum cash limits.",
+        "examples": [
+          {
+            "textEn": "What is the daily cash withdrawal limit at the ATM?",
+            "textBn": "এটিএম এ দৈনিক সর্বোচ্চ নগদ অর্থ তোলার সীমা কত?",
+            "translations": {
+              "bn": "এটিএম এ দৈনিক সর্বোচ্চ নগদ অর্থ তোলার সীমা কত?",
+              "hi": "एटीएम में दैनिक नकद निकासी की सीमा क्या है?",
+              "es": "¿Cuál es el límite diario de retiro de efectivo en el cajero automático?",
+              "ar": "ما هو الحد اليومي لسحب النقدية في الصراف الآلي؟",
+              "fr": "Quel est le plafond quotidien de retrait d'espèces au distributeur?",
+              "de": "Wie hoch ist das tägliche Bargeld-Abhebungslimit am Geldautomaten?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I noticed an unknown charge of + [Amount] + on my statement",
+        "usageExplanation": "Reporting fee disputes or unexpected statement charges.",
+        "examples": [
+          {
+            "textEn": "I noticed an unknown charge of fifty dollars on my statement.",
+            "textBn": "আমি আমার স্টেটমেন্টে ৫০ ডলারের একটি অজানা চার্জ দেখতে পেয়েছি।",
+            "translations": {
+              "bn": "আমি আমার স্টেটমেন্টে ৫০ ডলারের একটি অজানা চার্জ দেখতে পেয়েছি।",
+              "hi": "मैंने अपने बैंक विवरण पर पचास डॉलर का एक अज्ञात शुल्क देखा।",
+              "es": "Noté un cargo desconocido de cincuenta dólares en mi extracto.",
+              "ar": "لاحظت رسوماً غير معروفة بقيمة خمسين دولاراً في كشف حسابي.",
+              "fr": "J'ai remarqué des frais inconnus de cinquante dollars sur mon relevé.",
+              "de": "Ich habe eine unbekannte Abbuchung von fünfzig Dollar auf meinem Kontoauszug bemerkt."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Can I exchange + [Currency A] + into + [Currency B] + here?",
+        "usageExplanation": "Inquiring about foreign currency exchange services.",
+        "examples": [
+          {
+            "textEn": "Can I exchange euros into US dollars here?",
+            "textBn": "আমি কি এখানে ইউরো মার্কিন ডলারে ভাঙাতে পারি?",
+            "translations": {
+              "bn": "আমি কি এখানে ইউরো মার্কিন ডলারে ভাঙাতে পারি?",
+              "hi": "क्या मैं यहाँ यूरो को अमेरिकी डॉलर में बदल सकता हूँ?",
+              "es": "¿Puedo cambiar euros a dólares estadounidenses aquí?",
+              "ar": "هل يمكنني استبدال اليورو بالدولار الأمريكي هنا؟",
+              "fr": "Puis-je échanger des euros contre des dollars américains ici?",
+              "de": "Kann ich hier Euro in US-Dollar umtauschen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I'd like to cancel my lost card and request a new one",
+        "usageExplanation": "Requesting replacement for compromised payment card.",
+        "examples": [
+          {
+            "textEn": "I'd like to cancel my lost debit card and request a replacement.",
+            "textBn": "আমি হারিয়ে যাওয়া ডেবিট কার্ডটি বাতিল করে একটি নতুন কার্ডের আবেদন করতে চাই।",
+            "translations": {
+              "bn": "আমি হারিয়ে যাওয়া ডেবিট কার্ডটি বাতিল করে একটি নতুন কার্ডের আবেদন করতে চাই।",
+              "hi": "मैं अपना खोया हुआ डेबिट कार्ड रद्द करना चाहता हूं और एक नया कार्ड मांगना चाहता हूं।",
+              "es": "Me gustaría cancelar mi tarjeta de débito perdida y solicitar una de reemplazo.",
+              "ar": "أود إلغاء بطاقة الخصم المفقودة وطلب بطاقة بديلة.",
+              "fr": "Je voudrais annuler ma carte de débit perdue et en demander une de remplacement.",
+              "de": "Ich möchte meine verlorene Debitkarte sperren und eine Ersatzkarte anfordern."
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "bsb1",
+        "prompt": "Construct a sentence requesting to open a checking account.",
+        "scrambledChunks": [
+          "Good morning! I would like to",
+          "open a checking account",
+          "and a savings account",
+          "today."
+        ],
+        "correctSentence": "Good morning! I would like to open a checking account and a savings account today.",
+        "nativeHint": {
+          "bn": "শুভ সকাল! আমি আজ একটি চেকিং অ্যাকাউন্ট এবং সেভিংস অ্যাকাউন্ট খুলতে চাই।",
+          "hi": "शुभ प्रभात! मैं आज एक चेकिंग खाता और एक बचत खाता खोलना चाहता हूं।",
+          "es": "¡Buenos días! Me gustaría abrir una cuenta corriente y una cuenta de ahorros hoy.",
+          "ar": "صباح الخير! أود فتح حساب جاري وحساب توفير اليوم.",
+          "fr": "Bonjour! Je voudrais ouvrir un compte courant et un compte d'épargne aujourd'hui.",
+          "de": "Guten Morgen! Ich möchte heute ein Girokonto und ein Sparkonto eröffnen."
+        }
+      },
+      {
+        "id": "bsb2",
+        "prompt": "Ask teller to deposit cash into savings account.",
+        "scrambledChunks": [
+          "I would like to deposit",
+          "five hundred dollars in cash",
+          "into my savings account,",
+          "please."
+        ],
+        "correctSentence": "I would like to deposit five hundred dollars in cash into my savings account, please.",
+        "nativeHint": {
+          "bn": "আমি আমার সেভিংস অ্যাকাউন্টে নগদ পাঁচশত ডলার জমা দিতে চাই।",
+          "hi": "मैं अपने बचत खाते में पांच सौ डॉलर नकद जमा करना चाहता हूं।",
+          "es": "Me gustaría depositar quinientos dólares en efectivo en mi cuenta de ahorros, por favor.",
+          "ar": "أود إيداع خمسمائة دولار نقداً في حساب التوفير الخاص بي، من فضلك.",
+          "fr": "Je voudrais déposer cinq cents dollars en espèces sur mon compte d'épargne, s'il vous plaît.",
+          "de": "Ich möchte bitte fünfhundert Dollar Bargeld auf mein Sparkonto einzahlen."
+        }
+      },
+      {
+        "id": "bsb3",
+        "prompt": "Inquire about monthly maintenance fees.",
+        "scrambledChunks": [
+          "Is there a monthly maintenance fee",
+          "for maintaining this checking account?"
+        ],
+        "correctSentence": "Is there a monthly maintenance fee for maintaining this checking account?",
+        "nativeHint": {
+          "bn": "এই চেকিং অ্যাকাউন্ট বজায় রাখার জন্য কি কোনো মাসিক মেইনটেনেন্স ফি আছে?",
+          "hi": "क्या इस चेकिंग खाते को बनाए रखने के लिए कोई मासिक रखरखाव शुल्क है?",
+          "es": "¿Hay una tarifa mensual de mantenimiento para mantener esta cuenta corriente?",
+          "ar": "هل هناك رسوم صيانة شهرية للحفاظ على هذا الحساب الجاري؟",
+          "fr": "Y a-t-il des frais de tenue de compte mensuels pour maintenir ce compte courant?",
+          "de": "Gibt es eine monatliche Kontoführungsgebühr für dieses Girokonto?"
+        }
+      },
+      {
+        "id": "bsb4",
+        "prompt": "Report that ATM swallowed debit card.",
+        "scrambledChunks": [
+          "My debit card was swallowed",
+          "by the ATM machine",
+          "outside your branch."
+        ],
+        "correctSentence": "My debit card was swallowed by the ATM machine outside your branch.",
+        "nativeHint": {
+          "bn": "আপনার শাখার বাইরের এটিএম বুথটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+          "hi": "आपकी शाखा के बाहर एटीएम मशीन द्वारा मेरा डेबिट कार्ड निगल लिया गया था।",
+          "es": "Mi tarjeta de débito fue tragada por el cajero automático fuera de su sucursal.",
+          "ar": "تم ابتلاع بطاقة الخصم الخاصة بي بواسطة جهاز الصراف الآلي خارج فرعكم.",
+          "fr": "Ma carte de débit a été avalée par le distributeur automatique à l'extérieur de votre agence.",
+          "de": "Meine Debitkarte wurde vom Geldautomaten vor Ihrer Filiale eingezogen."
+        }
+      },
+      {
+        "id": "bsb5",
+        "prompt": "Request printed official bank statement.",
+        "scrambledChunks": [
+          "Could you please print",
+          "an official bank statement",
+          "for the last three months?"
+        ],
+        "correctSentence": "Could you please print an official bank statement for the last three months?",
+        "nativeHint": {
+          "bn": "গত তিন মাসের একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট কি প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप पिछले तीन महीनों के लिए एक आधिकारिक बैंक विवरण प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un extracto bancario oficial de los últimos tres meses, por favor?",
+          "ar": "هل يمكنك طباعة كشف حساب بنكي رسمي للأشهر الثلاثة الماضية من فضلك؟",
+          "fr": "Pourriez-vous imprimer un relevé bancaire officiel pour les trois derniers mois, s'il vous plaît?",
+          "de": "Könnten Sie bitte einen offiziellen Kontoauszug für die letzten drei Monate ausdrucken?"
+        }
+      },
+      {
+        "id": "bsb6",
+        "prompt": "Ask how long international wire transfer takes.",
+        "scrambledChunks": [
+          "How long does an international",
+          "wire transfer take to arrive?"
+        ],
+        "correctSentence": "How long does an international wire transfer take to arrive?",
+        "nativeHint": {
+          "bn": "একটি আন্তর্জাতিক ওয়্যার ট্রান্সফার পৌঁছাতে কত সময় লাগে?",
+          "hi": "एक अंतरराष्ट्रीय वायर ट्रांसफर पहुंचने में कितना समय लगता है?",
+          "es": "¿Cuánto tiempo tarda en llegar una transferencia bancaria internacional?",
+          "ar": "كم من الوقت يستغرق وصول التحويل البنكي الدولي؟",
+          "fr": "Combien de temps prend un virement bancaire international pour arriver?",
+          "de": "Wie lange dauert es, bis eine Auslandsüberweisung eintrifft?"
+        }
+      },
+      {
+        "id": "bsb7",
+        "prompt": "Ask what identity documents are required.",
+        "scrambledChunks": [
+          "What identity documents",
+          "are required to open",
+          "a new bank account?"
+        ],
+        "correctSentence": "What identity documents are required to open a new bank account?",
+        "nativeHint": {
+          "bn": "নতুন ব্যাঙ্ক অ্যাকাউন্ট খোলার জন্য কী কী পরিচয়পত্রের নথি প্রয়োজন?",
+          "hi": "नया बैंक खाता खोलने के लिए कौन से पहचान दस्तावेजों की आवश्यकता है?",
+          "es": "¿Qué documentos de identidad se requieren para abrir una nueva cuenta bancaria?",
+          "ar": "ما هي وثائق الهوية المطلوبة لفتح حساب بنكي جديد؟",
+          "fr": "Quels documents d'identité sont requis pour ouvrir un nouveau compte bancaire?",
+          "de": "Welche Ausweisdokumente sind erforderlich, um ein neues Bankkonto zu eröffnen?"
+        }
+      },
+      {
+        "id": "bsb8",
+        "prompt": "Request cash withdrawal at teller window.",
+        "scrambledChunks": [
+          "I need to withdraw",
+          "three hundred dollars in cash",
+          "from my checking account."
+        ],
+        "correctSentence": "I need to withdraw three hundred dollars in cash from my checking account.",
+        "nativeHint": {
+          "bn": "আমার চেকিং অ্যাকাউন্ট থেকে নগদ তিনশত ডলার উত্তোলন করা প্রয়োজন।",
+          "hi": "मुझे अपने चेकिंग खाते से नकद तीन सौ डॉलर निकालने की आवश्यकता है।",
+          "es": "Necesito retirar trescientos dólares en efectivo de mi cuenta corriente.",
+          "ar": "أحتاج إلى سحب ثلاثمائة دولار نقداً من حسابي الجاري.",
+          "fr": "Je dois retirer trois cents dollars en espèces de mon compte courant.",
+          "de": "Ich muss dreihundert Dollar Bargeld von meinem Girokonto abheben."
+        }
+      },
+      {
+        "id": "bsb9",
+        "prompt": "Ask minimum balance required to avoid penalty.",
+        "scrambledChunks": [
+          "What is the minimum balance",
+          "required to avoid monthly service fees?"
+        ],
+        "correctSentence": "What is the minimum balance required to avoid monthly service fees?",
+        "nativeHint": {
+          "bn": "মাসিক সার্ভিস ফি এড়াতে ন্যূনতম কত ব্যালেন্স রাখা প্রয়োজন?",
+          "hi": "मासिक सेवा शुल्क से बचने के लिए न्यूनतम आवश्यक शेष राशि क्या है?",
+          "es": "¿Cuál es el saldo mínimo requerido para evitar cargos mensuales de servicio?",
+          "ar": "ما هو الحد الأدنى للرصيد المطلوب لتجنب الرسوم الشهرية؟",
+          "fr": "Quel est le solde minimum requis pour éviter les frais mensuels de service?",
+          "de": "Wie hoch ist das erforderliche Mindestguthaben, um monatliche Kontoführungsgebühren zu vermeiden?"
+        }
+      },
+      {
+        "id": "bsb10",
+        "prompt": "Ask for SWIFT code for wire transfers.",
+        "scrambledChunks": [
+          "Could you please tell me",
+          "the SWIFT code and routing number",
+          "for this branch?"
+        ],
+        "correctSentence": "Could you please tell me the SWIFT code and routing number for this branch?",
+        "nativeHint": {
+          "bn": "এই শাখার সুইফট কোড এবং রাউটিং নম্বরটি কি বলা যাবে?",
+          "hi": "क्या आप मुझे इस शाखा का स्विफ्ट कोड और रूटिंग नंबर बता सकते हैं?",
+          "es": "¿Podría decirme el código SWIFT y el número de ruta de esta sucursal, por favor?",
+          "ar": "هل يمكنك إخباري برمز سويفت ورقم التوجيه لهذا الفرع من فضلك؟",
+          "fr": "Pourriez-vous me donner le code SWIFT et le numéro d'acheminement de cette agence?",
+          "de": "Könnten Sie mir bitte den SWIFT-Code und die Bankleitzahl dieser Filiale nennen?"
+        }
+      },
+      {
+        "id": "bsb11",
+        "prompt": "Request online banking activation help.",
+        "scrambledChunks": [
+          "Could you help me activate",
+          "online banking and mobile app access?"
+        ],
+        "correctSentence": "Could you help me activate online banking and mobile app access?",
+        "nativeHint": {
+          "bn": "অনলাইন ব্যাঙ্কিং এবং মোবাইল অ্যাপ অ্যাক্টিভেট করতে সাহায্য করবেন?",
+          "hi": "क्या आप ऑनलाइन बैंकिंग और मोबाइल ऐप एक्सेस सक्रिय करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a activar la banca en línea y el acceso a la aplicación móvil?",
+          "ar": "هل يمكنك مساعدتي في تفعيل المصرفية عبر الإنترنت والتطبيق؟",
+          "fr": "Pourriez-vous m'aider à activer les services bancaires en ligne et l'accès à l'application mobile?",
+          "de": "Könnten Sie mir helfen, Online-Banking und den Zugriff auf die mobile App zu aktivieren?"
+        }
+      },
+      {
+        "id": "bsb12",
+        "prompt": "Transfer money between internal accounts.",
+        "scrambledChunks": [
+          "Please transfer two hundred dollars",
+          "from my savings to my checking account."
+        ],
+        "correctSentence": "Please transfer two hundred dollars from my savings to my checking account.",
+        "nativeHint": {
+          "bn": "দয়া করে সেভিংস থেকে চেকিং অ্যাকাউন্টে দুইশত ডলার ট্রান্সফার করুন।",
+          "hi": "कृपया मेरी बचत से मेरे चेकिंग खाते में दो सौ डॉलर ट्रांसफर करें।",
+          "es": "Por favor transfiera doscientos dólares de mis ahorros a mi cuenta corriente.",
+          "ar": "يرجى تحويل مائتي دولار من حساب التوفير إلى الحساب الجاري.",
+          "fr": "Veuillez transférer deux cents dollars de mes épargnes vers mon compte courant.",
+          "de": "Bitte überweisen Sie zweihundert Dollar von meinem Sparkonto auf mein Girokonto."
+        }
+      },
+      {
+        "id": "bsb13",
+        "prompt": "Inquire about foreign currency exchange.",
+        "scrambledChunks": [
+          "Can I exchange foreign euros",
+          "into US dollars at this counter?"
+        ],
+        "correctSentence": "Can I exchange foreign euros into US dollars at this counter?",
+        "nativeHint": {
+          "bn": "আমি কি এই কাউন্টারে বিদেশী ইউরো মার্কিন ডলারে ভাঙাতে পারি?",
+          "hi": "क्या मैं इस काउंटर पर विदेशी यूरो को अमेरिकी डॉलर में बदल सकता हूँ?",
+          "es": "¿Puedo cambiar euros extranjeros a dólares estadounidenses en este mostrador?",
+          "ar": "هل يمكنني استبدال اليورو بالدولار الأمريكي في هذا المكتب؟",
+          "fr": "Puis-je échanger des euros contre des dollars américains à ce guichet?",
+          "de": "Kann ich an diesem Schalter Euro in US-Dollar umtauschen?"
+        }
+      },
+      {
+        "id": "bsb14",
+        "prompt": "Report lost card and order replacement.",
+        "scrambledChunks": [
+          "I'd like to cancel my lost card",
+          "and order a replacement debit card."
+        ],
+        "correctSentence": "I'd like to cancel my lost card and order a replacement debit card.",
+        "nativeHint": {
+          "bn": "আমি আমার হারিয়ে যাওয়া কার্ডটি বাতিল করে একটি নতুন কার্ডের জন্য আবেদন করতে চাই।",
+          "hi": "मैं अपना खोया हुआ कार्ड रद्द करना चाहता हूं और एक नया डेबिट कार्ड ऑर्डर करना चाहता हूं।",
+          "es": "Me gustaría cancelar mi tarjeta perdida y pedir una tarjeta de débito de reemplazo.",
+          "ar": "أود إلغاء بطاقتي المفقودة وطلب بطاقة خصم بديلة.",
+          "fr": "Je voudrais annuler ma carte perdue et commander une carte de débit de remplacement.",
+          "de": "Ich möchte meine verlorene Karte sperren und eine Ersatz-Debitkarte bestellen."
+        }
+      },
+      {
+        "id": "bsb15",
+        "prompt": "Ask daily ATM cash withdrawal limit.",
+        "scrambledChunks": [
+          "What is the maximum daily",
+          "cash withdrawal limit at your ATM?"
+        ],
+        "correctSentence": "What is the maximum daily cash withdrawal limit at your ATM?",
+        "nativeHint": {
+          "bn": "আপনার এটিএম এ দৈনন্দিন সর্বোচ্চ টাকা তোলার সীমা কত?",
+          "hi": "आपके एटीएम में अधिकतम दैनिक नकद निकासी सीमा क्या है?",
+          "es": "¿Cuál es el límite diario máximo de retiro de efectivo en su cajero automático?",
+          "ar": "ما هو الحد الأقصى اليومي لسحب النقدية من جهاز الصراف الآلي الخاص بكم؟",
+          "fr": "Quel est le plafond quotidien maximum de retrait d'espèces à votre distributeur?",
+          "de": "Wie hoch ist das maximale tägliche Bargeld-Abhebungslimit an Ihrem Geldautomaten?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["money", "card", "branch"],
+        "patternReference": "What is the + [Limit] + at + [Location]?"
+      },
+      {
+        "id": "bsb16",
+        "prompt": "Request help setting up automatic recurring bill payment.",
+        "scrambledChunks": [
+          "Could you help me set up",
+          "an automatic monthly bill",
+          "payment for electricity?"
+        ],
+        "correctSentence": "Could you help me set up an automatic monthly bill payment for electricity?",
+        "nativeHint": {
+          "bn": "বিদ্যুৎ বিলের জন্য একটি স্বয়ংক্রিয় মাসিক পেমেন্ট সেটআপ করতে সাহায্য করবেন?",
+          "hi": "क्या आप बिजली के लिए स्वचालित मासिक बिल भुगतान सेट करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a configurar el pago automático mensual de la factura de electricidad?",
+          "ar": "هل يمكنك مساعدتي في إعداد دفع تلقائي شهري لفاتورة الكهرباء؟",
+          "fr": "Pourriez-vous m'aider à configurer un paiement automatique mensuel pour l'électricité ?",
+          "de": "Könnten Sie mir helfen, eine automatische monatliche Rechnungszahlung für Strom einzurichten?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["pay", "bank", "check"],
+        "patternReference": "Could you help me set up + [Service] + for + [Purpose]?"
+      },
+      {
+        "id": "bsb17",
+        "prompt": "Inquire if early account closure incurs penalty.",
+        "scrambledChunks": [
+          "Is there a penalty fee",
+          "for closing my savings",
+          "account early?"
+        ],
+        "correctSentence": "Is there a penalty fee for closing my savings account early?",
+        "nativeHint": {
+          "bn": "সেভিংস অ্যাকাউন্টটি আগে বন্ধ করলে কি কোনো জরিমানা ফি আছে?",
+          "hi": "क्या मेरे बचत खाते को समय से पहले बंद करने पर कोई जुर्माना शुल्क है?",
+          "es": "¿Hay una comisión de penalización por cerrar mi cuenta de ahorros antes de tiempo?",
+          "ar": "هل هناك رسوم جزائية لإغلاق حساب التوفير الخاص بي مبكراً؟",
+          "fr": "Y a-t-il des frais de pénalité pour clôturer mon compte d'épargne par anticipation ?",
+          "de": "Fällt eine Strafgebühr an, wenn ich mein Sparkonto vorzeitig kündige?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["cost", "money", "branch"],
+        "patternReference": "Is there a + [Fee] + for + [Action]?"
+      },
+      {
+        "id": "bsb18",
+        "prompt": "Report an unfamiliar charge on bank statement.",
+        "scrambledChunks": [
+          "I noticed an unfamiliar charge",
+          "on my online banking",
+          "transaction history."
+        ],
+        "correctSentence": "I noticed an unfamiliar charge on my online banking transaction history.",
+        "nativeHint": {
+          "bn": "আমার অনলাইন ব্যাঙ্কিং লেনদেনের ইতিহাসে একটি অপরিচিত চার্জ লক্ষ্য করেছি।",
+          "hi": "मैंने अपने ऑनलाइन बैंकिंग लेनदेन इतिहास में एक अपरिचित शुल्क देखा।",
+          "es": "Noté un cargo desconocido en el historial de transacciones de mi banca en línea.",
+          "ar": "لاحظت رسوماً غير مألوفة في سجل معاملات الخدمات المصرفية عبر الإنترنت.",
+          "fr": "J'ai remarqué des frais inconnus dans l'historique de mes transactions bancaires en ligne.",
+          "de": "Mir ist eine unbekannte Abbuchung in meiner Online-Banking-Umsatzübersicht aufgefallen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["money", "card", "wrong"],
+        "patternReference": "I noticed an + [Adjective] + [Noun] + on + [Location]"
+      },
+      {
+        "id": "bsb19",
+        "prompt": "Apply for a personal loan with favorable rate.",
+        "scrambledChunks": [
+          "We would like to apply",
+          "for a pre-approved personal loan",
+          "with a low interest rate."
+        ],
+        "correctSentence": "We would like to apply for a pre-approved personal loan with a low interest rate.",
+        "nativeHint": {
+          "bn": "আমরা কম সুদের হারে একটি প্রি-অ্যাপ্রুভড ব্যক্তিগত ঋণের জন্য আবেদন করতে চাই।",
+          "hi": "हम कम ब्याज दर वाले पूर्व-स्वीकृत व्यक्तिगत ऋण के लिए आवेदन करना चाहते हैं।",
+          "es": "Nos gustaría solicitar un préstamo personal preaprobado con una tasa de interés baja.",
+          "ar": "نود التقدم بطلب للحصول على قرض شخصي معتمد مسبقاً بنسبة فائدة منخفضة.",
+          "fr": "Nous aimerions demander un prêt personnel pré-approuvé avec un taux d'intérêt bas.",
+          "de": "Wir möchten einen vorab genehmigten Privatkredit mit niedrigem Zinssatz beantragen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["money", "bank", "card"],
+        "patternReference": "We would like to apply for + [LoanType] + with + [Condition]"
+      },
+      {
+        "id": "bsb20",
+        "prompt": "Request temporary card lock due to misplaced wallet.",
+        "scrambledChunks": [
+          "Could you please temporarily",
+          "freeze my credit card because",
+          "I misplaced my wallet?"
+        ],
+        "correctSentence": "Could you please temporarily freeze my credit card because I misplaced my wallet?",
+        "nativeHint": {
+          "bn": "মানিব্যাগটি হারিয়ে ফেলেছি, দয়া করে কি সাময়িকভাবে আমার ক্রেডিট কার্ডটি ব্লক করবেন?",
+          "hi": "क्या आप कृपया अस्थायी रूप से मेरा क्रेडिट कार्ड फ्रीज कर सकते हैं क्योंकि मेरा बटुआ खो गया है?",
+          "es": "¿Podría congelar temporalmente mi tarjeta de crédito porque extravié mi billetera?",
+          "ar": "هل يمكنك تجميد بطاقتي الائتمانية مؤقتاً لأنني فقدت محفظتي؟",
+          "fr": "Pourriez-vous bloquer temporairement ma carte de crédit car j'ai égaré mon portefeuille ?",
+          "de": "Könnten Sie bitte meine Kreditkarte vorübergehend sperren, da ich meine Brieftasche verlegt habe?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["cancel", "lost", "money"],
+        "patternReference": "Could you please + [Action] + because + [Reason]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "bd1",
+        "contextTitle": "Asking to Open a New Account",
+        "lines": [
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "Good morning! Welcome to First International Bank. How can I assist you today?",
+            "translations": {
+              "bn": "শুভ সকাল! ফাস্ট ইন্টারন্যাশনাল ব্যাঙ্কে আপনাকে স্বাগতম। আজ কীভাবে আপনাকে সাহায্য করতে পারি?",
+              "hi": "शुभ प्रभात! फर्स्ट इंटरनेशनल बैंक में आपका स्वागत है। आज मैं आपकी क्या सहायता कर सकता हूं?",
+              "es": "¡Buenos días! Bienvenido a First International Bank. ¿Cómo puedo ayudarle hoy?",
+              "ar": "صباح الخير! مرحباً بك في بنك فيرست إنترناشيونال. كيف يمكنني مساعدتك اليوم؟",
+              "fr": "Bonjour! Bienvenue à la First International Bank. Comment puis-je vous aider aujourd'hui?",
+              "de": "Guten Morgen! Willkommen bei der First International Bank. Wie kann ich Ihnen heute helfen?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Hello! I would like to open a checking account and a savings account.",
+            "translations": {
+              "bn": "হ্যালো! আমি একটি চেকিং অ্যাকাউন্ট এবং একটি সেভিংস অ্যাকাউন্ট খুলতে চাই।",
+              "hi": "नमस्ते! मैं एक चेकिंग खाता और एक बचत खाता खोलना चाहता हूं।",
+              "es": "¡Hola! Me gustaría abrir una cuenta corriente y una cuenta de ahorros.",
+              "ar": "مرحباً! أود فتح حساب جاري وحساب توفير.",
+              "fr": "Bonjour! Je voudrais ouvrir un compte courant et un compte d'épargne.",
+              "de": "Hallo! Ich möchte ein Girokonto und ein Sparkonto eröffnen."
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "Wonderful! Do you have your government-issued photo ID and proof of address with you?",
+            "translations": {
+              "bn": "চমৎকার! আপনার সাথে কি সরকারি ফটো আইডি এবং ঠিকানার প্রমাণপত্র আছে?",
+              "hi": "बहुत बढ़िया! क्या आपके पास अपनी सरकारी फोटो आईडी और पते का प्रमाण है?",
+              "es": "¡Excelente! ¿Tiene su identificación oficial con foto y comprobante de domicilio?",
+              "ar": "رائع! هل لديك بطاقة هويتك الحكومية ذات الصورة وإثبات العنوان؟",
+              "fr": "Formidable! Avez-vous votre pièce d'identité avec photo et un justificatif de domicile?",
+              "de": "Wunderbar! Haben Sie Ihren Ausweis und einen Adressnachweis dabei?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Yes, I brought my passport and a utility bill. Here they are.",
+            "translations": {
+              "bn": "হ্যাঁ, আমি আমার পাসপোর্ট এবং ইউটিলিটি বিল নিয়ে এসেছি। এই যে নিন।",
+              "hi": "हाँ, मैं अपना पासपोर्ट और उपयोगिता बिल लाया हूँ। ये रहे।",
+              "es": "Sí, traje mi pasaporte y una factura de servicios. Aquí están.",
+              "ar": "نعم، أحييت معي جواز سفري وفاتورة المرافق. تفضل.",
+              "fr": "Oui, j'ai apporté mon passeport et une facture de services publics. Les voici.",
+              "de": "Ja, ich habe meinen Reisepass und eine Stromrechnung mitgebracht. Hier sind sie."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "bd2",
+        "contextTitle": "Inquiring About Requirements & Fees",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Is there a monthly maintenance fee for maintaining this checking account?",
+            "translations": {
+              "bn": "এই চেকিং অ্যাকাউন্ট বজায় রাখার জন্য কি কোনো মাসিক মেইনটেনেন্স ফি আছে?",
+              "hi": "क्या इस चेकिंग खाते को बनाए रखने के लिए कोई मासिक रखरखाव शुल्क है?",
+              "es": "¿Hay una tarifa mensual de mantenimiento para mantener esta cuenta corriente?",
+              "ar": "هل هناك رسوم صيانة شهرية للحفاظ على هذا الحساب الجاري؟",
+              "fr": "Y a-t-il des frais de tenue de compte mensuels pour ce compte courant?",
+              "de": "Gibt es eine monatliche Kontoführungsgebühr für dieses Girokonto?"
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "The monthly fee is $10, but it is waived if you maintain a minimum balance of $500.",
+            "translations": {
+              "bn": "মাসিক ফি ১০ ডলার, তবে ন্যূনতম ৫০০ ডলার ব্যালেন্স রাখলে এটি মওকুফ করা হয়।",
+              "hi": "मासिक शुल्क $10 है, लेकिन यदि आप $500 का न्यूनतम शेष रखते हैं तो इसे माफ कर दिया जाता है।",
+              "es": "La tarifa mensual es de $10, pero se elimina si mantiene un saldo mínimo de $500.",
+              "ar": "الرسوم الشهرية هي 10 دولارات، ولكن يتم التغاضي عنها إذا حافظت على حد أدنى قدره 500 دولار.",
+              "fr": "Les frais mensuels sont de 10 $, mais ils sont annulés si vous maintenez un solde minimum de 500 $.",
+              "de": "Die monatliche Gebühr beträgt 10 $, entfällt jedoch, wenn Sie ein Mindestguthaben von 500 $ halten."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "That sounds fair. Does this account include a free debit card?",
+            "translations": {
+              "bn": "শুনতে ভালোই লাগছে। এই অ্যাকাউন্টের সাথে কি একটি ফ্রি ডেবিট কার্ড অন্তর্ভুক্ত আছে?",
+              "hi": "यह ठीक लगता है। क्या इस खाते में एक मुफ्त डेबिट कार्ड शामिल है?",
+              "es": "Suena bien. ¿Esta cuenta incluye una tarjeta de débito gratuita?",
+              "ar": "هذا يبدو جيداً. هل يشمل هذا الحساب بطاقة خصم مجانية؟",
+              "fr": "Cela semble équitable. Ce compte inclut-il une carte de débit gratuite?",
+              "de": "Das klingt fair. Enthält dieses Konto eine kostenlose Debitkarte?"
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "Yes! A contactless Visa debit card will be issued free of charge and mailed in 5 business days.",
+            "translations": {
+              "bn": "হ্যাঁ! একটি কনট্যাক্টলেস ভিসা ডেবিট কার্ড ফ্রিতে দেওয়া হবে এবং ৫ কার্যদিবসের মধ্যে ডাকে পাঠানো হবে।",
+              "hi": "हाँ! एक संपर्क रहित वीजा डेबिट कार्ड मुफ्त जारी किया जाएगा और 5 दिनों में भेज दिया जाएगा।",
+              "es": "¡Sí! Se emitirá una tarjeta de débito Visa sin contacto de forma gratuita y se enviará por correo en 5 días hábiles.",
+              "ar": "نعم! سيتم إصدار بطاقة خصم فيزا مجاناً وإرسالها بالبريد خلال 5 أيام عمل.",
+              "fr": "Oui! Une carte de débit Visa sans contact sera émise gratuitement et envoyée par la poste sous 5 jours ouvrés.",
+              "de": "Ja! Eine kontaktlose Visa-Debitkarte wird kostenlos ausgestellt und innerhalb von 5 Werktagen per Post zugestellt."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "bd3",
+        "contextTitle": "Making a Cash Deposit at Teller Counter",
+        "lines": [
+          {
+            "speaker": "Teller",
+            "textEn": "Next in line, please! How can I help you today?",
+            "translations": {
+              "bn": "পরবর্তী গ্রাহক আসুন, দয়া করে! আজ কীভাবে আপনাকে সাহায্য করতে পারি?",
+              "hi": "अगले ग्राहक आएं, कृपया! आज मैं आपकी क्या मदद कर सकता हूं?",
+              "es": "¡Siguiente en la fila, por favor! ¿Cómo puedo ayudarle hoy?",
+              "ar": "التالي في الصف، من فضلك! كيف يمكنني مساعدتك اليوم؟",
+              "fr": "Au suivant, s'il vous plaît! Comment puis-je vous aider aujourd'hui?",
+              "de": "Der Nächste bitte! Wie kann ich Ihnen heute helfen?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "I would like to deposit five hundred dollars in cash into my savings account.",
+            "translations": {
+              "bn": "আমি আমার সেভিংস অ্যাকাউন্টে নগদ পাঁচশত ডলার জমা দিতে চাই।",
+              "hi": "मैं अपने बचत खाते में पांच सौ डॉलर नकद जमा करना चाहता हूं।",
+              "es": "Me gustaría depositar quinientos dólares en efectivo en mi cuenta de ahorros.",
+              "ar": "أود إيداع خمسمائة دولار نقداً في حساب التوفير الخاص بي.",
+              "fr": "Je voudrais déposer cinq cents dollars en espèces sur mon compte d'épargne.",
+              "de": "Ich möchte fünfhundert Dollar Bargeld auf mein Sparkonto einzahlen."
+            }
+          },
+          {
+            "speaker": "Teller",
+            "textEn": "Please hand me the cash and swipe your debit card on the machine to confirm your account.",
+            "translations": {
+              "bn": "দয়া করে নগদ টাকাগুলো আমাকে দিন এবং অ্যাকাউন্ট নিশ্চিত করতে মেশিনে ডেবিট কার্ড সোয়াইপ করুন।",
+              "hi": "कृपया मुझे नकद दें और अपने खाते की पुष्टि करने के लिए मशीन पर अपना डेबिट कार्ड स्वाइप करें।",
+              "es": "Por favor entrégueme el efectivo y deslice su tarjeta de débito en la máquina para confirmar su cuenta.",
+              "ar": "يرجى تسليمي النقد وسحب بطاقة الخصم الخاصة بك على الجهاز لتأكيد حسابك.",
+              "fr": "Veuillez me donner les espèces et glisser votre carte de débit sur la machine pour confirmer votre compte.",
+              "de": "Bitte geben Sie mir das Bargeld und ziehen Sie Ihre Debitkarte durch das Gerät, um Ihr Konto zu bestätigen."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Here is the cash deposit. May I get a printed transaction receipt?",
+            "translations": {
+              "bn": "এই যে ক্যাশ ডিপোজিট। আমি কি একটি প্রিন্ট করা লেনদেনের রসিদ পেতে পারি?",
+              "hi": "यह रहा नकद जमा। क्या मुझे एक मुद्रित लेनदेन रसीद मिल सकती है?",
+              "es": "Aquí está el depósito en efectivo. ¿Puedo obtener un comprobante de transacción impreso?",
+              "ar": "تفضل الإيداع النقدي. هل يمكنني الحصول على إيصال معاملة مطبوع؟",
+              "fr": "Voici le dépôt en espèces. Puis-je avoir un reçu de transaction imprimé?",
+              "de": "Hier ist die Bareinzahlung. Kann ich bitte eine ausgedruckte Transaktionsquittung bekommen?"
+            }
+          },
+          {
+            "speaker": "Teller",
+            "textEn": "Here is your deposit receipt. Your updated account balance is $1,450.",
+            "translations": {
+              "bn": "এই নিন আপনার ডিপোজিট রসিদ। আপনার আপডেট করা অ্যাকাউন্ট ব্যালেন্স হলো $১,৪৫০।",
+              "hi": "यह आपकी जमा रसीद है। आपका अपडेट किया गया खाता शेष $1,450 है।",
+              "es": "Aquí está su recibo de depósito. Su saldo actualizado es de $1,450.",
+              "ar": "إليك إيصال الإيداع الخاص بك. رصيد حسابك المحدث هو 1,450 دولاراً.",
+              "fr": "Voici votre reçu de dépôt. Le solde mis à jour de votre compte est de 1 450 $.",
+              "de": "Hier ist Ihre Einzahlungsquittung. Ihr aktueller Kontostand beträgt 1.450 $."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "bd4",
+        "contextTitle": "Making a Cash Withdrawal & ATM Limits",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "I need to withdraw three hundred dollars in cash from my checking account.",
+            "translations": {
+              "bn": "আমার চেকিং অ্যাকাউন্ট থেকে নগদ তিনশত ডলার উত্তোলন করা প্রয়োজন।",
+              "hi": "मुझे अपने चेकिंग खाते से नकद तीन सौ डॉलर निकालने की आवश्यकता है।",
+              "es": "Necesito retirar trescientos dólares en efectivo de mi cuenta corriente.",
+              "ar": "أحتاج إلى سحب ثلاثمائة دولار نقداً من حسابي الجاري.",
+              "fr": "Je dois retirar trois cents dollars en espèces de mon compte courant.",
+              "de": "Ich muss dreihundert Dollar Bargeld von meinem Girokonto abheben."
+            }
+          },
+          {
+            "speaker": "Teller",
+            "textEn": "Sure thing! Please enter your secret 4-digit PIN on the key pad.",
+            "translations": {
+              "bn": "অবশ্যই! দয়া করে কী প্যাডে আপনার গোপন ৪ সংখ্যার পিন টাইপ করুন।",
+              "hi": "ज़रूर! कृपया कीपैड पर अपना 4 अंकों का गुप्त पिन दर्ज करें।",
+              "es": "¡Por supuesto! Por favor ingrese su PIN secreto de 4 dígitos en el teclado.",
+              "ar": "بالتأكيد! يرجى إدخال رمز التعريف الشخصي المكون من 4 أرقام على لوحة المفاتيح.",
+              "fr": "Bien sûr! Veuillez saisir votre code PIN secret à 4 chiffres sur le clavier.",
+              "de": "Sicher! Bitte geben Sie Ihre 4-stellige Geheimzahl auf dem Tastenfeld ein."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Also, what is the daily maximum limit for withdrawing cash at your ATM?",
+            "translations": {
+              "bn": "এছাড়াও, আপনার এটিএম থেকে প্রতিদিন সর্বোচ্চ কত নগদ টাকা তোলা যায়?",
+              "hi": "इसके अलावा, आपके एटीएम से नकद निकालने की अधिकतम दैनिक सीमा क्या है?",
+              "es": "Además, ¿cuál es el límite máximo diario para retirar efectivo en su cajero automático?",
+              "ar": "أيضاً، ما هو الحد الأقصى اليومي لسحب النقدية من جهاز الصراف الآلي الخاص بكم؟",
+              "fr": "De plus, quel est le plafond quotidien maximum pour retirer des espèces à votre distributeur?",
+              "de": "Wie hoch ist das maximale tägliche Bargeld-Abhebungslimit an Ihrem Geldautomaten?"
+            }
+          },
+          {
+            "speaker": "Teller",
+            "textEn": "The daily ATM withdrawal limit is $500. Here is your cash: three hundred-dollar bills.",
+            "translations": {
+              "bn": "দৈনিক এটিএম উত্তোলনের সীমা $৫০০। এই নিন আপনার নগদ: তিনটি ১০০ ডলারের নোট।",
+              "hi": "दैनिक एटीएम निकासी सीमा $500 है। यह रहा आपका नकद: तीन सौ डॉलर के नोट।",
+              "es": "El límite diario del cajero automático es de $500. Aquí está su efectivo: tres billetes de cien dólares.",
+              "ar": "الحد اليومي للصراف الآلي هو 500 دولار. إليك النقد: ثلاث أوراق فئة مائة دولار.",
+              "fr": "Le plafond quotidien du distributeur est de 500 $. Voici vos espèces: trois billets de cent dollars.",
+              "de": "Das tägliche Abhebungslimit am Geldautomaten beträgt 500 $. Hier ist Ihr Bargeld: drei Hunderter."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "bd5",
+        "contextTitle": "Inquiring About Wire Transfer Fees & Time",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "I would like to send an international wire transfer to my family overseas.",
+            "translations": {
+              "bn": "আমি বিদেশে আমার পরিবারের কাছে একটি আন্তর্জাতিক ওয়্যার ট্রান্সফার পাঠাতে চাই।",
+              "hi": "मैं विदेश में अपने परिवार को एक अंतरराष्ट्रीय वायर ट्रांसफर भेजना चाहता हूं।",
+              "es": "Me gustaría enviar una transferencia bancaria internacional a mi familia en el extranjero.",
+              "ar": "أود إرسال تحويل بنكي دولي إلى عائلتي في الخارج.",
+              "fr": "Je voudrais envoyer un virement bancaire international à ma famille à l'étranger.",
+              "de": "Ich möchte eine Auslandsüberweisung an meine Familie im Ausland senden."
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "Certainly. You will need the recipient's full name, IBAN account number, and bank SWIFT code.",
+            "translations": {
+              "bn": "অবশ্যই। আপনার প্রাপকের পুরো নাম, আইবিএএন অ্যাকাউন্ট নম্বর এবং ব্যাঙ্কের সুইফট কোডের প্রয়োজন হবে।",
+              "hi": "निश्चित रूप से। आपको प्राप्तकर्ता का पूरा नाम, आईबीएएन खाता संख्या और बैंक स्विफ्ट कोड की आवश्यकता होगी।",
+              "es": "Ciertamente. Necesitará el nombre completo del destinatario, el número de cuenta IBAN y el código SWIFT del banco.",
+              "ar": "بالتأكيد. ستنحتاج إلى الاسم الكامل للمستلم، ورقم حساب IBAN، ورمز SWIFT الخاص بالبنك.",
+              "fr": "Certes. Vous aurez besoin du nom complet du destinataire, de son numéro IBAN et du code SWIFT de la banque.",
+              "de": "Sicher. Sie benötigen den vollständigen Namen des Empfängers, die IBAN und den SWIFT-Code der Bank."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "How much is the transaction fee, and how long does the transfer take to arrive?",
+            "translations": {
+              "bn": "ট্রানজ্যাকশন ফি কত, এবং ট্রান্সফারের টাকা পৌঁছাতে কত সময় লাগে?",
+              "hi": "लेनदेन शुल्क कितना है, और ट्रांसफर पहुंचने में कितना समय लगता है?",
+              "es": "¿Cuánto es la tarifa de transacción y cuánto tiempo tarda en llegar la transferencia?",
+              "ar": "كم تبلغ رسوم المعاملة، وكم من الوقت يستغرق وصول التحويل؟",
+              "fr": "A combien s'élèvent les frais de transaction et combien de temps prend le virement pour arriver?",
+              "de": "Wie hoch ist die Transaktionsgebühr und wie lange dauert es, bis die Überweisung eintrifft?"
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "The international wire fee is $25, and funds typically arrive within 2 to 3 business days.",
+            "translations": {
+              "bn": "আন্তর্জাতিক ওয়্যার ফি ২৫ ডলার এবং টাকা সাধারণত ২ থেকে ৩ কার্যদিবসের মধ্যে পৌঁছায়।",
+              "hi": "अंतरराष्ट्रीय वायर शुल्क $25 है, और धन आमतौर पर 2 से 3 कार्य दिवसों के भीतर पहुँच जाता है।",
+              "es": "La tarifa internacional es de $25 y los fondos suelen llegar en 2 a 3 días hábiles.",
+              "ar": "رسوم التحويل الدولي هي 25 دولارات، وتصل الأموال عادةً خلال 2 إلى 3 أيام عمل.",
+              "fr": "Les frais de virement international sont de 25 $ et les fonds arrivent généralement sous 2 à 3 jours ouvrés.",
+              "de": "Die Auslandsüberweisungsgebühr beträgt 25 $, und das Geld trifft normalerweise innerhalb von 2 bis 3 Werktagen ein."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "bd6",
+        "contextTitle": "Reporting a Swallowed ATM Card",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Excuse me! My debit card was swallowed by the ATM machine outside two minutes ago.",
+            "translations": {
+              "bn": "ক্ষমা করবেন! দুই মিনিট আগে বাইরের এটিএম মেশিনটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+              "hi": "क्षमा करें! दो मिनट पहले बाहर एटीएम मशीन द्वारा मेरा डेबिट कार्ड निगल लिया गया था।",
+              "es": "¡Disculpe! Mi tarjeta de débito fue tragada por el cajero automático afuera hace dos minutos.",
+              "ar": "عذراً! تم ابتلاع بطاقة الخصم الخاصة بي بواسطة جهاز الصراف الآلي في الخارج قبل دقيقتين.",
+              "fr": "Excusez-moi! Ma carte de débit a été avalée par le distributeur automatique dehors il y a deux minutes.",
+              "de": "Entschuldigung! Meine Debitkarte wurde vor zwei Minuten vom Geldautomaten draußen eingezogen."
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "Don't worry! I will block that captured card right away to secure your funds.",
+            "translations": {
+              "bn": "চিন্তা করবেন না! আপনার ফান্ড সুরক্ষিত করতে আমি এখনই সেই আটকে যাওয়া কার্ডটি ব্লক করে দিচ্ছি।",
+              "hi": "चिंता न करें! आपकी धनराशि सुरक्षित करने के लिए मैं उस कार्ड को तुरंत ब्लॉक कर दूंगा।",
+              "es": "¡No se preocupe! Bloquearé esa tarjeta capturada de inmediato para asegurar sus fondos.",
+              "ar": "لا تقلق! سأقوم بالحظر الفوري لتلك البطاقة المحتجزة لتأمين أموالك.",
+              "fr": "Ne vous inquiétez pas! Je vais bloquer cette carte immédiatement pour sécuriser vos fonds.",
+              "de": "Keine Sorge! Ich werde diese eingezogene Karte sofort sperren, um Ihr Geld zu sichern."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Thank you! Can I get a replacement debit card issued today?",
+            "translations": {
+              "bn": "ধন্যবাদ! আমি কি আজই একটি নতুন ডেবিট কার্ড পেতে পারি?",
+              "hi": "धन्यवाद! क्या मुझे आज ही एक नया डेबिट कार्ड जारी मिल सकता है?",
+              "es": "¡Gracias! ¿Puedo obtener una tarjeta de débito de reemplazo emitida hoy?",
+              "ar": "شكراً لك! هل يمكنني الحصول على بطاقة خصم بديلة صادرة اليوم؟",
+              "fr": "Merci! Puis-je avoir une carte de débit de remplacement émise aujourd'hui?",
+              "de": "Vielen Dank! Kann ich heute eine Ersatz-Debitkarte ausgestellt bekommen?"
+            }
+          },
+          {
+            "speaker": "Customer Service Officer",
+            "textEn": "Yes, we can print a temporary instant debit card right now at counter 4.",
+            "translations": {
+              "bn": "হ্যাঁ, আমরা এখনই ৪ নম্বর কাউন্টারে একটি সাময়িক ইন্সট্যান্ট ডেবিট কার্ড প্রিন্ট করে দিতে পারি।",
+              "hi": "हाँ, हम काउंटर 4 पर अभी एक अस्थायी तत्काल डेबिट कार्ड प्रिंट कर सकते हैं।",
+              "es": "Sí, podemos imprimir una tarjeta de débito temporal instantánea ahora mismo en el mostrador 4.",
+              "ar": "نعم، يمكننا طباعة بطاقة خصم مؤقتة فورية الآن في المكتب رقم 4.",
+              "fr": "Oui, nous pouvons imprimer une carte de débit temporaire instantanée dès maintenant au guichet 4.",
+              "de": "Ja, wir können sofort am Schalter 4 eine vorübergehende Sofort-Debitkarte ausdrucken."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "bd7",
+        "contextTitle": "Requesting Official Bank Statement",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Hello. I need an official stamped bank statement for the past six months for my visa application.",
+            "translations": {
+              "bn": "হ্যালো। আমার ভিসা আবেদনের জন্য গত ছয় মাসের একটি অফিসিয়াল সিলযুক্ত ব্যাঙ্ক স্টেটমেন্ট প্রয়োজন।",
+              "hi": "नमस्ते। मुझे अपने वीजा आवेदन के लिए पिछले छह महीनों के लिए एक आधिकारिक मुहरबंद बैंक विवरण चाहिए।",
+              "es": "Hola. Necesito un extracto bancario oficial sellado de los últimos seis meses para mi solicitud de visa.",
+              "ar": "مرحباً. أحتاج إلى كشف حساب بنكي رسمي مختوم للأشهر الستة الماضية لطلب التأشيرة الخاص بي.",
+              "fr": "Bonjour. J'ai besoin d'un relevé bancaire officiel tamponné pour les six derniers mois pour ma demande de visa.",
+              "de": "Hallo. Ich brauche einen offiziellen gestempelten Kontoauszug für die letzten sechs Monate für meinen Visumantrag."
+            }
+          },
+          {
+            "speaker": "Teller",
+            "textEn": "I can print that for you right away. There is a small $5 administrative printing fee.",
+            "translations": {
+              "bn": "আমি এখনই আপনার জন্য এটি প্রিন্ট করে দিতে পারি। এটার জন্য ক্ষুদ্র ৫ ডলারের প্রশাসনিক প্রিন্টিং ফি রয়েছে।",
+              "hi": "मैं इसे आपके लिए तुरंत प्रिंट कर सकता हूं। इसके लिए $5 का एक छोटा प्रशासनिक मुद्रण शुल्क है।",
+              "es": "Puedo imprimirlo para usted de inmediato. Hay una pequeña tarifa de impresión administrativa de $5.",
+              "ar": "يمكنني طباعة ذلك لك على الفور. هناك رسوم طباعة إدارية صغيرة بقيمة 5 دولارات.",
+              "fr": "Je peux imprimer cela pour vous immédiatement. Il y a de petits frais d'impression administratifs de 5 $.",
+              "de": "Ich kann das sofort für Sie ausdrucken. Es fällt eine kleine Verwaltungsgebühr von 5 $ an."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "That is fine. Please deduct the $5 fee directly from my checking account.",
+            "translations": {
+              "bn": "ঠিক আছে। দয়া করে আমার চেকিং অ্যাকাউন্ট থেকে সরাসরি ৫ ডলারের ফি কেটে নিন।",
+              "hi": "वह ठीक है। कृपया $5 का शुल्क सीधे मेरे चेकिंग खाते से काट लें।",
+              "es": "Está bien. Por favor deduzca la tarifa de $5 directamente de mi cuenta corriente.",
+              "ar": "لا بأس. يرجى اقتطاع رسوم الـ 5 دولارات مباشرة من حسابي الجاري.",
+              "fr": "C'est d'accord. Veuillez déduire les frais de 5 $ directement de mon compte courant.",
+              "de": "Das ist in Ordnung. Bitte ziehen Sie die Gebühr von 5 $ direkt von meinem Girokonto ab."
+            }
+          },
+          {
+            "speaker": "Teller",
+            "textEn": "Here is your official stamped bank statement and fee receipt. Best of luck with your visa!",
+            "translations": {
+              "bn": "এই নিন আপনার অফিসিয়াল সিল দেওয়া ব্যাঙ্ক স্টেটমেন্ট ও ফি রসিদ। আপনার ভিসার জন্য শুভকামনা!",
+              "hi": "यह आपका आधिकारिक मुहरबंद बैंक विवरण और शुल्क रसीद है। आपके वीजा के लिए शुभकामनाएं!",
+              "es": "Aquí está su extracto bancario oficial sellado y el recibo de tarifa. ¡Mucha suerte con su visa!",
+              "ar": "إليك كشف الحساب البنكي الرسمي المختوم وإيصال الرسوم. أتمنى لك التوفيق في التأشيرة!",
+              "fr": "Voici votre relevé bancaire officiel tamponné et le reçu de frais. Bonne chance pour votre visa!",
+              "de": "Hier sind Ihr offizieller gestempelter Kontoauszug und die Gebührenquittung. Viel Glück für Ihr Visum!"
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "bls1",
+        "instruction": "Practice asking to open a checking account.",
+        "targetPhraseEn": "Good morning! I would like to open a checking account, please.",
+        "phoneticHint": "ɡʊd ˈmɔːr.nɪŋ aɪ wʊd laɪk tuː ˈoʊ.pən ə ˈtʃek.ɪŋ əˈkaʊnt pliːz",
+        "translations": {
+          "bn": "শুভ সকাল! আমি একটি চেকিং অ্যাকাউন্ট খুলতে চাই।",
+          "hi": "शुभ प्रभात! मैं एक चेकिंग खाता खोलना चाहता हूं।",
+          "es": "¡Buenos días! Me gustaría abrir una cuenta corriente, por favor.",
+          "ar": "صباح الخير! أود فتح حساب جاري، من فضلك.",
+          "fr": "Bonjour! Je voudrais ouvrir un compte courant, s'il vous plaît.",
+          "de": "Guten Morgen! Ich möchte bitte ein Girokonto eröffnen."
+        }
+      },
+      {
+        "id": "bls2",
+        "instruction": "Practice asking about monthly account maintenance fees.",
+        "targetPhraseEn": "Is there a monthly maintenance fee for maintaining this account?",
+        "phoneticHint": "ɪz ðer ə ˈmʌnθ.li ˈmeɪn.tən.əns fiː fɔːr meɪnˈteɪ.nɪŋ ðɪs əˈkaʊnt",
+        "translations": {
+          "bn": "এই অ্যাকাউন্ট বজায় রাখার জন্য কি কোনো মাসিক মেইনটেনেন্স ফি আছে?",
+          "hi": "क्या इस खाते को बनाए रखने के लिए कोई मासिक रखरखाव शुल्क है?",
+          "es": "¿Hay una tarifa mensual de mantenimiento para mantener esta cuenta?",
+          "ar": "هل هناك رسوم صيانة شهرية للحفاظ على هذا الحساب؟",
+          "fr": "Y a-t-il des frais de tenue de compte mensuels pour maintenir ce compte?",
+          "de": "Gibt es eine monatliche Kontoführungsgebühr für dieses Konto?"
+        }
+      },
+      {
+        "id": "bls3",
+        "instruction": "Practice giving cash deposit instructions to teller.",
+        "targetPhraseEn": "I would like to deposit five hundred dollars in cash into my savings account.",
+        "phoneticHint": "aɪ wʊd laɪk tuː dɪˈpɑː.zɪt faɪv ˈhʌn.drəd ˈdɑː.lɚz ɪn kæʃ ˈɪn.tuː maɪ ˈseɪ.vɪŋz əˈkaʊnt",
+        "translations": {
+          "bn": "আমি আমার সেভিংস অ্যাকাউন্টে নগদ পাঁচশত ডলার জমা দিতে চাই।",
+          "hi": "मैं अपने बचत खाते में पांच सौ डॉलर नकद जमा करना चाहता हूं।",
+          "es": "Me gustaría depositar quinientos dólares en efectivo en mi cuenta de ahorros.",
+          "ar": "أود إيداع خمسمائة دولار نقداً في حساب التوفير الخاص بي.",
+          "fr": "Je voudrais déposer cinq cents dollars en espèces sur mon compte d'épargne.",
+          "de": "Ich möchte fünfhundert Dollar Bargeld auf mein Sparkonto einzahlen."
+        }
+      },
+      {
+        "id": "bls4",
+        "instruction": "Practice cash withdrawal request at teller counter.",
+        "targetPhraseEn": "I need to withdraw three hundred dollars in cash from my checking account.",
+        "phoneticHint": "aɪ niːd tuː wɪðˈdrɑː θriː ˈhʌn.drəd ˈdɑː.lɚz ɪn kæʃ frʌm maɪ ˈtʃek.ɪŋ əˈkaʊnt",
+        "translations": {
+          "bn": "আমার চেকিং অ্যাকাউন্ট থেকে নগদ তিনশত ডলার উত্তোলন করা প্রয়োজন।",
+          "hi": "मुझे अपने चेकिंग खाते से नकद तीन सौ डॉलर निकालने की आवश्यकता है।",
+          "es": "Necesito retirar trescientos dólares en efectivo de mi cuenta corriente.",
+          "ar": "أحتاج إلى سحب ثلاثمائة دولار نقداً من حسابي الجاري.",
+          "fr": "Je dois retirar trois cents dollars en espèces de mon compte courant.",
+          "de": "Ich muss dreihundert Dollar Bargeld von meinem Girokonto abheben."
+        }
+      },
+      {
+        "id": "bls5",
+        "instruction": "Practice reporting swallowed ATM debit card.",
+        "targetPhraseEn": "My debit card was swallowed by the ATM machine outside your branch.",
+        "phoneticHint": "maɪ ˈdeb.ɪt kɑːrd wɑːz ˈswɑː.loʊd baɪ ðə eɪ-tiː-em məˈʃiːn aʊtˈsaɪd jʊr bræntʃ",
+        "translations": {
+          "bn": "আপনার শাখার বাইরের এটিএম বুথটি আমার ডেবিট কার্ডটি আটকে রেখেছে।",
+          "hi": "आपकी शाखा के बाहर एटीएम मशीन द्वारा मेरा डेबिट कार्ड निगल लिया गया था।",
+          "es": "Mi tarjeta de débito fue tragada por el cajero automático fuera de su sucursal.",
+          "ar": "تم ابتلاع بطاقة الخصم الخاصة بي بواسطة جهاز الصراف الآلي خارج فرعكم.",
+          "fr": "Ma carte de débit a été avalée par le distributeur automatique à l'extérieur de votre agence.",
+          "de": "Meine Debitkarte wurde vom Geldautomaten vor Ihrer Filiale eingezogen."
+        }
+      },
+      {
+        "id": "bls6",
+        "instruction": "Practice asking for printed bank statement.",
+        "targetPhraseEn": "Could you please print an official bank statement for the last three months?",
+        "phoneticHint": "kʊd juː pliːz prɪnt ən əˈfɪʃ.əl bæŋk ˈsteɪt.mənt fɔːr ðə læst θriː mʌnθs",
+        "translations": {
+          "bn": "গত তিন মাসের একটি অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট কি প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप पिछले तीन महीनों के लिए एक आधिकारिक बैंक विवरण प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un extracto bancario oficial de los últimos tres meses, por favor?",
+          "ar": "هل يمكنك طباعة كشف حساب بنكي رسمي للأشهر الثلاثة الماضية من فضلك؟",
+          "fr": "Pourriez-vous imprimer un relevé bancaire officiel pour les trois derniers mois, s'il vous plaît?",
+          "de": "Könnten Sie bitte einen offiziellen Kontoauszug für die letzten drei Monate ausdrucken?"
+        }
+      },
+      {
+        "id": "bls7",
+        "instruction": "Practice asking international wire transfer duration.",
+        "targetPhraseEn": "How long does an international wire transfer take to arrive?",
+        "phoneticHint": "haʊ lɑːŋ dʌz ən ˌɪn.t̬ɚˈnæʃ.ən.əl waɪr trænˈsfɝː teɪk tuː əˈraɪv",
+        "translations": {
+          "bn": "একটি আন্তর্জাতিক ওয়্যার ট্রান্সফার পৌঁছাতে কত সময় লাগে?",
+          "hi": "एक अंतरराष्ट्रीय वायर ट्रांसफर पहुंचने में कितना समय लगता है?",
+          "es": "¿Cuánto tiempo tarda en llegar una transferencia bancaria internacional?",
+          "ar": "كم من الوقت يستغرق وصول التحويل البنكي الدولي؟",
+          "fr": "Combien de temps prend un virement bancaire international pour arriver?",
+          "de": "Wie lange dauert es, bis eine Auslandsüberweisung eintrifft?"
+        }
+      },
+      {
+        "id": "bls8",
+        "instruction": "Practice asking required identity paperwork.",
+        "targetPhraseEn": "What identity documents are required to open a new bank account?",
+        "phoneticHint": "wɑːt aɪˌden.t̬ə.fəˈkeɪ.ʃən ˈdɑː.kjə.mənts ɑːr rɪˈkwaɪərd tuː ˈoʊ.pən ə nuː bæŋk əˈkaʊnt",
+        "translations": {
+          "bn": "নতুন ব্যাঙ্ক অ্যাকাউন্ট খোলার জন্য কী কী পরিচয়পত্রের নথি প্রয়োজন?",
+          "hi": "नया बैंक खाता खोलने के लिए कौन से पहचान दस्तावेजों की आवश्यकता है?",
+          "es": "¿Qué documentos de identidad se requieren para abrir una nueva cuenta bancaria?",
+          "ar": "ما هي وثائق الهوية المطلوبة لفتح حساب بنكي جديد؟",
+          "fr": "Quels documents d'identité sont requis pour ouvrir un nouveau compte bancaire?",
+          "de": "Welche Ausweisdokumente sind erforderlich, um ein neues Bankkonto zu eröffnen?"
+        }
+      },
+      {
+        "id": "bls9",
+        "instruction": "Practice asking minimum required balance.",
+        "targetPhraseEn": "What is the minimum balance required to avoid monthly service fees?",
+        "phoneticHint": "wɑːt ɪz ðə ˈmɪn.ə.məm ˈbæl.əns rɪˈkwaɪərd tuː əˈvɔɪd ˈmʌnθ.li ˈsɝː.vɪs fiːz",
+        "translations": {
+          "bn": "মাসিক সার্ভিস ফি এড়াতে ন্যূনতম কত ব্যালেন্স রাখা প্রয়োজন?",
+          "hi": "मासिक सेवा शुल्क से बचने के लिए न्यूनतम आवश्यक शेष राशि क्या है?",
+          "es": "¿Cuál es el saldo mínimo requerido para evitar cargos mensuales de servicio?",
+          "ar": "ما هو الحد الأدنى للرصيد المطلوب لتجنب الرسوم الشهرية؟",
+          "fr": "Quel est le solde minimum requis pour éviter les frais mensuels de service?",
+          "de": "Wie hoch ist das erforderliche Mindestguthaben, um monatliche Kontoführungsgebühren zu vermeiden?"
+        }
+      },
+      {
+        "id": "bls10",
+        "instruction": "Practice asking for branch SWIFT code.",
+        "targetPhraseEn": "Could you please tell me the SWIFT code for this branch?",
+        "phoneticHint": "kʊd juː pliːz tel miː ðə swɪft koʊd fɔːr ðɪs bræntʃ",
+        "translations": {
+          "bn": "এই শাখার সুইফট কোডটি কি আমাকে বলা যাবে?",
+          "hi": "क्या आप मुझे इस शाखा का स्विफ्ट कोड बता सकते हैं?",
+          "es": "¿Podría decirme el código SWIFT de esta sucursal, por favor?",
+          "ar": "هل يمكنك إخباري برمز سويفت لهذا الفرع من فضلك؟",
+          "fr": "Pourriez-vous me donner le code SWIFT de cette agence, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte den SWIFT-Code dieser Filiale nennen?"
+        }
+      },
+      {
+        "id": "bls11",
+        "instruction": "Practice asking for online banking setup assistance.",
+        "targetPhraseEn": "Could you help me activate online banking for my account?",
+        "phoneticHint": "kʊd juː help miː ˈæk.tə.veɪt ˈɑːn.laɪn ˈbæŋk.ɪŋ fɔːr maɪ əˈkaʊnt",
+        "translations": {
+          "bn": "আমার অ্যাকাউন্টের জন্য অনলাইন ব্যাঙ্কিং চালু করতে কি সাহায্য করবেন?",
+          "hi": "क्या आप मेरे खाते के लिए ऑनलाइन बैंकिंग सक्रिय करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a activar la banca en línea para mi cuenta?",
+          "ar": "هل يمكنك مساعدتي في تفعيل المصرفية عبر الإنترنت لحسابي؟",
+          "fr": "Pourriez-vous m'aider à activer les services bancaires en ligne pour mon compte?",
+          "de": "Könnten Sie mir helfen, Online-Banking für mein Konto zu aktivieren?"
+        }
+      },
+      {
+        "id": "bls12",
+        "instruction": "Practice internal account transfer instruction.",
+        "targetPhraseEn": "Please transfer two hundred dollars from my savings to checking.",
+        "phoneticHint": "pliːz trænˈsfɝː tuː ˈhʌn.drəd ˈdɑː.lɚz frʌm maɪ ˈseɪ.vɪŋz tuː ˈtʃek.ɪŋ",
+        "translations": {
+          "bn": "দয়া করে আমার সেভিংস থেকে চেকিং অ্যাকাউন্টে দুইশত ডলার ট্রান্সফার করুন।",
+          "hi": "कृपया मेरी बचत से चेकिंग में दो सौ डॉलर ट्रांसफर करें।",
+          "es": "Por favor transfiera doscientos dólares de mis ahorros a mi cuenta corriente.",
+          "ar": "يرجى تحويل مائتي دولار من حساب التوفير إلى الحساب الجاري.",
+          "fr": "Veuillez transférer deux cents dollars de mes épargnes vers mon compte courant.",
+          "de": "Bitte überweisen Sie zweihundert Dollar von meinem Sparkonto auf mein Girokonto."
+        }
+      },
+      {
+        "id": "bls13",
+        "instruction": "Practice asking foreign currency exchange rates.",
+        "targetPhraseEn": "Can I exchange foreign euros into US dollars at this counter?",
+        "phoneticHint": "kæn aɪ ɪksˈtʃeɪndʒ ˈfɔːr.ən ˈjʊr.oʊz ˈɪn.tuː juː-es ˈdɑː.lɚz æt ðɪs ˈkaʊn.t̬ɚ",
+        "translations": {
+          "bn": "আমি কি এই কাউন্টারে বিদেশী ইউরো মার্কিন ডলারে ভাঙাতে পারি?",
+          "hi": "क्या मैं इस काउंटर पर विदेशी यूरो को अमेरिकी डॉलर में बदल सकता हूँ?",
+          "es": "¿Puedo cambiar euros extranjeros a dólares estadounidenses en este mostrador?",
+          "ar": "هل يمكنني استبدال اليورو بالدولار الأمريكي في هذا المكتب؟",
+          "fr": "Puis-je échanger des euros contre des dollars américains à ce guichet?",
+          "de": "Kann ich an diesem Schalter Euro in US-Dollar umtauschen?"
+        }
+      },
+      {
+        "id": "bls14",
+        "instruction": "Practice asking for daily ATM cash withdrawal limits.",
+        "targetPhraseEn": "What is the maximum daily cash withdrawal limit at your ATM?",
+        "phoneticHint": "wɑːt ɪz ðə ˈmæk.sə.məm ˈdeɪ.li kæʃ wɪðˈdrɑː.əl ˈmɪn.ə.məm æt jʊr eɪ-tiː-em",
+        "translations": {
+          "bn": "আপনার এটিএম এ দৈনন্দিন সর্বোচ্চ টাকা তোলার সীমা কত?",
+          "hi": "आपके एटीएम में अधिकतम दैनिक नकद निकासी सीमा क्या है?",
+          "es": "¿Cuál es el límite diario máximo de retiro de efectivo en su cajero automático?",
+          "ar": "ما هو الحد الأقصى اليومي لسحب النقدية من جهاز الصراف الآلي الخاص بكم؟",
+          "fr": "Quel est le plafond quotidien maximum de retrait d'espèces à votre distributeur?",
+          "de": "Wie hoch ist das maximale tägliche Bargeld-Abhebungslimit an Ihrem Geldautomaten?"
+        }
+      },
+      {
+        "id": "bls15",
+        "instruction": "Practice requesting lost card cancellation and replacement.",
+        "targetPhraseEn": "I'd like to cancel my lost card and order a replacement debit card.",
+        "phoneticHint": "aɪd laɪk tuː ˈkæn.səl maɪ lɑːst kɑːrd ænd ˈɔːr.dɚ ə rɪˈpleɪs.mənt ˈdeb.ɪt kɑːrd",
+        "translations": {
+          "bn": "আমি হারিয়ে যাওয়া কার্ডটি বাতিল করতে এবং একটি নতুন কার্ডের জন্য আবেদন করতে চাই।",
+          "hi": "मैं अपना खोया हुआ कार्ड रद्द करना चाहता हूं और एक नया डेबिट कार्ड ऑर्डर करना चाहता हूं।",
+          "es": "Me gustaría cancelar mi tarjeta perdida y pedir una tarjeta de débito de reemplazo.",
+          "ar": "أود إلغاء بطاقتي المفقودة وطلب بطاقة خصم بديلة.",
+          "fr": "Je voudrais annuler ma carte perdue et commander une carte de débit de remplacement.",
+          "de": "Ich möchte meine verlorene Karte sperren und eine Ersatz-Debitkarte bestellen."
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "bmcq1",
+        "prompt": "What is the polite way to ask to open a new checking account at a bank?",
+        "options": [
+          "Give me bank account right now!",
+          "Good morning! I would like to open a checking account, please.",
+          "Where is money box?",
+          "I take free bank card."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'I would like to open a checking account, please' is the standard polite request."
+      },
+      {
+        "id": "bmcq2",
+        "prompt": "What does a 'checking account' primarily serve?",
+        "options": [
+          "Daily shopping transactions, bill payments, and debit card purchases",
+          "Long term retirement investment funds only",
+          "A locked safe box for gold jewelry",
+          "A coupon for buying credit cards"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Checking accounts manage frequent daily purchases, bill payments, and debit transactions."
+      },
+      {
+        "id": "bmcq3",
+        "prompt": "What is a 'deposit' at a bank?",
+        "options": [
+          "Paying money into your bank account",
+          "Taking cash out of an ATM machine",
+          "A penalty fee paid to government",
+          "A loan borrowed from friends"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A deposit adds funds into a financial bank account."
+      },
+      {
+        "id": "bmcq4",
+        "prompt": "What does 'minimum balance' mean?",
+        "options": [
+          "The lowest amount required in an account to avoid monthly service fees",
+          "The maximum cash you can carry in wallet",
+          "The bank's total money in vault",
+          "The price of printing checks"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Maintaining a minimum balance waives recurring monthly bank maintenance fees."
+      },
+      {
+        "id": "bmcq5",
+        "prompt": "What should you report if an ATM machine keeps your debit card?",
+        "options": [
+          "My debit card was swallowed by the ATM machine.",
+          "The ATM ate my lunch.",
+          "I sold my card to the machine.",
+          "My card is flying away."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Swallowed by the ATM' describes an automated teller machine retaining a card."
+      },
+      {
+        "id": "bmcq6",
+        "prompt": "What is an 'official bank statement'?",
+        "options": [
+          "A printed summary of all financial transactions over a specific period",
+          "A bank employee ID card",
+          "An advertisement banner for loans",
+          "A plastic credit card"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Bank statements list all account deposits, withdrawals, and balances over a given period."
+      },
+      {
+        "id": "bmcq7",
+        "prompt": "What code is required for international bank wire transfers?",
+        "options": [
+          "SWIFT code / BIC",
+          "Zip code",
+          "Passport page number",
+          "Social media handle"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A SWIFT code uniquely identifies international bank branches during cross-border transfers."
+      },
+      {
+        "id": "bmcq8",
+        "prompt": "What is a 'withdrawal' at a teller window?",
+        "options": [
+          "Taking cash money out of your bank account",
+          "Putting money into a savings account",
+          "Applying for a credit card",
+          "Opening a new account"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A withdrawal removes funds in cash from your bank account balance."
+      },
+      {
+        "id": "bmcq9",
+        "prompt": "What documents are usually required to open a bank account?",
+        "options": [
+          "Government photo ID (passport) and proof of address",
+          "A gym membership card",
+          "A grocery store receipt",
+          "A cinema movie ticket"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Banks require official government identity proof and address verification documents."
+      },
+      {
+        "id": "bmcq10",
+        "prompt": "What is a 'PIN' used for with a debit card?",
+        "options": [
+          "A secret 4-digit security code for authenticating card transactions",
+          "A public username printed on card front",
+          "The bank's telephone extension",
+          "The branch building street number"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "PIN (Personal Identification Number) authenticates ATM and retail card transactions."
+      },
+      {
+        "id": "bmcq11",
+        "prompt": "How do you request cash deposit at the teller counter?",
+        "options": [
+          "I would like to deposit five hundred dollars into my savings account, please.",
+          "Give me five hundred dollars now.",
+          "Where do you keep dollar bills?",
+          "I deposit nothing."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I would like to deposit [Amount] into my [Account]' is clear and polite."
+      },
+      {
+        "id": "bmcq12",
+        "prompt": "What is an 'overdraft'?",
+        "options": [
+          "Drawing more money from an account than the account balance holds",
+          "Depositing extra money on weekends",
+          "A bonus gift from the bank",
+          "A high interest rate bonus"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "An overdraft occurs when withdrawals exceed the available account balance."
+      },
+      {
+        "id": "bmcq13",
+        "prompt": "What should you ask if you suspect an unexpected fee on your statement?",
+        "options": [
+          "I noticed an unknown charge on my bank statement.",
+          "Why you take all money?",
+          "Your bank is fake.",
+          "Delete my account history."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I noticed an unknown charge on my statement' politely initiates fee inquiries."
+      },
+      {
+        "id": "bmcq14",
+        "prompt": "What is 'currency exchange'?",
+        "options": [
+          "Trading money from one country for money of another country",
+          "Trading old paper checks for new ones",
+          "Borrowing money from a teller",
+          "Paying monthly maintenance fees"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Currency exchange converts foreign money into local currency."
+      },
+      {
+        "id": "bmcq15",
+        "prompt": "What is a 'savings account' primarily designed for?",
+        "options": [
+          "Accumulating money over time while earning interest",
+          "Paying daily coffee bills with a swipe card",
+          "Writing checks to supermarkets",
+          "Buying international plane tickets"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Savings accounts store funds while earning periodic interest returns."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "bfib1",
+        "sentenceWithBlank": "I would like to open a checking ___ today.",
+        "options": [
+          "account",
+          "card",
+          "paper",
+          "bill"
+        ],
+        "correctAnswer": "account",
+        "explanation": "'Checking account' is the standard financial term."
+      },
+      {
+        "id": "bfib2",
+        "sentenceWithBlank": "I'd like to deposit five hundred dollars into my ___ account.",
+        "options": [
+          "savings",
+          "wallet",
+          "pocket",
+          "cash"
+        ],
+        "correctAnswer": "savings",
+        "explanation": "'Savings account' holds deposited funds."
+      },
+      {
+        "id": "bfib3",
+        "sentenceWithBlank": "Is there a monthly maintenance ___ for maintaining this checking account?",
+        "options": [
+          "fee",
+          "price",
+          "ticket",
+          "bill"
+        ],
+        "correctAnswer": "fee",
+        "explanation": "'Maintenance fee' is recurring bank administration charge."
+      },
+      {
+        "id": "bfib4",
+        "sentenceWithBlank": "My debit card was ___ by the ATM machine.",
+        "options": [
+          "swallowed",
+          "eaten",
+          "taken",
+          "kept"
+        ],
+        "correctAnswer": "swallowed",
+        "explanation": "'Swallowed by the ATM' is the natural English idiom."
+      },
+      {
+        "id": "bfib5",
+        "sentenceWithBlank": "I need to withdraw two hundred dollars in ___ from my account.",
+        "options": [
+          "cash",
+          "checks",
+          "coins",
+          "paper"
+        ],
+        "correctAnswer": "cash",
+        "explanation": "'In cash' refers to physical currency notes."
+      },
+      {
+        "id": "bfib6",
+        "sentenceWithBlank": "Could you please print an official bank ___ for the last three months?",
+        "options": [
+          "statement",
+          "letter",
+          "card",
+          "ticket"
+        ],
+        "correctAnswer": "statement",
+        "explanation": "A 'bank statement' provides transaction history records."
+      },
+      {
+        "id": "bfib7",
+        "sentenceWithBlank": "How long does an international wire ___ take to arrive?",
+        "options": [
+          "transfer",
+          "move",
+          "send",
+          "pass"
+        ],
+        "correctAnswer": "transfer",
+        "explanation": "'Wire transfer' is electronic interbank money movement."
+      },
+      {
+        "id": "bfib8",
+        "sentenceWithBlank": "What is the minimum ___ required to avoid monthly service fees?",
+        "options": [
+          "balance",
+          "money",
+          "cash",
+          "total"
+        ],
+        "correctAnswer": "balance",
+        "explanation": "'Minimum balance' is required to waive fees."
+      },
+      {
+        "id": "bfib9",
+        "sentenceWithBlank": "Please enter your secret 4-digit ___ on the keypad.",
+        "options": [
+          "PIN",
+          "code",
+          "key",
+          "number"
+        ],
+        "correctAnswer": "PIN",
+        "explanation": "PIN is the 4-digit card security code."
+      },
+      {
+        "id": "bfib10",
+        "sentenceWithBlank": "Could you tell me the ___ code for international transfers to this branch?",
+        "options": [
+          "SWIFT",
+          "zip",
+          "area",
+          "phone"
+        ],
+        "correctAnswer": "SWIFT",
+        "explanation": "SWIFT code identifies international bank branches."
+      },
+      {
+        "id": "bfib11",
+        "sentenceWithBlank": "I need to report a lost debit card and order a ___.",
+        "options": [
+          "replacement",
+          "copy",
+          "new",
+          "second"
+        ],
+        "correctAnswer": "replacement",
+        "explanation": "A 'replacement' card substitutes a lost card."
+      },
+      {
+        "id": "bfib12",
+        "sentenceWithBlank": "What is the daily cash withdrawal ___ at your ATM?",
+        "options": [
+          "limit",
+          "number",
+          "total",
+          "max"
+        ],
+        "correctAnswer": "limit",
+        "explanation": "'Withdrawal limit' sets maximum daily ATM cash."
+      },
+      {
+        "id": "bfib13",
+        "sentenceWithBlank": "Please transfer two hundred dollars from my savings ___ checking.",
+        "options": [
+          "to",
+          "for",
+          "with",
+          "into"
+        ],
+        "correctAnswer": "to",
+        "explanation": "Transfer funds 'from [Source] to [Destination]'."
+      },
+      {
+        "id": "bfib14",
+        "sentenceWithBlank": "Can I exchange foreign euros ___ US dollars at this counter?",
+        "options": [
+          "into",
+          "for",
+          "with",
+          "by"
+        ],
+        "correctAnswer": "into",
+        "explanation": "Exchange one currency 'into' another."
+      },
+      {
+        "id": "bfib15",
+        "sentenceWithBlank": "Hand your cash deposit slip to the bank ___ at counter 2.",
+        "options": [
+          "teller",
+          "guard",
+          "officer",
+          "manager"
+        ],
+        "correctAnswer": "teller",
+        "explanation": "A 'teller' handles cash transactions at bank counters."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "bas1",
+        "prompt": "Arrange the tokens to request opening a checking account:",
+        "scrambledTokens": [
+          "account,",
+          "checking",
+          "like",
+          "a",
+          "to",
+          "open",
+          "I'd",
+          "please."
+        ],
+        "correctSentence": "I'd like to open a checking account, please.",
+        "explanation": "Subject + verb + infinitive + object + polite tag."
+      },
+      {
+        "id": "bas2",
+        "prompt": "Arrange the tokens to request a cash deposit at teller window:",
+        "scrambledTokens": [
+          "to",
+          "dollars",
+          "deposit",
+          "I'd",
+          "five",
+          "hundred",
+          "like",
+          "cash."
+        ],
+        "correctSentence": "I'd like to deposit five hundred dollars cash.",
+        "explanation": "Subject + verb + infinitive + amount + noun."
+      },
+      {
+        "id": "bas3",
+        "prompt": "Arrange the tokens to ask about monthly maintenance fees:",
+        "scrambledTokens": [
+          "monthly",
+          "there",
+          "fee?",
+          "a",
+          "Is",
+          "maintenance"
+        ],
+        "correctSentence": "Is there a monthly maintenance fee?",
+        "explanation": "Verb + expletive + quantifier + noun phrase."
+      },
+      {
+        "id": "bas4",
+        "prompt": "Arrange the tokens to report a swallowed ATM debit card:",
+        "scrambledTokens": [
+          "card",
+          "was",
+          "ATM.",
+          "by",
+          "My",
+          "debit",
+          "swallowed",
+          "the"
+        ],
+        "correctSentence": "My debit card was swallowed by the ATM.",
+        "explanation": "Passive subject + auxiliary + verb + agent phrase."
+      },
+      {
+        "id": "bas5",
+        "prompt": "Arrange the tokens to ask for a printed bank statement:",
+        "scrambledTokens": [
+          "statement?",
+          "print",
+          "Could",
+          "an",
+          "you",
+          "official",
+          "bank"
+        ],
+        "correctSentence": "Could you print an official bank statement?",
+        "explanation": "Modal + subject + verb + direct object phrase."
+      },
+      {
+        "id": "bas6",
+        "prompt": "Arrange the tokens to ask wire transfer delivery duration:",
+        "scrambledTokens": [
+          "long",
+          "How",
+          "wire",
+          "transfer",
+          "take?",
+          "does",
+          "the"
+        ],
+        "correctSentence": "How long does the wire transfer take?",
+        "explanation": "Question phrase + auxiliary + subject + main verb."
+      },
+      {
+        "id": "bas7",
+        "prompt": "Arrange the tokens to ask what documents are required:",
+        "scrambledTokens": [
+          "documents",
+          "required?",
+          "are",
+          "What",
+          "identity"
+        ],
+        "correctSentence": "What identity documents are required?",
+        "explanation": "Question phrase + verb + predicate adjective."
+      },
+      {
+        "id": "bas8",
+        "prompt": "Arrange the tokens to request a cash withdrawal:",
+        "scrambledTokens": [
+          "withdraw",
+          "to",
+          "dollars.",
+          "hundred",
+          "two",
+          "need",
+          "I"
+        ],
+        "correctSentence": "I need to withdraw two hundred dollars.",
+        "explanation": "Subject + main verb + infinitive + object phrase."
+      },
+      {
+        "id": "bas9",
+        "prompt": "Arrange the tokens to ask about minimum balance rules:",
+        "scrambledTokens": [
+          "minimum",
+          "is",
+          "balance?",
+          "What",
+          "the"
+        ],
+        "correctSentence": "What is the minimum balance?",
+        "explanation": "Question word + verb + subject phrase."
+      },
+      {
+        "id": "bas10",
+        "prompt": "Arrange the tokens to ask for branch SWIFT code:",
+        "scrambledTokens": [
+          "the",
+          "code?",
+          "What",
+          "SWIFT",
+          "is"
+        ],
+        "correctSentence": "What is the SWIFT code?",
+        "explanation": "Question word + verb + subject."
+      },
+      {
+        "id": "bas11",
+        "prompt": "Arrange the tokens to request internal transfer between accounts:",
+        "scrambledTokens": [
+          "transfer",
+          "savings.",
+          "Please",
+          "dollars",
+          "from",
+          "hundred",
+          "two"
+        ],
+        "correctSentence": "Please transfer two hundred dollars from savings.",
+        "explanation": "Polite marker + verb + object + source phrase."
+      },
+      {
+        "id": "bas12",
+        "prompt": "Arrange the tokens to ask about foreign exchange currency:",
+        "scrambledTokens": [
+          "euros",
+          "into",
+          "Can",
+          "exchange",
+          "dollars?",
+          "I",
+          "US"
+        ],
+        "correctSentence": "Can I exchange euros into US dollars?",
+        "explanation": "Modal + subject + verb + object + preposition phrase."
+      },
+      {
+        "id": "bas13",
+        "prompt": "Arrange the tokens to report a lost debit card:",
+        "scrambledTokens": [
+          "lost",
+          "card.",
+          "cancel",
+          "to",
+          "like",
+          "my",
+          "I'd"
+        ],
+        "correctSentence": "I'd like to cancel my lost card.",
+        "explanation": "Subject + verb + infinitive + direct object."
+      },
+      {
+        "id": "bas14",
+        "prompt": "Arrange the tokens to ask daily ATM cash limit:",
+        "scrambledTokens": [
+          "the",
+          "daily",
+          "limit?",
+          "What",
+          "ATM",
+          "is"
+        ],
+        "correctSentence": "What is the daily ATM limit?",
+        "explanation": "Question word + verb + subject noun phrase."
+      },
+      {
+        "id": "bas15",
+        "prompt": "Arrange the tokens to enter PIN code on keypad:",
+        "scrambledTokens": [
+          "your",
+          "keypad.",
+          "on",
+          "Enter",
+          "PIN",
+          "the"
+        ],
+        "correctSentence": "Enter your PIN on the keypad.",
+        "explanation": "Imperative verb + direct object + locative phrase."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "brlr1",
+        "situationPrompt": "The customer service officer asks: 'How can I assist you at the bank today?'",
+        "partnerStatement": "How can I assist you at the bank today?",
+        "responseOptions": [
+          "Good morning! I would like to open a checking account, please.",
+          "Give me free money.",
+          "I am walking in bank.",
+          "Where is food?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your intention to open an account clearly and politely."
+      },
+      {
+        "id": "brlr2",
+        "situationPrompt": "The teller asks: 'What transaction would you like to make today?'",
+        "partnerStatement": "What transaction would you like to make today?",
+        "responseOptions": [
+          "I'd like to deposit five hundred dollars in cash into my savings account.",
+          "I want to sit down.",
+          "No transaction here.",
+          "Where is door?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Specify your deposit amount and target account."
+      },
+      {
+        "id": "brlr3",
+        "situationPrompt": "You want to know if there are monthly charges for your checking account.",
+        "partnerStatement": "Here are the details for your new checking account.",
+        "responseOptions": [
+          "Is there a monthly maintenance fee for maintaining this checking account?",
+          "I pay no money ever.",
+          "Is bank free forever?",
+          "Where is receipt?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about recurring monthly maintenance charges."
+      },
+      {
+        "id": "brlr4",
+        "situationPrompt": "You walk up to the teller desk to withdraw cash.",
+        "partnerStatement": "How much cash would you like to withdraw today?",
+        "responseOptions": [
+          "I need to withdraw two hundred dollars in cash from my checking account, please.",
+          "Give me all bank money.",
+          "I take zero dollars.",
+          "Where is cash box?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State cash withdrawal amount and source account."
+      },
+      {
+        "id": "brlr5",
+        "situationPrompt": "Your debit card was captured inside an ATM machine outside.",
+        "partnerStatement": "Welcome to bank customer service. How can we help?",
+        "responseOptions": [
+          "My debit card was swallowed by the ATM machine outside your branch.",
+          "The machine ate my card.",
+          "ATM is monster.",
+          "I broke the machine."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Report card capture using 'My debit card was swallowed by the ATM'."
+      },
+      {
+        "id": "brlr6",
+        "situationPrompt": "You need official proof of bank transactions for a visa application.",
+        "partnerStatement": "What document do you need printed today?",
+        "responseOptions": [
+          "Could you please print an official bank statement for the last three months?",
+          "Print a paper.",
+          "Give me money history.",
+          "No documents needed."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request an 'official bank statement'."
+      },
+      {
+        "id": "brlr7",
+        "situationPrompt": "You are preparing to send an international money transfer.",
+        "partnerStatement": "We can process wire transfers to foreign countries.",
+        "responseOptions": [
+          "How long does an international wire transfer take to arrive, and what is the fee?",
+          "Money goes fast?",
+          "Send money for free.",
+          "I don't know IBAN."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about processing fee and arrival timeline."
+      },
+      {
+        "id": "brlr8",
+        "situationPrompt": "The customer service representative asks for identification paperwork.",
+        "partnerStatement": "May I please see your identity documents to open the account?",
+        "responseOptions": [
+          "Here is my passport and proof of address utility bill.",
+          "I have no ID card.",
+          "My photo is secret.",
+          "Take my word."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Present your passport and utility bill as identity verification."
+      },
+      {
+        "id": "brlr9",
+        "situationPrompt": "You want to know the minimum balance rule.",
+        "partnerStatement": "Your checking account is now active.",
+        "responseOptions": [
+          "What is the minimum balance required to avoid monthly service fees?",
+          "Do I keep zero balance?",
+          "Money is zero.",
+          "No balance here."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask about minimum balance requirements to avoid service fees."
+      },
+      {
+        "id": "brlr10",
+        "situationPrompt": "You lost your debit card yesterday while traveling.",
+        "partnerStatement": "How can I assist you with your account security?",
+        "responseOptions": [
+          "I'd like to cancel my lost debit card and order a replacement card.",
+          "My card is somewhere.",
+          "I lost everything.",
+          "Give me credit card."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Cancel lost card and order a replacement."
+      },
+      {
+        "id": "brlr11",
+        "situationPrompt": "You want to move money from savings into checking.",
+        "partnerStatement": "What account change would you like to make?",
+        "responseOptions": [
+          "Please transfer two hundred dollars from my savings to my checking account.",
+          "Move money around.",
+          "Put money in pocket.",
+          "No transfer today."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Instruct teller for internal account fund transfer."
+      },
+      {
+        "id": "brlr12",
+        "situationPrompt": "You want to convert foreign euros into US cash.",
+        "partnerStatement": "We offer currency exchange services at counter 3.",
+        "responseOptions": [
+          "Can I exchange foreign euros into US dollars at this counter?",
+          "Buy my foreign paper.",
+          "Give me euro coins.",
+          "No exchange."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about foreign currency exchange into local dollars."
+      },
+      {
+        "id": "brlr13",
+        "situationPrompt": "You notice an unexpected $25 charge on your statement.",
+        "partnerStatement": "Do you have any questions regarding your statement?",
+        "responseOptions": [
+          "Yes, I noticed an unknown charge of twenty-five dollars on my statement.",
+          "Why is money gone?",
+          "Your bank stole money.",
+          "No questions."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely report statement charge discrepancies."
+      },
+      {
+        "id": "brlr14",
+        "situationPrompt": "You need the bank's international transfer routing numbers.",
+        "partnerStatement": "What information do you need for receiving overseas funds?",
+        "responseOptions": [
+          "Could you tell me the SWIFT code and routing number for this branch?",
+          "Give me bank numbers.",
+          "What is zip code?",
+          "I don't need codes."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request branch SWIFT code and routing number."
+      },
+      {
+        "id": "brlr15",
+        "situationPrompt": "You are finishing your visit at the bank counter.",
+        "partnerStatement": "Here is your transaction receipt. Is there anything else?",
+        "responseOptions": [
+          "Thank you for your assistance. Have a wonderful afternoon!",
+          "I go now.",
+          "Bye bye bank.",
+          "Done."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Conclude interaction politely with 'Thank you for your assistance'."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "bmc1",
+        "incorrectPhrase": "❌ I want make new bank money box.",
+        "naturalPhrase": "✅ I would like to open a new checking account, please.",
+        "explanation": "Use 'open a checking account' rather than 'make money box'."
+      },
+      {
+        "id": "bmc2",
+        "incorrectPhrase": "❌ Put money in my account paper.",
+        "naturalPhrase": "✅ I'd like to make a cash deposit into my savings account.",
+        "explanation": "Use 'make a cash deposit' for putting funds into bank accounts."
+      },
+      {
+        "id": "bmc3",
+        "incorrectPhrase": "❌ Take out cash money from bank wall.",
+        "naturalPhrase": "✅ I need to withdraw cash from the ATM machine.",
+        "explanation": "Use 'withdraw cash from the ATM' for cash withdrawals."
+      },
+      {
+        "id": "bmc4",
+        "incorrectPhrase": "❌ Machine ate my plastic card.",
+        "naturalPhrase": "✅ My debit card was swallowed by the ATM machine.",
+        "explanation": "Use 'my debit card was swallowed by the ATM' for captured cards."
+      },
+      {
+        "id": "bmc5",
+        "incorrectPhrase": "❌ How much tax I pay per month for account?",
+        "naturalPhrase": "✅ Is there a monthly maintenance fee for this account?",
+        "explanation": "Use 'monthly maintenance fee' rather than 'tax'."
+      },
+      {
+        "id": "bmc6",
+        "incorrectPhrase": "❌ Print my full money paper list.",
+        "naturalPhrase": "✅ Could you please print an official bank statement for my account?",
+        "explanation": "Use 'print an official bank statement' for printed transaction records."
+      },
+      {
+        "id": "bmc7",
+        "incorrectPhrase": "❌ How long money fly to foreign country?",
+        "naturalPhrase": "✅ How long does an international wire transfer take to arrive?",
+        "explanation": "Use 'international wire transfer' for overseas money sending."
+      },
+      {
+        "id": "bmc8",
+        "incorrectPhrase": "❌ What minimum cash I must keep inside?",
+        "naturalPhrase": "✅ What is the minimum balance required for this account?",
+        "explanation": "Use 'minimum balance required' for minimum account thresholds."
+      },
+      {
+        "id": "bmc9",
+        "incorrectPhrase": "❌ Give me new card because old card lost.",
+        "naturalPhrase": "✅ I'd like to cancel my lost card and request a replacement.",
+        "explanation": "Politely ask to 'cancel lost card and request a replacement'."
+      },
+      {
+        "id": "bmc10",
+        "incorrectPhrase": "❌ What secret numbers I press at machine?",
+        "naturalPhrase": "✅ Please enter your secret 4-digit PIN on the keypad.",
+        "explanation": "The proper term for authentication digits is 'PIN'."
+      },
+      {
+        "id": "bmc11",
+        "incorrectPhrase": "❌ Shift money savings to checking.",
+        "naturalPhrase": "✅ Please transfer funds from my savings to my checking account.",
+        "explanation": "Use 'transfer funds' for moving money between internal accounts."
+      },
+      {
+        "id": "bmc12",
+        "incorrectPhrase": "❌ Change euro paper to dollar paper.",
+        "naturalPhrase": "✅ Can I exchange foreign euros into US dollars at this counter?",
+        "explanation": "Use 'exchange euros into dollars' for currency conversion."
+      },
+      {
+        "id": "bmc13",
+        "incorrectPhrase": "❌ I see bad charge on paper.",
+        "naturalPhrase": "✅ I noticed an unknown charge on my bank statement.",
+        "explanation": "Use 'unknown charge on statement' for disputed fee items."
+      },
+      {
+        "id": "bmc14",
+        "incorrectPhrase": "❌ Give me branch secret code for wire.",
+        "naturalPhrase": "✅ Could you tell me the SWIFT code for this branch?",
+        "explanation": "The global interbank identification code is called a 'SWIFT code'."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Open accounts politely: 'I would like to open a checking account, please'",
+        "Deposit cash clearly: 'I'd like to deposit five hundred dollars into my savings account'",
+        "Withdraw cash easily: 'I need to withdraw two hundred dollars in cash'",
+        "Inquire about service fees: 'Is there a monthly maintenance fee for this account?'",
+        "Report captured cards: 'My debit card was swallowed by the ATM machine'",
+        "Request official records: 'Could you please print an official bank statement?'"
+      ],
+      "essentialVocabularyRecap": [
+        "Account",
+        "Savings Account",
+        "Checking Account",
+        "Deposit",
+        "Withdrawal",
+        "Balance",
+        "Maintenance Fee",
+        "Bank Statement",
+        "Transaction",
+        "Wire Transfer",
+        "ATM",
+        "Debit Card",
+        "PIN",
+        "Branch",
+        "Identification",
+        "Minimum Balance"
+      ],
+      "topExpressionsRecap": [
+        "Good morning! I'd like to open a checking account, please.",
+        "What documents do I need to open a savings account?",
+        "Is there a monthly maintenance fee for this account?",
+        "I'd like to deposit five hundred dollars in cash into my account.",
+        "My debit card was swallowed by your ATM machine.",
+        "Could you please print an official bank statement for the last three months?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Bank & Financial Transactions Final Mastery Test",
+      "description": "Demonstrate complete English fluency in handling banking, deposits, withdrawals, fees, statements, and card issues.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_b1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are at a bank customer service counter.",
+          "partnerStatement": "Customer Service Officer: 'Welcome! How can I assist you today?'",
+          "prompt": "State politely that you would like to open a checking account.",
+          "expectedAnswer": "Good morning! I would like to open a checking account, please.",
+          "acceptedVariants": [
+            "Good morning! I would like to open a checking account, please",
+            "I would like to open a checking account, please",
+            "I'd like to open a checking account, please"
+          ],
+          "requiredKeywords": [
+            "open",
+            "checking account"
+          ],
+          "explanation": "Use 'I would like to open a checking account, please'.",
+          "nativeHint": {
+            "bn": "আপনি একটি চেকিং অ্যাকাউন্ট খুলতে চান বলে ভদ্রভাবে জানান।",
+            "hi": "विनम्रता से कहें कि आप एक चेकिंग खाता खोलना चाहते हैं।",
+            "es": "Diga educadamente que le gustaría abrir una cuenta corriente.",
+            "ar": "قل بلطف أنك ترغب في فتح حساب جاري.",
+            "fr": "Dites poliment que vous aimeriez ouvrir un compte courant.",
+            "de": "Sagen Sie höflich, dass Sie ein Girokonto eröffnen möchten."
+          }
+        },
+        {
+          "id": "fmt_b2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are at the teller window to deposit cash.",
+          "partnerStatement": "Teller: 'How can I help with your account today?'",
+          "prompt": "State that you would like to deposit five hundred dollars into your savings account.",
+          "expectedAnswer": "I would like to deposit five hundred dollars into my savings account.",
+          "acceptedVariants": [
+            "I would like to deposit five hundred dollars into my savings account",
+            "I'd like to deposit five hundred dollars into my savings account",
+            "I want to deposit five hundred dollars into my savings account"
+          ],
+          "requiredKeywords": [
+            "deposit",
+            "five hundred",
+            "savings account"
+          ],
+          "explanation": "Use 'I would like to deposit [amount] into my savings account'.",
+          "nativeHint": {
+            "bn": "সেভিংস অ্যাকাউন্টে ৫০০ ডলার জমা দিতে চান তা বলুন।",
+            "hi": "कहें कि आप अपने बचत खाते में पांच सौ डॉलर जमा करना चाहते हैं।",
+            "es": "Diga que le gustaría depositar quinientos dólares en su cuenta de ahorros.",
+            "ar": "اذكر أنك ترغب في إيداع خمسمائة دولار في حساب التوفير الخاص بك.",
+            "fr": "Dites que vous aimeriez déposer cinq cents dollars sur votre compte d'épargne.",
+            "de": "Sagen Sie, dass Sie fünfhundert Dollar auf Ihr Sparkonto einzahlen möchten."
+          }
+        },
+        {
+          "id": "fmt_b3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You enter the bank branch reporting an ATM machine issue.",
+          "partnerStatement": "Customer Service Officer: 'What problem did you experience?'",
+          "prompt": "State that your debit card was swallowed by the ATM machine outside.",
+          "expectedAnswer": "My debit card was swallowed by the ATM machine outside your branch.",
+          "acceptedVariants": [
+            "My debit card was swallowed by the ATM machine outside your branch",
+            "My debit card was swallowed by the ATM machine",
+            "My debit card was swallowed by the ATM"
+          ],
+          "requiredKeywords": [
+            "debit card",
+            "swallowed",
+            "ATM"
+          ],
+          "explanation": "Use 'My debit card was swallowed by the ATM machine'.",
+          "nativeHint": {
+            "bn": "বাইরের এটিএম আপনার ডেবিট কার্ড আটকে রেখেছে বলুন।",
+            "hi": "कहें कि आपका डेबिट कार्ड बाहर एटीएम मशीन द्वारा निगल लिया गया था।",
+            "es": "Diga que su tarjeta de débito fue tragada por el cajero automático afuera.",
+            "ar": "اذكر أن بطاقة الخصم الخاصة بك تم ابتلاعها بواسطة الصراف الآلي في الخارج.",
+            "fr": "Dites que votre carte de débit a été avalée par le distributeur automatique dehors.",
+            "de": "Sagen Sie, dass Ihre Debitkarte vom Geldautomaten draußen eingezogen wurde."
+          }
+        },
+        {
+          "id": "fmt_b4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You need printed records of account transactions for visa application.",
+          "partnerStatement": "Teller: 'What documentation do you need today?'",
+          "prompt": "Ask politely to print an official bank statement for the last three months.",
+          "expectedAnswer": "Could you please print an official bank statement for the last three months?",
+          "acceptedVariants": [
+            "Could you please print an official bank statement for the last three months",
+            "Could you print an official bank statement for the last three months",
+            "Could you please print a bank statement for the last three months"
+          ],
+          "requiredKeywords": [
+            "print",
+            "official bank statement",
+            "three months"
+          ],
+          "explanation": "Ask 'Could you please print an official bank statement for the last three months?'.",
+          "nativeHint": {
+            "bn": "গত তিন মাসের অফিসিয়াল ব্যাঙ্ক স্টেটমেন্ট প্রিন্ট করে দিতে বলুন।",
+            "hi": "पिछले तीन महीनों के लिए एक आधिकारिक बैंक विवरण प्रिंट करने के लिए कहें।",
+            "es": "Pida por favor imprimir un extracto bancario oficial de los últimos tres meses.",
+            "ar": "اطلب طباعة كشف حساب بنكي رسمي للأشهر الثلاثة الماضية.",
+            "fr": "Demandez poliment d'imprimer un relevé bancaire officiel pour les trois derniers mois.",
+            "de": "Bitten Sie darum, einen offiziellen Kontoauszug für die letzten drei Monate auszudrucken."
+          }
+        },
+        {
+          "id": "fmt_b5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'checking account' primarily handle?",
+          "options": [
+            "Daily shopping transactions, bill payments, and debit purchases",
+            "Long-term retirement real estate investments",
+            "Gold bar vault storage",
+            "Discount coupons for travel"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Checking accounts handle frequent daily financial purchases and debit card spending.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'minimum balance' mean at a bank?",
+          "options": [
+            "The lowest amount required in an account to avoid monthly service fees",
+            "The maximum cash carried in wallet",
+            "The total bank vault reserve",
+            "The checkbook printing cost"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Minimum balance is the lowest required amount to waive monthly maintenance fees.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What international code identifies bank branches for wire transfers?",
+          "options": [
+            "SWIFT code / BIC",
+            "Postal Zip code",
+            "Passport serial number",
+            "Phone area code"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "SWIFT code / BIC uniquely identifies international bank branches.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I would like to open a checking ___ today.",
+          "options": [
+            "account",
+            "card",
+            "paper",
+            "bill"
+          ],
+          "correctAnswer": "account",
+          "explanation": "'Checking account' is the proper term.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Is there a monthly maintenance ___ for maintaining this account?",
+          "options": [
+            "fee",
+            "price",
+            "bill",
+            "ticket"
+          ],
+          "correctAnswer": "fee",
+          "explanation": "'Maintenance fee' is the recurring administrative bank charge.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "My debit card was ___ by the ATM machine.",
+          "options": [
+            "swallowed",
+            "eaten",
+            "taken",
+            "kept"
+          ],
+          "correctAnswer": "swallowed",
+          "explanation": "'Swallowed by the ATM' is the natural English idiom.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request opening a checking account:",
+          "scrambledTokens": [
+            "account,",
+            "checking",
+            "like",
+            "a",
+            "to",
+            "open",
+            "I'd",
+            "please."
+          ],
+          "correctSentence": "I'd like to open a checking account, please.",
+          "explanation": "Subject + verb + infinitive + object + polite tag.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request a cash deposit at teller window:",
+          "scrambledTokens": [
+            "to",
+            "dollars",
+            "deposit",
+            "I'd",
+            "five",
+            "hundred",
+            "like",
+            "cash."
+          ],
+          "correctSentence": "I'd like to deposit five hundred dollars cash.",
+          "explanation": "Subject + verb + infinitive + amount + noun.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to report a swallowed ATM debit card:",
+          "scrambledTokens": [
+            "card",
+            "was",
+            "ATM.",
+            "by",
+            "My",
+            "debit",
+            "swallowed",
+            "the"
+          ],
+          "correctSentence": "My debit card was swallowed by the ATM.",
+          "explanation": "Passive subject + auxiliary + verb + agent phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'official bank statement'?",
+          "options": [
+            "A printed summary of all financial transactions over a specific period",
+            "A teller business card",
+            "A loan advertisement flyer",
+            "A plastic payment card"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Bank statements list all account transactions over a specific duration.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'deposit' at a bank?",
+          "options": [
+            "Paying money into a bank account",
+            "Taking cash from an ATM machine",
+            "A parking ticket penalty",
+            "A loan from friends"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "A deposit adds funds into a financial account balance.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "How long does an international wire ___ take to arrive?",
+          "options": [
+            "transfer",
+            "move",
+            "send",
+            "pass"
+          ],
+          "correctAnswer": "transfer",
+          "explanation": "'Wire transfer' is electronic interbank money sending.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Please enter your secret 4-digit ___ on the keypad.",
+          "options": [
+            "PIN",
+            "code",
+            "key",
+            "number"
+          ],
+          "correctAnswer": "PIN",
+          "explanation": "PIN is the 4-digit card security code.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for printed bank statement:",
+          "scrambledTokens": [
+            "statement?",
+            "print",
+            "Could",
+            "an",
+            "you",
+            "official",
+            "bank"
+          ],
+          "correctSentence": "Could you print an official bank statement?",
+          "explanation": "Modal + subject + verb + direct object phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask what documents are required:",
+          "scrambledTokens": [
+            "documents",
+            "required?",
+            "are",
+            "What",
+            "identity"
+          ],
+          "correctSentence": "What identity documents are required?",
+          "explanation": "Question phrase + verb + predicate adjective.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'withdrawal' at a teller counter?",
+          "options": [
+            "Taking cash out of your bank account balance",
+            "Depositing check money into savings",
+            "Buying a credit card insurance",
+            "Opening a checking account"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Withdrawals remove cash from an account balance.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What documents are required to open a new bank account?",
+          "options": [
+            "Government photo ID (passport) and proof of address utility bill",
+            "A gym membership card",
+            "A cinema ticket",
+            "A store coupon"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Banks require official government identity proof and address verification.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I need to withdraw two hundred dollars in ___ from my account.",
+          "options": [
+            "cash",
+            "checks",
+            "coins",
+            "paper"
+          ],
+          "correctAnswer": "cash",
+          "explanation": "'In cash' refers to physical currency bills.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "What is the daily cash withdrawal ___ at your ATM?",
+          "options": [
+            "limit",
+            "number",
+            "total",
+            "max"
+          ],
+          "correctAnswer": "limit",
+          "explanation": "'Withdrawal limit' sets maximum daily cash.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request a cash withdrawal:",
+          "scrambledTokens": [
+            "withdraw",
+            "to",
+            "dollars.",
+            "hundred",
+            "two",
+            "need",
+            "I"
+          ],
+          "correctSentence": "I need to withdraw two hundred dollars.",
+          "explanation": "Subject + verb + infinitive + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for branch SWIFT code:",
+          "scrambledTokens": [
+            "the",
+            "code?",
+            "What",
+            "SWIFT",
+            "is"
+          ],
+          "correctSentence": "What is the SWIFT code?",
+          "explanation": "Question word + verb + subject.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'overdraft'?",
+          "options": [
+            "A deficit caused by withdrawing more money than an account holds",
+            "A deposit bonus from the bank",
+            "A discount on wire transfer fees",
+            "A free checkbook"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "An overdraft occurs when account spending exceeds available balance.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'currency exchange'?",
+          "options": [
+            "Trading money of one country for money of another country",
+            "Changing account numbers",
+            "Paying monthly maintenance fees",
+            "Printing bank statements"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Currency exchange converts foreign money into local currency.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_b28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Hand your cash deposit slip to the bank ___ at counter 2.",
+          "options": [
+            "teller",
+            "guard",
+            "officer",
+            "manager"
+          ],
+          "correctAnswer": "teller",
+          "explanation": "A 'teller' handles cash transactions at bank counters.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

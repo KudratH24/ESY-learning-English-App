@@ -1,0 +1,185 @@
+[
+  {
+    "id": "lesson_1",
+    "title": "Greetings & Introductions",
+    "description": "Learn basic English greetings, how to introduce yourself and start simple conversations.",
+    "level": "Beginner",
+    "unitNumber": 1,
+    "totalSteps": 4,
+    "vocabulary": [
+      {
+        "id": "vocab_1_1",
+        "word": "Hello",
+        "ipa": "həˈloʊ",
+        "meaning": "A general greeting used when meeting someone.",
+        "exampleSentence": "Hello! How are you today?",
+        "audioUrl": null
+      },
+      {
+        "id": "vocab_1_2",
+        "word": "Introduce",
+        "ipa": "ˌɪntrəˈduːs",
+        "meaning": "To present oneself or another person to someone.",
+        "exampleSentence": "Let me introduce you to my friend Sarah.",
+        "audioUrl": null
+      },
+      {
+        "id": "vocab_1_3",
+        "word": "Pleasure",
+        "ipa": "ˈpleʒər",
+        "meaning": "A feeling of happy satisfaction and enjoyment.",
+        "exampleSentence": "It is a pleasure to meet you.",
+        "audioUrl": null
+      }
+    ],
+    "grammar": [
+      {
+        "id": "gram_1_1",
+        "title": "Present Simple of 'To Be'",
+        "rule": "Use am/is/are to introduce yourself and describe identity or states.",
+        "pattern": "Subject + am/is/are + Complement",
+        "examples": [
+          "I am Alex.",
+          "She is a student.",
+          "They are friendly."
+        ],
+        "commonMistakes": [
+          {
+            "incorrect": "I is a student.",
+            "correct": "I am a student.",
+            "explanation": "Use 'am' with 'I', 'is' with he/she/it."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "diag_1_1",
+        "title": "Meeting for the First Time",
+        "lines": [
+          {"speaker": "Alex", "text": "Hello! My name is Alex. What's your name?"},
+          {"speaker": "Emma", "text": "Hi Alex! I'm Emma. Nice to meet you."},
+          {"speaker": "Alex", "text": "Nice to meet you too, Emma. Where are you from?"},
+          {"speaker": "Emma", "text": "I'm from Canada. How about you?"}
+        ],
+        "keyExpressions": [
+          {"expression": "Nice to meet you", "explanation": "Polite phrase used when meeting someone for the first time."},
+          {"expression": "Where are you from?", "explanation": "Question to ask someone's country or city of origin."}
+        ]
+      }
+    ],
+    "practiceQuestions": [
+      {
+        "id": "pq_1_1",
+        "type": "MultipleChoice",
+        "prompt": "Choose the correct form: 'I ___ happy to meet you.'",
+        "options": ["am", "is", "are", "be"],
+        "correctAnswer": "am",
+        "explanation": "Use 'am' with the subject 'I'."
+      },
+      {
+        "id": "pq_1_2",
+        "type": "FillInBlank",
+        "prompt": "Nice ___ meet you!",
+        "options": ["to", "for", "with", "at"],
+        "correctAnswer": "to",
+        "explanation": "The expression is 'Nice to meet you'."
+      },
+      {
+        "id": "pq_1_3",
+        "type": "Reorder",
+        "prompt": "Reorder words to form a question: 'are / How / you / ?'",
+        "options": ["How", "are", "you", "?"],
+        "correctAnswer": "How are you ?",
+        "explanation": "The standard question order is 'How are you?'."
+      }
+    ]
+  },
+  {
+    "id": "lesson_2",
+    "title": "At the Coffee Shop",
+    "description": "Master ordering food, drinks, and politely asking for items at a cafe.",
+    "level": "Beginner",
+    "unitNumber": 1,
+    "totalSteps": 4,
+    "vocabulary": [
+      {
+        "id": "vocab_2_1",
+        "word": "Order",
+        "ipa": "ˈɔːrdər",
+        "meaning": "To request goods or services in exchange for payment.",
+        "exampleSentence": "I would like to order an iced latte.",
+        "audioUrl": null
+      },
+      {
+        "id": "vocab_2_2",
+        "word": "Receipt",
+        "ipa": "rɪˈsiːt",
+        "meaning": "A written acknowledgment that something of value has been received.",
+        "exampleSentence": "Would you like a receipt for your coffee?",
+        "audioUrl": null
+      },
+      {
+        "id": "vocab_2_3",
+        "word": "Delicious",
+        "ipa": "dɪˈlɪʃəs",
+        "meaning": "Highly pleasant to the taste.",
+        "exampleSentence": "This blueberry muffin is delicious!",
+        "audioUrl": null
+      }
+    ],
+    "grammar": [
+      {
+        "id": "gram_2_1",
+        "title": "Polite Requests with 'Would Like'",
+        "rule": "Use 'would like' instead of 'want' to make polite requests.",
+        "pattern": "Subject + would like + noun / to + verb",
+        "examples": [
+          "I would like a cappuccino, please.",
+          "Would you like anything else?"
+        ],
+        "commonMistakes": [
+          {
+            "incorrect": "I want coffee.",
+            "correct": "I would like coffee, please.",
+            "explanation": "'Would like' is much more polite when ordering."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "id": "diag_2_1",
+        "title": "Ordering a Beverage",
+        "lines": [
+          {"speaker": "Barista", "text": "Welcome to Java Cafe! What can I get for you today?"},
+          {"speaker": "Customer", "text": "Hi! I'd like a large latte and a chocolate croissant, please."},
+          {"speaker": "Barista", "text": "Sure thing. For here or to go?"},
+          {"speaker": "Customer", "text": "To go, please."}
+        ],
+        "keyExpressions": [
+          {"expression": "What can I get for you?", "explanation": "Common greeting used by service staff to take orders."},
+          {"expression": "For here or to go?", "explanation": "Asking if you will eat in the cafe or take the food away."}
+        ]
+      }
+    ],
+    "practiceQuestions": [
+      {
+        "id": "pq_2_1",
+        "type": "MultipleChoice",
+        "prompt": "Which phrase is the most polite way to order coffee?",
+        "options": ["Give me coffee.", "I want coffee.", "I would like a coffee, please.", "Bring coffee."],
+        "correctAnswer": "I would like a coffee, please.",
+        "explanation": "'I would like...' with 'please' is the most polite phrase."
+      },
+      {
+        "id": "pq_2_2",
+        "type": "FillInBlank",
+        "prompt": "Would you like a receipt ___ your order?",
+        "options": ["for", "to", "with", "of"],
+        "correctAnswer": "for",
+        "explanation": "We say 'a receipt for something'."
+      }
+    ]
+  }
+]

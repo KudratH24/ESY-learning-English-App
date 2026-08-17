@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Present Perfect Structure & Has/Have (গঠন ও ব্যবহার)",
+        "explanation": "অতীতে কাজ সম্পন্ন হয়েছে কিন্তু তার ফলাফল বা প্রভাব এখনও বর্তমানে বিদ্যমান থাকলে Present Perfect Tense ব্যবহৃত হয়। Singular Subject (He, She, It)-এর সাথে 'has' এবং Plural/I/You/We/They-এর সাথে 'have' বসে। এর সাথে Verb-এর ৩য় রূপ (Past Participle V3) যুক্ত হয়।",
+        "formula": "Subject + have/has + Verb(v3) + Object  (I have finished / She has left)",
+        "examples": [
+          {
+            "textEn": "I have completed all my assigned tasks.",
+            "translations": {
+              "bn": "আমি আমার সমস্ত নির্ধারিত কাজ শেষ করেছি।",
+              "hi": "मैंने अपने सभी सौंपे गए कार्यों को पूरा कर लिया है।",
+              "es": "He completado todas mis tareas asignadas."
+            },
+            "audioPhrase": "I have completed all my assigned tasks."
+          },
+          {
+            "textEn": "She has lived in London for five years.",
+            "translations": {
+              "bn": "সে পাঁচ বছর ধরে লন্ডনে বসবাস করছে।",
+              "hi": "वह पाँच साल से लन्दन में रह रही है।",
+              "es": "Ella ha vivido en Londres durante cinco años."
+            },
+            "audioPhrase": "She has lived in London for five years."
+          },
+          {
+            "textEn": "They have visited the museum twice this month.",
+            "translations": {
+              "bn": "তারা এই মাসে দু'বার জাদুঘর পরিদর্শন করেছে।",
+              "hi": "उन्होंने इस महीने दो बार संग्रहालय का दौरा किया है।",
+              "es": "Ellos han visitado el museo dos veces este mes."
+            },
+            "audioPhrase": "They have visited the museum twice this month."
+          }
+        ]
+      },
+      {
+        "title": "2. Signal Words: Already, Yet, Just, Ever, Never",
+        "explanation": "Present Perfect-এ কিছু বিশেষ নির্দেশক শব্দ ব্যবহৃত হয়: Already (ইতিমধ্যে), Just (এইমাত্র), Yet (এখনও পর্যন্ত - না বোধক/প্রশ্নে), Ever (কখনও - প্রশ্নে), Never (কখনও না)।",
+        "formula": "have/has + just/already/never + V3  |  haven't/hasn't + V3 ... + yet",
+        "examples": [
+          {
+            "textEn": "I have just received your email message.",
+            "translations": {
+              "bn": "আমি এইমাত্র আপনার ইমেইল বার্তাটি পেয়েছি।",
+              "hi": "मुझे अभी-अभी आपका ईमेल संदेश मिला है।",
+              "es": "Acabo de recibir tu mensaje de correo electrónico."
+            },
+            "audioPhrase": "I have just received your email message."
+          },
+          {
+            "textEn": "Have you ever traveled to Japan?",
+            "translations": {
+              "bn": "তুমি কি কখনও জাপান ভ্রমণ করেছো?",
+              "hi": "क्या आपने कभी जापान की यात्रा की है?",
+              "es": "¿Alguna vez has viajado a Japón?"
+            },
+            "audioPhrase": "Have you ever traveled to Japan?"
+          },
+          {
+            "textEn": "He has not submitted his project report yet.",
+            "translations": {
+              "bn": "সে এখনও তার প্রজেক্ট রিপোর্ট জমা দেয়নি।",
+              "hi": "उसने अभी तक अपनी परियोजना रिपोर्ट प्रस्तुत नहीं की है।",
+              "es": "Él aún no ha enviado su informe de proyecto."
+            },
+            "audioPhrase": "He has not submitted his project report yet."
+          }
+        ]
+      },
+      {
+        "title": "3. Duration: For vs Since (সময়কালের ব্যাপ্তি ও নির্দিষ্ট সময়)",
+        "explanation": "কাজের মোট সময়কাল বা ব্যাপ্তি বোঝাতে 'for' (for 2 hours, for 5 years) এবং কাজ শুরুর নির্দিষ্ট সময় নির্দেশ করতে 'since' (since 2010, since morning) বসে।",
+        "formula": "for + Period of Time (for 3 days)  |  since + Point in Time (since 9 AM)",
+        "examples": [
+          {
+            "textEn": "We have been friends for ten years.",
+            "translations": {
+              "bn": "আমরা দশ বছর ধরে বন্ধু।",
+              "hi": "हम दस साल से दोस्त हैं।",
+              "es": "Hemos sido amigos durante diez años."
+            },
+            "audioPhrase": "We have been friends for ten years."
+          },
+          {
+            "textEn": "It has been raining continuously since morning.",
+            "translations": {
+              "bn": "সকাল থেকে টানা বৃষ্টি হচ্ছে।",
+              "hi": "सुबह से लगातार बारिश हो रही है।",
+              "es": "Ha estado lloviendo continuamente desde la mañana."
+            },
+            "audioPhrase": "It has been raining continuously since morning."
+          },
+          {
+            "textEn": "She has worked in this company since 2018.",
+            "translations": {
+              "bn": "সে ২০১৮ সাল থেকে এই কোম্পানিতে কাজ করছে।",
+              "hi": "वह 2018 से इस कंपनी में काम कर रही है।",
+              "es": "Ella trabaja en esta empresa desde 2018."
+            },
+            "audioPhrase": "She has worked in this company since 2018."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I have completed tasks, She has lived in London",
+      "I have just received email, Have you ever traveled",
+      "Friends for ten years, Raining since morning"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Present Perfect Tense:",
+      "options": ["Subject + was + V-ing", "Subject + have/has + V3", "Subject + did + V1", "Subject + will + V1"],
+      "correctOptionIndex": 1,
+      "explanation": "Present Perfect formula is Subject + have/has + Past Participle (V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'She ______ written three letters today.'",
+      "options": ["have", "has", "is", "was"],
+      "correctOptionIndex": 1,
+      "explanation": "Singular subject 'She' takes auxiliary verb 'has'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose between 'for' and 'since': 'I have lived here ______ 2015.'",
+      "options": ["for", "since", "from", "during"],
+      "correctOptionIndex": 1,
+      "explanation": "'since' is used for a specific point in past time (2015)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Which signal word goes at the end of negative sentences?",
+      "options": ["already", "just", "never", "yet"],
+      "correctOptionIndex": 3,
+      "explanation": "'yet' is used at the end of negative or question sentences in Present Perfect."
+    },
+    {
+      "id": "q5",
+      "prompt": "Complete: 'They have known each other ______ ten years.'",
+      "options": ["since", "for", "ago", "by"],
+      "correctOptionIndex": 1,
+      "explanation": "'for' is used for a duration or period of time (ten years)."
+    },
+    {
+      "id": "q6",
+      "prompt": "What is the past participle (V3) form of 'eat'?",
+      "options": ["ate", "eating", "eaten", "eats"],
+      "correctOptionIndex": 2,
+      "explanation": "V1 eat → V2 ate → V3 eaten."
+    },
+    {
+      "id": "q7",
+      "prompt": "Form the question: '______ you ever seen a tiger in real life?'",
+      "options": ["Have", "Has", "Did", "Do"],
+      "correctOptionIndex": 0,
+      "explanation": "'you' takes the auxiliary verb 'Have' in Present Perfect."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the sentence with correct word order for 'never':",
+      "options": ["I have never visited Paris.", "I never have visited Paris.", "I have visited never Paris.", "Never I have visited Paris."],
+      "correctOptionIndex": 0,
+      "explanation": "'never' goes between the auxiliary (have) and main verb (visited)."
+    }
+  ]
+}

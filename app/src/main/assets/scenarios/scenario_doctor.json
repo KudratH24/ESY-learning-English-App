@@ -1,0 +1,3503 @@
+{
+  "id": "scenario_doctor",
+  "title": "How to Speak English at a Doctor's Office",
+  "subtitle": "Learn how to make appointments, check in at reception, describe symptoms and pain severity, understand doctor instructions, ask about medicine dosage, and schedule follow-ups.",
+  "category": "Health & Medical",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 35,
+  "iconName": "medical_services",
+  "imageResName": "img_doctor_scenario",
+  "sortOrder": 5,
+  "prerequisiteScenarioId": "scenario_shopping",
+  "content": {
+    "situationIntro": {
+      "title": "Medical Appointments & Doctor Visits",
+      "location": "City Medical Center & Health Clinic",
+      "description": "Navigating healthcare interactions in English requires knowing how to schedule appointments, check in at reception, fill out patient registration forms, explain your symptoms and pain severity clearly, understand a physician's advice, ask questions about prescribed medication dosage, and schedule follow-up consultations.",
+      "communicationGoals": [
+        "Schedule, confirm, or reschedule a medical appointment over the phone or at reception",
+        "Check in upon arrival, present your photo ID and health insurance details",
+        "Explain your symptoms (fever, cough, headache, dizziness, nausea, tiredness) clearly",
+        "Describe where it hurts, pain severity (mild, moderate, severe), and when it started",
+        "Answer physician questions about medical history, allergies, and current medications",
+        "Ask the doctor for clarification, simple explanations of medical terms, or repeated instructions",
+        "Understand prescription instructions (dosage, timing, food restrictions) and book follow-up visits"
+      ],
+      "culturalTips": [
+        "Arrive 15 minutes before your scheduled appointment time to complete new patient paperwork.",
+        "Be honest and specific when describing symptoms (e.g., 'I've had a throbbing headache for 3 days') so the physician can assist you effectively.",
+        "It is completely normal to ask the doctor to speak more slowly or explain medical terms in simpler English.",
+        "Make sure to specify any known drug allergies before receiving a new prescription."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Making & Confirming Appointments",
+        "exampleSentences": [
+          {
+            "textEn": "Good morning. I'd like to schedule an appointment with Dr. Smith for this Thursday.",
+            "textBn": "শুভ সকাল। আমি এই বৃহস্পতিবার ডক্টর স্মিথের সাথে একটি অ্যাপয়েন্টমেন্ট বুক করতে চাই।",
+            "translations": {
+              "bn": "শুভ সকাল। আমি এই বৃহস্পতিবার ডক্টর স্মিথের সাথে একটি অ্যাপয়েন্টমেন্ট বুক করতে চাই।",
+              "hi": "शुभ प्रभात। मैं इस गुरुवार को डॉ. स्मिथ के साथ एक अपॉइंटमेंट शेड्यूल करना चाहता हूं।",
+              "es": "Buenos días. Me gustaría programar una cita con el Dr. Smith para este jueves.",
+              "ar": "صباح الخير. أود تحديد موعد مع الدكتور سميث لهذا الخميس.",
+              "fr": "Bonjour. Je voudrais prendre rendez-vous avec le Dr Smith pour ce jeudi.",
+              "de": "Guten Morgen. Ich möchte diesen Donnerstag einen Termin bei Dr. Smith vereinbaren."
+            }
+          },
+          {
+            "textEn": "Do you have any open slots in the afternoon?",
+            "textBn": "বিকেলে আপনার কি কোনো খালি সময় পাওয়া যাবে?",
+            "translations": {
+              "bn": "বিকেলে আপনার কি কোনো খালি সময় পাওয়া যাবে?",
+              "hi": "क्या आपके पास दोपहर में कोई समय खाली है?",
+              "es": "¿Tiene algún espacio disponible por la tarde?",
+              "ar": "هل لديك أي أوقات متاح في بعد الظهر؟",
+              "fr": "Avez-vous des créneaux libres l'après-midi?",
+              "de": "Haben Sie am Nachmittag freie Termine?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Checking In at Reception",
+        "exampleSentences": [
+          {
+            "textEn": "Hello. I have a 10:00 AM appointment under the name Rahman.",
+            "textBn": "হ্যালো। রহমান নামে সকাল ১০টায় আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+            "translations": {
+              "bn": "হ্যালো। রহমান নামে সকাল ১০টায় আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+              "hi": "नमस्ते। रहमान के नाम से मेरा सुबह 10:00 बजे का अपॉइंटमेंट है।",
+              "es": "Hola. Tengo una cita a las 10:00 AM a nombre de Rahman.",
+              "ar": "مرحباً. لدي موعد في الساعة 10:00 صباحاً باسم رحمان.",
+              "fr": "Bonjour. J'ai un rendez-vous à 10h00 au nom de Rahman.",
+              "de": "Hallo. Ich habe einen Termin um 10:00 Uhr auf den Namen Rahman."
+            }
+          },
+          {
+            "textEn": "Here is my photo ID and insurance card.",
+            "textBn": "এখানে আমার ফটো আইডি এবং বীমা কার্ড রয়েছে।",
+            "translations": {
+              "bn": "এখানে আমার ফটো আইডি এবং বীমা কার্ড রয়েছে।",
+              "hi": "यह मेरी फोटो आईडी और बीमा कार्ड है।",
+              "es": "Aquí está mi identificación con foto y mi tarjeta de seguro.",
+              "ar": "إليك بطاقة هويتي ذات الصورة وبطاقة التأمين الخاص بي.",
+              "fr": "Voici ma pièce d'identité avec photo et ma carte d'assurance.",
+              "de": "Hier sind mein Lichtbildausweis und meine Versicherungskarte."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Describing Symptoms & Illness",
+        "exampleSentences": [
+          {
+            "textEn": "I've been feeling dizzy and nauseous since yesterday morning.",
+            "textBn": "গতকাল সকাল থেকে আমার মাথা ঘোরাচ্ছে এবং বমি বমি ভাব হচ্ছে।",
+            "translations": {
+              "bn": "গতকাল সকাল থেকে আমার মাথা ঘোরাচ্ছে এবং বমি বমি ভাব হচ্ছে।",
+              "hi": "मुझे कल सुबह से चक्कर आ रहे हैं और मिचली महसूस हो रही है।",
+              "es": "Me he sentido mareado y con náuseas desde ayer por la mañana.",
+              "ar": "أشعر بالدوار والغثيان منذ صباح الأمس.",
+              "fr": "Je me sens étourdi et j'ai des nausées depuis hier matin.",
+              "de": "Ich fühle mich seit gestern Morgen schwindelig und übel."
+            }
+          },
+          {
+            "textEn": "I have a high fever, a dry cough, and a sore throat.",
+            "textBn": "আমার প্রচণ্ড জ্বর, শুকনো কাশি এবং গলা ব্যথা আছে।",
+            "translations": {
+              "bn": "আমার প্রচণ্ড জ্বর, শুকনো কাশি এবং গলা ব্যথা আছে।",
+              "hi": "मुझे तेज बुखार, सूखी खांसी और गले में खराश है।",
+              "es": "Tengo fiebre alta, tos seca y dolor de garganta.",
+              "ar": "لدي حمى شديدة وسعال جاف والتهاب في الحلق.",
+              "fr": "J'ai une forte fièvre, une toux sèche et un mal de gorge.",
+              "de": "Ich habe hohes Fieber, trockenen Husten und Halsschmerzen."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Describing Pain Location & Severity",
+        "exampleSentences": [
+          {
+            "textEn": "I have a sharp pain in my lower back when I bend down.",
+            "textBn": "যখন আমি নিচু হই তখন আমার পিঠের নিচের অংশে তীব্র ব্যথা হয়।",
+            "translations": {
+              "bn": "যখন আমি নিচু হই তখন আমার পিঠের নিচের অংশে তীব্র ব্যথা হয়।",
+              "hi": "जब मैं नीचे झुकता हूं तो मेरी निचली पीठ में तेज दर्द होता है।",
+              "es": "Tengo un dolor agudo en la parte baja de la espalda cuando me agacho.",
+              "ar": "لدي ألم حاد في أسفل ظهري عندما أنحني.",
+              "fr": "J'ai une douleur aiguë dans le bas du dos quand je me penche.",
+              "de": "Ich habe einen scharfen Schmerz im unteren Rücken, wenn ich mich bücke."
+            }
+          },
+          {
+            "textEn": "The pain is mild in the morning, but it gets worse at night.",
+            "textBn": "সকালে ব্যথা হালকা থাকে, কিন্তু রাতে তা আরও বেড়ে যায়।",
+            "translations": {
+              "bn": "সকালে ব্যথা হালকা থাকে, কিন্তু রাতে তা আরও বেড়ে যায়।",
+              "hi": "सुबह दर्द हल्का होता है, लेकिन रात में यह बढ़ जाता है।",
+              "es": "El dolor es leve por la mañana, pero empeora por la noche.",
+              "ar": "الألم خفيف في الصباح، لكنه يزداد سوءاً في الليل.",
+              "fr": "La douleur est légère le matin, mais elle s'aggrave la nuit.",
+              "de": "Der Schmerz ist morgens leicht, wird aber nachts schlimmer."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Asking About Medication & Dosage",
+        "exampleSentences": [
+          {
+            "textEn": "How many times a day should I take this medication?",
+            "textBn": "দিনে কতবার আমার এই ওষুধটি খাওয়া উচিত?",
+            "translations": {
+              "bn": "দিনে কতবার আমার এই ওষুধটি খাওয়া উচিত?",
+              "hi": "मुझे दिन में कितनी बार यह दवा लेनी चाहिए?",
+              "es": "¿Cuántas veces al día debo tomar este medicamento?",
+              "ar": "كم مرة في اليوم يجب أن آخذ هذا الدواء؟",
+              "fr": "Combien de fois par jour dois-je prendre ce médicament?",
+              "de": "Wie oft am Tag sollte ich dieses Medikament einnehmen?"
+            }
+          },
+          {
+            "textEn": "Should I take these tablets before or after meals?",
+            "textBn": "আমার কি এই ট্যাবলেটগুলো খাবারের আগে নাকি পরে খাওয়া উচিত?",
+            "translations": {
+              "bn": "আমার কি এই ট্যাবলেটগুলো খাবারের আগে নাকি পরে খাওয়া উচিত?",
+              "hi": "क्या मुझे ये गोलियां खाने से पहले या बाद में लेनी चाहिए?",
+              "es": "¿Debo tomar estas pastillas antes o después de las comidas?",
+              "ar": "هل يجب أن آخذ هذه الأقراص قبل أم بعد الوجبات؟",
+              "fr": "Dois-je prendre ces comprimés avant ou après les repas?",
+              "de": "Soll ich diese Tabletten vor oder nach den Mahlzeiten einnehmen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Clarification & Follow-Up Appointments",
+        "exampleSentences": [
+          {
+            "textEn": "Could you please explain that medical term in simpler English?",
+            "textBn": "সহজ ইংরেজিতে সেই চিকিৎসা পদটি কি একটু বুঝিয়ে বলবেন?",
+            "translations": {
+              "bn": "সহজ ইংরেজিতে সেই চিকিৎসা পদটি কি একটু বুঝিয়ে বলবেন?",
+              "hi": "क्या आप सरल अंग्रेजी में उस चिकित्सा शब्द को समझा सकते हैं?",
+              "es": "¿Podría explicar ese término médico en un inglés más sencillo?",
+              "ar": "هل يمكنك توضيح هذا المصطلح الطبي بلغة إنجليزية أسهل؟",
+              "fr": "Pourriez-vous expliquer ce terme médical en anglais plus simple?",
+              "de": "Könnten Sie diesen medizinischen Begriff bitte in einfacherem Englisch erklären?"
+            }
+          },
+          {
+            "textEn": "When should I come back for a follow-up consultation?",
+            "textBn": "ফলো-আপ পরামর্শের জন্য আমার পুনরায় কখন আসা উচিত?",
+            "translations": {
+              "bn": "ফলো-আপ পরামর্শের জন্য আমার পুনরায় কখন আসা উচিত?",
+              "hi": "मुझे फॉलो-अप परामर्श के लिए वापस कब आना चाहिए?",
+              "es": "¿Cuándo debo volver para una consulta de seguimiento?",
+              "ar": "متى يجب أن أعود للاستشارة المتابعة؟",
+              "fr": "Quand devrais-je revenir pour une consultation de suivi?",
+              "de": "Wann sollte ich zu einer Nachuntersuchung wiederkommen?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "dv1",
+        "word": "Appointment",
+        "ipa": "/əˈpɔɪnt.mənt/",
+        "meaning": "An arranged meeting time to see a doctor or medical specialist.",
+        "exampleSentence": "I have a doctor's appointment at 10:30 AM tomorrow.",
+        "translations": {
+          "bn": "ডাক্তারের অ্যাপয়েন্টমেন্ট (সাক্ষাৎকারের সময়)",
+          "hi": "अपॉइंटमेंट (डॉक्टर से मिलने का समय)",
+          "es": "Cita médica",
+          "ar": "موعد طبي",
+          "fr": "Rendez-vous médical",
+          "de": "Arzttermin"
+        }
+      },
+      {
+        "id": "dv2",
+        "word": "Symptom",
+        "ipa": "/ˈsɪmp.təm/",
+        "meaning": "A physical or mental sign indicating an illness or body condition.",
+        "exampleSentence": "Fever and fatigue are common flu symptoms.",
+        "translations": {
+          "bn": "উপসর্গ / লক্ষন (সিম্পটম)",
+          "hi": "लक्षण (सिम्पटम)",
+          "es": "Síntoma",
+          "ar": "عَرَض مرضى",
+          "fr": "Symptôme",
+          "de": "Symptom / Krankheitszeichen"
+        }
+      },
+      {
+        "id": "dv3",
+        "word": "Prescription",
+        "ipa": "/prɪˈskrɪp.ʃən/",
+        "meaning": "An official written note from a doctor authorizing medicine from a pharmacy.",
+        "exampleSentence": "The physician wrote a prescription for antibiotic tablets.",
+        "translations": {
+          "bn": "প্রেসক্রিপশন (ডাক্তারের ওষুধের ব্যবস্থাপত্র)",
+          "hi": "प्रिस्क्रिप्शन (दवा की पर्ची)",
+          "es": "Receta médica",
+          "ar": "وصفة طبية",
+          "fr": "Ordonnance médicale",
+          "de": "Rezept / Verschreibung"
+        }
+      },
+      {
+        "id": "dv4",
+        "word": "Dosage",
+        "ipa": "/ˈdoʊ.sɪdʒ/",
+        "meaning": "The specified amount and frequency of medicine to take.",
+        "exampleSentence": "Follow the exact dosage stated on the medicine bottle label.",
+        "translations": {
+          "bn": "ওষুধের মাত্রা (ডোসেজ)",
+          "hi": "दवा की मात्रा (डोसेज)",
+          "es": "Dosis / Dosificación",
+          "ar": "جرعة الدواء",
+          "fr": "Dosage / Posologie",
+          "de": "Dosierung"
+        }
+      },
+      {
+        "id": "dv5",
+        "word": "Fever",
+        "ipa": "/ˈfiː.vɚ/",
+        "meaning": "An abnormally high body temperature caused by illness.",
+        "exampleSentence": "The patient has a fever of 101 degrees Fahrenheit.",
+        "translations": {
+          "bn": "জ্বর",
+          "hi": "बुखार",
+          "es": "Fiebre",
+          "ar": "حمى / حرارة",
+          "fr": "Fièvre",
+          "de": "Fieber"
+        }
+      },
+      {
+        "id": "dv6",
+        "word": "Cough",
+        "ipa": "/kɑːf/",
+        "meaning": "A sudden reflex forcing air out of lungs, often from throat irritation.",
+        "exampleSentence": "Drink warm tea to soothe your dry cough.",
+        "translations": {
+          "bn": "কাশি",
+          "hi": "खांसी",
+          "es": "Tos",
+          "ar": "سعال / كحة",
+          "fr": "Toux",
+          "de": "Husten"
+        }
+      },
+      {
+        "id": "dv7",
+        "word": "Headache",
+        "ipa": "/ˈhed.eɪk/",
+        "meaning": "A continuous pain in the head.",
+        "exampleSentence": "I took aspirin to relieve my throbbing headache.",
+        "translations": {
+          "bn": "মাথাব্যথা",
+          "hi": "सिरदर्द",
+          "es": "Dolor de cabeza",
+          "ar": "صداع / ألم الرأس",
+          "fr": "Mal de tête / Céphalée",
+          "de": "Kopfschmerzen"
+        }
+      },
+      {
+        "id": "dv8",
+        "word": "Dizziness",
+        "ipa": "/ˈdɪz.i.nəs/",
+        "meaning": "A sensation of feeling lightheaded, unsteadiness, or losing balance.",
+        "exampleSentence": "Sit down immediately if you experience sudden dizziness.",
+        "translations": {
+          "bn": "মাথা ঘোরা (ডিজিনেস)",
+          "hi": "चक्कर आना",
+          "es": "Mareo / Vértigo",
+          "ar": "دوخة / دوار",
+          "fr": "Étourdissement / Vertige",
+          "de": "Schwindel / Schwindelgefühl"
+        }
+      },
+      {
+        "id": "dv9",
+        "word": "Nausea",
+        "ipa": "/ˈnɑː.zi.ə/",
+        "meaning": "A feeling of sickness with an inclination to vomit.",
+        "exampleSentence": "The doctor prescribed tablets to treat stomach nausea.",
+        "translations": {
+          "bn": "বমি বমি ভাব (নসিয়া)",
+          "hi": "मिचली / जी मिचलाना",
+          "es": "Náuseas",
+          "ar": "غثيان",
+          "fr": "Nausée",
+          "de": "Übelkeit"
+        }
+      },
+      {
+        "id": "dv10",
+        "word": "Pharmacy",
+        "ipa": "/ˈfɑːr.mə.si/",
+        "meaning": "A shop where medicinal drugs are prepared and dispensed.",
+        "exampleSentence": "Collect your prescription medicine at the local pharmacy.",
+        "translations": {
+          "bn": "ফার্মেসি (ওষুধের দোকান)",
+          "hi": "फार्मेसी / दवा की दुकान",
+          "es": "Farmacia",
+          "ar": "صيدلية",
+          "fr": "Pharmacie",
+          "de": "Apotheke"
+        }
+      },
+      {
+        "id": "dv11",
+        "word": "Follow-up",
+        "ipa": "/ˈfɑː.loʊ.ʌp/",
+        "meaning": "A subsequent visit to check progress after medical treatment.",
+        "exampleSentence": "Return for a follow-up appointment in two weeks.",
+        "translations": {
+          "bn": "ফলো-আপ (পরবর্তী পরামর্শ সভা)",
+          "hi": "फॉलो-अप (पुनः जांच)",
+          "es": "Consulta de seguimiento",
+          "ar": "متابعة طبية",
+          "fr": "Suivi médical / Consultation de contrôle",
+          "de": "Nachuntersuchung / Kontrolle"
+        }
+      },
+      {
+        "id": "dv12",
+        "word": "Receptionist",
+        "ipa": "/rɪˈsep.ʃən.ɪst/",
+        "meaning": "A staff member who greets patients and schedules clinic visits.",
+        "exampleSentence": "The clinic receptionist checked my medical insurance card.",
+        "translations": {
+          "bn": "অভ্যর্থনাকারী (রিসেপশনিস্ট)",
+          "hi": "रिसेप्शनिस्ट",
+          "es": "Recepcionista",
+          "ar": "موظف الاستقبال",
+          "fr": "Réceptionniste",
+          "de": "Empfangskraft / Rezeptionist"
+        }
+      },
+      {
+        "id": "dv13",
+        "word": "Medical History",
+        "ipa": "/ˈmed.ɪ.kəl ˈhɪs.tɚ.i/",
+        "meaning": "A record of past health conditions, surgeries, and family illnesses.",
+        "exampleSentence": "Fill out the medical history form before seeing the doctor.",
+        "translations": {
+          "bn": "চিকিৎসা ইতিহাস (মেডিকেল হিস্ট্রি)",
+          "hi": "चिकित्सा इतिहास",
+          "es": "Historial médico",
+          "ar": "التاريخ الطبي",
+          "fr": "Antécédents médicaux / Historique",
+          "de": "Krankengeschichte / Anamnese"
+        }
+      },
+      {
+        "id": "dv14",
+        "word": "Allergy",
+        "ipa": "/ˈæl.ɚ.dʒi/",
+        "meaning": "A damaging immune response by the body to a substance like pollen or penicillin.",
+        "exampleSentence": "Inform the physician if you have a severe penicillin allergy.",
+        "translations": {
+          "bn": "অ্যালার্জি (সংবেদনশীলতা)",
+          "hi": "एलर्जी",
+          "es": "Alergia",
+          "ar": "حساسية",
+          "fr": "Allergie",
+          "de": "Allergie"
+        }
+      },
+      {
+        "id": "dv15",
+        "word": "Sore Throat",
+        "ipa": "/sɔːr θroʊt/",
+        "meaning": "Pain, scratchiness, or irritation of the throat.",
+        "exampleSentence": "Gargle with warm salt water to relieve a sore throat.",
+        "translations": {
+          "bn": "গলা ব্যথা (সোর থ্রোট)",
+          "hi": "गले में खराश",
+          "es": "Dolor de garganta",
+          "ar": "التهاب الحلق",
+          "fr": "Mal de gorge",
+          "de": "Halsschmerzen"
+        }
+      },
+      {
+        "id": "dv16",
+        "word": "Inflammation",
+        "ipa": "/ˌɪn.fləˈmeɪ.ʃən/",
+        "meaning": "Swelling, redness, and heat in tissue caused by injury or infection.",
+        "exampleSentence": "Apply an ice pack to reduce ankle inflammation.",
+        "translations": {
+          "bn": "প্রদাহ / ফোলা ভাব (ইনফ্লামেশন)",
+          "hi": "सूजन (इंफ्लेमेशन)",
+          "es": "Inflamación",
+          "ar": "التهاب",
+          "fr": "Inflammation",
+          "de": "Entzündung"
+        }
+      },
+      {
+        "id": "dv17",
+        "word": "Thermometer",
+        "ipa": "/θɚˈmɑː.mə.t̬ɚ/",
+        "meaning": "An instrument used for measuring body temperature.",
+        "exampleSentence": "The nurse placed a digital thermometer under my tongue.",
+        "translations": {
+          "bn": "থার্মোমিটার (তাপমাত্রা মাপার যন্ত্র)",
+          "hi": "थर्मामीटर",
+          "es": "Termómetro",
+          "ar": "ميزان حرارة / ترمومتر",
+          "fr": "Thermomètre",
+          "de": "Fieberthermometer"
+        }
+      },
+      {
+        "id": "dv18",
+        "word": "Blood Pressure",
+        "ipa": "/blʌd ˈpreʃ.ɚ/",
+        "meaning": "The pressure of blood circulating against blood vessel walls.",
+        "exampleSentence": "The nurse checked my blood pressure during the check-up.",
+        "translations": {
+          "bn": "রক্তচাপ (ব্ল্যাড প্রেশার)",
+          "hi": "रक्तचाप (ब्लड प्रेशर)",
+          "es": "Presión arterial",
+          "ar": "ضغط الدم",
+          "fr": "Pression artérielle / Tension",
+          "de": "Blutdruck"
+        }
+      },
+      {
+        "id": "dv19",
+        "word": "Chills",
+        "ipa": "/tʃɪlz/",
+        "meaning": "Feeling cold accompanied by shivering, often with fever.",
+        "exampleSentence": "I experienced body chills and shivering last night.",
+        "translations": {
+          "bn": "ঠান্ডা লাগা এবং কাঁপুনি (চিলস)",
+          "hi": "कंपकंपी होना",
+          "es": "Escalofríos",
+          "ar": "قشعريرة",
+          "fr": "Frissons",
+          "de": "Schüttelfrost"
+        }
+      },
+      {
+        "id": "dv20",
+        "word": "Infection",
+        "ipa": "/ɪnˈfek.ʃən/",
+        "meaning": "The invasion of body tissues by disease-causing organisms.",
+        "exampleSentence": "Take the antibiotic course to clear the bacterial ear infection.",
+        "translations": {
+          "bn": "সংক্রমণ (ইনফেকশন)",
+          "hi": "संक्रमण (इंफेक्शन)",
+          "es": "Infección",
+          "ar": "عدوى / التهاب",
+          "fr": "Infection",
+          "de": "Infektion"
+        }
+      },
+      {
+        "id": "dv21",
+        "word": "Specialist",
+        "ipa": "/ˈspeʃ.əl.ɪst/",
+        "meaning": "A medical doctor focused on a specific branch of medicine.",
+        "exampleSentence": "My doctor referred me to a heart specialist.",
+        "translations": {
+          "bn": "বিশেষজ্ঞ চিকিৎসক (স্পেশালিস্ট)",
+          "hi": "विशेषज्ञ डॉक्टर",
+          "es": "Especialista médico",
+          "ar": "طبيب أخصائي",
+          "fr": "Médecin spécialiste",
+          "de": "Facharzt / Spezialist"
+        }
+      },
+      {
+        "id": "dv22",
+        "word": "Tablet",
+        "ipa": "/ˈtæb.lət/",
+        "meaning": "A small solid disc of compressed medicine swallowed whole.",
+        "exampleSentence": "Take one tablet with water after breakfast.",
+        "translations": {
+          "bn": "ট্যাবলেট (ওষুধের বড়ি)",
+          "hi": "गोली / टैबलेट",
+          "es": "Comprimido / Pastilla",
+          "ar": "قرص دواء / حبة",
+          "fr": "Comprimé / Pastille",
+          "de": "Tablette"
+        }
+      },
+      {
+        "id": "dv23",
+        "word": "Side Effect",
+        "ipa": "/saɪd ɪˈfekt/",
+        "meaning": "A secondary secondary effect of a drug besides the intended treatment.",
+        "exampleSentence": "Drowsiness is a common side effect of antihistamine medicine.",
+        "translations": {
+          "bn": "পার্শ্বপ্রতিক্রিয়া (সাইড ইফেক্ট)",
+          "hi": "दुष्प्रभाव (साइड इफेक्ट)",
+          "es": "Efecto secundario",
+          "ar": "تأثير جانبي",
+          "fr": "Effet secondaire",
+          "de": "Nebenwirkung"
+        }
+      },
+      {
+        "id": "dv24",
+        "word": "Refill",
+        "ipa": "/ˈriː.fɪl/",
+        "meaning": "A secondary supply of prescription medicine provided by a pharmacy.",
+        "exampleSentence": "I need to get a prescription refill for my allergy pills.",
+        "translations": {
+          "bn": "ওষুধ রিফিল (পুনরায় সরবরাহ)",
+          "hi": "रिफिल (दवा दोबारा लेना)",
+          "es": "Renovación de receta / Recarga",
+          "ar": "إعادة تزويد الدواء",
+          "fr": "Renouvellement d'ordonnance",
+          "de": "Rezeptnachfüllung"
+        }
+      },
+      {
+        "id": "dv25",
+        "word": "Physical Exam",
+        "ipa": "/ˈfɪz.ɪ.kəl ɪɡˈzæm/",
+        "meaning": "A routine routine medical check-up evaluating general body health.",
+        "exampleSentence": "I schedule an annual physical exam every January.",
+        "translations": {
+          "bn": "শারীরিক পরীক্ষা (ফিজিক্যাল এক্সাম)",
+          "hi": "शारीरिक परीक्षण",
+          "es": "Examen físico / Chequeo",
+          "ar": "فحص بدني شامل",
+          "fr": "Examen physique / Bilan",
+          "de": "Körperliche Untersuchung"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "de1",
+        "expression": "I'd like to make an appointment to see the doctor, please.",
+        "contextNote": "Polite booking request over phone or counter.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি ডাক্তারের সাথে দেখার জন্য একটি অ্যাপয়েন্টমেন্ট নিতে চাই।",
+          "hi": "मैं डॉक्टर से मिलने के लिए एक अपॉइंटमेंट लेना चाहता हूं।",
+          "es": "Me gustaría hacer una cita para ver al médico, por favor.",
+          "ar": "أود تحديد موعد لرؤية الطبيب، من فضلك.",
+          "fr": "Je voudrais prendre rendez-vous pour voir le médecin, s'il vous plaît.",
+          "de": "Ich möchte bitte einen Termin vereinbaren, um den Arzt zu sehen."
+        }
+      },
+      {
+        "id": "de2",
+        "expression": "I have an appointment at 10:00 AM under the name Rahman.",
+        "contextNote": "Reception check-in upon arriving.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "রহমান নামে সকাল ১০টায় আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+          "hi": "रहमान के नाम से मेरा सुबह 10:00 बजे का अपॉइंटमेंट है।",
+          "es": "Tengo una cita a las 10:00 AM a nombre de Rahman.",
+          "ar": "لدي موعد في الساعة 10:00 صباحاً باسم رحمان.",
+          "fr": "J'ai un rendez-vous à 10h00 au nom de Rahman.",
+          "de": "Ich habe einen Termin um 10:00 Uhr auf den Namen Rahman."
+        }
+      },
+      {
+        "id": "de3",
+        "expression": "I've had a sore throat and fever for three days.",
+        "contextNote": "Explaining symptom duration to physician.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "তিন দিন ধরে আমার গলা ব্যথা ও জ্বর রয়েছে।",
+          "hi": "मुझे तीन दिनों से गले में खराश और बुखार है।",
+          "es": "He tenido dolor de garganta y fiebre durante tres días.",
+          "ar": "لدي التهاب في الحلق وحمى منذ ثلاثة أيام.",
+          "fr": "J'ai mal à la gorge et de la fièvre depuis trois jours.",
+          "de": "Ich habe seit drei Tagen Halsschmerzen und Fieber."
+        }
+      },
+      {
+        "id": "de4",
+        "expression": "It hurts right here when I press down.",
+        "contextNote": "Indicating specific pain location to doctor.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি যখন এখানে চাপ দিই তখন ঠিক এখানে ব্যথা করে।",
+          "hi": "जब मैं नीचे दबाता हूं तो ठीक यहां दर्द होता है।",
+          "es": "Me duele justo aquí cuando presiono.",
+          "ar": "يؤلمني تماماً هنا عندما أضغط.",
+          "fr": "Ça fait mal juste ici quand j'appuie.",
+          "de": "Es tut genau hier weh, wenn ich drücke."
+        }
+      },
+      {
+        "id": "de5",
+        "expression": "The pain is a dull ache, but it gets sharp when I move.",
+        "contextNote": "Describing pain characteristics and intensity.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ব্যথাটি হালকা অসাড় ধরণের, তবে নড়াচড়া করলে তীব্র হয়ে ওঠে।",
+          "hi": "दर्द धीमा है, लेकिन हिलने-डुलने पर तेज हो जाता है।",
+          "es": "El dolor es sordo, pero se vuelve agudo cuando me muevo.",
+          "ar": "الألم خفيف، لكنه يزداد حدة عندما أتحرك.",
+          "fr": "La douleur est sourde, mais elle devient aiguë quand je bouge.",
+          "de": "Der Schmerz ist dumpf, wird aber scharf, wenn ich mich bewege."
+        }
+      },
+      {
+        "id": "de6",
+        "expression": "Could you please repeat that? I didn't catch what you said.",
+        "contextNote": "Asking doctor to repeat instructions.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "দয়া করে কি আবার বলবেন? আপনি কী বলেছেন আমি ঠিক বুঝতে পারিনি।",
+          "hi": "क्या आप कृपया इसे दोहरा सकते हैं? मैंने नहीं सुना कि आपने क्या कहा।",
+          "es": "¿Podría repetir eso, por favor? No entendí lo que dijo.",
+          "ar": "هل يمكنك تكرار ذلك من فضلك؟ لم أسمع ما قلته.",
+          "fr": "Pourriez-vous répéter s'il vous plaît? Je n'ai pas saisi ce que vous avez dit.",
+          "de": "Könnten Sie das bitte wiederholen? Ich habe nicht verstanden, was Sie gesagt haben."
+        }
+      },
+      {
+        "id": "de7",
+        "expression": "Could you explain what that medical word means in plain English?",
+        "contextNote": "Asking for simple explanation of medical terminology.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "সহজ ইংরেজিতে সেই চিকিৎসা শব্দটির অর্থ কি একটু বুঝিয়ে বলবেন?",
+          "hi": "क्या आप सरल अंग्रेजी में बता सकते हैं कि उस चिकित्सा शब्द का क्या अर्थ है?",
+          "es": "¿Podría explicar qué significa esa palabra médica en inglés sencillo?",
+          "ar": "هل يمكنك توضيح معنى تلك الكلمة الطبية بلغة إنجليزية بسيطة؟",
+          "fr": "Pourriez-vous expliquer ce que signifie ce mot médical en anglais simple?",
+          "de": "Könnten Sie bitte erklären, was dieses medizinische Wort in einfachem Englisch bedeutet?"
+        }
+      },
+      {
+        "id": "de8",
+        "expression": "How many times a day should I take this prescription?",
+        "contextNote": "Inquiring about medication frequency.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "দিনে কতবার আমার এই প্রেসক্রিপশনের ওষুধটি খাওয়া উচিত?",
+          "hi": "मुझे दिन में कितनी बार यह दवा लेनी चाहिए?",
+          "es": "¿Cuántas veces al día debo tomar este medicamento?",
+          "ar": "كم مرة في اليوم يجب أن آخذ هذا الدواء الوصفة؟",
+          "fr": "Combien de fois par jour dois-je prendre cette ordonnance?",
+          "de": "Wie oft am Tag sollte ich dieses Rezept einnehmen?"
+        }
+      },
+      {
+        "id": "de9",
+        "expression": "Should I take these pills with food or on an empty stomach?",
+        "contextNote": "Asking meal instructions for medication.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার কি এই বড়িগুলো খাবারের সাথে নাকি খালি পেটে খাওয়া উচিত?",
+          "hi": "क्या मुझे ये गोलियां खाने के साथ या खाली पेट लेनी चाहिए?",
+          "es": "¿Debo tomar estas pastillas con comida o con el estómago vacío?",
+          "ar": "هل يجب أن آخذ هذه الأقراص مع الطعام أم على معدة فارغة؟",
+          "fr": "Dois-je prendre ces pilules avec de la nourriture ou à jeun?",
+          "de": "Soll ich diese Pillen mit dem Essen oder auf nüchternen Magen einnehmen?"
+        }
+      },
+      {
+        "id": "de10",
+        "expression": "Are there any side effects I should be aware of?",
+        "contextNote": "Asking about drug side effects.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এমন কোনো পার্শ্বপ্রতিক্রিয়া আছে কি যা সম্পর্কে আমার সচেতন থাকা উচিত?",
+          "hi": "क्या कोई दुष्प्रभाव हैं जिनके बारे में मुझे सावधान रहना चाहिए?",
+          "es": "¿Hay algún efecto secundario que deba tener en cuenta?",
+          "ar": "هل هناك أي آثار جانبية يجب أن أكون على علم بها؟",
+          "fr": "Y a-t-il des effets secondaires dont je devrais être conscient?",
+          "de": "Gibt es Nebenwirkungen, auf die ich achten sollte?"
+        }
+      },
+      {
+        "id": "de11",
+        "expression": "I am allergic to penicillin and aspirin.",
+        "contextNote": "Informing doctor about allergy history.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার পেনিসিলিন এবং অ্যাসপিরিনে অ্যালার্জি আছে।",
+          "hi": "मुझे पेनिसिलिन और एस्पिरिन से एलर्जी है।",
+          "es": "Soy alérgico a la penicilina y a la aspirina.",
+          "ar": "لدي حساسية من البنسلين والأسبيرين.",
+          "fr": "Je suis allergique à la pénicilline et à l'aspirine.",
+          "de": "Ich bin allergisch gegen Penicillin und Aspirin."
+        }
+      },
+      {
+        "id": "de12",
+        "expression": "When should I come back for a follow-up visit?",
+        "contextNote": "Scheduling next check-up visit.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ফলো-আপ সাক্ষাতের জন্য আমার কখন ফেরত আসা উচিত?",
+          "hi": "मुझे फॉलो-अप यात्रा के लिए वापस कब आना चाहिए?",
+          "es": "¿Cuándo debo volver para una visita de seguimiento?",
+          "ar": "متى يجب أن أعود للزيارة المتابعة؟",
+          "fr": "Quand devrais-je revenir pour une visite de suivi?",
+          "de": "Wann sollte ich zu einem Kontrollbesuch wiederkommen?"
+        }
+      },
+      {
+        "id": "de13",
+        "expression": "I need a doctor's note for my employer, please.",
+        "contextNote": "Requesting medical leave certificate for workplace.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার নিয়োগকর্তার জন্য একটি ডাক্তারের সার্টিফিকেট প্রয়োজন।",
+          "hi": "मुझे अपने नियोक्ता के लिए डॉक्टर के पत्र की आवश्यकता है।",
+          "es": "Necesito un justificante médico para mi empleador, por favor.",
+          "ar": "أحتاج إلى عذر طبي لرب العمل، من فضلك.",
+          "fr": "J'ai besoin d'un certificat médical pour mon employeur, s'il vous plaît.",
+          "de": "Ich brauche bitte ein ärztliches Attest für meinen Arbeitgeber."
+        }
+      },
+      {
+        "id": "de14",
+        "expression": "Where is the nearest pharmacy to pick up my medicine?",
+        "contextNote": "Asking reception for local drugstore instructions.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার ওষুধ নেওয়ার জন্য নিকটতম ফার্মেসি কোথায়?",
+          "hi": "मेरी दवा लेने के लिए निकटतम फार्मेसी कहाँ है?",
+          "es": "¿Dónde está la farmacia más cercana para recoger mi medicina?",
+          "ar": "أين تقع أقرب صيدلية لاستلام دوائي؟",
+          "fr": "Où se trouve la pharmacie la plus proche pour chercher mes médicaments?",
+          "de": "Wo ist die nächste Apotheke, um meine Medikamente abzuholen?"
+        }
+      },
+      {
+        "id": "de15",
+        "expression": "Should I stop taking the medicine if I feel better?",
+        "contextNote": "Asking doctor about stopping treatment course early.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি ভালো বোধ করলে কি ওষুধ খাওয়া বন্ধ করে দেব?",
+          "hi": "यदि मैं बेहतर महसूस करूं तो क्या मुझे दवा लेना बंद कर देना चाहिए?",
+          "es": "¿Debo dejar de tomar el medicamento si me siento mejor?",
+          "ar": "هل يجب أن أتوقف عن تناول الدواء إذا شعرت بتحسن؟",
+          "fr": "Dois-je arrêter de prendre le médicament si je me sens mieux?",
+          "de": "Soll ich die Einnahme des Medikaments beenden, wenn ich mich besser fühle?"
+        }
+      },
+      {
+        "id": "de16",
+        "expression": "I have been experiencing a constant migraine for two days.",
+        "contextNote": "Reporting continuous headache symptom.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "দুই দিন ধরে আমার ক্রমাগত মাইগ্রেনের ব্যথা হচ্ছে।",
+          "hi": "मुझे दो दिनों से लगातार माइग्रेन का दर्द हो रहा है।",
+          "es": "He estado experimentando una migraña constante durante dos días.",
+          "ar": "أعاني من صداع نصفي مستمر منذ يومين.",
+          "fr": "J'ai une migraine constante depuis deux jours.",
+          "de": "Ich habe seit zwei Tagen ständige Migräne."
+        }
+      },
+      {
+        "id": "de17",
+        "expression": "Is this medication safe to take during pregnancy?",
+        "contextNote": "Inquiring about pregnancy drug safety.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "গর্ভাবস্থায় কি এই ওষুধটি খাওয়া নিরাপদ?",
+          "hi": "क्या यह दवा गर्भावस्था के दौरान लेना सुरक्षित है?",
+          "es": "¿Es seguro tomar este medicamento durante el embarazo?",
+          "ar": "هل هذا الدواء آمن للتناول أثناء الحمل؟",
+          "fr": "Ce médicament est-il sans danger pendant la grossesse?",
+          "de": "Ist dieses Medikament während der Schwangerschaft sicher?"
+        }
+      },
+      {
+        "id": "de18",
+        "expression": "Could you please write down the dosage instructions for me?",
+        "contextNote": "Asking doctor for written dosage notes.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমার জন্য ওষুধের মাত্রার নির্দেশাবলী কি একটু লিখে দেবেন?",
+          "hi": "क्या आप कृपया मेरे लिए खुराक के निर्देश लिख सकते हैं?",
+          "es": "¿Podría escribirme las instrucciones de dosificación, por favor?",
+          "ar": "هل يمكنك كتابة تعليمات الجرعة لي من فضلك؟",
+          "fr": "Pourriez-vous m'écrire les instructions de dosage, s'il vous plaît?",
+          "de": "Könnten Sie mir die Dosierungsanweisungen bitte aufschreiben?"
+        }
+      },
+      {
+        "id": "de19",
+        "expression": "Does my health insurance cover this blood test?",
+        "contextNote": "Asking reception about insurance coverage.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার স্বাস্থ্য বীমা কি এই রক্ত পরীক্ষা কভার করে?",
+          "hi": "क्या मेरा स्वास्थ्य बीमा इस रक्त परीक्षण को कवर करता है?",
+          "es": "¿Mi seguro médico cubre esta prueba de sangre?",
+          "ar": "هل يغطي تأميني الصحي اختبار الدم هذا؟",
+          "fr": "Mon assurance maladie couvre-t-elle cette analyse de sang?",
+          "de": "Deckt meine Krankenversicherung diesen Bluttest ab?"
+        }
+      },
+      {
+        "id": "de20",
+        "expression": "I am feeling extremely tired and weak all the time.",
+        "contextNote": "Describing fatigue and general weakness.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি সারাক্ষণ অত্যন্ত ক্লান্ত এবং দুর্বল বোধ করছি।",
+          "hi": "मैं हर समय बहुत थका हुआ और कमजोर महसूस कर रहा हूं।",
+          "es": "Me siento extremadamente cansado y débil todo el tiempo.",
+          "ar": "أشعر بالتعب الشديد والضعف طوال الوقت.",
+          "fr": "Je me sens extrêmement fatigué et faible tout le temps.",
+          "de": "Ich fühle mich die ganze Zeit extrem müde und schwach."
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "I've had + [Symptom] + for + [Duration]",
+        "usageExplanation": "Essential formula for describing how long you have experienced an illness sign.",
+        "examples": [
+          {
+            "textEn": "I've had a sore throat for three days.",
+            "textBn": "তিন দিন ধরে আমার গলা ব্যথা রয়েছে।",
+            "translations": {
+              "bn": "তিন দিন ধরে আমার গলা ব্যথা রয়েছে।",
+              "hi": "मुझे तीन दिनों से गले में खराश है।",
+              "es": "He tenido dolor de garganta durante tres días.",
+              "ar": "لدي التهاب في الحلق منذ ثلاثة أيام.",
+              "fr": "J'ai mal à la gorge depuis trois jours.",
+              "de": "Ich habe seit drei Tagen Halsschmerzen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I've been feeling + [Symptom / Adjective] + since + [Time]",
+        "usageExplanation": "Describing continuous symptoms starting at a specific point in time.",
+        "examples": [
+          {
+            "textEn": "I've been feeling dizzy since yesterday morning.",
+            "textBn": "গতকাল সকাল থেকে আমার মাথা ঘোরাচ্ছে।",
+            "translations": {
+              "bn": "গতকাল সকাল থেকে আমার মাথা ঘোরাচ্ছে।",
+              "hi": "मुझे कल सुबह से चक्कर आ रहे हैं।",
+              "es": "Me he sentido mareado desde ayer por la mañana.",
+              "ar": "أشعر بالدوار منذ صباح الأمس.",
+              "fr": "Je me sens étourdi depuis hier matin.",
+              "de": "Ich fühle mich seit gestern Morgen schwindelig."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "It hurts when I + [Action]",
+        "usageExplanation": "Explaining what physical actions trigger pain.",
+        "examples": [
+          {
+            "textEn": "It hurts when I swallow food.",
+            "textBn": "খাবার গেলার সময় ব্যথা করে।",
+            "translations": {
+              "bn": "খাবার গেলার সময় ব্যথা করে।",
+              "hi": "खाना निगलते समय दर्द होता है।",
+              "es": "Me duele cuando trago comida.",
+              "ar": "يؤلمني عندما أبتلع الطعام.",
+              "fr": "Ça fait mal quand j'avale de la nourriture.",
+              "de": "Es tut weh, wenn ich Essen schlucke."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "The pain is + [Mild / Moderate / Severe] + in my + [Body Part]",
+        "usageExplanation": "Rating pain severity and location clearly for the doctor.",
+        "examples": [
+          {
+            "textEn": "The pain is severe in my lower back.",
+            "textBn": "আমার পিঠের নিচের অংশে তীব্র ব্যথা আছে।",
+            "translations": {
+              "bn": "আমার পিঠের নিচের অংশে তীব্র ব্যথা আছে।",
+              "hi": "मेरी निचली पीठ में तेज दर्द है।",
+              "es": "El dolor es severo en mi parte baja de la espalda.",
+              "ar": "الألم شديد في أسفل ظهري.",
+              "fr": "La douleur est sévère dans le bas de mon dos.",
+              "de": "Der Schmerz im unteren Rücken ist stark."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How often should I take + [Medication]?",
+        "usageExplanation": "Asking doctor or pharmacist for medicine frequency guidelines.",
+        "examples": [
+          {
+            "textEn": "How often should I take these antibiotic tablets?",
+            "textBn": "আমার এই অ্যান্টিবায়োটিক ট্যাবলেটগুলো কতবার খাওয়া উচিত?",
+            "translations": {
+              "bn": "আমার এই অ্যান্টিবায়োটিক ট্যাবলেটগুলো কতবার খাওয়া উচিত?",
+              "hi": "मुझे ये एंटीबायोटिक गोलियां कितनी बार लेनी चाहिए?",
+              "es": "¿Con qué frecuencia debo tomar estos comprimidos antibióticos?",
+              "ar": "كم مرة يجب أن آخذ أقراص المضاد الحيوي هذه؟",
+              "fr": "À quelle fréquence dois-je prendre ces comprimés d'antibiotiques?",
+              "de": "Wie oft sollte ich diese Antibiotika-Tabletten einnehmen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Should I take this + [Before / After / With] + meals?",
+        "usageExplanation": "Asking meal instructions for oral drugs.",
+        "examples": [
+          {
+            "textEn": "Should I take this medicine after meals?",
+            "textBn": "আমার কি এই ওষুধটি খাবারের পরে খাওয়া উচিত?",
+            "translations": {
+              "bn": "আমার কি এই ওষুধটি খাবারের পরে খাওয়া উচিত?",
+              "hi": "क्या मुझे यह दवा खाने के बाद लेनी चाहिए?",
+              "es": "¿Debo tomar este medicamento después de las comidas?",
+              "ar": "هل يجب أن آخذ هذا الدواء بعد الوجبات؟",
+              "fr": "Dois-je prendre ce médicament après les repas?",
+              "de": "Soll ich dieses Medikament nach den Mahlzeiten einnehmen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please explain what + [Medical Term] + means?",
+        "usageExplanation": "Asking physician to clarify medical terminology in simpler terms.",
+        "examples": [
+          {
+            "textEn": "Could you please explain what hypertension means?",
+            "textBn": "হাইপারটেনশন বলতে কী বোঝায় তা কি একটু বুঝিয়ে বলবেন?",
+            "translations": {
+              "bn": "হাইপারটেনশন বলতে কী বোঝায় তা কি একটু বুঝিয়ে বলবেন?",
+              "hi": "क्या आप समझा सकते हैं कि उच्च रक्तचाप (हाइपरटेंशन) का क्या अर्थ है?",
+              "es": "¿Podría explicar qué significa hipertensión?",
+              "ar": "هل يمكنك توضيح معنى ارتفاع ضغط الدم؟",
+              "fr": "Pourriez-vous expliquer ce que signifie l'hypertension?",
+              "de": "Könnten Sie bitte erklären, was Bluthochdruck bedeutet?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "When should I come back for + [Follow-up / Test]?",
+        "usageExplanation": "Inquiring about future clinic consultations.",
+        "examples": [
+          {
+            "textEn": "When should I come back for a follow-up exam?",
+            "textBn": "ফলো-আপ পরীক্ষার জন্য আমার কখন পুনরায় আসা উচিত?",
+            "translations": {
+              "bn": "ফলো-আপ পরীক্ষার জন্য আমার কখন পুনরায় আসা উচিত?",
+              "hi": "मुझे फॉलो-अप परीक्षा के लिए वापस कब आना चाहिए?",
+              "es": "¿Cuándo debo volver para un examen de seguimiento?",
+              "ar": "متى يجب أن أعود لفحص المتابعة؟",
+              "fr": "Quand devrais-je revenir pour un examen de suivi?",
+              "de": "Wann sollte ich zu einer Nachuntersuchung wiederkommen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I'd like to schedule an appointment with + [Doctor Name]",
+        "usageExplanation": "Standard opening request when calling a clinic reception.",
+        "examples": [
+          {
+            "textEn": "I'd like to schedule an appointment with Dr. Davis.",
+            "textBn": "আমি ডক্টর ডেভিসের সাথে একটি অ্যাপয়েন্টমেন্ট নিতে চাই।",
+            "translations": {
+              "bn": "আমি ডক্টর ডেভিসের সাথে একটি অ্যাপয়েন্টমেন্ট নিতে চাই।",
+              "hi": "मैं डॉ. डेविस के साथ अपॉइंटमेंट शेड्यूल करना चाहता हूं।",
+              "es": "Me gustaría programar una cita con el Dr. Davis.",
+              "ar": "أود تحديد موعد مع الدكتور ديفيس.",
+              "fr": "Je voudrais prendre rendez-vous avec le Dr Davis.",
+              "de": "Ich möchte einen Termin bei Dr. Davis vereinbaren."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I am allergic to + [Substance / Drug]",
+        "usageExplanation": "Alerting healthcare providers to drug allergies.",
+        "examples": [
+          {
+            "textEn": "I am allergic to penicillin.",
+            "textBn": "আমার পেনিসিলিনে অ্যালার্জি আছে।",
+            "translations": {
+              "bn": "আমার পেনিসিলিনে অ্যালার্জি আছে।",
+              "hi": "मुझे पेनिसिलिन से एलर्जी है।",
+              "es": "Soy alérgico a la penicilina.",
+              "ar": "لدي حساسية من البنسلين.",
+              "fr": "Je suis allergique à la pénicilline.",
+              "de": "Ich bin allergisch gegen Penicillin."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you write down + [Instructions / Dosage] + for me?",
+        "usageExplanation": "Asking doctor for written instructions.",
+        "examples": [
+          {
+            "textEn": "Could you write down the dosage instructions for me?",
+            "textBn": "আমার জন্য সেবনমাত্রার নির্দেশাবলী লিখে দেবেন?",
+            "translations": {
+              "bn": "আমার জন্য সেবনমাত্রার নির্দেশাবলী লিখে দেবেন?",
+              "hi": "क्या आप मेरे लिए खुराक के निर्देश लिख सकते हैं?",
+              "es": "¿Podría escribirme las instrucciones de dosificación?",
+              "ar": "هل يمكنك كتابة تعليمات الجرعة لي؟",
+              "fr": "Pourriez-vous m'écrire les instructions de dosage?",
+              "de": "Könnten Sie mir die Dosierungsanweisungen aufschreiben?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I have an appointment at + [Time] + under + [Name]",
+        "usageExplanation": "Stating appointment time and patient name at check-in counter.",
+        "examples": [
+          {
+            "textEn": "I have an appointment at 9:30 AM under the name Rahman.",
+            "textBn": "রহমান নামে সকাল ৯টা ৩০ মিনিটে আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+            "translations": {
+              "bn": "রহমান নামে সকাল ৯টা ৩০ মিনিটে আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+              "hi": "रहमान के नाम से मेरा सुबह 9:30 बजे का अपॉइंटमेंट है।",
+              "es": "Tengo una cita a las 9:30 AM a nombre de Rahman.",
+              "ar": "لدي موعد في الساعة 9:30 صباحاً باسم رحمان.",
+              "fr": "J'ai un rendez-vous à 9h30 au nom de Rahman.",
+              "de": "Ich habe einen Termin um 9:30 Uhr auf den Namen Rahman."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Are there any side effects from + [Medication]?",
+        "usageExplanation": "Asking physician or pharmacist about secondary drug effects.",
+        "examples": [
+          {
+            "textEn": "Are there any side effects from these allergy pills?",
+            "textBn": "এই অ্যালার্জির বড়িগুলো খেলে কি কোনো পার্শ্বপ্রতিক্রিয়া হবে?",
+            "translations": {
+              "bn": "এই অ্যালার্জির বড়িগুলো খেলে কি কোনো পার্শ্বপ্রতিক্রিয়া হবে?",
+              "hi": "क्या इन एलर्जी की गोलियों के कोई दुष्प्रभाव हैं?",
+              "es": "¿Hay algún efecto secundario de estas pastillas para la alergia?",
+              "ar": "هل هناك أي آثار جانبية من حبوب الحساسية هذه؟",
+              "fr": "Y a-t-il des effets secondaires avec ces pilules contre l'allergie?",
+              "de": "Gibt es Nebenwirkungen von diesen Allergietabletten?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "The pain gets worse when + [Condition / Action]",
+        "usageExplanation": "Describing factors that aggravate pain.",
+        "examples": [
+          {
+            "textEn": "The pain gets worse when I walk upstairs.",
+            "textBn": "সিঁড়ি দিয়ে ওপরে ওঠার সময় ব্যথা আরও বেড়ে যায়।",
+            "translations": {
+              "bn": "সিঁড়ি দিয়ে ওপরে ওঠার সময় ব্যথা আরও বেড়ে যায়।",
+              "hi": "सीढ़ियाँ चढ़ते समय दर्द और बढ़ जाता है।",
+              "es": "El dolor empeora cuando subo las escaleras.",
+              "ar": "يزداد الألم سوءاً عندما أصعد السلالم.",
+              "fr": "La douleur s'aggrave quand je monte les escaliers.",
+              "de": "Der Schmerz wird schlimmer, wenn ich die Treppe hochgehe."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where is the nearest + [Pharmacy / Clinic]?",
+        "usageExplanation": "Asking staff for local health facility locations.",
+        "examples": [
+          {
+            "textEn": "Where is the nearest pharmacy located?",
+            "textBn": "নিকটতম ফার্মেসি কোথায় অবস্থিত?",
+            "translations": {
+              "bn": "নিকটতম ফার্মেসি কোথায় অবস্থিত?",
+              "hi": "निकटतम फार्मेसी कहाँ स्थित है?",
+              "es": "¿Dónde está la farmacia más cercana?",
+              "ar": "أين تقع أقرب صيدلية؟",
+              "fr": "Où se trouve la pharmacie la plus proche?",
+              "de": "Wo befindet sich die nächste Apotheke?"
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "dsb1",
+        "prompt": "Construct a sentence stating how long you have had a sore throat.",
+        "scrambledChunks": [
+          "I have had",
+          "a sore throat and fever",
+          "for three days,",
+          "doctor."
+        ],
+        "correctSentence": "I have had a sore throat and fever for three days, doctor.",
+        "nativeHint": {
+          "bn": "ডাক্তার, তিন দিন ধরে আমার গলা ব্যথা ও জ্বর রয়েছে।",
+          "hi": "डॉक्टर, मुझे तीन दिनों से गले में खराश और बुखार है।",
+          "es": "Doctor, he tenido dolor de garganta y fiebre durante tres días.",
+          "ar": "يا دكتور، لدي التهاب في الحلق وحمى منذ ثلاثة أيام.",
+          "fr": "Docteur, j'ai mal à la gorge et de la fièvre depuis trois jours.",
+          "de": "Herr Doktor, ich habe seit drei Tagen Halsschmerzen und Fieber."
+        }
+      },
+      {
+        "id": "dsb2",
+        "prompt": "Ask doctor how many times a day to take prescribed tablets.",
+        "scrambledChunks": [
+          "How many times",
+          "a day should I take",
+          "these tablets,",
+          "doctor?"
+        ],
+        "correctSentence": "How many times a day should I take these tablets, doctor?",
+        "nativeHint": {
+          "bn": "ডাক্তার, দিনে কতবার এই ট্যাবলেটগুলো খাওয়া উচিত?",
+          "hi": "डॉक्टर, मुझे दिन में कितनी बार ये गोलियां लेनी चाहिए?",
+          "es": "¿Cuántas veces al día debo tomar estos comprimidos, doctor?",
+          "ar": "يا دكتور، كم مرة في اليوم يجب أن آخذ هذه الأقراص؟",
+          "fr": "Combien de fois par jour dois-je prendre ces comprimés, docteur?",
+          "de": "Wie oft am Tag sollte ich diese Tabletten einnehmen, Herr Doktor?"
+        }
+      },
+      {
+        "id": "dsb3",
+        "prompt": "State your appointment time at check-in counter.",
+        "scrambledChunks": [
+          "I have an appointment",
+          "at 10:00 AM",
+          "under the name Rahman",
+          "today."
+        ],
+        "correctSentence": "I have an appointment at 10:00 AM under the name Rahman today.",
+        "nativeHint": {
+          "bn": "আজ রহমান নামে সকাল ১০টায় আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+          "hi": "आज रहमान के नाम से मेरा सुबह 10:00 बजे का अपॉइंटमेंट है।",
+          "es": "Tengo una cita a las 10:00 AM a nombre de Rahman hoy.",
+          "ar": "لدي موعد في الساعة 10:00 صباحاً باسم رحمان اليوم.",
+          "fr": "J'ai un rendez-vous à 10h00 au nom de Rahman aujourd'hui.",
+          "de": "Ich habe heute einen Termin um 10:00 Uhr auf den Namen Rahman."
+        }
+      },
+      {
+        "id": "dsb4",
+        "prompt": "Explain that it hurts when swallowing food.",
+        "scrambledChunks": [
+          "It hurts right here",
+          "in my throat when I",
+          "swallow food,",
+          "doctor."
+        ],
+        "correctSentence": "It hurts right here in my throat when I swallow food, doctor.",
+        "nativeHint": {
+          "bn": "ডাক্তার, খাবার গেলার সময় আমার গলায় ঠিক এখানটায় ব্যথা করে।",
+          "hi": "डॉक्टर, खाना निगलते समय मेरे गले में ठीक यहाँ दर्द होता है।",
+          "es": "Me duele justo aquí en la garganta cuando trago comida, doctor.",
+          "ar": "يا دكتور، يؤلمني تماماً هنا في حلتقي عندما أبتلع الطعام.",
+          "fr": "Ça fait mal juste ici dans ma gorge quand j'avale de la nourriture, docteur.",
+          "de": "Herr Doktor, es tut genau hier im Hals weh, wenn ich Essen schlucke."
+        }
+      },
+      {
+        "id": "dsb5",
+        "prompt": "Ask doctor to repeat instructions in simpler English.",
+        "scrambledChunks": [
+          "Could you please",
+          "repeat that in simpler English,",
+          "doctor?"
+        ],
+        "correctSentence": "Could you please repeat that in simpler English, doctor?",
+        "nativeHint": {
+          "bn": "ডাক্তার, সহজ ইংরেজিতে কি দয়া করে কথাটি আবার বলবেন?",
+          "hi": "डॉक्टर, क्या आप कृपया इसे सरल अंग्रेजी में दोहरा सकते हैं?",
+          "es": "¿Podría repetir eso en un inglés más sencillo, doctor?",
+          "ar": "يا دكتور، هل يمكنك تكرار ذلك بلغة إنجليزية أسهل من فضلك؟",
+          "fr": "Pourriez-vous répéter cela en anglais plus simple, docteur?",
+          "de": "Könnten Sie das bitte in einfacherem Englisch wiederholen, Herr Doktor?"
+        }
+      },
+      {
+        "id": "dsb6",
+        "prompt": "Inquire when to return for a follow-up consultation.",
+        "scrambledChunks": [
+          "When should I come back",
+          "for a follow-up consultation",
+          "with you,",
+          "doctor?"
+        ],
+        "correctSentence": "When should I come back for a follow-up consultation with you, doctor?",
+        "nativeHint": {
+          "bn": "ডাক্তার, ফলো-আপ পরামর্শের জন্য আমার পুনরায় কখন আসা উচিত?",
+          "hi": "डॉक्टर, मुझे आपके साथ फॉलो-अप परामर्श के लिए वापस कब आना चाहिए?",
+          "es": "¿Cuándo debo volver para una consulta de seguimiento con usted, doctor?",
+          "ar": "يا دكتور، متى يجب أن أعود للاستشارة المتابعة معك؟",
+          "fr": "Quand devrais-je revenir pour une consultation de suivi avec vous, docteur?",
+          "de": "Wann sollte ich zu einer Nachuntersuchung bei Ihnen wiederkommen, Herr Doktor?"
+        }
+      },
+      {
+        "id": "dsb7",
+        "prompt": "Inform physician about penicillin allergy.",
+        "scrambledChunks": [
+          "I am allergic to",
+          "penicillin and aspirin,",
+          "doctor."
+        ],
+        "correctSentence": "I am allergic to penicillin and aspirin, doctor.",
+        "nativeHint": {
+          "bn": "ডাক্তার, আমার পেনিসিলিন ও অ্যাসপিরিনে অ্যালার্জি আছে।",
+          "hi": "डॉक्टर, मुझे पेनिसिलिन और एस्पिरिन से एलर्जी है।",
+          "es": "Doctor, soy alérgico a la penicilina y a la aspirina.",
+          "ar": "يا دكتور، لدي حساسية من البنسلين والأسبيرين.",
+          "fr": "Docteur, je suis allergique à la pénicilline et à l'aspirine.",
+          "de": "Herr Doktor, ich bin allergisch gegen Penicillin und Aspirin."
+        }
+      },
+      {
+        "id": "dsb8",
+        "prompt": "Ask if medication should be taken with food.",
+        "scrambledChunks": [
+          "Should I take these pills",
+          "after meals or on",
+          "an empty stomach?"
+        ],
+        "correctSentence": "Should I take these pills after meals or on an empty stomach?",
+        "nativeHint": {
+          "bn": "আমার কি এই বড়িগুলো খাবারের পরে নাকি খালি পেটে খাওয়া উচিত?",
+          "hi": "क्या मुझे ये गोलियां खाने के बाद या खाली पेट लेनी चाहिए?",
+          "es": "¿Debo tomar estas pastillas después de las comidas o con el estómago vacío?",
+          "ar": "هل يجب أن آخذ هذه الأقراص بعد الوجبات أم على معدة فارغة؟",
+          "fr": "Dois-je prendre ces pilules après les repas ou à jeun?",
+          "de": "Soll ich diese Pillen nach den Mahlzeiten oder auf nüchternen Magen einnehmen?"
+        }
+      },
+      {
+        "id": "dsb9",
+        "prompt": "Describe feeling dizzy and lightheaded.",
+        "scrambledChunks": [
+          "I've been feeling dizzy",
+          "and lightheaded since yesterday",
+          "morning."
+        ],
+        "correctSentence": "I've been feeling dizzy and lightheaded since yesterday morning.",
+        "nativeHint": {
+          "bn": "গতকাল সকাল থেকে আমার মাথা ঘোরাচ্ছে ও দুর্বল লাগছে।",
+          "hi": "मुझे कल सुबह से चक्कर आ रहे हैं और हल्कापन महसूस हो रहा है।",
+          "es": "Me he sentido mareado y aturdido desde ayer por la mañana.",
+          "ar": "أشعر بالدوار والخفة في الرأس منذ صباح الأمس.",
+          "fr": "Je me sens étourdi et vertigineux depuis hier matin.",
+          "de": "Ich fühle mich seit gestern Morgen schwindelig und benommen."
+        }
+      },
+      {
+        "id": "dsb10",
+        "prompt": "Request medical note for workplace.",
+        "scrambledChunks": [
+          "Could you please give me",
+          "a doctor's note for my employer,",
+          "doctor?"
+        ],
+        "correctSentence": "Could you please give me a doctor's note for my employer, doctor?",
+        "nativeHint": {
+          "bn": "ডাক্তার, আমার অফিসের জন্য একটি মেডিকেল নোট দেবেন?",
+          "hi": "डॉक्टर, क्या आप कृपया मुझे मेरे नियोक्ता के लिए डॉक्टर का पत्र दे सकते हैं?",
+          "es": "¿Podría darme un justificante médico para mi empleador, doctor?",
+          "ar": "يا دكتور، هل يمكنك إعطائي عذراً طبياً لرب العمل من فضلك؟",
+          "fr": "Pourriez-vous me donner un certificat médical pour mon employeur, docteur?",
+          "de": "Könnten Sie mir bitte ein ärztliches Attest für meinen Arbeitgeber geben, Herr Doktor?"
+        }
+      },
+      {
+        "id": "dsb11",
+        "prompt": "Ask if medication has common side effects.",
+        "scrambledChunks": [
+          "Are there any common",
+          "side effects I should be aware of?"
+        ],
+        "correctSentence": "Are there any common side effects I should be aware of?",
+        "nativeHint": {
+          "bn": "এমন কোনো সাধারণ পার্শ্বপ্রতিক্রিয়া আছে যা জানা দরকার?",
+          "hi": "क्या कोई सामान्य दुष्प्रभाव हैं जिनके बारे में मुझे सावधान रहना चाहिए?",
+          "es": "¿Hay algún efecto secundario común que deba tener en cuenta?",
+          "ar": "هل هناك أي آثار جانبية شائعة يجب أن أكون على علم بها؟",
+          "fr": "Y a-t-il des effets secondaires courants dont je devrais être conscient?",
+          "de": "Gibt es häufige Nebenwirkungen, auf die ich achten sollte?"
+        }
+      },
+      {
+        "id": "dsb12",
+        "prompt": "Report sharp lower back pain.",
+        "scrambledChunks": [
+          "I have a sharp pain",
+          "in my lower back when I bend."
+        ],
+        "correctSentence": "I have a sharp pain in my lower back when I bend.",
+        "nativeHint": {
+          "bn": "নিচু হলে আমার পিঠের নিচে তীব্র ব্যথা হয়।",
+          "hi": "झुकने पर मेरी निचली पीठ में तेज दर्द होता है।",
+          "es": "Tengo un dolor agudo en la parte baja de la espalda cuando me agacho.",
+          "ar": "لدي ألم حاد في أسفل ظهري عندما أنحني.",
+          "fr": "J'ai une douleur aiguë dans le bas du dos quand je me penche.",
+          "de": "Ich habe einen scharfen Schmerz im unteren Rücken, wenn ich mich bücke."
+        }
+      },
+      {
+        "id": "dsb13",
+        "prompt": "Ask doctor to write down dosage instructions.",
+        "scrambledChunks": [
+          "Could you please write down",
+          "the dosage instructions for me?"
+        ],
+        "correctSentence": "Could you please write down the dosage instructions for me?",
+        "nativeHint": {
+          "bn": "আমার জন্য সেবনমাত্রার নির্দেশাবলী লিখে দেবেন?",
+          "hi": "क्या आप कृपया मेरे लिए खुराक के निर्देश लिख सकते हैं?",
+          "es": "¿Podría escribirme las instrucciones de dosificación, por favor?",
+          "ar": "هل يمكنك كتابة تعليمات الجرعة لي من فضلك؟",
+          "fr": "Pourriez-vous m'écrire les instructions de dosage, s'il vous plaît?",
+          "de": "Könnten Sie mir die Dosierungsanweisungen bitte aufschreiben?"
+        }
+      },
+      {
+        "id": "dsb14",
+        "prompt": "Inquire about nearest pharmacy location.",
+        "scrambledChunks": [
+          "Where is the nearest pharmacy",
+          "to pick up my prescription?"
+        ],
+        "correctSentence": "Where is the nearest pharmacy to pick up my prescription?",
+        "nativeHint": {
+          "bn": "প্রেসক্রিপশনের ওষুধ নেওয়ার নিকটতম ফার্মেসি কোথায়?",
+          "hi": "मेरी दवा लेने के लिए निकटतम फार्मेसी कहाँ है?",
+          "es": "¿Dónde está la farmacia más cercana para recoger mi receta?",
+          "ar": "أين تقع أقرب صيدلية لاستلام وصفتي الطبية؟",
+          "fr": "Où se trouve la pharmacie la plus proche pour chercher mon ordonnance?",
+          "de": "Wo ist die nächste Apotheke, um mein Rezept abzuholen?"
+        }
+      },
+      {
+        "id": "dsb15",
+        "prompt": "Ask if insurance covers blood test.",
+        "scrambledChunks": [
+          "Does my health insurance",
+          "cover this blood test today?"
+        ],
+        "correctSentence": "Does my health insurance cover this blood test today?",
+        "nativeHint": {
+          "bn": "স্বাস্থ্য বীমা কি আজ এই রক্ত পরীক্ষা কভার করবে?",
+          "hi": "क्या मेरा स्वास्थ्य बीमा आज इस रक्त परीक्षण को कवर करता है?",
+          "es": "¿Mi seguro médico cubre esta prueba de sangre hoy?",
+          "ar": "هل يغطي تأميني الصحي اختبار الدم هذا اليوم؟",
+          "fr": "Mon assurance maladie couvre-t-elle cette analyse de sang aujourd'hui?",
+          "de": "Deckt meine Krankenversicherung diesen Bluttest heute ab?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["card", "money", "pay"],
+        "patternReference": "Does my + [Item] + cover + [Service]?"
+      },
+      {
+        "id": "dsb16",
+        "prompt": "Ask if existing blood pressure medication can be continued.",
+        "scrambledChunks": [
+          "Should I continue taking",
+          "my regular blood pressure",
+          "medication with this?"
+        ],
+        "correctSentence": "Should I continue taking my regular blood pressure medication with this?",
+        "nativeHint": {
+          "bn": "এটার সাথে কি আমার নিয়মিত প্রেসারের ওষুধ চালিয়ে যাওয়া উচিত?",
+          "hi": "क्या मुझे इसके साथ अपनी नियमित रक्तचाप की दवा जारी रखनी चाहिए?",
+          "es": "¿Debo continuar tomando mi medicamento habitual para la presión arterial con esto?",
+          "ar": "هل يجب أن أستمر في تناول دواء ضغط الدم المعتاد مع هذا؟",
+          "fr": "Dois-je continuer à prendre mes médicaments habituels contre l'hypertension avec ceci ?",
+          "de": "Sollte ich mein reguläres Blutdruckmedikament damit weiter einnehmen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["stop", "tablets", "daily"],
+        "patternReference": "Should I continue taking + [Medication] + with + [Item]?"
+      },
+      {
+        "id": "dsb17",
+        "prompt": "Ask how long lab test results will take.",
+        "scrambledChunks": [
+          "How long will it take",
+          "to receive the lab",
+          "test results back?"
+        ],
+        "correctSentence": "How long will it take to receive the lab test results back?",
+        "nativeHint": {
+          "bn": "ল্যাব টেস্টের ফলাফল পেতে কত সময় লাগবে?",
+          "hi": "लैब परीक्षण के परिणाम प्राप्त करने में कितना समय लगेगा?",
+          "es": "¿Cuánto tiempo tardarán en llegar los resultados de las pruebas de laboratorio?",
+          "ar": "كم من الوقت سيستغرق استلام نتائج التحاليل المخبرية؟",
+          "fr": "Combien de temps faudra-t-il pour recevoir les résultats des analyses ?",
+          "de": "Wie lange dauert es, bis die Laborergebnisse vorliegen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["doctor", "clinic", "days"],
+        "patternReference": "How long will it take to + [Action]?"
+      },
+      {
+        "id": "dsb18",
+        "prompt": "Request a referral to a specialist doctor.",
+        "scrambledChunks": [
+          "Could you refer me",
+          "to an ear nose and throat",
+          "specialist doctor?"
+        ],
+        "correctSentence": "Could you refer me to an ear nose and throat specialist doctor?",
+        "nativeHint": {
+          "bn": "আপনি কি আমাকে একজন নাক কান গলা বিশেষজ্ঞ ডাক্তারের কাছে রেফার করতে পারবেন?",
+          "hi": "क्या आप मुझे कान नाक और गले के विशेषज्ञ डॉक्टर के पास भेज सकते हैं?",
+          "es": "¿Podría derivarme a un médico especialista en otorrinolaringología?",
+          "ar": "هل يمكنك إحالتي إلى طبيب أخصائي أنف وأذن وحنجرة؟",
+          "fr": "Pourriez-vous m'orienter vers un médecin spécialiste ORL ?",
+          "de": "Könnten Sie mich an einen Hals-Nasen-Ohren-Facharzt überweisen?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["send", "hospital", "clinic"],
+        "patternReference": "Could you refer me to a + [Specialist]?"
+      },
+      {
+        "id": "dsb19",
+        "prompt": "Describe severe nighttime cough disrupting sleep.",
+        "scrambledChunks": [
+          "I have been having difficulty",
+          "sleeping due to constant",
+          "coughing at night."
+        ],
+        "correctSentence": "I have been having difficulty sleeping due to constant coughing at night.",
+        "nativeHint": {
+          "bn": "রাতে ক্রমাগত কাশির কারণে আমার ঘুমাতে সমস্যা হচ্ছে।",
+          "hi": "रात में लगातार खांसी के कारण मुझे सोने में कठिनाई हो रही है।",
+          "es": "He tenido dificultades para dormir debido a la tos constante por la noche.",
+          "ar": "أواجه صعوبة في النوم بسبب السعال المستمر في الليل.",
+          "fr": "J'ai du mal à dormir en raison d'une toux constante la nuit.",
+          "de": "Ich habe Schlafprobleme aufgrund von ständigem Husten in der Nacht."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["fever", "throat", "pain"],
+        "patternReference": "I have been having difficulty + [Action] + due to + [Cause]"
+      },
+      {
+        "id": "dsb20",
+        "prompt": "Ask for urgent guidance if fever spikes very high.",
+        "scrambledChunks": [
+          "What emergency steps should",
+          "I take if the fever rises",
+          "above 102 degrees?"
+        ],
+        "correctSentence": "What emergency steps should I take if the fever rises above 102 degrees?",
+        "nativeHint": {
+          "bn": "জ্বর ১০২ ডিগ্রির উপরে উঠে গেলে আমার কী জরুরি পদক্ষেপ নেওয়া উচিত?",
+          "hi": "यदि बुखार 102 डिग्री से ऊपर बढ़ जाए तो मुझे क्या आपातकालीन कदम उठाने चाहिए?",
+          "es": "¿Qué medidas de emergencia debo tomar si la fiebre sube por encima de 102 grados?",
+          "ar": "ما هي خطوات الطوارئ التي يجب اتخاذها إذا ارتفعت الحرارة عن 102 درجة؟",
+          "fr": "Quelles mesures d'urgence dois-je prendre si la fièvre dépasse 102 degrés ?",
+          "de": "Welche Notfallmaßnahmen sollte ich ergreifen, wenn das Fieber über 102 Grad steigt?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["hospital", "call", "medicine"],
+        "patternReference": "What steps should I take if + [Condition]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "dd1",
+        "contextTitle": "Calling to Schedule Appointment",
+        "lines": [
+          {
+            "speaker": "Receptionist",
+            "textEn": "Good morning! City Medical Center. How may I help you today?",
+            "translations": {
+              "bn": "শুভ সকাল! সিটি মেডিকেল সেন্টার। আজ কীভাবে আপনাকে সাহায্য করতে পারি?",
+              "hi": "शुभ प्रभात! सिटी मेडिकल सेंटर। आज मैं आपकी क्या मदद कर सकता हूं?",
+              "es": "¡Buenos días! Centro Médico City. ¿Cómo puedo ayudarle hoy?",
+              "ar": "صباح الخير! مركز سيتي الطبي. كيف يمكنني مساعدتك اليوم؟",
+              "fr": "Bonjour! Centre Médical City. Comment puis-je vous aider aujourd'hui?",
+              "de": "Guten Morgen! City Medical Center. Wie kann ich Ihnen heute helfen?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Hello! I'd like to schedule an appointment with Dr. Davis for this Thursday.",
+            "translations": {
+              "bn": "হ্যালো! আমি এই বৃহস্পতিবার ডক্টর ডেভিসের সাথে একটি অ্যাপয়েন্টমেন্ট বুক করতে চাই।",
+              "hi": "नमस्ते! मैं इस गुरुवार को डॉ. डेविस के साथ एक अपॉइंटमेंट शेड्यूल करना चाहता हूं।",
+              "es": "¡Hola! Me gustaría programar una cita con el Dr. Davis para este jueves.",
+              "ar": "مرحباً! أود تحديد موعد مع الدكتور ديفيس لهذا الخميس.",
+              "fr": "Bonjour! Je voudrais prendre rendez-vous avec le Dr Davis pour ce jeudi.",
+              "de": "Hallo! Ich möchte diesen Donnerstag einen Termin bei Dr. Davis vereinbaren."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Let me check the doctor's schedule. We have an opening at 10:30 AM or 2:00 PM.",
+            "translations": {
+              "bn": "আমাকে ডাক্তারের সময়সূচি দেখতে দিন। আমাদের সকাল ১০:৩০ এবং দুপুর ২:০০ টায় সময় খালি আছে।",
+              "hi": "मुझे डॉक्टर के समय सारणी की जांच करने दें। हमारे पास सुबह 10:30 बजे या दोपहर 2:00 बजे का समय उपलब्ध है।",
+              "es": "Déjeme consultar la agenda del médico. Tenemos disponible a las 10:30 AM o a las 2:00 PM.",
+              "ar": "دعني أتحقق من جدول الطبيب. لدينا موعد في الساعة 10:30 صباحاً أو 2:00 ظهراً.",
+              "fr": "Laissez-moi vérifier l'emploi du temps du médecin. Nous avons une place à 10h30 ou à 14h00.",
+              "de": "Lassen Sie mich den Kalender des Arztes überprüfen. Wir haben einen Termin um 10:30 Uhr oder um 14:00 Uhr frei."
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "10:30 AM works great for me. My name is Tariq Rahman.",
+            "translations": {
+              "bn": "সকাল ১০:৩০ টা আমার জন্য উপযুক্ত। আমার নাম তারিখ রহমান।",
+              "hi": "सुबह 10:30 बजे मेरे लिए बढ़िया रहेगा। मेरा नाम तारिक रहमान है।",
+              "es": "Las 10:30 AM me viene muy bien. Mi nombre es Tariq Rahman.",
+              "ar": "الساعة 10:30 صباحاً تناسبني جداً. اسمي طارق رحمان.",
+              "fr": "10h30 me convient parfaitement. Mon nom est Tariq Rahman.",
+              "de": "10:30 Uhr passt mir sehr gut. Mein Name ist Tariq Rahman."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "All set! Please arrive 15 minutes early to fill out your patient forms.",
+            "translations": {
+              "bn": "সব প্রস্তুত! রোগীর ফর্ম পূরণের জন্য দয়া করে ১৫ মিনিট আগে আসবেন।",
+              "hi": "सब हो गया! कृपया अपने मरीज फॉर्म भरने के लिए 15 मिनट पहले पहुंचें।",
+              "es": "¡Todo listo! Por favor llegue 15 minutos antes para completar sus formularios.",
+              "ar": "كل شيء جاهز! يرجى الوصول قبل 15 دقيقة لملء استمارات المريض الخاصة بك.",
+              "fr": "Tout est prêt! Veuillez arriver 15 minutes à l'avance pour remplir vos formulaires.",
+              "de": "Alles erledigt! Bitte kommen Sie 15 Minuten früher, um Ihre Formulare auszufüllen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "dd2",
+        "contextTitle": "Checking In at Clinic Counter",
+        "lines": [
+          {
+            "speaker": "Patient",
+            "textEn": "Good morning. I have a 10:30 AM appointment under the name Rahman.",
+            "translations": {
+              "bn": "শুভ সকাল। রহমান নামে সকাল ১০:৩০ মিনিটে আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+              "hi": "शुभ प्रभात। रहमान के नाम से मेरा सुबह 10:30 बजे का अपॉइंटमेंट है।",
+              "es": "Buenos días. Tengo una cita a las 10:30 AM a nombre de Rahman.",
+              "ar": "صباح الخير. لدي موعد في الساعة 10:30 صباحاً باسم رحمان.",
+              "fr": "Bonjour. J'ai un rendez-vous à 10h30 au nom de Rahman.",
+              "de": "Guten Morgen. Ich habe einen Termin um 10:30 Uhr auf den Namen Rahman."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Welcome Mr. Rahman. May I please see your photo ID and insurance card?",
+            "translations": {
+              "bn": "স্বাগতম জনাব রহমান। আমি কি আপনার ফটো আইডি ও বীমা কার্ডটি দেখতে পারি?",
+              "hi": "स्वागत है मिस्टर रहमान। क्या मैं आपकी फोटो आईडी और बीमा कार्ड देख सकता हूं?",
+              "es": "Bienvenido Sr. Rahman. ¿Puedo ver su identificación y tarjeta de seguro?",
+              "ar": "مرحباً بك سيد رحمان. هل يمكنني رؤية بطاقة هويتك وتأمينك؟",
+              "fr": "Bienvenue M. Rahman. Puis-je voir votre pièce d'identité et votre carte d'assurance?",
+              "de": "Willkommen Herr Rahman. Kann ich bitte Ihren Ausweis und Ihre Versicherungskarte sehen?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Here they are. Do I need to fill out any medical history forms?",
+            "translations": {
+              "bn": "এই যে নিন। আমাকে কি কোনো চিকিৎসা ইতিহাস ফর্ম পূরণ করতে হবে?",
+              "hi": "ये रहे। क्या मुझे किसी चिकित्सा इतिहास फॉर्म को भरने की आवश्यकता है?",
+              "es": "Aquí están. ¿Necesito llenar algún formulario de historial médico?",
+              "ar": "تفضل. هل أحتاج إلى ملء أي استمارات تاريخ طبي؟",
+              "fr": "Les voici. Dois-je remplir des formulaires d'antécédents médicaux?",
+              "de": "Hier sind sie. Muss ich Formulare zur Krankengeschichte ausfüllen?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Just update your address on this tablet. The nurse will call your name shortly.",
+            "translations": {
+              "bn": "শুধু এই ট্যাবলেটে আপনার ঠিকানা আপডেট করুন। নার্স শীঘ্রই আপনাকে ডাকবেন।",
+              "hi": "बस इस टैबलेट पर अपना पता अपडेट करें। नर्स जल्द ही आपका नाम पुकारेगी।",
+              "es": "Solo actualice su dirección en esta tableta. La enfermera le llamará pronto.",
+              "ar": "فقط قم بتحديث عنوانك على هذا اللوح الإلكتروني. ستنادي الممرضة باسمك قريباً.",
+              "fr": "Mettez simplement votre adresse à jour sur cette tablette. L'infirmière vous appellerale.",
+              "de": "Aktualisieren Sie einfach Ihre Adresse auf diesem Tablet. Die Schwester wird Sie aufrufen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "dd3",
+        "contextTitle": "Describing Symptoms to Doctor",
+        "lines": [
+          {
+            "speaker": "Doctor",
+            "textEn": "Hello Tariq! What brings you into the clinic today?",
+            "translations": {
+              "bn": "হ্যালো তারিখ! আজ ক্লিনিকে কী সমস্যায় এসেছেন?",
+              "hi": "नमस्ते तारिक! आज आप क्लिनिक में किस समस्या के लिए आए हैं?",
+              "es": "¡Hola Tariq! ¿Qué le trae por la clínica hoy?",
+              "ar": "مرحباً طارق! ما الذي يأتي بك إلى العيادة اليوم؟",
+              "fr": "Bonjour Tariq! Qu'est-ce qui vous amène à la clinique aujourd'hui?",
+              "de": "Hallo Tariq! Was führt Sie heute in die Praxis?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Doctor, I've had a severe sore throat, fever, and dry cough for three days.",
+            "translations": {
+              "bn": "ডাক্তার, তিন দিন ধরে আমার খুব গলা ব্যথা, জ্বর ও শুকনো কাশি হচ্ছে।",
+              "hi": "डॉक्टर, मुझे तीन दिनों से तेज गले में खराश, बुखार और सूखी खांसी है।",
+              "es": "Doctor, he tenido un dolor de garganta severo, fiebre y tos seca durante tres días.",
+              "ar": "يا دكتور، لدي التهاب شديد في الحلق وحمى وسعال جاف منذ ثلاثة أيام.",
+              "fr": "Docteur, j'ai un mal de gorge sévère, de la fièvre et une toux sèche depuis trois jours.",
+              "de": "Herr Doktor, ich habe seit drei Tagen starke Halsschmerzen, Fieber und trockenen Husten."
+            }
+          },
+          {
+            "speaker": "Doctor",
+            "textEn": "I see. Have you also been experiencing any body chills or dizziness?",
+            "translations": {
+              "bn": "বুঝতে পেরেছি। আপনার কি শরীর কাঁপুনি বা মাথা ঘোরার অনুভূতি হচ্ছে?",
+              "hi": "समझ गया। क्या आपको शरीर में कंपकंपी या चक्कर भी आ रहे हैं?",
+              "es": "Entiendo. ¿También ha experimentado escalofríos o mareos?",
+              "ar": "أفهم ذلك. هل تعاني أيضاً من قشعريرة في الجسم أو دوار؟",
+              "fr": "Je vois. Avez-vous également ressenti des frissons ou des étourdissements?",
+              "de": "Ich verstehe. Hatten Sie auch Schüttelfrost oder Schwindel?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Yes, I had shivering chills last night and I feel very weak.",
+            "translations": {
+              "bn": "হ্যাঁ, গত রাতে আমার কাঁপুনির সাথে ঠান্ডা লাগছিল এবং খুব দুর্বল লাগছে।",
+              "hi": "हाँ, मुझे कल रात कंपकंपी के साथ ठंड लग रही थी और बहुत कमजोरी महसूस हो रही है।",
+              "es": "Sí, tuve escalofríos anoche y me siento muy débil.",
+              "ar": "نعم، عانيت من قشعريرة الليلة الماضية وأشعر بضعف شديد.",
+              "fr": "Oui, j'ai eu des frissons hier soir et je me sens très faible.",
+              "de": "Ja, ich hatte letzte Nacht Schüttelfrost und fühle mich sehr schwach."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "dd4",
+        "contextTitle": "Explaining Pain Location & Severity",
+        "lines": [
+          {
+            "speaker": "Doctor",
+            "textEn": "Where exactly does it hurt the most?",
+            "translations": {
+              "bn": "ঠিক কোথায় সবচেয়ে বেশি ব্যথা করছে?",
+              "hi": "ठीक कहाँ सबसे ज्यादा दर्द हो रहा है?",
+              "es": "¿Dónde le duele exactamente más?",
+              "ar": "أين يؤلمك تماماً أكثر من غيره؟",
+              "fr": "Où cela fait-il exactement le plus mal?",
+              "de": "Wo genau tut es am meisten weh?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "It hurts right here in my throat when I swallow, and my head throbs.",
+            "translations": {
+              "bn": "খাবার গেলার সময় গলায় ঠিক এখানটায় ব্যথা করে এবং মাথায় যন্ত্রণাদায়ক ব্যথা হয়।",
+              "hi": "निगलते समय गले में ठीक यहाँ दर्द होता है, और मेरा सिर धक-धक करता है।",
+              "es": "Me duele justo aquí en la garganta al tragar, y me palpita la cabeza.",
+              "ar": "يؤلمني تماماً هنا في حلتقي عند البلع، ورأسي ينبض بالألم.",
+              "fr": "Ça fait mal juste ici dans ma gorge quand j'avale, et ma tête me lance.",
+              "de": "Es tut genau hier im Hals weh beim Schlucken, und mein Kopf pocht."
+            }
+          },
+          {
+            "speaker": "Doctor",
+            "textEn": "On a pain scale from 1 to 10, how severe is the throat discomfort?",
+            "translations": {
+              "bn": "১ থেকে ১০ ব্যথার স্কেলে, আপনার গলার অস্বস্তি কতটা তীব্র?",
+              "hi": "1 से 10 के दर्द पैमाने पर, गले की परेशानी कितनी गंभीर है?",
+              "es": "En una escala de dolor del 1 al 10, ¿qué tan severa es la molestia en la garganta?",
+              "ar": "على مقياس الألم من 1 إلى 10، ما مدى شدة انزعاج الحلق؟",
+              "fr": "Sur une échelle de douleur de 1 à 10, quelle est la gravité de la gêne à la gorge?",
+              "de": "Auf einer Schmerzskala von 1 bis 10, wie stark sind die Halsschmerzen?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "It's around a 7. It makes it very difficult to drink liquids.",
+            "translations": {
+              "bn": "এটি প্রায় ৭ এর কাছাকাছি। তরল খাবার পান করাও খুব কঠিন হয়ে পড়েছে।",
+              "hi": "यह लगभग 7 के आसपास है। इससे तरल पदार्थ पीना बहुत कठिन हो गया है।",
+              "es": "Es alrededor de 7. Hace que sea muy difícil beber líquidos.",
+              "ar": "إنه حوالي 7. هذا يجعل من الصعب جداً شرب السوائل.",
+              "fr": "C'est environ 7. Cela rend très difficile de boire des liquides.",
+              "de": "Es ist etwa eine 7. Es macht es sehr schwer, Flüssigkeiten zu trinken."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "dd5",
+        "contextTitle": "Asking for Clarification of Medical Terms",
+        "lines": [
+          {
+            "speaker": "Doctor",
+            "textEn": "Your pharyngeal exam shows acute inflammation caused by a bacterial infection.",
+            "translations": {
+              "bn": "আপনার গলা পরীক্ষায় ব্যাকটেরিয়ার সংক্রমণের কারণে তীব্র প্রদাহ দেখা যাচ্ছে।",
+              "hi": "आपकी गले की जांच में जीवाणु संक्रमण के कारण सूजन दिखाई दे रही है।",
+              "es": "Su examen muestra una inflamación aguda causada por una infección bacteriana.",
+              "ar": "يظهر فحص الحلق وجود التهاب حاد ناتج عن عدوى بكتيرية.",
+              "fr": "Votre examen montre une inflammation aiguë causée par une infection bactérienne.",
+              "de": "Ihre Untersuchung zeigt eine akute Entzündung durch eine bakterielle Infektion."
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Could you please explain what acute inflammation means in simple English?",
+            "translations": {
+              "bn": "সহজ ইংরেজিতে 'একিউট ইনফ্লামেশন' বলতে কী বোঝায় তা কি একটু বুঝিয়ে বলবেন?",
+              "hi": "क्या आप सरल अंग्रेजी में समझा सकते हैं कि 'एक्यूट इंफ्लेमेशन' का क्या अर्थ है?",
+              "es": "¿Podría explicar qué significa inflamación aguda en un inglés sencillo?",
+              "ar": "هل يمكنك توضيح معنى 'الالتهاب الحاد' بلغة إنجليزية بسيطة؟",
+              "fr": "Pourriez-vous expliquer ce que signifie une inflammation aiguë en anglais simple?",
+              "de": "Könnten Sie bitte erklären, was eine akute Entzündung in einfachem Englisch bedeutet?"
+            }
+          },
+          {
+            "speaker": "Doctor",
+            "textEn": "It means your throat tissue is red and swollen, but it will heal with proper antibiotics.",
+            "translations": {
+              "bn": "এর অর্থ আপনার গলার টিস্যু লাল ও ফুলে গেছে, তবে সঠিক অ্যান্টিবায়োটিক খেলে সেরে যাবে।",
+              "hi": "इसका मतलब है कि आपके गले का ऊतक लाल और सूजा हुआ है, लेकिन एंटीबायोटिक दवाओं से ठीक हो जाएगा।",
+              "es": "Significa que el tejido de su garganta está rojo e inflamado, pero se curará con antibióticos.",
+              "ar": "هذا يعني أن أنسجة حلقك حمراء ومتورمة، لكنها ستشفى بالمضادات الحيوية المناسبة.",
+              "fr": "Cela signifie que le tissu de votre gorge est rouge et gonflé, mais cela guérira avec des antibiotiques.",
+              "de": "Es bedeutet, dass Ihr Halsgewebe rot und geschwollen ist, aber mit Antibiotika heilen wird."
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Thank you doctor, that is very clear now.",
+            "translations": {
+              "bn": "ধন্যবাদ ডাক্তার, এখন পরিষ্কার বুঝতে পেরেছি।",
+              "hi": "धन्यवाद डॉक्टर, अब यह बहुत स्पष्ट है।",
+              "es": "Gracias doctor, ahora está muy claro.",
+              "ar": "شكراً لك يا دكتور، هذا واضح جداً الآن.",
+              "fr": "Merci docteur, c'est très clair maintenant.",
+              "de": "Vielen Dank Herr Doktor, das ist jetzt sehr klar."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "dd6",
+        "contextTitle": "Prescription Dosage & Pharmacy Instructions",
+        "lines": [
+          {
+            "speaker": "Doctor",
+            "textEn": "I am prescribing an antibiotic tablet course for 7 days.",
+            "translations": {
+              "bn": "আমি ৭ দিনের জন্য অ্যান্টিবায়োটিক ট্যাবলেটের কোর্স দিচ্ছি।",
+              "hi": "मैं 7 दिनों के लिए एंटीबायोटिक गोली का कोर्स लिख रहा हूं।",
+              "es": "Le estoy recetando un tratamiento de comprimidos antibióticos por 7 días.",
+              "ar": "أنا أصف لك دورة أقراص مضاد حيوي لمدة 7 أيام.",
+              "fr": "Je vous prescris un traitement d'antibiotiques pendant 7 jours.",
+              "de": "Ich verschreibe Ihnen eine 7-tägige Antibiotika-Kur."
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "How many times a day should I take these tablets, and should I take them with meals?",
+            "translations": {
+              "bn": "দিনে কতবার এই ট্যাবলেটগুলো খাওয়া উচিত, এবং এগুলো কি খাবারের সাথে খাওয়া উচিত?",
+              "hi": "मुझे दिन में कितनी बार ये गोलियां लेनी चाहिए, और क्या मुझे इन्हें खाने के साथ लेना चाहिए?",
+              "es": "¿Cuántas veces al día debo tomar estos comprimidos y debo tomarlos con las comidas?",
+              "ar": "كم مرة في اليوم يجب أن آخذ هذه الأقراص، وهل يجب أن آخذها مع الوجبات؟",
+              "fr": "Combien de fois par jour dois-je prendre ces comprimés et dois-je les prendre avec les repas?",
+              "de": "Wie oft am Tag sollte ich diese Tabletten einnehmen, und sollte ich sie zu den Mahlzeiten einnehmen?"
+            }
+          },
+          {
+            "speaker": "Doctor",
+            "textEn": "Take one tablet twice daily after meals. Complete the entire 7-day course even if you feel better.",
+            "translations": {
+              "bn": "খাবারের পরে দিনে দুবার একটি করে ট্যাবলেট খাবেন। ভালো বোধ করলেও পুরো ৭ দিনের কোর্স শেষ করবেন।",
+              "hi": "खाने के बाद दिन में दो बार एक गोली लें। बेहतर महसूस होने पर भी पूरे 7 दिनों का कोर्स पूरा करें।",
+              "es": "Tome un comprimido dos veces al día después de las comidas. Complete el tratamiento de 7 días aunque se sienta mejor.",
+              "ar": "خذ قرصاً واحداً مرتين يومياً بعد الوجبات. أكمل الدورة الكاملة لمدة 7 أيام حتى لو شعرت بتحسن.",
+              "fr": "Prenez un comprimé deux fois par jour après les repas. Terminez tout le traitement de 7 jours même si vous vous sentez mieux.",
+              "de": "Nehmen Sie zweimal täglich eine Tablette nach den Mahlzeiten. Beenden Sie die gesamte 7-Tage-Kur, auch wenn Sie sich besser fühlen."
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "Understood. Where can I pick up this prescription?",
+            "translations": {
+              "bn": "বুঝতে পেরেছি। আমি কোথায় গিয়ে এই প্রেসক্রিপশনের ওষুধ নিতে পারি?",
+              "hi": "समझ गया। मैं यह प्रिस्क्रिप्शन कहाँ से ले सकता हूँ?",
+              "es": "Entendido. ¿Dónde puedo recoger esta receta?",
+              "ar": "فهمت. أين يمكنني استلام هذه الوصفة الطبية؟",
+              "fr": "Compris. Où puis-je chercher cette ordonnance?",
+              "de": "Verstanden. Wo kann ich dieses Rezept abholen?"
+            }
+          },
+          {
+            "speaker": "Doctor",
+            "textEn": "Hand this prescription paper to the pharmacy counter on the first floor.",
+            "translations": {
+              "bn": "প্রথম তলার ফার্মেসি কাউন্টারে এই প্রেসক্রিপশনের কাগজটি জমা দিন।",
+              "hi": "पहली मंजिल पर फार्मेसी काउंटर पर यह प्रिस्क्रिप्शन पेपर जमा करें।",
+              "es": "Entregue este papel de receta en el mostrador de la farmacia en el primer piso.",
+              "ar": "سلم ورقة الوصفة الطبية هذه إلى مكتب الصيدلية في الطابق الأول.",
+              "fr": "Donnez ce papier d'ordonnance au comptoir de la pharmacie au premier étage.",
+              "de": "Geben Sie diesen Rezeptschein am Apotheken-Schalter im ersten Stock ab."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "dd7",
+        "contextTitle": "Scheduling Follow-up Visit at Reception",
+        "lines": [
+          {
+            "speaker": "Patient",
+            "textEn": "Hello. The doctor asked me to schedule a follow-up visit in two weeks.",
+            "translations": {
+              "bn": "হ্যালো। ডাক্তার আমাকে দুই সপ্তাহের মধ্যে ফলো-আপ সাক্ষাতের সময় নির্ধারণ করতে বলেছেন।",
+              "hi": "नमस्ते। डॉक्टर ने मुझे दो सप्ताह में फॉलो-अप यात्रा का समय तय करने के लिए कहा है।",
+              "es": "Hola. El médico me pidió que programara una visita de seguimiento en dos semanas.",
+              "ar": "مرحباً. طلب مني الطبيب تحديد موعد زيارة متابعة خلال أسبوعين.",
+              "fr": "Bonjour. Le médecin m'a demandé de programmer une visite de suivi dans deux semaines.",
+              "de": "Hallo. Der Arzt hat mich gebeten, in zwei Wochen einen Kontrolltermin zu vereinbaren."
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Sure! How about Thursday the 24th at 11:00 AM?",
+            "translations": {
+              "bn": "অবশ্যই! ২৪ তারিখ বৃহস্পতিবার সকাল ১১টা কেমন হবে?",
+              "hi": "ज़रूर! गुरुवार 24 तारीख को सुबह 11:00 बजे कैसा रहेगा?",
+              "es": "¡Claro! ¿Qué tal el jueves 24 a las 11:00 AM?",
+              "ar": "بالتأكيد! ما رأيك في الخميس 24 في الساعة 11:00 صباحاً؟",
+              "fr": "Bien sûr! Que diriez-vous du jeudi 24 à 11h00?",
+              "de": "Sicher! Wie wäre es mit Donnerstag, dem 24. um 11:00 Uhr?"
+            }
+          },
+          {
+            "speaker": "Patient",
+            "textEn": "That time is perfect. Could I also get a doctor's note for my employer?",
+            "translations": {
+              "bn": "ওই সময়টি উপযুক্ত। আমি কি আমার অফিসের জন্য একটি ডাক্তারের সার্টিফিকেটও পেতে পারি?",
+              "hi": "वह समय सही है। क्या मुझे मेरे नियोक्ता के लिए डॉक्टर का पत्र भी मिल सकता है?",
+              "es": "Ese horario es perfecto. ¿Podría obtener también un justificante médico para mi empleador?",
+              "ar": "هذا الوقت ممتاز. هل يمكنني أيضاً الحصول على عذر طبي لرب العمل؟",
+              "fr": "Ce créneau est parfait. Puis-je également avoir un certificat médical pour mon employeur?",
+              "de": "Die Zeit ist perfekt. Könnte ich auch ein ärztliches Attest für meinen Arbeitgeber bekommen?"
+            }
+          },
+          {
+            "speaker": "Receptionist",
+            "textEn": "Here is your printed doctor's note and follow-up appointment slip. Get well soon!",
+            "translations": {
+              "bn": "এই নিন আপনার প্রিন্ট করা ডাক্তার সার্টিফিকেট এবং ফলো-আপ স্লিপ। দ্রুত সুস্থ হয়ে উঠুন!",
+              "hi": "यह आपकी मुद्रित डॉक्टर की पर्ची और फॉलो-अप अपॉइंटमेंट स्लिप है। जल्दी ठीक हो जाइए!",
+              "es": "Aquí está su justificante médico impreso y el comprobante de cita de seguimiento. ¡Que se mejore pronto!",
+              "ar": "إليك العذر الطبي المطبوع وقسيمة موعد المتابعة. أتمنى لك الشفاء العاجل!",
+              "fr": "Voici votre certificat médical imprimé et votre fiche de rendez-vous de suivi. Bon rétablissement!",
+              "de": "Hier sind Ihr ausgedrucktes Attest und der Kontrollterminzettel. Gute Besserung!"
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "dls1",
+        "instruction": "Practice saying your doctor's appointment booking request.",
+        "targetPhraseEn": "Good morning. I would like to schedule an appointment to see the doctor.",
+        "phoneticHint": "ɡʊd ˈmɔːr.nɪŋ aɪ wʊd laɪk tuː ˈskedʒ.uːl ən əˈpɔɪnt.mənt tuː siː ðə ˈdɑːk.tɚ",
+        "translations": {
+          "bn": "শুভ সকাল। আমি ডাক্তারের সাথে দেখা করার জন্য অ্যাপয়েন্টমেন্ট বুক করতে চাই।",
+          "hi": "शुभ प्रभात। मैं डॉक्टर से मिलने के लिए एक अपॉइंटमेंट लेना चाहता हूं।",
+          "es": "Buenos días. Me gustaría programar una cita para ver al médico.",
+          "ar": "صباح الخير. أود تحديد موعد لرؤية الطبيب.",
+          "fr": "Bonjour. Je voudrais prendre rendez-vous pour voir le médecin.",
+          "de": "Guten Morgen. Ich möchte bitte einen Termin vereinbaren, um den Arzt zu sehen."
+        }
+      },
+      {
+        "id": "dls2",
+        "instruction": "Practice stating your symptom duration clearly.",
+        "targetPhraseEn": "I have had a severe sore throat and fever for three days.",
+        "phoneticHint": "aɪ hæv hæd ə sɪˈvɪr sɔːr θroʊt ænd ˈfiː.vɚ fɔːr θriː naɪts",
+        "translations": {
+          "bn": "তিন দিন ধরে আমার খুব গলা ব্যথা ও জ্বর রয়েছে।",
+          "hi": "मुझे तीन दिनों से तेज गले में खराश और बुखार है।",
+          "es": "He tenido un dolor de garganta severo y fiebre durante tres días.",
+          "ar": "لدي التهاب شديد في الحلق وحمى منذ ثلاثة أيام.",
+          "fr": "J'ai un mal de gorge sévère et de la fièvre depuis trois jours.",
+          "de": "Ich habe seit drei Tagen starke Halsschmerzen und Fieber."
+        }
+      },
+      {
+        "id": "dls3",
+        "instruction": "Practice asking doctor for dosage frequency instructions.",
+        "targetPhraseEn": "How many times a day should I take this prescription medication?",
+        "phoneticHint": "haʊ ˈmen.i taɪmz ə deɪ ʃʊd aɪ teɪk ðɪs prɪˈskrɪp.ʃən ˌmed.əˈkeɪ.ʃən",
+        "translations": {
+          "bn": "দিনে কতবার আমার এই প্রেসক্রিপশনের ওষুধটি খাওয়া উচিত?",
+          "hi": "मुझे दिन में कितनी बार यह दवा लेनी चाहिए?",
+          "es": "¿Cuántas veces al día debo tomar este medicamento?",
+          "ar": "كم مرة في اليوم يجب أن آخذ هذا الدواء الوصفة؟",
+          "fr": "Combien de fois par jour dois-je prendre cette ordonnance?",
+          "de": "Wie oft am Tag sollte ich dieses Rezept einnehmen?"
+        }
+      },
+      {
+        "id": "dls4",
+        "instruction": "Practice describing dizziness and nausea.",
+        "targetPhraseEn": "I've been feeling dizzy and nauseous since yesterday morning.",
+        "phoneticHint": "aɪv bɪn ˈfiː.lɪŋ ˈdɪz.i ænd ˈnɑː.zi.əs sɪns ˈjes.tɚ.deɪ ˈmɔːr.nɪŋ",
+        "translations": {
+          "bn": "গতকাল সকাল থেকে আমার মাথা ঘোরাচ্ছে এবং বমি বমি ভাব হচ্ছে।",
+          "hi": "मुझे कल सुबह से चक्कर आ रहे हैं और मिचली महसूस हो रही है।",
+          "es": "Me he sentido mareado y con náuseas desde ayer por la mañana.",
+          "ar": "أشعر بالدوار والغثيان منذ صباح الأمس.",
+          "fr": "Je me sens étourdi et j'ai des nausées depuis hier matin.",
+          "de": "Ich fühle mich seit gestern Morgen schwindelig und übel."
+        }
+      },
+      {
+        "id": "dls5",
+        "instruction": "Practice asking doctor to clarify medical terms.",
+        "targetPhraseEn": "Could you please explain what that medical term means in plain English?",
+        "phoneticHint": "kʊd juː pliːz ɪkˈspleɪn wɑːt ðæt ˈmed.ɪ.kəl tɝːm miːnz ɪn pleɪn ˈɪŋ.ɡlɪʃ",
+        "translations": {
+          "bn": "সহজ ইংরেজিতে সেই চিকিৎসা শব্দটি একটু বুঝিয়ে বলবেন?",
+          "hi": "क्या आप सरल अंग्रेजी में बता सकते हैं कि उस चिकित्सा शब्द का क्या अर्थ है?",
+          "es": "¿Podría explicar qué significa ese término médico en inglés sencillo?",
+          "ar": "هل يمكنك توضيح معنى ذلك المصطلح الطبي بلغة إنجليزية بسيطة؟",
+          "fr": "Pourriez-vous expliquer ce que signifie ce mot médical en anglais simple?",
+          "de": "Könnten Sie bitte erklären, was dieses medizinische Wort in einfachem Englisch bedeutet?"
+        }
+      },
+      {
+        "id": "dls6",
+        "instruction": "Practice asking about food restrictions with pills.",
+        "targetPhraseEn": "Should I take these tablets before or after meals?",
+        "phoneticHint": "ʃʊd aɪ teɪk ðiːz ˈtæb.ləts bɪˈfɔːr ɔːr ˈæf.tɚ miːlz",
+        "translations": {
+          "bn": "আমার কি এই ট্যাবলেটগুলো খাবারের আগে নাকি পরে খাওয়া উচিত?",
+          "hi": "क्या मुझे ये गोलियां खाने से पहले या बाद में लेनी चाहिए?",
+          "es": "¿Debo tomar estos comprimidos antes o después de las comidas?",
+          "ar": "هل يجب أن آخذ هذه الأقراص قبل أم بعد الوجبات؟",
+          "fr": "Dois-je prendre ces comprimés avant ou après les repas?",
+          "de": "Soll ich diese Tabletten vor oder nach den Mahlzeiten einnehmen?"
+        }
+      },
+      {
+        "id": "dls7",
+        "instruction": "Practice stating drug allergy warnings.",
+        "targetPhraseEn": "I am allergic to penicillin and aspirin.",
+        "phoneticHint": "aɪ æm əˈlɝː.dʒɪk tuː ˌpen.əˈsɪl.ɪn ænd ˈæs.prɪn",
+        "translations": {
+          "bn": "আমার পেনিসিলিন এবং অ্যাসপিরিনে অ্যালার্জি আছে।",
+          "hi": "मुझे पेनिसिलिन और एस्पिरिन से एलर्जी है।",
+          "es": "Soy alérgico a la penicilina y a la aspirina.",
+          "ar": "لدي حساسية من البنسلين والأسبيرين.",
+          "fr": "Je suis allergique à la pénicilline et à l'aspirine.",
+          "de": "Ich bin allergisch gegen Penicillin und Aspirin."
+        }
+      },
+      {
+        "id": "dls8",
+        "instruction": "Practice requesting follow-up consultation timing.",
+        "targetPhraseEn": "When should I come back for a follow-up consultation?",
+        "phoneticHint": "wen ʃʊd aɪ kʌm bæk fɔːr ə ˈfɑː.loʊ.ʌp kɑːn.səlˈteɪ.ʃən",
+        "translations": {
+          "bn": "ফলো-আপ পরামর্শের জন্য আমার পুনরায় কখন আসা উচিত?",
+          "hi": "मुझे फॉलो-अप परामर्श के लिए वापस कब आना चाहिए?",
+          "es": "¿Cuándo debo volver para una consulta de seguimiento?",
+          "ar": "متى يجب أن أعود للاستشارة المتابعة؟",
+          "fr": "Quand devrais-je revenir pour une consultation de suivi?",
+          "de": "Wann sollte ich zu einer Nachuntersuchung wiederkommen?"
+        }
+      },
+      {
+        "id": "dls9",
+        "instruction": "Practice describing pain upon movement.",
+        "targetPhraseEn": "It hurts right here in my lower back when I bend down.",
+        "phoneticHint": "ɪt hɝːts raɪt hɪr ɪn maɪ ˈloʊ.ɚ bæk wen aɪ bend daʊn",
+        "translations": {
+          "bn": "যখন আমি নিচু হই তখন আমার পিঠের নিচের অংশে ঠিক এখানটায় ব্যথা করে।",
+          "hi": "जब मैं नीचे झुकता हूं तो मेरी निचली पीठ में ठीक यहां दर्द होता है।",
+          "es": "Me duele justo aquí en la parte baja de la espalda cuando me agacho.",
+          "ar": "يؤلمني تماماً هنا في أسفل ظهري عندما أنحني.",
+          "fr": "Ça fait mal juste ici dans le bas de mon dos quand je me penche.",
+          "de": "Es tut genau hier im unteren Rücken weh, wenn ich mich bücke."
+        }
+      },
+      {
+        "id": "dls10",
+        "instruction": "Practice asking for employer medical certificate note.",
+        "targetPhraseEn": "Could you please write a doctor's note for my employer?",
+        "phoneticHint": "kʊd juː pliːz raɪt ə ˈdɑːk.tɚz noʊt fɔːr maɪ emˈplɔɪ.ɚ",
+        "translations": {
+          "bn": "আমার অফিসের জন্য কি একটি ডাক্তারের সার্টিফিকেট লিখে দেবেন?",
+          "hi": "क्या आप कृपया मेरे नियोक्ता के लिए डॉक्टर का पत्र लिख सकते हैं?",
+          "es": "¿Podría escribir un justificante médico para mi empleador, por favor?",
+          "ar": "هل يمكنك كتابة عذر طبي لرب العمل من فضلك؟",
+          "fr": "Pourriez-vous écrire un certificat médical pour mon employeur, s'il vous plaît?",
+          "de": "Könnten Sie bitte ein ärztliches Attest für meinen Arbeitgeber schreiben?"
+        }
+      },
+      {
+        "id": "dls11",
+        "instruction": "Practice asking about pharmacy location.",
+        "targetPhraseEn": "Where is the nearest pharmacy to pick up my medication?",
+        "phoneticHint": "wer ɪz ðə ˈnɪr.ɪst ˈfɑːr.mə.si tuː pɪk ʌp maɪ ˌmed.əˈkeɪ.ʃən",
+        "translations": {
+          "bn": "আমার ওষুধ নেওয়ার নিকটতম ফার্মেসি কোথায় অবস্থিত?",
+          "hi": "मेरी दवा लेने के लिए निकटतम फार्मेसी कहाँ है?",
+          "es": "¿Dónde está la farmacia más cercana para recoger mi medicamento?",
+          "ar": "أين تقع أقرب صيدلية لاستلام دوائي؟",
+          "fr": "Où se trouve la pharmacie la plus proche pour chercher mes médicaments?",
+          "de": "Wo ist die nächste Apotheke, um meine Medikamente abzuholen?"
+        }
+      },
+      {
+        "id": "dls12",
+        "instruction": "Practice stating reception appointment check-in.",
+        "targetPhraseEn": "Hello, I have a 10:00 AM appointment under the name Rahman.",
+        "phoneticHint": "həˈloʊ aɪ hæv ə ten oʊ oʊ eɪ em əˈpɔɪnt.mənt ˈʌn.dɚ ðə neɪm ˈrɑː.mɑːn",
+        "translations": {
+          "bn": "হ্যালো, রহমান নামে সকাল ১০টায় আমার একটি অ্যাপয়েন্টমেন্ট আছে।",
+          "hi": "नमस्ते, रहमान के नाम से मेरा सुबह 10:00 बजे का अपॉइंटमेंट है।",
+          "es": "Hola, tengo una cita a las 10:00 AM a nombre de Rahman.",
+          "ar": "مرحباً، لدي موعد في الساعة 10:00 صباحاً باسم رحمان.",
+          "fr": "Bonjour, j'ai un rendez-vous à 10h00 au nom de Rahman.",
+          "de": "Hallo, ich habe einen Termin um 10:00 Uhr auf den Namen Rahman."
+        }
+      },
+      {
+        "id": "dls13",
+        "instruction": "Practice asking if doctor should be notified of side effects.",
+        "targetPhraseEn": "Are there any side effects I should watch out for?",
+        "phoneticHint": "ɑːr ðer ˈen.i saɪd ɪˈfekts aɪ ʃʊd wɑːtʃ aʊt fɔːr",
+        "translations": {
+          "bn": "এমন কোনো পার্শ্বপ্রতিক্রিয়া আছে কি যার দিকে আমার খেয়াল রাখা উচিত?",
+          "hi": "क्या कोई दुष्प्रभाव हैं जिनका मुझे ध्यान रखना चाहिए?",
+          "es": "¿Hay algún efecto secundario al que deba estar atento?",
+          "ar": "هل هناك أي آثار جانبية يجب أن أنتبه إليها؟",
+          "fr": "Y a-t-il des effets secondaires auxquels je devrais faire attention?",
+          "de": "Gibt es Nebenwirkungen, auf die ich achten sollte?"
+        }
+      },
+      {
+        "id": "dls14",
+        "instruction": "Practice asking doctor to write down dosage instructions.",
+        "targetPhraseEn": "Could you please write down the dosage instructions clearly?",
+        "phoneticHint": "kʊd juː pliːz raɪt daʊn ðə ˈdoʊ.sɪdʒ ɪnˈstrʌk.ʃənz ˈklɪr.li",
+        "translations": {
+          "bn": "আমার জন্য সেবনমাত্রার নির্দেশাবলী কি স্পষ্টভাবে লিখে দেবেন?",
+          "hi": "क्या आप कृपया मेरे लिए खुराक के निर्देश स्पष्ट रूप से लिख सकते हैं?",
+          "es": "¿Podría escribir las instrucciones de dosificación claramente, por favor?",
+          "ar": "هل يمكنك كتابة تعليمات الجرعة بوضوح من فضلك؟",
+          "fr": "Pourriez-vous écrire clairement les instructions de dosage, s'il vous plaît?",
+          "de": "Könnten Sie die Dosierungsanweisungen bitte deutlich aufschreiben?"
+        }
+      },
+      {
+        "id": "dls15",
+        "instruction": "Practice asking if health insurance covers lab tests.",
+        "targetPhraseEn": "Does my health insurance plan cover this blood test?",
+        "phoneticHint": "dʌz maɪ helθ ɪnˈʃʊr.əns plæn ˈkʌv.ɚ ðɪs blʌd test",
+        "translations": {
+          "bn": "আমার স্বাস্থ্য বীমা প্ল্যান কি এই রক্ত পরীক্ষা কভার করে?",
+          "hi": "क्या मेरा स्वास्थ्य बीमा प्लान इस रक्त परीक्षण को कवर करता है?",
+          "es": "¿Mi plan de seguro médico cubre esta prueba de sangre?",
+          "ar": "هل يغطي خطة تأميني الصحي فحص الدم هذا؟",
+          "fr": "Mon assurance maladie couvre-t-elle cette analyse de sang?",
+          "de": "Deckt meine Krankenversicherung diesen Bluttest ab?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "dmcq1",
+        "prompt": "What is the polite way to ask for a doctor's appointment over the telephone?",
+        "options": [
+          "Put doctor on phone right now!",
+          "Good morning. I would like to schedule an appointment with Dr. Smith, please.",
+          "Where is doctor room?",
+          "I come to clinic without calling."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'I would like to schedule an appointment with Dr. [Name], please' is standard polite phrasing."
+      },
+      {
+        "id": "dmcq2",
+        "prompt": "What does a 'prescription' mean at a medical clinic?",
+        "options": [
+          "An official doctor's written note authorizing medicine from a pharmacy",
+          "A receipt for paying clinic parking",
+          "A medical degree hanging on the wall",
+          "An advertisement for vitamin juice"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A prescription authorizes a pharmacist to dispense specific medication."
+      },
+      {
+        "id": "dmcq3",
+        "prompt": "How do you explain how long you have experienced a cough?",
+        "options": [
+          "I've had a cough for three days.",
+          "Cough is very long time ago.",
+          "My throat makes noise.",
+          "I cough every minute forever."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Use 'I've had [symptom] for [duration]' to express illness timeline."
+      },
+      {
+        "id": "dmcq4",
+        "prompt": "What should you say if you did not understand a complex medical term?",
+        "options": [
+          "Could you please explain what that medical term means in simpler English?",
+          "You use wrong big words.",
+          "I am doctor too.",
+          "Don't speak medicine to me."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Politely ask the physician to explain the term in plain English."
+      },
+      {
+        "id": "dmcq5",
+        "prompt": "What does 'dosage' refer to on a medicine label?",
+        "options": [
+          "The specified amount and frequency of medicine to take",
+          "The price tag of the pill bottle",
+          "The doctor's home address",
+          "The flavor of the syrup"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Dosage specifies how much medicine to take and how often."
+      },
+      {
+        "id": "dmcq6",
+        "prompt": "What is a 'follow-up' consultation?",
+        "options": [
+          "A subsequent clinic visit to check progress after medical treatment",
+          "The first time you meet a receptionist",
+          "A phone call from an insurance company",
+          "An emergency ambulance ride"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A follow-up visit evaluates healing or treatment progress."
+      },
+      {
+        "id": "dmcq7",
+        "prompt": "How do you state a drug allergy to a doctor?",
+        "options": [
+          "I am allergic to penicillin and aspirin.",
+          "Penicillin makes my stomach happy.",
+          "I eat all pills with water.",
+          "Drugs are bad."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I am allergic to [Substance]' alerts healthcare staff to dangerous drug reactions."
+      },
+      {
+        "id": "dmcq8",
+        "prompt": "What should you ask to clarify whether to take tablets with food?",
+        "options": [
+          "Should I take these pills before or after meals?",
+          "Can I eat dinner at midnight?",
+          "Do you like pills with breakfast?",
+          "Where is food restaurant?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Should I take these pills before or after meals?' clarifies dietary instructions."
+      },
+      {
+        "id": "dmcq9",
+        "prompt": "What is 'dizziness'?",
+        "options": [
+          "Feeling lightheaded, unsteady, or losing balance",
+          "A severe sharp pain in the knee",
+          "A high body fever temperature",
+          "A skin rash on arms"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Dizziness describes lightheadedness or feeling unsteady."
+      },
+      {
+        "id": "dmcq10",
+        "prompt": "What document shows your past illnesses and health background?",
+        "options": [
+          "Medical history form",
+          "Driver license",
+          "Electric bill receipt",
+          "Library card"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A medical history form records past illnesses, surgeries, and allergies."
+      },
+      {
+        "id": "dmcq11",
+        "prompt": "What should you request if you need absence proof for your employer?",
+        "options": [
+          "A doctor's note for my employer",
+          "A medical dictionary",
+          "A hospital parking ticket",
+          "A pharmacy business card"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A 'doctor's note' serves as official medical leave documentation for work."
+      },
+      {
+        "id": "dmcq12",
+        "prompt": "What is 'nausea'?",
+        "options": [
+          "A feeling of stomach sickness with inclination to vomit",
+          "A sharp pain in the elbow",
+          "Feeling cold shivering",
+          "A dry skin rash"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Nausea describes feeling stomach sick or wanting to vomit."
+      },
+      {
+        "id": "dmcq13",
+        "prompt": "How do you indicate specific pain location during examination?",
+        "options": [
+          "It hurts right here when I press down.",
+          "Pain is everywhere in sky.",
+          "My body is broken.",
+          "Touch nowhere."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'It hurts right here when [Action]' points out exact pain locations."
+      },
+      {
+        "id": "dmcq14",
+        "prompt": "What is a 'side effect' of medication?",
+        "options": [
+          "A secondary effect like drowsiness besides intended healing",
+          "The main price discount on pills",
+          "The expire date on bottle",
+          "The pharmacy location address"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Side effects are secondary drug reactions such as drowsiness or dry mouth."
+      },
+      {
+        "id": "dmcq15",
+        "prompt": "What is a medical 'specialist'?",
+        "options": [
+          "A doctor focused on a specific branch of medicine like cardiology",
+          "A pharmacy cashier",
+          "A medical student in school",
+          "A hospital security guard"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Specialists focus on specific body systems or diseases."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "dfib1",
+        "sentenceWithBlank": "I have an appointment at 10:00 AM ___ the name Rahman.",
+        "options": [
+          "under",
+          "by",
+          "for",
+          "with"
+        ],
+        "correctAnswer": "under",
+        "explanation": "The idiom for medical appointment check-in is 'under the name of [Patient]'."
+      },
+      {
+        "id": "dfib2",
+        "sentenceWithBlank": "I have had a sore throat ___ three days.",
+        "options": [
+          "for",
+          "since",
+          "at",
+          "during"
+        ],
+        "correctAnswer": "for",
+        "explanation": "Use 'for' with time duration phrases (e.g. 'for three days')."
+      },
+      {
+        "id": "dfib3",
+        "sentenceWithBlank": "I have been feeling dizzy ___ yesterday morning.",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "at"
+        ],
+        "correctAnswer": "since",
+        "explanation": "Use 'since' with a specific starting point in time."
+      },
+      {
+        "id": "dfib4",
+        "sentenceWithBlank": "It hurts when I ___ food.",
+        "options": [
+          "swallow",
+          "bite",
+          "drink",
+          "taste"
+        ],
+        "correctAnswer": "swallow",
+        "explanation": "'Swallow' describes passing food down the throat."
+      },
+      {
+        "id": "dfib5",
+        "sentenceWithBlank": "How many times a day should I take this ___?",
+        "options": [
+          "medication",
+          "disease",
+          "symptom",
+          "fever"
+        ],
+        "correctAnswer": "medication",
+        "explanation": "'Medication' is the general term for prescribed drugs."
+      },
+      {
+        "id": "dfib6",
+        "sentenceWithBlank": "Should I take these tablets before or after ___?",
+        "options": [
+          "meals",
+          "sleep",
+          "walk",
+          "water"
+        ],
+        "correctAnswer": "meals",
+        "explanation": "'Before or after meals' is standard dietary instruction timing."
+      },
+      {
+        "id": "dfib7",
+        "sentenceWithBlank": "The doctor wrote a ___ for antibiotic pills.",
+        "options": [
+          "prescription",
+          "receipt",
+          "form",
+          "ticket"
+        ],
+        "correctAnswer": "prescription",
+        "explanation": "A 'prescription' authorizes pharmacy drug dispensing."
+      },
+      {
+        "id": "dfib8",
+        "sentenceWithBlank": "I am ___ to penicillin and aspirin.",
+        "options": [
+          "allergic",
+          "sick",
+          "hurt",
+          "painful"
+        ],
+        "correctAnswer": "allergic",
+        "explanation": "'Allergic to' indicates immune hypersensitivity to drugs."
+      },
+      {
+        "id": "dfib9",
+        "sentenceWithBlank": "When should I come back for a ___ visit?",
+        "options": [
+          "follow-up",
+          "next",
+          "after",
+          "again"
+        ],
+        "correctAnswer": "follow-up",
+        "explanation": "'Follow-up' describes subsequent evaluation visits."
+      },
+      {
+        "id": "dfib10",
+        "sentenceWithBlank": "Could you please explain what that medical term ___?",
+        "options": [
+          "means",
+          "says",
+          "tells",
+          "shows"
+        ],
+        "correctAnswer": "means",
+        "explanation": "'What [term] means' asks for vocabulary definition."
+      },
+      {
+        "id": "dfib11",
+        "sentenceWithBlank": "Drowsiness is a common side ___ of antihistamine pills.",
+        "options": [
+          "effect",
+          "result",
+          "cause",
+          "point"
+        ],
+        "correctAnswer": "effect",
+        "explanation": "'Side effect' is the fixed phrase for secondary drug reactions."
+      },
+      {
+        "id": "dfib12",
+        "sentenceWithBlank": "Please fill out the new patient registration ___.",
+        "options": [
+          "form",
+          "ticket",
+          "card",
+          "paper"
+        ],
+        "correctAnswer": "form",
+        "explanation": "'Registration form' is official intake paperwork."
+      },
+      {
+        "id": "dfib13",
+        "sentenceWithBlank": "The nurse checked my blood ___ and temperature.",
+        "options": [
+          "pressure",
+          "water",
+          "flow",
+          "count"
+        ],
+        "correctAnswer": "pressure",
+        "explanation": "'Blood pressure' is a fundamental vital health metric."
+      },
+      {
+        "id": "dfib14",
+        "sentenceWithBlank": "I need a doctor's ___ for my employer to excuse my absence.",
+        "options": [
+          "note",
+          "letter",
+          "card",
+          "bill"
+        ],
+        "correctAnswer": "note",
+        "explanation": "A 'doctor's note' serves as official medical work excuse."
+      },
+      {
+        "id": "dfib15",
+        "sentenceWithBlank": "Collect your prescribed tablets at the local ___.",
+        "options": [
+          "pharmacy",
+          "clinic",
+          "office",
+          "desk"
+        ],
+        "correctAnswer": "pharmacy",
+        "explanation": "A 'pharmacy' is where prescriptions are filled."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "das1",
+        "prompt": "Arrange the tokens to state symptom duration to doctor:",
+        "scrambledTokens": [
+          "had",
+          "I",
+          "throat",
+          "three",
+          "have",
+          "sore",
+          "for",
+          "days."
+        ],
+        "correctSentence": "I have had sore throat for three days.",
+        "explanation": "Subject (I) + auxiliary (have had) + object (sore throat) + duration (for three days)."
+      },
+      {
+        "id": "das2",
+        "prompt": "Arrange the tokens to ask about medication dosage frequency:",
+        "scrambledTokens": [
+          "take",
+          "should",
+          "often",
+          "How",
+          "this",
+          "medicine?",
+          "I"
+        ],
+        "correctSentence": "How often should I take this medicine?",
+        "explanation": "Question phrase (How often) + modal (should) + subject (I) + verb (take) + object (this medicine)."
+      },
+      {
+        "id": "das3",
+        "prompt": "Arrange the tokens to check in at reception:",
+        "scrambledTokens": [
+          "appointment",
+          "name",
+          "an",
+          "under",
+          "have",
+          "Rahman.",
+          "I",
+          "the"
+        ],
+        "correctSentence": "I have an appointment under the name Rahman.",
+        "explanation": "Subject + verb + object + prepositional phrase."
+      },
+      {
+        "id": "das4",
+        "prompt": "Arrange the tokens to explain pain location when swallowing:",
+        "scrambledTokens": [
+          "swallow.",
+          "hurts",
+          "I",
+          "It",
+          "when"
+        ],
+        "correctSentence": "It hurts when I swallow.",
+        "explanation": "Subject (It) + verb (hurts) + clause (when I swallow)."
+      },
+      {
+        "id": "das5",
+        "prompt": "Arrange the tokens to ask doctor to explain medical terms:",
+        "scrambledTokens": [
+          "term",
+          "Could",
+          "means?",
+          "what",
+          "explain",
+          "that",
+          "you"
+        ],
+        "correctSentence": "Could you explain what that term means?",
+        "explanation": "Modal + subject + verb + noun clause."
+      },
+      {
+        "id": "das6",
+        "prompt": "Arrange the tokens to ask if pills should be taken with meals:",
+        "scrambledTokens": [
+          "I",
+          "take",
+          "these",
+          "after",
+          "pills",
+          "Should",
+          "meals?"
+        ],
+        "correctSentence": "Should I take these pills after meals?",
+        "explanation": "Modal + subject + verb + object + phrase."
+      },
+      {
+        "id": "das7",
+        "prompt": "Arrange the tokens to state drug allergy history:",
+        "scrambledTokens": [
+          "allergic",
+          "am",
+          "penicillin.",
+          "to",
+          "I"
+        ],
+        "correctSentence": "I am allergic to penicillin.",
+        "explanation": "Subject + verb + adjective + prepositional phrase."
+      },
+      {
+        "id": "das8",
+        "prompt": "Arrange the tokens to ask about follow-up visit timing:",
+        "scrambledTokens": [
+          "come",
+          "back?",
+          "I",
+          "When",
+          "should"
+        ],
+        "correctSentence": "When should I come back?",
+        "explanation": "Question word + modal + subject + phrasal verb."
+      },
+      {
+        "id": "das9",
+        "prompt": "Arrange the tokens to report dizzy feeling:",
+        "scrambledTokens": [
+          "feeling",
+          "dizzy",
+          "been",
+          "I",
+          "yesterday.",
+          "have",
+          "since"
+        ],
+        "correctSentence": "I have been feeling dizzy since yesterday.",
+        "explanation": "Subject + verb + participle + adjective + time phrase."
+      },
+      {
+        "id": "das10",
+        "prompt": "Arrange the tokens to request a doctor's work note:",
+        "scrambledTokens": [
+          "doctor's",
+          "give",
+          "note?",
+          "a",
+          "you",
+          "Could",
+          "me"
+        ],
+        "correctSentence": "Could you give me a doctor's note?",
+        "explanation": "Modal + subject + verb + indirect object + direct object."
+      },
+      {
+        "id": "das11",
+        "prompt": "Arrange the tokens to ask about medication side effects:",
+        "scrambledTokens": [
+          "effects?",
+          "side",
+          "any",
+          "Are",
+          "there"
+        ],
+        "correctSentence": "Are there any side effects?",
+        "explanation": "Verb + expletive + quantifier + noun phrase."
+      },
+      {
+        "id": "das12",
+        "prompt": "Arrange the tokens to ask for pharmacy directions:",
+        "scrambledTokens": [
+          "is",
+          "the",
+          "Where",
+          "nearest",
+          "pharmacy?"
+        ],
+        "correctSentence": "Where is the nearest pharmacy?",
+        "explanation": "Question word + verb + subject phrase."
+      },
+      {
+        "id": "das13",
+        "prompt": "Arrange the tokens to state sharp back pain:",
+        "scrambledTokens": [
+          "pain",
+          "back.",
+          "have",
+          "in",
+          "my",
+          "I",
+          "a"
+        ],
+        "correctSentence": "I have a pain in my back.",
+        "explanation": "Subject + verb + object + prepositional phrase."
+      },
+      {
+        "id": "das14",
+        "prompt": "Arrange the tokens to ask doctor to write down dosage:",
+        "scrambledTokens": [
+          "write",
+          "down",
+          "dosage?",
+          "Could",
+          "the",
+          "you"
+        ],
+        "correctSentence": "Could you write down the dosage?",
+        "explanation": "Modal + subject + phrasal verb + object."
+      },
+      {
+        "id": "das15",
+        "prompt": "Arrange the tokens to ask if insurance covers blood tests:",
+        "scrambledTokens": [
+          "insurance",
+          "Does",
+          "my",
+          "test?",
+          "cover",
+          "this"
+        ],
+        "correctSentence": "Does my insurance cover this test?",
+        "explanation": "Auxiliary + subject + verb + object."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "drlr1",
+        "situationPrompt": "The doctor asks: 'What symptoms have you been experiencing recently?'",
+        "partnerStatement": "What symptoms have you been experiencing recently?",
+        "responseOptions": [
+          "I've had a severe sore throat, fever, and dry cough for three days.",
+          "I am feeling happy today.",
+          "I like medicine.",
+          "No symptoms here."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your symptoms, severity, and duration clearly."
+      },
+      {
+        "id": "drlr2",
+        "situationPrompt": "The receptionist asks: 'Do you have an appointment with us today?'",
+        "partnerStatement": "Do you have an appointment with us today?",
+        "responseOptions": [
+          "Yes, I have an appointment at 10:00 AM under the name Rahman.",
+          "I am walking in room.",
+          "No doctor here.",
+          "Where is food?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Confirm your booking time and name at check-in."
+      },
+      {
+        "id": "drlr3",
+        "situationPrompt": "The doctor uses a complex term you don't understand.",
+        "partnerStatement": "Your test shows acute pharyngeal inflammation.",
+        "responseOptions": [
+          "Could you please explain what that medical term means in simpler English?",
+          "You use bad words.",
+          "I don't speak English.",
+          "Give me food."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask the doctor to explain medical terms in plain English."
+      },
+      {
+        "id": "drlr4",
+        "situationPrompt": "The physician prescribes a new antibiotic pill course.",
+        "partnerStatement": "Here is your prescription for the antibiotic tablets.",
+        "responseOptions": [
+          "Thank you! How many times a day should I take these tablets?",
+          "I throw pills away.",
+          "Give me liquid candy.",
+          "No prescription."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about dosage frequency and timing."
+      },
+      {
+        "id": "drlr5",
+        "situationPrompt": "The doctor asks if you have any drug allergies.",
+        "partnerStatement": "Do you have any known allergies to prescription medications?",
+        "responseOptions": [
+          "Yes doctor, I am allergic to penicillin and aspirin.",
+          "I am allergic to homework.",
+          "No allergies anywhere.",
+          "Pills taste bad."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inform healthcare providers about specific drug allergies."
+      },
+      {
+        "id": "drlr6",
+        "situationPrompt": "You need official proof of your medical visit for work.",
+        "partnerStatement": "Is there anything else I can do for you before you leave?",
+        "responseOptions": [
+          "Could you please write a doctor's note for my employer?",
+          "Give me money note.",
+          "Call my boss.",
+          "I don't work."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request an official 'doctor's note' for work absence."
+      },
+      {
+        "id": "drlr7",
+        "situationPrompt": "The physician examines your back and presses down.",
+        "partnerStatement": "Does it hurt when I press on your lower back?",
+        "responseOptions": [
+          "Yes doctor, it hurts right there when you press down.",
+          "No pain in universe.",
+          "Don't touch me.",
+          "Back is fine."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Confirm specific pain location during exam."
+      },
+      {
+        "id": "drlr8",
+        "situationPrompt": "You want to know when to see the doctor again.",
+        "partnerStatement": "Take these pills for seven days.",
+        "responseOptions": [
+          "Understood! When should I come back for a follow-up visit?",
+          "I come back next year.",
+          "No more visits.",
+          "Where is door?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask when to schedule your follow-up check-up."
+      },
+      {
+        "id": "drlr9",
+        "situationPrompt": "You need directions to buy your prescription medicine.",
+        "partnerStatement": "You can pick up your medicine at any retail pharmacy.",
+        "responseOptions": [
+          "Where is the nearest pharmacy located to pick up my prescription?",
+          "Sell me pills here.",
+          "I don't need pharmacy.",
+          "Where is supermarket?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask for nearest pharmacy location."
+      },
+      {
+        "id": "drlr10",
+        "situationPrompt": "The doctor asks how long your migraine has lasted.",
+        "partnerStatement": "How long have you had this continuous headache?",
+        "responseOptions": [
+          "I've had a constant headache for two days, doctor.",
+          "Headache is long.",
+          "I don't know time.",
+          "Head hurts forever."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State duration clearly using 'I've had [symptom] for [time]'."
+      },
+      {
+        "id": "drlr11",
+        "situationPrompt": "You want to confirm if tablets should be taken with food.",
+        "partnerStatement": "Take one tablet twice a day.",
+        "responseOptions": [
+          "Should I take these tablets before or after meals?",
+          "Can I take pills with soda?",
+          "I eat pills only.",
+          "Food is good."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire whether to take medicine with meals or empty stomach."
+      },
+      {
+        "id": "drlr12",
+        "situationPrompt": "You feel dizzy when getting up.",
+        "partnerStatement": "Are you experiencing any other sensations besides fever?",
+        "responseOptions": [
+          "Yes doctor, I've been feeling dizzy and lightheaded since yesterday.",
+          "I feel like flying.",
+          "Dizzy is fun.",
+          "No other feeling."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Report dizziness and lightheadedness symptoms."
+      },
+      {
+        "id": "drlr13",
+        "situationPrompt": "The receptionist asks for your insurance details.",
+        "partnerStatement": "May I please see your health insurance card?",
+        "responseOptions": [
+          "Here is my insurance card. Does it cover this blood test?",
+          "Insurance is secret.",
+          "I have no paper.",
+          "Take my photo."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Present your insurance card and ask about test coverage."
+      },
+      {
+        "id": "drlr14",
+        "situationPrompt": "You want written instructions for taking pills.",
+        "partnerStatement": "Remember to take your medicine as directed.",
+        "responseOptions": [
+          "Could you please write down the dosage instructions for me?",
+          "I forget everything.",
+          "Write book for me.",
+          "No instructions needed."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask doctor to write down dosage instructions."
+      },
+      {
+        "id": "drlr15",
+        "situationPrompt": "The doctor speaks too quickly during consultation.",
+        "partnerStatement": "You must take the antibiotic twice daily after meals...",
+        "responseOptions": [
+          "Could you please repeat that a bit more slowly? I didn't catch all of it.",
+          "You talk fast!",
+          "Stop talking.",
+          "I don't listen."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask the doctor to repeat instructions more slowly."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "dmc1",
+        "incorrectPhrase": "❌ I am sick throat since 3 days.",
+        "naturalPhrase": "✅ I have had a sore throat for three days.",
+        "explanation": "Use 'I have had + [symptom] + for + [duration]' to describe illness timeframe."
+      },
+      {
+        "id": "dmc2",
+        "incorrectPhrase": "❌ Doctor give me pills now.",
+        "naturalPhrase": "✅ Could you please write a prescription for my symptoms, doctor?",
+        "explanation": "Frame doctor requests politely using 'Could you please...'"
+      },
+      {
+        "id": "dmc3",
+        "incorrectPhrase": "❌ Head is paining very hard.",
+        "naturalPhrase": "✅ I have a severe throbbing headache.",
+        "explanation": "'Paining' is unnatural in native medical English. Use 'I have a headache' or 'It hurts'."
+      },
+      {
+        "id": "dmc4",
+        "incorrectPhrase": "❌ I have booking to see doctor.",
+        "naturalPhrase": "✅ I have a doctor's appointment at 10:00 AM.",
+        "explanation": "Use 'appointment' rather than 'booking' for medical clinic visits."
+      },
+      {
+        "id": "dmc5",
+        "incorrectPhrase": "❌ How many pills I eat per day?",
+        "naturalPhrase": "✅ How many times a day should I take this medication?",
+        "explanation": "Say 'take medication' rather than 'eat pills'."
+      },
+      {
+        "id": "dmc6",
+        "incorrectPhrase": "❌ I make dizzy feeling.",
+        "naturalPhrase": "✅ I've been feeling dizzy since yesterday.",
+        "explanation": "Use 'feeling dizzy' to describe lightheaded sensations."
+      },
+      {
+        "id": "dmc7",
+        "incorrectPhrase": "❌ You talk big medical words I don't know.",
+        "naturalPhrase": "✅ Could you please explain that medical term in simple English?",
+        "explanation": "Politely request simpler explanations using 'explain in plain English'."
+      },
+      {
+        "id": "dmc8",
+        "incorrectPhrase": "❌ When I come again to doctor?",
+        "naturalPhrase": "✅ When should I come back for a follow-up visit?",
+        "explanation": "'Follow-up visit' is the proper phrase for subsequent appointments."
+      },
+      {
+        "id": "dmc9",
+        "incorrectPhrase": "❌ Penicillin makes me bad body.",
+        "naturalPhrase": "✅ I am allergic to penicillin.",
+        "explanation": "Use 'allergic to [drug]' to report adverse drug reactions."
+      },
+      {
+        "id": "dmc10",
+        "incorrectPhrase": "❌ Give paper for my boss work.",
+        "naturalPhrase": "✅ Could I get a doctor's note for my employer, please?",
+        "explanation": "The official term is a 'doctor's note' or 'medical certificate'."
+      },
+      {
+        "id": "dmc11",
+        "incorrectPhrase": "❌ Swallow pills before food or after food?",
+        "naturalPhrase": "✅ Should I take these pills before or after meals?",
+        "explanation": "Use 'take pills before or after meals' for dietary instructions."
+      },
+      {
+        "id": "dmc12",
+        "incorrectPhrase": "❌ My tummy makes nausea.",
+        "naturalPhrase": "✅ I am feeling nauseous and sick to my stomach.",
+        "explanation": "Use 'feeling nauseous' to describe stomach illness."
+      },
+      {
+        "id": "dmc13",
+        "incorrectPhrase": "❌ Where drug shop to buy pills?",
+        "naturalPhrase": "✅ Where is the nearest pharmacy located?",
+        "explanation": "The proper English word for medicinal drugstore is 'pharmacy'."
+      },
+      {
+        "id": "dmc14",
+        "incorrectPhrase": "❌ Back hurts very strong.",
+        "naturalPhrase": "✅ I have a sharp pain in my lower back.",
+        "explanation": "Describe pain quality ('sharp', 'dull') and location ('lower back')."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "State appointment details using 'I have an appointment at [Time] under the name [Name]'",
+        "Describe symptom duration using 'I've had [symptom] for [duration]'",
+        "Indicate pain clearly: 'It hurts right here when I [action]'",
+        "Clarify medication instructions: 'How many times a day should I take this?'",
+        "Ask for plain English explanations: 'Could you explain what that medical term means?'"
+      ],
+      "essentialVocabularyRecap": [
+        "Appointment",
+        "Symptom",
+        "Prescription",
+        "Dosage",
+        "Fever",
+        "Cough",
+        "Headache",
+        "Dizziness",
+        "Nausea",
+        "Pharmacy",
+        "Follow-up",
+        "Medical History",
+        "Allergy",
+        "Sore Throat",
+        "Side Effect"
+      ],
+      "topExpressionsRecap": [
+        "I'd like to make an appointment to see the doctor, please.",
+        "I've had a sore throat and fever for three days.",
+        "It hurts right here when I press down.",
+        "How many times a day should I take this medication?",
+        "Could you please explain that medical term in simpler English?",
+        "When should I come back for a follow-up visit?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Doctor's Office Final Mastery Test",
+      "description": "Demonstrate complete English communication fluency in doctor visits and medical appointments.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_d1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are at the clinic describing your symptoms to the physician.",
+          "partnerStatement": "Doctor: 'What symptoms have you been experiencing?'",
+          "prompt": "State that you have had a sore throat and fever for three days.",
+          "expectedAnswer": "I have had a sore throat and fever for three days.",
+          "acceptedVariants": [
+            "I have had a sore throat and fever for three days",
+            "I've had a sore throat and fever for three days",
+            "I have had sore throat and fever for three days"
+          ],
+          "requiredKeywords": [
+            "sore throat",
+            "fever",
+            "three days"
+          ],
+          "explanation": "Use 'I've had [symptom] for [duration]'.",
+          "nativeHint": {
+            "bn": "তিন দিন ধরে আপনার গলা ব্যথা ও জ্বর আছে বলুন।",
+            "hi": "कहें कि आपको तीन दिनों से गले में खराश और बुखार है।",
+            "es": "Diga que ha tenido dolor de garganta y fiebre durante tres días.",
+            "ar": "اذكر أن لديك التهاباً في الحلق وحمى منذ ثلاثة أيام.",
+            "fr": "Dites que vous avez mal à la gorge et de la fièvre depuis trois jours.",
+            "de": "Sagen Sie, dass Sie seit drei Tagen Halsschmerzen und Fieber haben."
+          }
+        },
+        {
+          "id": "fmt_d2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The doctor gives you a new prescription.",
+          "partnerStatement": "Doctor: 'Here is your prescription for tablets.'",
+          "prompt": "Ask how many times a day you should take the medication.",
+          "expectedAnswer": "How many times a day should I take this medication?",
+          "acceptedVariants": [
+            "How many times a day should I take this medication",
+            "How many times a day should I take these tablets",
+            "How often should I take this medicine"
+          ],
+          "requiredKeywords": [
+            "times a day",
+            "take"
+          ],
+          "explanation": "Ask 'How many times a day should I take this medication?'.",
+          "nativeHint": {
+            "bn": "দিনে কতবার এই ওষুধটি খাওয়া উচিত জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि दिन में कितनी बार दवा लेनी चाहिए।",
+            "es": "Pregunte cuántas veces al día debe tomar el medicamento.",
+            "ar": "اسأل كم مرة في اليوم يجب أن تأخذ الدواء.",
+            "fr": "Demandez combien de fois par jour vous devez prendre le médicament.",
+            "de": "Fragen Sie, wie oft am Tag Sie das Medikament einnehmen sollten."
+          }
+        },
+        {
+          "id": "fmt_d3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You check in at the clinic reception desk.",
+          "partnerStatement": "Receptionist: 'Welcome to City Medical Center. How can I help you?'",
+          "prompt": "State that you have a 10:00 AM appointment under the name 'Rahman'.",
+          "expectedAnswer": "I have an appointment at 10:00 AM under the name Rahman.",
+          "acceptedVariants": [
+            "I have an appointment at 10:00 AM under the name Rahman",
+            "I have a 10:00 AM appointment under the name Rahman",
+            "I have an appointment under the name Rahman at 10:00 AM"
+          ],
+          "requiredKeywords": [
+            "appointment",
+            "Rahman"
+          ],
+          "explanation": "Use 'appointment at [time] under the name [name]'.",
+          "nativeHint": {
+            "bn": "রহমান নামে সকাল ১০টায় অ্যাপয়েন্টমেন্ট আছে বলুন।",
+            "hi": "कहें कि रहमान के नाम से सुबह 10:00 बजे का अपॉइंटमेंट है।",
+            "es": "Diga que tiene una cita a las 10:00 AM a nombre de Rahman.",
+            "ar": "اذكر أن لديك موعداً في الساعة 10:00 صباحاً باسم رحمان.",
+            "fr": "Dites que vous avez un rendez-vous à 10h00 au nom de Rahman.",
+            "de": "Sagen Sie, dass Sie einen Termin um 10:00 Uhr auf den Namen Rahman haben."
+          }
+        },
+        {
+          "id": "fmt_d4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The doctor uses a complicated medical term.",
+          "partnerStatement": "Doctor: 'Your throat has acute pharyngeal inflammation.'",
+          "prompt": "Politely ask the doctor to explain what that means in simpler English.",
+          "expectedAnswer": "Could you please explain what that medical term means in simpler English?",
+          "acceptedVariants": [
+            "Could you please explain what that medical term means in simpler English",
+            "Could you explain what that means in simple English",
+            "Could you explain that medical term in simple English"
+          ],
+          "requiredKeywords": [
+            "explain",
+            "simpler English"
+          ],
+          "explanation": "Ask 'Could you please explain what that medical term means in simpler English?'.",
+          "nativeHint": {
+            "bn": "সহজ ইংরেজিতে চিকিৎসা পদটি বুঝিয়ে বলতে বলুন।",
+            "hi": "सरल अंग्रेजी में चिकित्सा शब्द को समझाने के लिए कहें।",
+            "es": "Pida al médico que explique lo que significa en un inglés más sencillo.",
+            "ar": "اطلب من الطبيب توضيح المعنى بلغة إنجليزية أسهل.",
+            "fr": "Demandez au médecin d'expliquer ce que cela signifie en anglais plus simple.",
+            "de": "Bitten Sie den Arzt zu erklären, was das in einfachem Englisch bedeutet."
+          }
+        },
+        {
+          "id": "fmt_d5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'prescription' at a doctor's office?",
+          "options": [
+            "A written note from a doctor authorizing medicine from a pharmacy",
+            "A parking receipt",
+            "A bill for hospital food",
+            "A card to unlock clinic doors"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "A prescription authorizes pharmacy drug dispensing.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "How should you state your symptom timeline to a physician?",
+          "options": [
+            "I've had a sore throat for three days.",
+            "Sore throat is very long ago.",
+            "Throat hurts forever.",
+            "I am sick today only."
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Use 'I've had [symptom] for [duration]'.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'dosage' refer to on a medication bottle?",
+          "options": [
+            "The specified amount and frequency of medicine to take",
+            "The price tag of the bottle",
+            "The doctor's telephone number",
+            "The hospital building address"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Dosage specifies how much medicine to take and how often.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I have an appointment at 10:00 AM ___ the name Rahman.",
+          "options": [
+            "under",
+            "by",
+            "on",
+            "for"
+          ],
+          "correctAnswer": "under",
+          "explanation": "'Under the name of' is the correct preposition.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I have had a sore throat ___ three days.",
+          "options": [
+            "for",
+            "since",
+            "at",
+            "during"
+          ],
+          "correctAnswer": "for",
+          "explanation": "Use 'for' with duration time expressions.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The doctor wrote a ___ for antibiotic tablets.",
+          "options": [
+            "prescription",
+            "receipt",
+            "ticket",
+            "card"
+          ],
+          "correctAnswer": "prescription",
+          "explanation": "A 'prescription' authorizes medicine at a pharmacy.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state symptom duration:",
+          "scrambledTokens": [
+            "had",
+            "I",
+            "throat",
+            "three",
+            "have",
+            "sore",
+            "for",
+            "days."
+          ],
+          "correctSentence": "I have had sore throat for three days.",
+          "explanation": "Subject + verb + object + duration.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask about medication dosage frequency:",
+          "scrambledTokens": [
+            "take",
+            "should",
+            "often",
+            "How",
+            "this",
+            "medicine?",
+            "I"
+          ],
+          "correctSentence": "How often should I take this medicine?",
+          "explanation": "Question phrase + modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to check in at clinic reception:",
+          "scrambledTokens": [
+            "appointment",
+            "name",
+            "an",
+            "under",
+            "have",
+            "Rahman.",
+            "I",
+            "the"
+          ],
+          "correctSentence": "I have an appointment under the name Rahman.",
+          "explanation": "Subject + verb + object + prepositional phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'follow-up' consultation?",
+          "options": [
+            "A subsequent visit to check progress after medical treatment",
+            "A clinic tour for new patients",
+            "A bill payment receipt",
+            "An emergency call"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Follow-up visits evaluate recovery progress.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "How do you report a drug allergy to a doctor?",
+          "options": [
+            "I am allergic to penicillin and aspirin.",
+            "I don't like pills.",
+            "Pills are too big.",
+            "All drugs are fine."
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'I am allergic to [drug]' alerts doctors to dangerous drug allergies.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I have been feeling dizzy ___ yesterday morning.",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "at"
+          ],
+          "correctAnswer": "since",
+          "explanation": "Use 'since' with a specific starting time point.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I need a doctor's ___ for my employer to excuse my absence.",
+          "options": [
+            "note",
+            "bill",
+            "letter",
+            "card"
+          ],
+          "correctAnswer": "note",
+          "explanation": "A 'doctor's note' serves as work absence proof.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask to clarify medical terms:",
+          "scrambledTokens": [
+            "term",
+            "Could",
+            "means?",
+            "what",
+            "explain",
+            "that",
+            "you"
+          ],
+          "correctSentence": "Could you explain what that term means?",
+          "explanation": "Modal + subject + verb + clause.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state drug allergy history:",
+          "scrambledTokens": [
+            "allergic",
+            "am",
+            "penicillin.",
+            "to",
+            "I"
+          ],
+          "correctSentence": "I am allergic to penicillin.",
+          "explanation": "Subject + verb + adjective + preposition phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'dizziness'?",
+          "options": [
+            "Feeling lightheaded, unsteady, or losing balance",
+            "A sharp arm pain",
+            "A skin rash",
+            "A high fever"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Dizziness describes lightheadedness or unsteadiness.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'side effect' of medication?",
+          "options": [
+            "A secondary drug reaction like drowsiness",
+            "The price discount",
+            "The expiry date",
+            "The pharmacy location"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Side effects are secondary drug reactions.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Should I take these pills before or after ___?",
+          "options": [
+            "meals",
+            "sleep",
+            "walk",
+            "water"
+          ],
+          "correctAnswer": "meals",
+          "explanation": "'Before or after meals' is standard timing instruction.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Drowsiness is a common side ___ of antihistamines.",
+          "options": [
+            "effect",
+            "result",
+            "cause",
+            "point"
+          ],
+          "correctAnswer": "effect",
+          "explanation": "'Side effect' is the fixed phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask if pills are taken after meals:",
+          "scrambledTokens": [
+            "I",
+            "take",
+            "these",
+            "after",
+            "pills",
+            "Should",
+            "meals?"
+          ],
+          "correctSentence": "Should I take these pills after meals?",
+          "explanation": "Modal + subject + verb + object + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask about follow-up visit timing:",
+          "scrambledTokens": [
+            "come",
+            "back?",
+            "I",
+            "When",
+            "should"
+          ],
+          "correctSentence": "When should I come back?",
+          "explanation": "Question word + modal + subject + phrasal verb.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a medical 'specialist' focus on?",
+          "options": [
+            "A specific branch of medicine like cardiology or neurology",
+            "Pharmacy cash register operations",
+            "Hospital security",
+            "Medical school admissions"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Specialists focus on specific medical fields or organs.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'nausea'?",
+          "options": [
+            "A feeling of stomach sickness with inclination to vomit",
+            "A sharp headache",
+            "Cold shivering",
+            "Leg cramp"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Nausea is a feeling of stomach sickness wanting to vomit.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_d28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Collect your prescription tablets at the local ___.",
+          "options": [
+            "pharmacy",
+            "clinic",
+            "office",
+            "desk"
+          ],
+          "correctAnswer": "pharmacy",
+          "explanation": "Pharmacies fill prescription medications.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

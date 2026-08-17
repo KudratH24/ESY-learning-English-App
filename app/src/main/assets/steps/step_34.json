@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Passive Causatives: Have / Get something done (অন্যকে দিয়ে কাজ করানো)",
+        "explanation": "নিজের কাজ নিজে না করে অন্য কোনো পেশাদার বা ব্যক্তিকে দিয়ে কাজ করিয়ে নেওয়া প্রকাশ করতে Passive Causative (Have/Get + Object + V3) ব্যবহৃত হয়।",
+        "formula": "Subject + have/get + Object (thing) + Verb(V3)  (I had my car repaired)",
+        "examples": [
+          {
+            "textEn": "I had my car repaired by a professional mechanic yesterday.",
+            "translations": {
+              "bn": "গতকাল আমি একজন পেশাদার মেকানিক দিয়ে আমার গাড়িটি মেরামত করিয়েছিলাম।",
+              "hi": "मैंने कल एक पेशेवर मैकेनिक से अपनी कार ठीक करवाई थी।",
+              "es": "Ayer me arreglaron el coche con un mecánico profesional.",
+              "ar": "قمت بإصلاح سيارتي بواسطة ميكانيكي محترف أمس.",
+              "fr": "J'ai fait réparer ma voiture par un mécanicien professionnel hier.",
+              "de": "Ich habe mein Auto gestern von einem professionellen Mechaniker reparieren lassen."
+            },
+            "audioPhrase": "I had my car repaired by a professional mechanic yesterday."
+          },
+          {
+            "textEn": "She gets her hair cut at that salon every month.",
+            "translations": {
+              "bn": "সে প্রতি মাসে ওই সেলুন থেকে চুল কাটিয়ে নেয়।",
+              "hi": "वह हर महीने उस सैलून में अपने बाल कटवाती है।",
+              "es": "Ella se corta el pelo en ese salón todos los meses.",
+              "ar": "تقوم بقص شعرها في ذلك الصالون كل شهر.",
+              "fr": "Elle se fait couper les cheveux dans ce salon tous les mois.",
+              "de": "Sie lässt sich jeden Monat in diesem Salon die Haare schneiden."
+            },
+            "audioPhrase": "She gets her hair cut at that salon every month."
+          },
+          {
+            "textEn": "We will have our house painted before the wedding ceremony.",
+            "translations": {
+              "bn": "বিয়েবাড়ির অনুষ্ঠানের আগেই আমরা আমাদের বাড়ি রঙ করিয়ে নেব।",
+              "hi": "हम शादी के समारोह से पहले अपने घर को पेंट करवा लेंगे।",
+              "es": "Pintaremos nuestra casa antes de la ceremonia de boda.",
+              "ar": "سنقوم بطلاء منزلنا قبل حفل الزفاف.",
+              "fr": "Nous ferons peindre notre maison avant la cérémonie de mariage.",
+              "de": "Wir werden unser Haus vor der Hochzeitszeremonie streichen lassen."
+            },
+            "audioPhrase": "We will have our house painted before the wedding ceremony."
+          }
+        ]
+      },
+      {
+        "title": "2. Active Causatives: Have & Get someone to do (কাউকে দিয়ে কোনো কাজ করানো)",
+        "explanation": "কাউকে কোনো কাজ করতে দায়িত্ব দেওয়া বা রাজি করানোর ক্ষেত্রে 'Have someone DO something' (V1) অথবা 'Get someone TO DO something' (to + V1) ব্যবহৃত হয়।",
+        "formula": "Have + Person + Verb(V1)  |  Get + Person + TO + Verb(V1)",
+        "examples": [
+          {
+            "textEn": "The manager had his assistant send the email immediately.",
+            "translations": {
+              "bn": "ম্যানেজার তার সহকারীকে দিয়ে ইমেইলটি অবিলম্বে পাঠালেন।",
+              "hi": "प्रबंधक ने अपने सहायक से तुरंत ईमेल भिजवाया।",
+              "es": "El gerente le pidió a su asistente que enviara el correo electrónico de inmediato.",
+              "ar": "جعل المدير مساعده يرسل البريد الإلكتروني فوراً.",
+              "fr": "Le manager a demandé à son assistant d'envoyer l'e-mail immédiatement.",
+              "de": "Der Manager ließ seinen Assistenten die E-Mail sofort senden."
+            },
+            "audioPhrase": "The manager had his assistant send the email immediately."
+          },
+          {
+            "textEn": "I got my brother to help me move the heavy sofa.",
+            "translations": {
+              "bn": "আমি আমার ভাইকে ভারী সোফাটি সরাতে সাহায্য করার জন্য রাজি করালাম।",
+              "hi": "मैंने अपने भाई को भारी सोफा हटाने में मेरी मदद करने के लिए मना लिया।",
+              "es": "Conseguí que mi hermano me ayudara a mover el pesado sofá.",
+              "ar": "جعلت أخي يساعدني في تحريك الأريكة الثقيلة.",
+              "fr": "J'ai convaincu mon frère de m'aider à déplacer le lourd canapé.",
+              "de": "Ich habe meinen Bruder dazu gebracht, mir beim Bewegen des schweren Sofas zu helfen."
+            },
+            "audioPhrase": "I got my brother to help me move the heavy sofa."
+          },
+          {
+            "textEn": "She will get the plumber to fix the leaking pipe.",
+            "translations": {
+              "bn": "সে প্লাম্বারকে দিয়ে লিক হওয়া পাইপটি ঠিক করিয়ে নেবে।",
+              "hi": "वह प्लंबर से रिसाव वाले पाइप को ठीक करवा लेगी।",
+              "es": "Conseguirá que el fontanero arregle la tubería con fugas.",
+              "ar": "ستجعل السباك يصلح الأنبوب المبتل.",
+              "fr": "Elle fera réparer le tuyau qui fuit par le plombier.",
+              "de": "Sie wird den Klempner dazu bringen, das leckende Rohr zu reparieren."
+            },
+            "audioPhrase": "She will get the plumber to fix the leaking pipe."
+          }
+        ]
+      },
+      {
+        "title": "3. Force & Permission: Make & Let (বাধ্য করা ও অনুমতি দেওয়া)",
+        "explanation": "কাউকে কোনো কাজ করতে বাধ্য করলে 'Make someone DO' (V1) এবং অনুমতি দিলে 'Let someone DO' (V1) বসে। এগুলোর পর 'to' বসে না।",
+        "formula": "Make + Person + Verb(V1)  [Force]  |  Let + Person + Verb(V1)  [Permission]",
+        "examples": [
+          {
+            "textEn": "The strict teacher made the students rewrite the assignment.",
+            "translations": {
+              "bn": "কঠোর শিক্ষক মহাশয় ছাত্রদের অ্যাসাইনমেন্টটি পুনরায় লিখতে বাধ্য করলেন।",
+              "hi": "सख्त शिक्षक ने छात्रों से असाइनमेंट दोबारा लिखवाया।",
+              "es": "El profesor estricto hizo que los estudiantes reescribieran la tarea.",
+              "ar": "جعل المعلم الصارم الطلاب يعيدون كتابة الواجب.",
+              "fr": "Le professeur strict a fait réécrire le devoir aux élèves.",
+              "de": "Der strenge Lehrer ließ die Schüler die Aufgabe neu schreiben."
+            },
+            "audioPhrase": "The strict teacher made the students rewrite the assignment."
+          },
+          {
+            "textEn": "My parents let me go to the concert with my friends.",
+            "translations": {
+              "bn": "আমার পিতামাতা আমাকে বন্ধুদের সাথে কনসার্টে যাওয়ার অনুমতি দিয়েছিলেন।",
+              "hi": "मेरे माता-पिता ने मुझे दोस्तों के साथ कॉन्सर्ट में जाने दिया।",
+              "es": "Mis padres me dejaron ir al concierto con mis amigos.",
+              "ar": "سمح لي والداي بالذهاب إلى الحفلة الموسيقية مع أصدقائي.",
+              "fr": "Mes parents m'ont laissé aller au concert avec mes amis.",
+              "de": "Meine Eltern haben mich mit meinen Freunden zum Konzert gehen lassen."
+            },
+            "audioPhrase": "My parents let me go to the concert with my friends."
+          },
+          {
+            "textEn": "Sad movies always make her cry.",
+            "translations": {
+              "bn": "দুঃখের সিনেমা সবসময় তাকে কাঁদায়।",
+              "hi": "दुखद फ़िल्में हमेशा उसे रुला देती हैं।",
+              "es": "Las películas tristes siempre la hacen llorar.",
+              "ar": "الأفلام الحزينة تجعلها تبكي دائماً.",
+              "fr": "Les films tristes la font toujours pleurer.",
+              "de": "Traurige Filme bringen sie immer zum Weinen."
+            },
+            "audioPhrase": "Sad movies always make her cry."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Had my car repaired, Gets her hair cut salon",
+      "Had assistant send email, Got brother to help move sofa",
+      "Teacher made students rewrite, Parents let me go concert"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct formula for Passive Causative (Have/Get something done):",
+      "options": ["Subject + have + Object + V1", "Subject + make + Object + to V1", "Subject + have/get + Object + Past Participle (V3)", "Subject + let + Object + V-ing"],
+      "correctOptionIndex": 2,
+      "explanation": "Formula: Subject + have/get + Object + Past Participle (V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'I had my smartphone ______ at the service center.'",
+      "options": ["repaired", "repair", "to repair", "repairing"],
+      "correctOptionIndex": 0,
+      "explanation": "Passive causative takes Past Participle V3 ('repaired')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct structure for 'Get someone': 'I got my cousin ______ me clean the garden.'",
+      "options": ["help", "helped", "helping", "to help"],
+      "correctOptionIndex": 3,
+      "explanation": "'get someone' requires 'to + base verb' ('to help')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct active causative sentence for force using 'make':",
+      "options": ["The teacher made students to rewrite.", "The teacher made the students rewrite the essay.", "The teacher made students rewriting.", "The teacher made students rewritten."],
+      "correctOptionIndex": 1,
+      "explanation": "'make + person + bare infinitive (V1)' does not use 'to'."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'My supervisor let me ______ home early today.'",
+      "options": ["to go", "going", "go", "gone"],
+      "correctOptionIndex": 2,
+      "explanation": "'let + person + bare infinitive (V1)' uses base verb ('go') without 'to'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Choose the correct passive causative sentence:",
+      "options": ["I had my car washed yesterday.", "I washed my car yesterday.", "I had washed car yesterday.", "I get wash car yesterday."],
+      "correctOptionIndex": 0,
+      "explanation": "'I had my car washed' means someone else washed it for me."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does the causative form 'have something done' mean?",
+      "options": ["Performing a task by yourself", "Forcing yourself to do work", "Refusing to do work", "Arranging for someone else to perform a service for you"],
+      "correctOptionIndex": 3,
+      "explanation": "It means arranging for a service to be completed by someone else."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence using 'get':",
+      "options": ["She got her brother clean garage.", "She got her brother to clean the garage.", "She got her brother cleaned garage.", "She got her brother cleaning garage."],
+      "correctOptionIndex": 1,
+      "explanation": "'get + person + to + verb' ('got her brother to clean') is grammatically correct."
+    }
+  ]
+}

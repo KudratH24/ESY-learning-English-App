@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Inverted Third Conditional with 'Had' (Had দিয়ে অতীতের শর্তের Inversion)",
+        "explanation": "Third Conditional (If + Past Perfect)-এ 'if' তুলে দিয়ে 'Had' কে বাক্যের শুরুতে এনে আভিজাত্য বা Formal ভাব প্রকাশ করা হয়। 'if' উঠে গেলে Inversion ঘটে।",
+        "formula": "HAD + Subject + Verb(V3), Subject + would have + Verb(V3)  (Had I known = If I had known)",
+        "examples": [
+          {
+            "textEn": "Had I known about the traffic jam, I would have taken the metro.",
+            "translations": {
+              "bn": "আমি যদি ট্রাফিক জ্যামের কথা জানতাম (Had I known), তবে আমি মেট্রোতে উঠতাম।",
+              "hi": "अगर मुझे ट्रैफिक जाम के बारे में पता होता, तो मैं मेट्रो ले लेता।",
+              "es": "Si hubiera sabido del atasco de tráfico, habría tomado el metro.",
+              "ar": "لو علمت بالازدحام المروري، لأخذت المترو.",
+              "fr": "Si j'avais su pour le bouchon de circulation, j'aurais pris le métro.",
+              "de": "Hätte ich vom Stau gewusst, hätte ich die U-Bahn genommen."
+            },
+            "audioPhrase": "Had I known about the traffic jam, I would have taken the metro."
+          },
+          {
+            "textEn": "Had they trained harder, they might have won the finals.",
+            "translations": {
+              "bn": "তারা যদি আরও কঠোর প্রশিক্ষণ নিত, তবে হয়তো ফাইনালে জয়ী হতো।",
+              "hi": "अगर उन्होंने अधिक मेहनत से प्रशिक्षण लिया होता, तो वे फाइनल जीत सकते थे।",
+              "es": "Si se hubieran entrenado más duro, podrían haber ganado la final.",
+              "ar": "لو أنهم تدربوا بجدية أكبر، لربما فازوا في المباراة النهائية.",
+              "fr": "S'ils s'étaient entraînés plus dur, ils auraient pu gagner la finale.",
+              "de": "Hätten sie härter trainiert, hätten sie vielleicht das Finale gewonnen."
+            },
+            "audioPhrase": "Had they trained harder, they might have won the finals."
+          },
+          {
+            "textEn": "Had she accepted the job, she would have moved to Singapore.",
+            "translations": {
+              "bn": "সে যদি চাকরিটি গ্রহণ করত, তবে সিঙ্গাপুরে স্থানান্তরিত হতো।",
+              "hi": "यदि उसने नौकरी स्वीकार कर ली होती, तो वह सिंगापुर चली जाती।",
+              "es": "Si hubiera aceptado el trabajo, se habría mudado a Singapur.",
+              "ar": "لو أنها قبلت الوظيفة، لانتقلت إلى سنغافورة.",
+              "fr": "Si elle avait accepté le travail, elle aurait déménagé à Singapour.",
+              "de": "Hätte sie die Stelle angenommen, wäre sie nach Singapur gezogen."
+            },
+            "audioPhrase": "Had she accepted the job, she would have moved to Singapore."
+          }
+        ]
+      },
+      {
+        "title": "2. Inverted Second Conditional with 'Were' (Were দিয়ে অবাস্তব শর্তের Inversion)",
+        "explanation": "Second Conditional-এ 'if' বাদ দিয়ে 'Were' বাক্যের শুরুতে আনা হয়। কাল্পনিক অবস্থার জন্য 'Were I...' এবং অ্যাকশন ভার্বের জন্য 'Were + Subject + to + V1' বসে।",
+        "formula": "WERE + Subject + (to + V1), Subject + would + Base Verb  (Were I you = If I were you)",
+        "examples": [
+          {
+            "textEn": "Were I in your position, I would consult a legal advisor.",
+            "translations": {
+              "bn": "আমি যদি তোমার জায়গায় হতাম (Were I), তবে একজন আইনি উপদেষ্টার পরামর্শ নিতাম।",
+              "hi": "अगर मैं आपकी जगह होता, तो मैं किसी कानूनी सलाहकार से परामर्श लेता।",
+              "es": "Si estuviera en tu lugar, consultaría a un asesor legal.",
+              "ar": "لو كنت في مكانك، لاستشرت مستشاراً قانونياً.",
+              "fr": "Si j'étais à votre place, je me renseignerais auprès d'un conseiller juridique.",
+              "de": "Wäre ich an deiner Stelle, würde ich einen Rechtsberater konsultieren."
+            },
+            "audioPhrase": "Were I in your position, I would consult a legal advisor."
+          },
+          {
+            "textEn": "Were he to apologize sincerely, she might forgive him.",
+            "translations": {
+              "bn": "সে যদি আন্তরিকভাবে ক্ষমা চাইত (Were he to apologize), সে হয়তো তাকে ক্ষমা করত।",
+              "hi": "यदि वह ईमानदारी से माफी मांगता, तो वह उसे माफ कर सकती थी।",
+              "es": "Si se disculpara sinceramente, ella podría perdonarlo.",
+              "ar": "لو اعتذر بصدق، لربما سامحته.",
+              "fr": "S'il s'excusait sincèrement, elle pourrait lui pardonner.",
+              "de": "Würde er sich aufrichtig entschuldigen, könnte sie ihm verzeihen."
+            },
+            "audioPhrase": "Were he to apologize sincerely, she might forgive him."
+          },
+          {
+            "textEn": "Were climate change to accelerate, coastal cities would face danger.",
+            "translations": {
+              "bn": "জলবায়ু পরিবর্তন যদি ত্বরান্বিত হতো, তবে উপকূলীয় শহরগুলো বিপদের মুখে পড়ত।",
+              "hi": "यदि जलवायु परिवर्तन तेज हो जाए, तो तटीय शहरों को खतरा होगा।",
+              "es": "Si el cambio climático se acelerara, las ciudades costeras correrían peligro.",
+              "ar": "لو تسارع تغير المناخ، لتواجه المدن الساحلية الخطر.",
+              "fr": "Si le changement climatique s'accélérait, les villes côtières seraient en danger.",
+              "de": "Würde sich der Klimawandel beschleunigen, wären Küstenstädte in Gefahr."
+            },
+            "audioPhrase": "Were climate change to accelerate, coastal cities would face danger."
+          }
+        ]
+      },
+      {
+        "title": "3. Inverted First Conditional with 'Should' (Should দিয়ে আনুমানিক শর্তের Inversion)",
+        "explanation": "First Conditional (If + Present)-এ ভদ্রভাবে অনুমানের শর্ত বোঝাতে 'if'-এর পরিবর্তে 'Should' শুরুতে বসানো হয়।",
+        "formula": "SHOULD + Subject + Base Verb (V1), Imperative / Will + Base Verb  (Should you need help = If you need help)",
+        "examples": [
+          {
+            "textEn": "Should you require further assistance, please contact customer support.",
+            "translations": {
+              "bn": "আপনার যদি আরও সহায়তার প্রয়োজন হয় (Should you require), দয়া করে কাস্টমার কেয়ারে যোগাযোগ করুন।",
+              "hi": "यदि आपको और सहायता की आवश्यकता हो, तो कृपया ग्राहक सेवा से संपर्क करें।",
+              "es": "Si necesita más ayuda, póngase en contacto con el servicio de atención al cliente.",
+              "ar": "إذا كنت بحاجة إلى مزيد من المساعدة، يرجى الاتصال بدعم العملاء.",
+              "fr": "Si vous avez besoin d'une assistance supplémentaire, veuillez contacter le service client.",
+              "de": "Sollten Sie weitere Hilfe benötigen, wenden Sie sich bitte an den Kundendienst."
+            },
+            "audioPhrase": "Should you require further assistance, please contact customer support."
+          },
+          {
+            "textEn": "Should he call while I am away, tell him I will call back.",
+            "translations": {
+              "bn": "আমি বাইরে থাকাকালীন সে যদি কল করে, তাকে বলবে আমি পরে কল করব।",
+              "hi": "यदि मेरे बाहर रहने के दौरान वह फोन करे, तो उससे कहना कि मैं वापस फोन करूंगा।",
+              "es": "Si llama mientras estoy fuera, dile que le devolveré la llamada.",
+              "ar": "إذا اتصل أثناء غيابي، فأخبره أنني سأعاود الاتصال به.",
+              "fr": "S'il appelle pendant que je suis absent, dites-lui que je le rappellerai.",
+              "de": "Sollte er anrufen, während ich weg bin, sagen Sie ihm, dass ich zurückrufen werde."
+            },
+            "audioPhrase": "Should he call while I am away, tell him I will call back."
+          },
+          {
+            "textEn": "Should any problem arise, we have a contingency plan ready.",
+            "translations": {
+              "bn": "কোনো সমস্যা দেখা দিলে আমাদের একটি বিকল্প পরিকল্পনা প্রস্তুত রয়েছে।",
+              "hi": "यदि कोई समस्या उत्पन्न होती है, तो हमारे पास एक आकस्मिक योजना तैयार है।",
+              "es": "Si surge algún problema, tenemos preparado un plan de contingencia.",
+              "ar": "إذا ظهرت أي مشكلة، فلدينا خطة طوارئ جاهزة.",
+              "fr": "Si un problème survient, nous avons un plan d'urgence prêt.",
+              "de": "Sollte ein Problem auftreten, haben wir einen Notfallplan bereit."
+            },
+            "audioPhrase": "Should any problem arise, we have a contingency plan ready."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Had I known traffic jam metro, Had they trained harder won finals",
+      "Were I in position consult legal, Were he to apologize forgive",
+      "Should you require assistance contact support, Should any problem arise ready"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What happens when 'If' is omitted in a Third Conditional sentence?",
+      "options": [
+        "The sentence turns into a question",
+        "The verb changes to present continuous",
+        "The sentence requires 'unless'",
+        "The auxiliary 'Had' moves to the beginning before the subject"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Omitting 'If' in Third Conditional results in inversion: 'Had + Subject + V3'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for inverted 3rd conditional: '______ known about the test, I would have studied.'",
+      "options": [
+        "If I had not",
+        "Had I",
+        "Were I",
+        "Should I"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Had I known' is the inverted form of 'If I had known'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct inverted 2nd conditional sentence:",
+      "options": [
+        "If were I you, I will take job.",
+        "Had I you, I would take job.",
+        "Were I you, I would take the job offer.",
+        "Should I you, I would take job."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'Were I you' is the inverted form of 'If I were you'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Fill in the blank for inverted 1st conditional: '______ you need any assistance, feel free to ask.'",
+      "options": [
+        "Should",
+        "Had",
+        "Were",
+        "Would"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'Should you need' is the polite inverted form of 'If you need'."
+    },
+    {
+      "id": "q5",
+      "prompt": "Complete: 'Were he ______ to Paris, he would visit the Louvre.'",
+      "options": [
+        "travel",
+        "to travel",
+        "traveled",
+        "traveling"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Inverted 2nd conditional with action verbs uses 'Were + Subject + TO + V1' ('Were he to travel')."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct inverted Third Conditional sentence:",
+      "options": [
+        "Had she arrive earlier, she met director.",
+        "Were she arrived earlier, she met director.",
+        "Should she arrived earlier, she met director.",
+        "Had she arrived earlier, she would have met the director."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'Had she arrived earlier, she would have met...' is grammatically accurate."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does 'Should you require' mean in formal correspondence?",
+      "options": [
+        "You must require (command)",
+        "Did you require? (question)",
+        "If you require (polite conditional)",
+        "You should not require (prohibition)"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'Should you require' is a formal, polite way of saying 'If you require'."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct inverted conditional sentence:",
+      "options": [
+        "Had I known the truth, I would not have believed him.",
+        "Had I know truth, I would not believe.",
+        "Were I known truth, I would not believe.",
+        "Should I known truth, I would not believe."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'Had I known... I would not have believed...' follows Third Conditional inversion rules."
+    }
+  ]
+}

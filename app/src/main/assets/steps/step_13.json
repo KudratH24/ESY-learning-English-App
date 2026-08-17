@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Future Simple with 'Will' (Will দিয়ে ভবিষ্যৎ প্রকাশ)",
+        "explanation": "ভবিষ্যতে কোনো কাজ ঘটবে বা তাৎক্ষণিক সিদ্ধান্ত বোঝাতে 'Will' ব্যবহৃত হয়। Will-এর পর Verb-এর বেস ফর্ম বসে। Short form: 'll (I'll, He'll)।",
+        "formula": "Subject + will + Verb(base) + Object  (I will call / She will help)",
+        "examples": [
+          {
+            "textEn": "I will call you as soon as I arrive.",
+            "translations": {
+              "bn": "আমি পৌঁছানো মাত্রই তোমাকে কল করব।",
+              "hi": "जैसे ही मैं पहुँचूँगा, आपको फोन करूँगा।",
+              "es": "Te llamaré tan pronto como llegue."
+            },
+            "audioPhrase": "I will call you as soon as I arrive."
+          },
+          {
+            "textEn": "She will finish the report by tomorrow.",
+            "translations": {
+              "bn": "সে আগামীকালের মধ্যে রিপোর্টটি শেষ করবে।",
+              "hi": "वह कल तक रिपोर्ट पूरी कर लेगी।",
+              "es": "Ella terminará el informe para mañana."
+            },
+            "audioPhrase": "She will finish the report by tomorrow."
+          },
+          {
+            "textEn": "We will travel to Japan next summer.",
+            "translations": {
+              "bn": "আমরা আগামী গ্রীষ্মে জাপান ভ্রমণ করব।",
+              "hi": "हम अगली गर्मियों में जापान की यात्रा करेंगे।",
+              "es": "Viajaremos a Japón el próximo verano."
+            },
+            "audioPhrase": "We will travel to Japan next summer."
+          }
+        ]
+      },
+      {
+        "title": "2. Future Intentions with 'Be Going To' (পূর্ব পরিকল্পনাযুক্ত ভবিষ্যৎ)",
+        "explanation": "আগে থেকেই ঠিক করা পরিকল্পনা বা কোনো আলামত দেখে পূর্বাভাস দিতে 'am/is/are going to' ব্যবহৃত হয়।",
+        "formula": "Subject + am/is/are + going to + Verb(base)  (I am going to study / Look, it's going to rain)",
+        "examples": [
+          {
+            "textEn": "I am going to learn Spanish this year.",
+            "translations": {
+              "bn": "আমি এই বছর স্প্যানিশ শিখতে যাচ্ছি।",
+              "hi": "मैं इस साल स्पेनिश सीखने जा रहा हूँ।",
+              "es": "Voy a aprender español este año."
+            },
+            "audioPhrase": "I am going to learn Spanish this year."
+          },
+          {
+            "textEn": "Look at those dark clouds! It is going to rain.",
+            "translations": {
+              "bn": "ওই কালো মেঘগুলো দ্যাখো! বৃষ্টি হতে যাচ্ছে।",
+              "hi": "उन काले बादलों को देखो! बारिश होने वाली है।",
+              "es": "¡Mira esas nubes oscuras! Va a llover."
+            },
+            "audioPhrase": "Look at those dark clouds! It is going to rain."
+          },
+          {
+            "textEn": "They are going to buy a new apartment.",
+            "translations": {
+              "bn": "তারা একটি নতুন অ্যাপার্টমেন্ট কিনতে যাচ্ছে।",
+              "hi": "वे एक नया अपार्टमेंट खरीदने जा रहे हैं।",
+              "es": "Van a comprar un nuevo apartamento."
+            },
+            "audioPhrase": "They are going to buy a new apartment."
+          }
+        ]
+      },
+      {
+        "title": "3. Future Negatives & Questions (না-বোধক ও প্রশ্নবোধক)",
+        "explanation": "Will-এর না-বোধক রূপ হলো 'will not' বা সংক্ষেপে 'won't'। প্রশ্ন তৈরি করতে Will বা Am/Is/Are বাক্যের শুরুতে চলে আসে।",
+        "formula": "Negative: Subject + won't + Verb  |  Question: Will + Subject + Verb?",
+        "examples": [
+          {
+            "textEn": "He won't give up his dream.",
+            "translations": {
+              "bn": "সে তার স্বপ্ন ত্যাগ করবে না।",
+              "hi": "वह अपने सपने को नहीं छोड़ेगा।",
+              "es": "Él no renunciará a su sueño."
+            },
+            "audioPhrase": "He won't give up his dream."
+          },
+          {
+            "textEn": "Will you help me with this heavy suitcase?",
+            "translations": {
+              "bn": "তুমি কি এই ভারী সুটকেসটি নিয়ে আমাকে সাহায্য করবে?",
+              "hi": "क्या आप इस भारी सूटकेस में मेरी मदद करेंगे?",
+              "es": "¿Me ayudarás con esta maleta pesada?"
+            },
+            "audioPhrase": "Will you help me with this heavy suitcase?"
+          },
+          {
+            "textEn": "Where will they stay during the vacation?",
+            "translations": {
+              "bn": "ছুটিতে তারা কোথায় থাকবে?",
+              "hi": "छुट्टियों के दौरान वे कहाँ ठहरेंगे?",
+              "es": "¿Dónde se quedarán durante las vacaciones?"
+            },
+            "audioPhrase": "Where will they stay during the vacation?"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I will call you, She will finish tomorrow",
+      "I am going to learn, It is going to rain",
+      "He won't give up, Will you help me"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the negative contraction of 'will not'?",
+      "options": ["willn't", "wants", "win't", "won't"],
+      "correctOptionIndex": 3,
+      "explanation": "'won't' is the short form of 'will not'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for a planned decision: 'I ______ visit my aunt next week.'",
+      "options": ["am going to", "will to", "went to", "going"],
+      "correctOptionIndex": 0,
+      "explanation": "'am going to' expresses a planned future intention."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct sentence with 'will':",
+      "options": ["She will plays tennis.", "She will played tennis.", "She will play tennis.", "She will playing tennis."],
+      "correctOptionIndex": 2,
+      "explanation": "'will' must be followed by base verb form (play)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Form the question: '______ you come to the meeting tomorrow?'",
+      "options": ["Did", "Will", "Are", "Were"],
+      "correctOptionIndex": 1,
+      "explanation": "'Will' asks about future actions."
+    },
+    {
+      "id": "q5",
+      "prompt": "Select the option that shows a prediction based on evidence:",
+      "options": ["It rained yesterday.", "Look at the dark clouds, it is going to rain.", "It rains every winter.", "It is raining now."],
+      "correctOptionIndex": 1,
+      "explanation": "'be going to' is used for predictions with current visual evidence."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete: 'They ______ attend the workshop next Monday.'",
+      "options": ["didn't", "don't", "weren't", "won't"],
+      "correctOptionIndex": 3,
+      "explanation": "'won't' indicates future negative action."
+    },
+    {
+      "id": "q7",
+      "prompt": "Which time phrase signals Future Simple?",
+      "options": ["next month", "last week", "right now", "two days ago"],
+      "correctOptionIndex": 0,
+      "explanation": "'next month' indicates upcoming future time."
+    },
+    {
+      "id": "q8",
+      "prompt": "Correct this sentence: 'I will going to call him.'",
+      "options": ["I call him.", "I will calling him.", "I will call him.", "I am will call him."],
+      "correctOptionIndex": 2,
+      "explanation": "Use either 'I will call him' or 'I am going to call him', do not mix 'will' with 'going to'."
+    }
+  ]
+}

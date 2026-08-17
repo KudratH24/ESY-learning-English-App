@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Numbers & Counting (সংখ্যা গণনা: Cardinal & Ordinal)",
+        "explanation": "সংখ্যা দুই প্রকার: Cardinal numbers পরিমাণ নির্দেশ করে (One, Two, Three, Ten, Twenty, One hundred)। Ordinal numbers পর্যায় বা ক্রম নির্দেশ করে (First, Second, Third, Tenth)।",
+        "formula": "Cardinal (1, 2, 3, 20, 100) vs Ordinal (1st, 2nd, 3rd, 10th)",
+        "examples": [
+          {
+            "textEn": "There are 7 days in a week.",
+            "translations": {
+              "bn": "এক সপ্তাহে ৭ দিন থাকে।",
+              "hi": "एक सप्ताह में 7 दिन होते हैं।",
+              "es": "Hay 7 días en una semana."
+            },
+            "audioPhrase": "There are 7 days in a week."
+          },
+          {
+            "textEn": "He came in 1st place (first place).",
+            "translations": {
+              "bn": "সে প্রথম স্থান অর্জন করেছে।",
+              "hi": "वह प्रथम स्थान पर आया।",
+              "es": "Él quedó en primer lugar."
+            },
+            "audioPhrase": "He came in first place."
+          },
+          {
+            "textEn": "I have 50 dollars.",
+            "translations": {
+              "bn": "আমার কাছে ৫০ ডলার আছে।",
+              "hi": "मेरे पास 50 डॉलर हैं।",
+              "es": "Tengo 50 dólares."
+            },
+            "audioPhrase": "I have 50 dollars."
+          }
+        ]
+      },
+      {
+        "title": "2. Days of the Week & Months of the Year (বার ও মাসের নাম)",
+        "explanation": "ইংরেজি বারের নাম (Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday) এবং মাসের নাম (January, February, March...) সবসময় Capital Letter (বড় হাতের অক্ষর) দিয়ে শুরু হয়। বারের আগে 'on' এবং মাসের আগে 'in' বসে।",
+        "formula": "on + Day (on Monday)  |  in + Month (in July)",
+        "examples": [
+          {
+            "textEn": "I will meet you on Monday.",
+            "translations": {
+              "bn": "আমি সোমবারে তোমার সাথে দেখা করব।",
+              "hi": "मैं सोमवार को आपसे मिलूँगा।",
+              "es": "Te veré el lunes."
+            },
+            "audioPhrase": "I will meet you on Monday."
+          },
+          {
+            "textEn": "My birthday is in August.",
+            "translations": {
+              "bn": "আমার জন্মদিন আগস্ট মাসে।",
+              "hi": "मेरा जन्मदिन अगस्त में है।",
+              "es": "Mi cumpleaños es en agosto."
+            },
+            "audioPhrase": "My birthday is in August."
+          },
+          {
+            "textEn": "Friday is a weekend day.",
+            "translations": {
+              "bn": "শুক্রবার হলো সাপ্তাহিক ছুটির দিন।",
+              "hi": "शुक्रवार सप्ताहांत का दिन है।",
+              "es": "El viernes es un día de fin de semana."
+            },
+            "audioPhrase": "Friday is a weekend day."
+          }
+        ]
+      },
+      {
+        "title": "3. Telling Time (সময় বলা)",
+        "explanation": "সময় প্রকাশের মূল নিয়ম: 'It is ... o'clock' (মিনিট না থাকলে), 'half past' (৩০ মিনিট অতিবাহিত হলে), 'quarter past' (১৫ মিনিট অতিবাহিত হলে), 'quarter to' (১৫ মিনিট বাকি থাকলে)। নির্দিষ্ট সময়ের আগে 'at' বসে।",
+        "formula": "at + Time (at 7:00)  |  o'clock / half past / quarter past / quarter to",
+        "examples": [
+          {
+            "textEn": "It is 8 o'clock in the morning.",
+            "translations": {
+              "bn": "এখন সকাল ৮টা বাজে।",
+              "hi": "सुबह के 8 बजे हैं।",
+              "es": "Son las 8 en punto de la mañana."
+            },
+            "audioPhrase": "It is 8 o'clock in the morning."
+          },
+          {
+            "textEn": "The train leaves at half past ten (10:30).",
+            "translations": {
+              "bn": "ট্রেনটি সাড়ে ১০টায় ছেড়ে যায়।",
+              "hi": "ट्रेन साढ़े दस बजे छूटती है।",
+              "es": "El tren sale a las diez y media."
+            },
+            "audioPhrase": "The train leaves at half past ten."
+          },
+          {
+            "textEn": "It is a quarter to five (4:45).",
+            "translations": {
+              "bn": "এখন পৌনে ৫টা বাজে (৫টা বাজতে ১৫ মিনিট বাকি)।",
+              "hi": "पौने पाँच बजे हैं।",
+              "es": "Son las cinco menos cuarto."
+            },
+            "audioPhrase": "It is a quarter to five."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "7 days in a week, first place, 50 dollars",
+      "on Monday, in August, Friday",
+      "It is 8 o'clock, at half past ten, quarter to five"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which preposition is correct before days of the week? 'I have an exam ______ Tuesday.'",
+      "options": ["in", "at", "on", "by"],
+      "correctOptionIndex": 2,
+      "explanation": "'On' is always used before days of the week (on Tuesday)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Select the correct ordinal number form for 3:",
+      "options": ["third", "threeth", "thirdd", "3th"],
+      "correctOptionIndex": 0,
+      "explanation": "'Third' (3rd) is the ordinal number form of 3."
+    },
+    {
+      "id": "q3",
+      "prompt": "How do you express 10:30 in spoken English?",
+      "options": ["ten o'clock", "quarter to ten", "quarter past ten", "half past ten"],
+      "correctOptionIndex": 3,
+      "explanation": "10:30 is expressed as 'half past ten'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Which preposition goes before months? 'We go on vacation ______ July.'",
+      "options": ["on", "in", "at", "for"],
+      "correctOptionIndex": 1,
+      "explanation": "'In' is used before months of the year (in July)."
+    },
+    {
+      "id": "q5",
+      "prompt": "What time is 'a quarter past four'?",
+      "options": ["4:15", "3:45", "4:30", "4:45"],
+      "correctOptionIndex": 0,
+      "explanation": "'Quarter past four' means 15 minutes past 4, which is 4:15."
+    },
+    {
+      "id": "q6",
+      "prompt": "Which preposition is used before specific clock times? 'The meeting starts ______ 9:00 AM.'",
+      "options": ["on", "in", "at", "during"],
+      "correctOptionIndex": 2,
+      "explanation": "'At' is used before specific clock times (at 9:00 AM)."
+    },
+    {
+      "id": "q7",
+      "prompt": "Choose the correct spelling for 20th ordinal number:",
+      "options": ["twentyth", "twentyest", "twentith", "twentieth"],
+      "correctOptionIndex": 3,
+      "explanation": "'Twentieth' (20th) is the correct ordinal spelling."
+    },
+    {
+      "id": "q8",
+      "prompt": "What time is 'a quarter to six'?",
+      "options": ["6:15", "5:45", "6:45", "5:15"],
+      "correctOptionIndex": 1,
+      "explanation": "'Quarter to six' means 15 minutes before 6, which is 5:45."
+    }
+  ]
+}

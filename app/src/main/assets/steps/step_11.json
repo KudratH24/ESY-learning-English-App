@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Present Continuous Structure (গঠন ও ব্যবহার)",
+        "explanation": "বর্তমানে কোনো কাজ চলছে বোঝাতে Present Continuous Tense ব্যবহৃত হয়। Subject অনুযায়ী am/is/are বসে এবং Verb-এর সাথে ing যুক্ত হয়।",
+        "formula": "Subject + am/is/are + Verb(-ing) + Object  (I am reading / He is playing / They are working)",
+        "examples": [
+          {
+            "textEn": "I am reading an interesting book right now.",
+            "translations": {
+              "bn": "আমি এখন একটি আকর্ষণীয় বই পড়ছি।",
+              "hi": "मैं अभी एक दिलचस्प किताब पढ़ रहा हूँ।",
+              "es": "Estoy leyendo un libro interesante en este momento."
+            },
+            "audioPhrase": "I am reading an interesting book right now."
+          },
+          {
+            "textEn": "She is watching television in the living room.",
+            "translations": {
+              "bn": "সে বসার ঘরে টেলিভিশন দেখছে।",
+              "hi": "वह बैठक में टेलीविजन देख रही है।",
+              "es": "Ella está viendo la televisión en la sala de estar."
+            },
+            "audioPhrase": "She is watching television in the living room."
+          },
+          {
+            "textEn": "They are playing football in the playground.",
+            "translations": {
+              "bn": "তারা খেলার মাঠে ফুটবল খেলছে।",
+              "hi": "वे खेल के मैदान में फुटबॉल खेल रहे हैं।",
+              "es": "Ellos están jugando al fútbol en el patio de recreo."
+            },
+            "audioPhrase": "They are playing football in the playground."
+          }
+        ]
+      },
+      {
+        "title": "2. Negative Sentences in Present Continuous (না-বোধক বাক্য)",
+        "explanation": "Present Continuous-এ না-বোধক বাক্য তৈরি করতে am/is/are-এর পর 'not' বসাতে হয়। Short forms: isn't, aren't।",
+        "formula": "Subject + am/is/are + not + Verb(-ing) + Object  (I am not working / She isn't sleeping)",
+        "examples": [
+          {
+            "textEn": "He is not sleeping; he is studying.",
+            "translations": {
+              "bn": "সে ঘুমাচ্ছে না; সে পড়াশোনা করছে।",
+              "hi": "वह सो नहीं रहा है; वह पढ़ाई कर रहा है।",
+              "es": "Él no está durmiendo; está estudiando."
+            },
+            "audioPhrase": "He is not sleeping; he is studying."
+          },
+          {
+            "textEn": "We aren't cooking dinner today.",
+            "translations": {
+              "bn": "আমরা আজ রাতের খাবার রান্না করছি না।",
+              "hi": "हम आज रात का खाना नहीं बना रहे हैं।",
+              "es": "No estamos cocinando la cena hoy."
+            },
+            "audioPhrase": "We aren't cooking dinner today."
+          },
+          {
+            "textEn": "It is not raining outside at the moment.",
+            "translations": {
+              "bn": "এই মুহূর্তে বাইরে বৃষ্টি হচ্ছে না।",
+              "hi": "इस समय बाहर बारिश नहीं हो रही है।",
+              "es": "No está lloviendo afuera en este momento."
+            },
+            "audioPhrase": "It is not raining outside at the moment."
+          }
+        ]
+      },
+      {
+        "title": "3. Question Formation & Spelling Rules (প্রশ্ন তৈরি ও বানানের নিয়ম)",
+        "explanation": "প্রশ্ন করতে Auxiliary verb (Am/Is/Are) বাক্যের শুরুতে চলে আসে। Verb-ing বানানের নিয়ম: e বাদ যায় (make → making), consonant double হয় (run → running)।",
+        "formula": "Am/Is/Are + Subject + Verb(-ing) + Object?  (Are you coming? / Is he running?)",
+        "examples": [
+          {
+            "textEn": "Are you coming to the party tonight?",
+            "translations": {
+              "bn": "তুমি কি আজ রাতে পার্টিতে আসছ?",
+              "hi": "क्या आप आज रात पार्टी में आ रहे हैं?",
+              "es": "¿Vienes a la fiesta esta noche?"
+            },
+            "audioPhrase": "Are you coming to the party tonight?"
+          },
+          {
+            "textEn": "Is he writing a letter to his friend?",
+            "translations": {
+              "bn": "সে কি তার বন্ধুকে চিঠি লিখছে?",
+              "hi": "क्या वह अपने दोस्त को पत्र लिख रहा है?",
+              "es": "¿Está él escribiendo una carta a su amigo?"
+            },
+            "audioPhrase": "Is he writing a letter to his friend?"
+          },
+          {
+            "textEn": "Why are they running so fast?",
+            "translations": {
+              "bn": "তারা এত দ্রুত দৌড়াচ্ছে কেন?",
+              "hi": "वे इतनी तेज़ क्यों भाग रहे हैं?",
+              "es": "¿Por qué están corriendo tan rápido?"
+            },
+            "audioPhrase": "Why are they running so fast?"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I am reading a book, She is watching TV",
+      "He is not sleeping, It is not raining",
+      "Are you coming, Why are they running"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Choose the correct sentence for an action happening right now:",
+      "options": ["She read a book.", "She reads a book.", "She is reading a book.", "She will read a book."],
+      "correctOptionIndex": 2,
+      "explanation": "'is reading' is the Present Continuous form for 'She'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'Look! The kids ______ in the garden.'",
+      "options": ["is playing", "plays", "are playing", "played"],
+      "correctOptionIndex": 2,
+      "explanation": "Plural subject 'The kids' requires 'are playing'."
+    },
+    {
+      "id": "q3",
+      "prompt": "What is the correct negative form of 'I am working'?",
+      "options": ["I am not working.", "I not am working.", "I don't working.", "I isn't working."],
+      "correctOptionIndex": 0,
+      "explanation": "'I am not working' is the correct negative structure."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct spelling of 'make' in Present Continuous form:",
+      "options": ["makeing", "makking", "makes", "making"],
+      "correctOptionIndex": 3,
+      "explanation": "Drop the final 'e' before adding '-ing': make → making."
+    },
+    {
+      "id": "q5",
+      "prompt": "Form the question: '______ he listening to music?'",
+      "options": ["Are", "Is", "Does", "Do"],
+      "correctOptionIndex": 1,
+      "explanation": "The auxiliary verb for singular subject 'he' in Present Continuous is 'Is'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the sentence with correct verb doubling (run → running):",
+      "options": ["He is runing fast.", "He is runing fastly.", "He is running fast.", "He running fast."],
+      "correctOptionIndex": 2,
+      "explanation": "Short vowel + single consonant doubles the final consonant: run → running."
+    },
+    {
+      "id": "q7",
+      "prompt": "Complete: 'Why ______ you laughing?'",
+      "options": ["are", "is", "do", "am"],
+      "correctOptionIndex": 0,
+      "explanation": "'you' takes the auxiliary verb 'are' in Present Continuous questions."
+    },
+    {
+      "id": "q8",
+      "prompt": "Which option is NOT in Present Continuous tense?",
+      "options": ["We are studying English.", "They are eating lunch.", "I am writing code.", "She walks to school."],
+      "correctOptionIndex": 3,
+      "explanation": "'She walks to school' is in Simple Present tense, not Present Continuous."
+    }
+  ]
+}

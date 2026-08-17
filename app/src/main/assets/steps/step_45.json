@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Embedded Questions in Statements (পরোক্ষ প্রশ্নবাচক ক্লজ)",
+        "explanation": "কোনো প্রশ্নের উত্তর বা বাক্য অন্য বাক্যের ভেতরে (Embedded) থাকলে প্রশ্নবোধক ইনভার্সন (where is he) হয় না, বরং সাধারণ বাক্যের মতো Subject + Verb (where he is) বসে।",
+        "formula": "Do you know / I wonder + WH-word + Subject + Verb  (where he lives / what she wants)",
+        "examples": [
+          {
+            "textEn": "Could you tell me where the nearest post office is?",
+            "translations": {
+              "bn": "আপনি কি আমাকে বলতে পারেন নিকটতম ডাকঘরটি কোথায়? (where is nearest post office নয়)",
+              "hi": "क्या आप मुझे बता सकते हैं कि निकटतम डाकघर कहाँ है?",
+              "es": "¿Podría decirme dónde está la oficina de correos más cercana?",
+              "ar": "هل يمكنك إخباري أين يقع أقرب مكتب بريد؟",
+              "fr": "Pourriez-vous me dire où se trouve le bureau de poste le plus proche?",
+              "de": "Könnten Sie mir sagen, wo das nächste Postamt ist?"
+            },
+            "audioPhrase": "Could you tell me where the nearest post office is?"
+          },
+          {
+            "textEn": "I wonder why she left the conference early yesterday.",
+            "translations": {
+              "bn": "আমি ভাবছি কেন সে গতকাল কনফারেন্স থেকে তাড়াতাড়ি চলে গিয়েছিল।",
+              "hi": "मुझे आश्चर्य है कि वह कल सम्मेलन से जल्दी क्यों चली गई।",
+              "es": "Me pregunto por qué se fue temprano de la conferencia ayer.",
+              "ar": "أتساءل لماذا غادرت المؤتمر مبكراً أمس.",
+              "fr": "Je me demande pourquoi elle a quitté la conférence tôt hier.",
+              "de": "Ich frage mich, warum sie die Konferenz gestern früh verlassen hat."
+            },
+            "audioPhrase": "I wonder why she left the conference early yesterday."
+          },
+          {
+            "textEn": "Nobody understands how the magician performed that trick.",
+            "translations": {
+              "bn": "কেউ বুঝতে পারছে না কীভাবে জাদুকর ওই ট্রিকটি দেখিয়েছিল।",
+              "hi": "कोई नहीं समझता कि जादूगर ने वह चाल कैसे दिखाई।",
+              "es": "Nadie entiende cómo el mago realizó ese truco.",
+              "ar": "لا أحد يفهم كيف قام الساحر بتلك الخدعة.",
+              "fr": "Personne ne comprend comment le magicien a réalisé ce tour.",
+              "de": "Niemand versteht, wie der Zauberer diesen Trick vorgeführt hat."
+            },
+            "audioPhrase": "Nobody understands how the magician performed that trick."
+          }
+        ]
+      },
+      {
+        "title": "2. Noun Clauses with 'Whether' & 'If' (হ্যাঁ/না প্রশ্নের পরোক্ষ রূপ)",
+        "explanation": "যেসব প্রশ্নের উত্তর Yes/No হয়, সেগুলোকে Noun Clause হিসেবে যুক্ত করতে 'whether' বা 'if' ব্যবহার করা হয়।",
+        "formula": "Subject + Verb + WHETHER / IF + Subject + Verb  (I don't know whether he will come)",
+        "examples": [
+          {
+            "textEn": "Whether we succeed or fail depends on our continuous efforts.",
+            "translations": {
+              "bn": "আমরা সফল হবো নাকি ব্যর্থ হবো তা নির্ভর করে আমাদের ক্রমাগত প্রচেষ্টার ওপর।",
+              "hi": "हम सफल होते हैं या असफल, यह हमारे निरंतर प्रयासों पर निर्भर करता है।",
+              "es": "Si tenemos éxito o fracasamos depende de nuestros esfuerzos continuos.",
+              "ar": "سواء نجحنا أو فشلنا يعتمد على جهودنا المستمرة.",
+              "fr": "Que nous réussissions ou échouions dépend de nos efforts continus.",
+              "de": "Ob wir Erfolg haben oder scheitern, hängt von unseren kontinuierlichen Bemühungen ab."
+            },
+            "audioPhrase": "Whether we succeed or fail depends on our continuous efforts."
+          },
+          {
+            "textEn": "I am not sure if she has received the email yet.",
+            "translations": {
+              "bn": "আমি নিশ্চিত নই যে সে এখনো ইমেইলটি পেয়েছে কিনা।",
+              "hi": "मुझे पक्का नहीं पता कि उसे अभी तक ईमेल मिला है या नहीं।",
+              "es": "No estoy seguro de si ya ha recibido el correo electrónico.",
+              "ar": "لست متأكداً مما إذا كانت قد تلقت البريد الإلكتروني بعد.",
+              "fr": "Je ne suis pas sûr qu'elle ait déjà reçu l'e-mail.",
+              "de": "Ich bin mir nicht sicher, ob sie die E-Mail bereits erhalten hat."
+            },
+            "audioPhrase": "I am not sure if she has received the email yet."
+          },
+          {
+            "textEn": "The question is whether the team can meet the tight deadline.",
+            "translations": {
+              "bn": "প্রশ্ন হলো টিমটি কি এই সংক্ষিপ্ত সময়সীমা পূরণ করতে পারবে কিনা।",
+              "hi": "सवाल यह है कि क्या टीम इस तंग समय सीमा को पूरा कर सकती है।",
+              "es": "La cuestión es si el equipo puede cumplir con el ajustado plazo.",
+              "ar": "السؤال هو ما إذا كان الفريق يستطيع الوفاء بالموعد النهائي الضيق.",
+              "fr": "La question est de savoir si l'équipe peut respecter le délai serré.",
+              "de": "Die Frage ist, ob das Team die knappe Frist einhalten kann."
+            },
+            "audioPhrase": "The question is whether the team can meet the tight deadline."
+          }
+        ]
+      },
+      {
+        "title": "3. Noun Clauses as Subject & Object (ক্লজ যখন বাক্যের কর্তা বা কর্ম)",
+        "explanation": "একটি সম্পূর্ণ Noun Clause বাক্যের Subject হিসেবে (শুরুতে) অথবা Object হিসেবে (Verb-এর পরে) কাজ করতে পারে।",
+        "formula": "What / Whatever / Whoever + Clause + Subject/Verb  (What he said made us laugh)",
+        "examples": [
+          {
+            "textEn": "What he proposed during the meeting sounded very promising.",
+            "translations": {
+              "bn": "সভা চলাকালে সে যা প্রস্তাব করেছিল তা খুবই আশাব্যঞ্জক মনে হয়েছিল।",
+              "hi": "बैठक के दौरान उन्होंने जो प्रस्ताव रखा वह बहुत आशाजनक लगा।",
+              "es": "Lo que propuso durante la reunión sonó muy prometedor.",
+              "ar": "ما اقترحه خلال الاجتماع كان يبدو واعداً جداً.",
+              "fr": "Ce qu'il a proposé pendant la réunion semblait très prometteur.",
+              "de": "Was er während des Treffens vorschlug, klang sehr vielversprechend."
+            },
+            "audioPhrase": "What he proposed during the meeting sounded very promising."
+          },
+          {
+            "textEn": "Whoever finishes the race first will receive the trophy.",
+            "translations": {
+              "bn": "যে প্রথম দৌড় সম্পন্ন করবে সেই ট্রফি পাবে।",
+              "hi": "जो भी रेस पहले पूरी करेगा उसे ट्रॉफी मिलेगी।",
+              "es": "Quien termine primero la carrera recibirá el trofeo.",
+              "ar": "من ينهي السباق أولاً سينال الكأس.",
+              "fr": "Quiconque termine la course en premier recevra le trophée.",
+              "de": "Wer das Rennen zuerst beendet, erhält den Pokal."
+            },
+            "audioPhrase": "Whoever finishes the race first will receive the trophy."
+          },
+          {
+            "textEn": "She believes whatever her mentor advises her.",
+            "translations": {
+              "bn": "তার মেন্টর তাকে যা উপদেশ দেন সে তা-ই বিশ্বাস করে।",
+              "hi": "उसका मेंटर उसे जो भी सलाह देता है, वह उस पर विश्वास करती है।",
+              "es": "Ella cree todo lo que su mentor le aconseja.",
+              "ar": "هي تصدق كل ما ينصحها به مرشدها.",
+              "fr": "Elle croit tout ce que son mentor lui conseille.",
+              "de": "Sie glaubt alles, was ihr Mentor ihr rät."
+            },
+            "audioPhrase": "She believes whatever her mentor advises her."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Could you tell me where nearest post office is, Wonder why she left early",
+      "Whether we succeed or fail depends, Not sure if received email",
+      "What he proposed sounded promising, Whoever finishes race receives trophy"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the word order in an Embedded Question?",
+      "options": [
+        "Question word + subject + verb (normal statement order)",
+        "Question word + auxiliary verb + subject",
+        "Auxiliary verb + question word + subject",
+        "Subject + question word + auxiliary verb"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Embedded questions use normal statement word order (Question word + subject + verb)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'Do you know where ______?'",
+      "options": [
+        "does he live",
+        "lives he",
+        "he lives",
+        "did he live"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'where he lives' uses statement word order in an embedded question."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct embedded question:",
+      "options": [
+        "I wonder why did she quit her job.",
+        "I wonder why she quit her job.",
+        "I wonder why quit she her job.",
+        "I wonder why she did quit."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'why she quit her job' avoids auxiliary inversion."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete the subject noun clause: '______ he will attend the ceremony is still unknown.'",
+      "options": [
+        "If",
+        "What",
+        "Which",
+        "Whether"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'Whether' is preferred when a noun clause acts as the subject of a sentence."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: '______ said that made everyone laugh.'",
+      "options": [
+        "It was he",
+        "That he",
+        "What he",
+        "He"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'What he said' acts as the noun clause subject."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence with an embedded question:",
+      "options": [
+        "Can you tell me what time it is?",
+        "Can you tell me what time is it?",
+        "Can you tell me what is time?",
+        "Can you tell me it is what time?"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'what time it is' is grammatically correct for embedded questions."
+    },
+    {
+      "id": "q7",
+      "prompt": "Identify the noun clause functioning as object in: 'I believe what you told me.'",
+      "options": [
+        "I believe",
+        "told me",
+        "you told",
+        "what you told me"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'what you told me' is the noun clause serving as the object of 'believe'."
+    },
+    {
+      "id": "q8",
+      "prompt": "Choose the correct noun clause with 'Whoever':",
+      "options": [
+        "Whoever arrive first will get seat.",
+        "Whoever arrives first will get the seat.",
+        "Whoever is arrive first.",
+        "Whoever arriving first."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Whoever arrives first' is the singular subject noun clause."
+    }
+  ]
+}

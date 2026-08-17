@@ -1,0 +1,3655 @@
+{
+  "id": "scenario_transportation",
+  "title": "How to Speak English on Public Transportation",
+  "subtitle": "Master practical English for buying transit tickets, asking for train platforms, bus routes, connecting transfers, handling delays, and navigating city subway systems.",
+  "category": "Travel & Commute",
+  "difficulty": "Beginner to Intermediate",
+  "estimatedMinutes": 35,
+  "iconName": "directions_bus",
+  "imageResName": "img_transportation_scenario",
+  "sortOrder": 7,
+  "prerequisiteScenarioId": "scenario_bank",
+  "content": {
+    "situationIntro": {
+      "title": "Public Transit, Buses & Trains",
+      "location": "Central Bus Terminal & Metro Station",
+      "description": "Navigating public transit in English requires knowing how to ask for platform directions, purchase bus or train passes, inquire about transfer connections, ask conductors about upcoming stops, understand audio station announcements, and handle service delays politely.",
+      "communicationGoals": [
+        "Purchase single-ride, day pass, or round-trip transit tickets at a ticket window or kiosk",
+        "Ask transit staff or passengers which train platform or bus stop goes to your destination",
+        "Inquire about transfer points, connecting buses, and estimated arrival times",
+        "Ask the bus driver or conductor to alert you when your destination stop is approaching",
+        "Politely ask for help when a bus stop is missed or when a train is delayed or cancelled",
+        "Understand common station audio announcements regarding platform changes and schedule updates",
+        "Tap transit smartcards at turnstiles and resolve card reading errors with customer service"
+      ],
+      "culturalTips": [
+        "Have your ticket, phone app, or transit smartcard ready before reaching the faregate turnstile.",
+        "When asking for directions, start with 'Excuse me' to get the conductor or passenger's attention politely.",
+        "Check digital schedule monitors frequently because platform numbers can change right before train arrival.",
+        "Offer your seat to elderly commuters, pregnant women, or passengers with disabilities on crowded buses and trains."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Buying Tickets & Transit Passes",
+        "exampleSentences": [
+          {
+            "textEn": "Good morning. I'd like to buy a single-ride subway ticket to Central Station, please.",
+            "textBn": "শুভ সকাল। আমি সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চাই।",
+            "translations": {
+              "bn": "শুভ সকাল। আমি সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চাই।",
+              "hi": "शुभ प्रभात। मैं सेंट्रल स्टेशन के लिए एक सिंगल-राइड सबवे टिकट खरीदना चाहता हूं।",
+              "es": "Buenos días. Me gustaría comprar un billete sencillo de metro hasta la Estación Central, por favor.",
+              "ar": "صباح الخير. أود شراء تذكرة رحلة واحدة بالمترو إلى المحطة المركزية، من فضلك.",
+              "fr": "Bonjour. Je voudrais acheter un billet de métro aller simple pour la gare centrale, s'il vous plaît.",
+              "de": "Guten Morgen. Ich möchte bitte eine Einzelfahrkarte für die U-Bahn zum Hauptbahnhof kaufen."
+            }
+          },
+          {
+            "textEn": "How much is an unlimited 1-day transit pass for all bus and train zones?",
+            "textBn": "সব বাস ও ট্রেন জোনের জন্য ১ দিনের আনলিমিটেড ট্রানজিট পাস কত?",
+            "translations": {
+              "bn": "সব বাস ও ট্রেন জোনের জন্য ১ দিনের আনলিমিটেড ট্রানজিট পাস কত?",
+              "hi": "सभी बस और ट्रेन ज़ोन के लिए असीमित 1-दिवसीय ट्रांज़िट पास कितने का है?",
+              "es": "¿Cuánto cuesta un pase de transporte ilimitado de 1 día para todas las zonas de autobús y tren?",
+              "ar": "كم سعر تصريح المرور غير المحدود لمسارات الحافلات والقطارات لمدة يوم واحد؟",
+              "fr": "Combien coûte un pass transport illimité d'un jour pour toutes les zones de bus et de train?",
+              "de": "Wie viel kostet eine unbegrenzte 1-Tages-Tageskarte für alle Bus- und Bahnzonen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Asking for Platforms & Route Directions",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, could you tell me which platform the express train to the airport leaves from?",
+            "textBn": "ক্ষমা করবেন, এয়ারপোর্টের এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে তা কি বলবেন?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, এয়ারপোর্টের এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে তা কি বলবেন?",
+              "hi": "क्षमा करें, क्या आप मुझे बता सकते हैं कि हवाई अड्डे के लिए एक्सप्रेस ट्रेन किस प्लेटफॉर्म से रवाना होती है?",
+              "es": "Disculpe, ¿podría decirme de qué plataforma sale el tren expreso al aeropuerto?",
+              "ar": "عذراً، هل يمكنك إخباري من أي رصيف يغادر القطار السريع إلى المطار؟",
+              "fr": "Excusez-moi, pourriez-vous me dire de quel quai part le train express pour l'aéroport?",
+              "de": "Entschuldigung, können Sie mir sagen, von welchem Bahnsteig der Expresszug zum Flughafen abfährt?"
+            }
+          },
+          {
+            "textEn": "Does this bus stop at the City Art Museum?",
+            "textBn": "এই বাসটি কি সিটি আর্ট মিউজিয়ামে থামে?",
+            "translations": {
+              "bn": "এই বাসটি কি সিটি আর্ট মিউজিয়ামে থামে?",
+              "hi": "क्या यह बस सिटी आर्ट म्यूजियम पर रुकती है?",
+              "es": "¿Este autobús para en el Museo de Arte de la Ciudad?",
+              "ar": "هل تتوقف هذه الحافلة في متحف الفنون في المدينة؟",
+              "fr": "Est-ce que ce bus s'arrête au musée d'art de la ville?",
+              "de": "Hält dieser Bus am Kunstmuseum der Stadt?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Inquiring About Transfers & Connections",
+        "exampleSentences": [
+          {
+            "textEn": "Do I need to transfer to another line to reach Downtown?",
+            "textBn": "ডাউনটাউন পৌঁছানোর জন্য আমার কি অন্য কোনো লাইনে ট্রান্সফার হতে হবে?",
+            "translations": {
+              "bn": "ডাউনটাউন পৌঁছানোর জন্য আমার কি অন্য কোনো লাইনে ট্রান্সফার হতে হবে?",
+              "hi": "क्या मुझे डाउनटाउन पहुँचने के लिए दूसरी लाइन में ट्रांसफर करने की आवश्यकता है?",
+              "es": "¿Necesito hacer transbordo a otra línea para llegar al centro?",
+              "ar": "هل أحتاج إلى التحويل إلى خط آخر للوصول إلى وسط المدينة؟",
+              "fr": "Dois-je faire un changement pour une autre ligne pour aller au centre-ville?",
+              "de": "Muss ich auf eine andere Linie umsteigen, um in die Innenstadt zu gelangen?"
+            }
+          },
+          {
+            "textEn": "Where is the connecting bus stop for Route 42?",
+            "textBn": "৪৩ নম্বর রুটের কানেক্টিং বাস স্টপটি কোথায়?",
+            "translations": {
+              "bn": "৪৩ নম্বর রুটের কানেক্টিং বাস স্টপটি কোথায়?",
+              "hi": "रूट 42 के लिए कनेक्टिंग बस स्टॉप कहाँ है?",
+              "es": "¿Dónde está la parada de autobús de conexión para la Ruta 42?",
+              "ar": "أين تقع محطة الحافلات الرابطة للمسار 42؟",
+              "fr": "Où se trouve l'arrêt de bus de correspondance pour la ligne 42?",
+              "de": "Wo befindet sich die Anschlussbushaltestelle für die Linie 42?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Asking Drivers & Conductors for Help",
+        "exampleSentences": [
+          {
+            "textEn": "Could you please let me know when we get to North Park Avenue?",
+            "textBn": "আমরা নর্থ পার্ক এভিনিউতে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+            "translations": {
+              "bn": "আমরা নর্থ পার্ক এভিনিউতে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+              "hi": "जब हम नॉर्थ पार्क एवेन्यू पहुंचें तो क्या आप कृपया मुझे बता सकते हैं?",
+              "es": "¿Podría avisarme cuando lleguemos a la Avenida North Park, por favor?",
+              "ar": "هل يمكنك إخباري عندما نصل إلى شارع نورث بارك من فضلك؟",
+              "fr": "Pourriez-vous me prévenir quand nous arriverons à North Park Avenue, s'il vous plaît?",
+              "de": "Könnten Sie mir bitte Bescheid geben, wenn wir an der North Park Avenue ankommen?"
+            }
+          },
+          {
+            "textEn": "Is this seat taken, or may I sit here?",
+            "textBn": "এই সিটে কি কেউ বসবেন, নাকি আমি বসতে পারি?",
+            "translations": {
+              "bn": "এই সিটে কি কেউ বসবেন, নাকি আমি বসতে পারি?",
+              "hi": "क्या यह सीट खाली है, या क्या मैं यहाँ बैठ सकता हूँ?",
+              "es": "¿Está ocupado este asiento, o puedo sentarme aquí?",
+              "ar": "هل هذا المقعد مشغول، أم يمكنني الجلوس هنا؟",
+              "fr": "Ce siège est-il occupé, ou puis-je m'asseoir ici?",
+              "de": "Ist dieser Platz besetzt, oder darf ich mich hierhin setzen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Handling Delays & Missed Stops",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, I missed my stop. How can I get back to Oxford Street?",
+            "textBn": "ক্ষমা করবেন, আমি আমার স্টপ মিস করেছি। আমি কীভাবে অক্সফোর্ড স্ট্রিটে ফিরে যেতে পারি?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আমি আমার স্টপ মিস করেছি। আমি কীভাবে অক্সফোর্ড স্ট্রিটে ফিরে যেতে পারি?",
+              "hi": "क्षमा करें, मैं अपना स्टॉप भूल गया। मैं ऑक्सफोर्ड स्ट्रीट वापस कैसे जा सकता हूं?",
+              "es": "Disculpe, me pasé de parada. ¿Cómo puedo volver a la calle Oxford?",
+              "ar": "عذراً، لقد فاتني موقفي. كيف يمكنني العودة إلى شارع أكسفورد؟",
+              "fr": "Excusez-moi, j'ai raté mon arrêt. Comment puis-je retourner à Oxford Street?",
+              "de": "Entschuldigung, ich habe meine Haltestelle verpasst. Wie komme ich zurück zur Oxford Street?"
+            }
+          },
+          {
+            "textEn": "How long is the delay for the southbound train?",
+            "textBn": "দক্ষিণমুখী ট্রেনের বিলম্বের সময় কত?",
+            "translations": {
+              "bn": "দক্ষিণমুখী ট্রেনের বিলম্বের সময় কত?",
+              "hi": "दक्षिण की ओर जाने वाली ट्रेन में कितनी देरी है?",
+              "es": "¿De cuánto es el retraso del tren con dirección al sur?",
+              "ar": "كم تبلغ مدة التأخير للقطار المتجه جنوباً؟",
+              "fr": "Quel est le retard du train en direction du sud?",
+              "de": "Wie lang ist die Verspätung für den Zug nach Süden?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Transit Smartcards & Turnstiles",
+        "exampleSentences": [
+          {
+            "textEn": "My farecard isn't working at the turnstile gate. Could you help me, please?",
+            "textBn": "টার্নস্টাইল গেটে আমার ফেয়ারকার্ডটি কাজ করছে না। আমাকে কি একটু সাহায্য করবেন?",
+            "translations": {
+              "bn": "টার্নস্টাইল গেটে আমার ফেয়ারকার্ডটি কাজ করছে না। আমাকে কি একটু সাহায্য করবেন?",
+              "hi": "टर्नस्टाइल गेट पर मेरा फेयरकार्ड काम नहीं कर रहा है। क्या आप मेरी मदद कर सकते हैं?",
+              "es": "Mi tarjeta no funciona en el torniquete. ¿Podría ayudarme, por favor?",
+              "ar": "بطاقة التنقل الخاصة بي لا تعمل عند بوابة الدخول. هل يمكنك مساعدتي من فضلك؟",
+              "fr": "Ma carte de transport ne fonctionne pas au portillon. Pourriez-vous m'aider, s'il vous plaît?",
+              "de": "Meine Fahrkarte funktioniert nicht am Drehkreuz. Könnten Sie mir bitte helfen?"
+            }
+          },
+          {
+            "textEn": "Where can I top up or add funds to my electronic transit card?",
+            "textBn": "আমি কোথায় আমার ইলেকট্রনিক ট্রানজিট কার্ডে টাকা রিচার্জ করতে পারি?",
+            "translations": {
+              "bn": "আমি কোথায় আমার ইলেকট্রনিক ট্রানজিট কার্ডে টাকা রিচার্জ করতে পারি?",
+              "hi": "मैं अपने इलेक्ट्रॉनिक ट्रांज़िट कार्ड में पैसे कहाँ रीचार्ज कर सकता हूँ?",
+              "es": "¿Dónde puedo recargar o añadir fondos a mi tarjeta electrónica de transporte?",
+              "ar": "أين يمكنني إعادة شحن بطاقة التنقل الإلكترونية الخاصة بي؟",
+              "fr": "Où puis-je recharger ma carte de transport électronique?",
+              "de": "Wo kann ich meine elektronische Fahrkarte aufladen?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "tv1",
+        "word": "Ticket",
+        "ipa": "/ˈtɪk.ɪt/",
+        "meaning": "A printed paper or electronic pass permitting travel on public transit.",
+        "exampleSentence": "Show your bus ticket to the conductor when boarding.",
+        "translations": {
+          "bn": "টিকিট (ভ্রমণ ছাড়পত্র)",
+          "hi": "टिकट",
+          "es": "Billete / Boleto",
+          "ar": "تذكرة",
+          "fr": "Billet / Ticket",
+          "de": "Fahrkarte / Ticket"
+        }
+      },
+      {
+        "id": "tv2",
+        "word": "Fare",
+        "ipa": "/fer/",
+        "meaning": "The money paid for a journey on public transport.",
+        "exampleSentence": "The bus fare to downtown is two dollars and fifty cents.",
+        "translations": {
+          "bn": "ভাড়া (ফেয়ার)",
+          "hi": "किराया (फेयर)",
+          "es": "Tarifa de transporte / Pasaje",
+          "ar": "أجرة السفر",
+          "fr": "Tarif de transport / Prix du billet",
+          "de": "Fahrpreis"
+        }
+      },
+      {
+        "id": "tv3",
+        "word": "Platform",
+        "ipa": "/ˈplæt.fɔːrm/",
+        "meaning": "The raised area alongside railway tracks where passengers board trains.",
+        "exampleSentence": "The train to London departs from Platform 4.",
+        "translations": {
+          "bn": "প্ল্যাটফর্ম (ট্রেন ছাড়ার স্থান)",
+          "hi": "प्लेटफॉर्म",
+          "es": "Andén / Plataforma",
+          "ar": "رصيف القطار",
+          "fr": "Quai de gare",
+          "de": "Bahnsteig"
+        }
+      },
+      {
+        "id": "tv4",
+        "word": "Transfer",
+        "ipa": "/ˈtræns.fɝː/",
+        "meaning": "To change from one bus or train line to another during a single journey.",
+        "exampleSentence": "Transfer to the Blue Line at Central Metro Station.",
+        "translations": {
+          "bn": "ট্রান্সফার (যানবাহন বদল)",
+          "hi": "ट्रांसफर (गाड़ी बदलना)",
+          "es": "Transbordo / Cambiar de línea",
+          "ar": "تحويل / تغيير الخيارات",
+          "fr": "Changement / Correspondance",
+          "de": "Umsteigen / Anschluss"
+        }
+      },
+      {
+        "id": "tv5",
+        "word": "Route",
+        "ipa": "/ruːt/",
+        "meaning": "The specific path followed by a bus, train, or subway line.",
+        "exampleSentence": "Bus Route 15 travels directly through downtown.",
+        "translations": {
+          "bn": "রুট (যাত্রাপথ)",
+          "hi": "मार्ग / रूट",
+          "es": "Ruta / Itinerario",
+          "ar": "مسار / طريق",
+          "fr": "Itinéraire / Ligne",
+          "de": "Route / Streckenverlauf"
+        }
+      },
+      {
+        "id": "tv6",
+        "word": "Departure",
+        "ipa": "/dɪˈpɑːr.tʃɚ/",
+        "meaning": "The action of leaving, or the scheduled leaving time of a vehicle.",
+        "exampleSentence": "Check the departure screen for train timings.",
+        "translations": {
+          "bn": "প্রস্থান (ডিপারচার)",
+          "hi": "प्रस्थान (डिपार्चर)",
+          "es": "Salida de vehículo",
+          "ar": "مغادرة",
+          "fr": "Départ",
+          "de": "Abfahrt"
+        }
+      },
+      {
+        "id": "tv7",
+        "word": "Arrival",
+        "ipa": "/əˈraɪ.vəl/",
+        "meaning": "The action or time of arriving at a destination station.",
+        "exampleSentence": "The estimated train arrival time is 4:15 PM.",
+        "translations": {
+          "bn": "আগমন (অ্যারাইভাল)",
+          "hi": "आगमन (अराइवल)",
+          "es": "Llegada",
+          "ar": "وصول",
+          "fr": "Arrivée",
+          "de": "Ankunft"
+        }
+      },
+      {
+        "id": "tv8",
+        "word": "One-way",
+        "ipa": "/ˈwʌn.weɪ/",
+        "meaning": "A journey ticket valid for traveling to a destination without returning.",
+        "exampleSentence": "I need a one-way ticket to West Station.",
+        "translations": {
+          "bn": "একমুখী ভ্রমণ (ওয়ান-ওয়ে)",
+          "hi": "एकतरफ़ा टिकट",
+          "es": "Billete de solo ida",
+          "ar": "تذكرة اتجاه واحد",
+          "fr": "Aller simple",
+          "de": "Einfache Fahrt"
+        }
+      },
+      {
+        "id": "tv9",
+        "word": "Return",
+        "ipa": "/rɪˈtɝːn/",
+        "meaning": "A ticket allowing travel to a destination and back again.",
+        "exampleSentence": "A return ticket is cheaper than two single fares.",
+        "translations": {
+          "bn": "উভয়মুখী ভ্রমণ (রিটার্ন)",
+          "hi": "वापसी का टिकट (रिटर्न)",
+          "es": "Billete de ida y vuelta",
+          "ar": "تذكرة ذهاب وإياب",
+          "fr": "Aller-retour",
+          "de": "Hin- und Rückfahrkarte"
+        }
+      },
+      {
+        "id": "tv10",
+        "word": "Conductor",
+        "ipa": "/kənˈdʌk.tɚ/",
+        "meaning": "A transit official who checks tickets and assists passengers on trains.",
+        "exampleSentence": "The train conductor punched my ticket after departure.",
+        "translations": {
+          "bn": "কন্ডাক্টর (টিকিট পরিদর্শক)",
+          "hi": "कंडक्टर (टिकट चेकर)",
+          "es": "Revisor / Revisor de tren",
+          "ar": "محصل التذاكر / كمسرى",
+          "fr": "Contrôleur de train",
+          "de": "Schaffner / Zugbegleiter"
+        }
+      },
+      {
+        "id": "tv11",
+        "word": "Bus Stop",
+        "ipa": "/bʌs stɑːp/",
+        "meaning": "A designated place beside a road where buses stop for passengers.",
+        "exampleSentence": "Wait for Bus 10 at the corner bus stop.",
+        "translations": {
+          "bn": "বাস স্টপ (বাস থামার স্থান)",
+          "hi": "बस स्टॉप",
+          "es": "Parada de autobús",
+          "ar": "محطة حافلات",
+          "fr": "Arrêt de bus",
+          "de": "Bushaltestelle"
+        }
+      },
+      {
+        "id": "tv12",
+        "word": "Station",
+        "ipa": "/ˈsteɪ.ʃən/",
+        "meaning": "A large building or facility where trains or subways regularly stop.",
+        "exampleSentence": "Central Station is the main transport hub.",
+        "translations": {
+          "bn": "স্টেশন (রেল বা সাবওয়ে স্টেশন)",
+          "hi": "स्टेशन",
+          "es": "Estación",
+          "ar": "محطة",
+          "fr": "Gare / Station",
+          "de": "Bahnhof / Station"
+        }
+      },
+      {
+        "id": "tv13",
+        "word": "Delay",
+        "ipa": "/dɪˈleɪ/",
+        "meaning": "A period of time by which a transit vehicle is late.",
+        "exampleSentence": "Heavy rain caused a 20-minute train delay.",
+        "translations": {
+          "bn": "বিলম্ব / দেরি (ডিলে)",
+          "hi": "देरी (डिले)",
+          "es": "Retraso / Demora",
+          "ar": "تأخير",
+          "fr": "Retard",
+          "de": "Verspätung"
+        }
+      },
+      {
+        "id": "tv14",
+        "word": "Destination",
+        "ipa": "/ˌdes.təˈneɪ.ʃən/",
+        "meaning": "The place to which someone or something is going or being sent.",
+        "exampleSentence": "Airport Terminal 2 is the final destination.",
+        "translations": {
+          "bn": "গন্তব্যস্থল (ডেস্টিনেশন)",
+          "hi": "गंतव्य (डेस्टिनेशन)",
+          "es": "Destino final",
+          "ar": "وجهة الوصول",
+          "fr": "Destination",
+          "de": "Reiseziel / Zielort"
+        }
+      },
+      {
+        "id": "tv15",
+        "word": "Timetable",
+        "ipa": "/ˈtaɪmˌteɪ.bəl/",
+        "meaning": "A printed schedule showing vehicle arrival and departure times.",
+        "exampleSentence": "Check the weekend timetable for bus operating hours.",
+        "translations": {
+          "bn": "সময়সূচি (টাইমটেবিল)",
+          "hi": "समय सारणी (टाइमटेबल)",
+          "es": "Horario / Tabla de horarios",
+          "ar": "جدول المواعيد",
+          "fr": "Fiche horaire / Horaires",
+          "de": "Fahrplan / Zeittafel"
+        }
+      },
+      {
+        "id": "tv16",
+        "word": "Express",
+        "ipa": "/ɪkˈspres/",
+        "meaning": "A fast train or bus making very few intermediate stops.",
+        "exampleSentence": "Take the express train to reach downtown faster.",
+        "translations": {
+          "bn": "এক্সপ্রেস (দ্রুতগামী দূরপাল্লা গাড়ি)",
+          "hi": "एक्सप्रेस (तेज गति गाड़ी)",
+          "es": "Expreso / Rápido",
+          "ar": "قطار سريع / إكسبريس",
+          "fr": "Express / Direct",
+          "de": "Expresszug / Schnellbus"
+        }
+      },
+      {
+        "id": "tv17",
+        "word": "Local",
+        "ipa": "/ˈloʊ.kəl/",
+        "meaning": "A bus or train stopping at every single station along its route.",
+        "exampleSentence": "The local train stops at all neighborhood stations.",
+        "translations": {
+          "bn": "লোকাল (সব স্টপে থামে এমন গাড়ি)",
+          "hi": "लोकल गाड़ी",
+          "es": "Tren / Autobús local",
+          "ar": "محلي (يتوقف في كل المحطات)",
+          "fr": "Omnibus / Bus local",
+          "de": "Regionalbahn / Nahverkehrsbus"
+        }
+      },
+      {
+        "id": "tv18",
+        "word": "Turnstile",
+        "ipa": "/ˈtɝːn.staɪl/",
+        "meaning": "A mechanical gate permitting one person to pass at a time upon scanning a card.",
+        "exampleSentence": "Tap your smartcard to unlock the subway turnstile.",
+        "translations": {
+          "bn": "টার্নস্টাইল গেট (ঘূর্ণায়মান গেট)",
+          "hi": "टर्नस्टाइल गेट",
+          "es": "Torniquete de entrada",
+          "ar": "بوابة الدوارة الإلكترونية",
+          "fr": "Portillon d'accès / Tourniquet",
+          "de": "Drehkreuz / Fahrkartenschranke"
+        }
+      },
+      {
+        "id": "tv19",
+        "word": "Transit Pass",
+        "ipa": "/ˈtræn.sɪt pæs/",
+        "meaning": "A card allowing unlimited transit rides for a day, week, or month.",
+        "exampleSentence": "Buy a 7-day transit pass for unlimited city rides.",
+        "translations": {
+          "bn": "ট্রানজিট পাস (ভ্রমণ পাস)",
+          "hi": "ट्रांज़िट पास",
+          "es": "Pase de transporte / Abonamiento",
+          "ar": "تصريح مرور بنكي / بطاقة مواصلات",
+          "fr": "Pass de transport / Abonnement",
+          "de": "Monatskarte / Tageskarte"
+        }
+      },
+      {
+        "id": "tv20",
+        "word": "Connecting Train",
+        "ipa": "/kəˈnek.tɪŋ treɪn/",
+        "meaning": "A secondary train scheduled for passengers transferring from a primary train.",
+        "exampleSentence": "We have ten minutes to catch our connecting train.",
+        "translations": {
+          "bn": "কানেক্টিং ট্রেন (সংযোগকারী ট্রেন)",
+          "hi": "कनेक्टिंग ट्रेन",
+          "es": "Tren de conexión",
+          "ar": "قطار ربط / مواصلة",
+          "fr": "Train de correspondance",
+          "de": "Anschlusszug"
+        }
+      },
+      {
+        "id": "tv21",
+        "word": "Commute",
+        "ipa": "/kəˈmjuːt/",
+        "meaning": "A regular daily journey between home and workplace.",
+        "exampleSentence": "My morning commute takes forty minutes by subway.",
+        "translations": {
+          "bn": "প্রতিদিনের কর্মস্থলে যাতায়াত (কম্যুট)",
+          "hi": "दैनिक यात्रा (कम्यूट)",
+          "es": "Desplazamiento diario al trabajo",
+          "ar": "تنقل يومي للعمل",
+          "fr": "Trajet quotidien domicile-travail",
+          "de": "Pendlerstrecke / Pendeln"
+        }
+      },
+      {
+        "id": "tv22",
+        "word": "Announcement",
+        "ipa": "/əˈnaʊns.mənt/",
+        "meaning": "A public audio statement over loudspeakers giving transit news.",
+        "exampleSentence": "Listen to the station announcement for track updates.",
+        "translations": {
+          "bn": "ঘোষণা (অ্যানাউন্সমেন্ট)",
+          "hi": "घोषणा (अनाउंसमेंट)",
+          "es": "Anuncio por megafonía",
+          "ar": "إعلان صوتي في المحطة",
+          "fr": "Annonce sonore",
+          "de": "Durchsage / Lautsprecherdurchsage"
+        }
+      },
+      {
+        "id": "tv23",
+        "word": "Cancelled",
+        "ipa": "/ˈkæn.səld/",
+        "meaning": "A scheduled trip that will not take place due to weather or technical failure.",
+        "exampleSentence": "The 8:00 AM train was cancelled due to track repairs.",
+        "translations": {
+          "bn": "বাতিলকৃত (ক্যানসেল্ড)",
+          "hi": "रद्द (कैंसिल्ड)",
+          "es": "Cancelado",
+          "ar": "ملغي",
+          "fr": "Annulé",
+          "de": "Ausgefallen / Storniert"
+        }
+      },
+      {
+        "id": "tv24",
+        "word": "Farecard",
+        "ipa": "/ˈfer.kɑːrd/",
+        "meaning": "A plastic smartcard loaded with monetary credit for travel.",
+        "exampleSentence": "Add ten dollars to your farecard at the ticket machine.",
+        "translations": {
+          "bn": "ফেয়ারকার্ড (ভাড়ার কার্ড)",
+          "hi": "फेयरकार्ड",
+          "es": "Tarjeta de transporte / Tarifa",
+          "ar": "بطاقة دفع الأجرة",
+          "fr": "Carte de transport rechargeable",
+          "de": "Fahrkarte / Guthabenkarte"
+        }
+      },
+      {
+        "id": "tv25",
+        "word": "Track",
+        "ipa": "/træk/",
+        "meaning": "The pair of parallel steel rails on which trains run.",
+        "exampleSentence": "Train 405 is arriving on Track 2.",
+        "translations": {
+          "bn": "রেললাইন / ট্র্যাঙ্ক",
+          "hi": "पटरियां / ट्रैक",
+          "es": "Vía del tren",
+          "ar": "مسار / مسار القطار (تراك)",
+          "fr": "Voie ferrée",
+          "de": "Gleis / Schiene"
+        }
+      },
+      {
+        "id": "tv26",
+        "word": "Zone",
+        "ipa": "/zoʊn/",
+        "meaning": "A geographic division of a transit system determining ticket price.",
+        "exampleSentence": "Zone 1 covers central city transit stops.",
+        "translations": {
+          "bn": "জোন (ভৌগোলিক এলাকা)",
+          "hi": "ज़ोन (क्षेत्र)",
+          "es": "Zona tarifaria",
+          "ar": "منطقة / نطاق الأجرة",
+          "fr": "Zone tarifaire",
+          "de": "Tarifzone"
+        }
+      },
+      {
+        "id": "tv27",
+        "word": "On time",
+        "ipa": "/ɑːn taɪm/",
+        "meaning": "Punctual; operating exactly according to the scheduled timetable.",
+        "exampleSentence": "The morning train arrived right on time.",
+        "translations": {
+          "bn": "যথাসময়ে (অন টাইম)",
+          "hi": "समय पर (ऑन टाइम)",
+          "es": "A tiempo / A la hora prevista",
+          "ar": "في الوقت المحدد",
+          "fr": "À l'heure",
+          "de": "Pünktlich"
+        }
+      },
+      {
+        "id": "tv28",
+        "word": "Driver",
+        "ipa": "/ˈdraɪ.vɚ/",
+        "meaning": "The person operating a bus or transit vehicle.",
+        "exampleSentence": "Ask the bus driver if this bus goes to the museum.",
+        "translations": {
+          "bn": "চালক / ড্রাইভার",
+          "hi": "चालक / ड्राइवर",
+          "es": "Conductor / Chofer",
+          "ar": "سائق الحافلة",
+          "fr": "Conducteur / Chauffeur",
+          "de": "Fahrer / Busfahrer"
+        }
+      },
+      {
+        "id": "tv29",
+        "word": "Detour",
+        "ipa": "/ˈdiː.tʊr/",
+        "meaning": "A temporary alternative route used when a road or track is blocked.",
+        "exampleSentence": "Roadwork caused the bus to take a ten-minute detour.",
+        "translations": {
+          "bn": "বিকল্প পথ (ডিট্যুর)",
+          "hi": "वैकल्पिक मार्ग (डीटूर)",
+          "es": "Desvío / Ruta alternativa",
+          "ar": "طريق بديل / تحويلة",
+          "fr": "Dévier / Déviation",
+          "de": "Umleitung"
+        }
+      },
+      {
+        "id": "tv30",
+        "word": "Terminal",
+        "ipa": "/ˈtɝː.mə.nəl/",
+        "meaning": "The primary station at the end of a transportation line.",
+        "exampleSentence": "This bus line terminates at Grand Central Terminal.",
+        "translations": {
+          "bn": "টার্মিনাল (যাত্রার শেষ স্টেশন)",
+          "hi": "टर्मिनल",
+          "es": "Terminal de transportes",
+          "ar": "محطة نهاية الخط / ترمينال",
+          "fr": "Terminus / Terminal",
+          "de": "Endstation / Terminal"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "te1",
+        "expression": "Excuse me, I'd like to buy a single-ride subway ticket to Central Station.",
+        "contextNote": "Polite booking request at ticket counter window.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "ক্ষমা করবেন, আমি সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চাই।",
+          "hi": "क्षमा करें, मैं सेंट्रल स्टेशन के लिए एक सिंगल-राइड सबवे टिकट खरीदना चाहता हूं।",
+          "es": "Disculpe, me gustaría comprar un billete sencillo de metro a la Estación Central.",
+          "ar": "عذراً، أود شراء تذكرة مترو فردية إلى المحطة المركزية.",
+          "fr": "Excusez-moi, je voudrais acheter un billet de métro aller simple pour la gare centrale.",
+          "de": "Entschuldigung, ich möchte bitte eine Einzelfahrkarte für die U-Bahn zum Hauptbahnhof kaufen."
+        }
+      },
+      {
+        "id": "te2",
+        "expression": "Could you tell me which platform the express train leaves from?",
+        "contextNote": "Inquiring about platform location for departing train.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে তা কি আমাকে একটু বলবেন?",
+          "hi": "क्या आप मुझे बता सकते हैं कि एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+          "es": "¿Podría decirme de qué plataforma sale el tren expreso?",
+          "ar": "هل يمكنك إخباري من أي رصيف يغادر القطار السريع؟",
+          "fr": "Pourriez-vous me dire de quel quai part le train express?",
+          "de": "Könnten Sie mir bitte sagen, von welchem Bahnsteig der Expresszug abfährt?"
+        }
+      },
+      {
+        "id": "te3",
+        "expression": "Does this bus stop at the City Museum?",
+        "contextNote": "Asking driver or conductor about route stop locations.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই বাসটি কি সিটি মিউজিয়ামে থামে?",
+          "hi": "क्या यह बस सिटी म्यूजियम पर रुकती है?",
+          "es": "¿Este autobús para en el Museo de la Ciudad?",
+          "ar": "هل تتوقف هذه الحافلة في متحف المدينة؟",
+          "fr": "Est-ce que ce bus s'arrête au musée de la ville?",
+          "de": "Hält dieser Bus am Stadtmuseum?"
+        }
+      },
+      {
+        "id": "te4",
+        "expression": "Do I need to transfer to another line to reach Downtown?",
+        "contextNote": "Asking if connecting transfers are needed.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ডাউনটাউন পৌঁছানোর জন্য আমার কি অন্য লাইনে ট্রান্সফার হতে হবে?",
+          "hi": "क्या मुझे डाउनटाउन पहुँचने के लिए दूसरी लाइन में ट्रांसफर करने की आवश्यकता है?",
+          "es": "¿Necesito cambiar de línea para llegar al centro?",
+          "ar": "هل أحتاج إلى التحويل إلى خط آخر للوصول إلى وسط المدينة؟",
+          "fr": "Dois-je faire une correspondance pour aller au centre-ville?",
+          "de": "Muss ich umsteigen, um in die Innenstadt zu gelangen?"
+        }
+      },
+      {
+        "id": "te5",
+        "expression": "Could you please let me know when my stop is approaching?",
+        "contextNote": "Asking driver for stop reminder.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমার স্টপটি কাছে আসলে দয়া করে কি আমাকে একটু জানিয়ে দেবেন?",
+          "hi": "जब मेरा स्टॉप पास आ रहा हो तो क्या आप कृपया मुझे बता सकते हैं?",
+          "es": "¿Podría avisarme cuando se acerque mi parada, por favor?",
+          "ar": "هل يمكنك إخباري عندما يقترب موقفي من فضلك؟",
+          "fr": "Pourriez-vous me prévenir quand mon arrêt approche, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte Bescheid geben, wenn meine Haltestelle näher kommt?"
+        }
+      },
+      {
+        "id": "te6",
+        "expression": "Excuse me, I missed my stop. What is the best way to get back?",
+        "contextNote": "Asking for directions after missing transit stop.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ক্ষমা করবেন, আমি আমার স্টপটি মিস করেছি। ফিরে যাওয়ার সবচেয়ে ভালো উপায় কী?",
+          "hi": "क्षमा करें, मैं अपना स्टॉप भूल गया। वापस जाने का सबसे अच्छा तरीका क्या है?",
+          "es": "Disculpe, me pasé de mi parada. ¿Cuál es la mejor manera de volver?",
+          "ar": "عذراً، لقد فاتني موقفي. ما هي أفضل طريقة للعودة؟",
+          "fr": "Excusez-moi, j'ai raté mon arrêt. Quel est le meilleur moyen de revenir?",
+          "de": "Entschuldigung, ich habe meine Haltestelle verpasst. Wie komme ich am besten zurück?"
+        }
+      },
+      {
+        "id": "te7",
+        "expression": "How long is the delay for the incoming subway train?",
+        "contextNote": "Inquiring about late train duration.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আগমনকারী সাবওয়ে ট্রেনের বিলম্বের সময় কত?",
+          "hi": "आने वाली सबवे ट्रेन में कितनी देरी है?",
+          "es": "¿De cuánto es la demora del tren de metro que viene?",
+          "ar": "كم تبلغ مدة التأخير لقطار المترو القادم؟",
+          "fr": "Quel est le retard du prochain métro?",
+          "de": "Wie lang ist die Verspätung der einfahrenden U-Bahn?"
+        }
+      },
+      {
+        "id": "te8",
+        "expression": "My smartcard failed to scan at the turnstile gate.",
+        "contextNote": "Reporting gate scanning error to station staff.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "টার্নস্টাইল গেটে আমার স্মার্টকার্ডটি স্ক্যান করতে ব্যর্থ হয়েছে।",
+          "hi": "टर्नस्टाइल गेट पर मेरा स्मार्टकार्ड स्कैन होने में विफल रहा।",
+          "es": "Mi tarjeta inteligente no se escaneó en el torniquete.",
+          "ar": "فشل مسح بطاقتي الذكية عند بوابة الدوارة.",
+          "fr": "Ma carte intelligente n'a pas été scannée au portillon.",
+          "de": "Meine Smartcard konnte am Drehkreuz nicht gescannt werden."
+        }
+      },
+      {
+        "id": "te9",
+        "expression": "Where can I top up funds on my electronic transit card?",
+        "contextNote": "Asking location of card balance recharge machine.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি কোথায় আমার ইলেকট্রনিক ট্রানজিট কার্ডে টাকা রিচার্জ করতে পারি?",
+          "hi": "मैं अपने इलेक्ट्रॉनिक ट्रांज़िट कार्ड में पैसे कहाँ रीचार्ज कर सकता हूँ?",
+          "es": "¿Dónde puedo recargar fondos en mi tarjeta electrónica de transporte?",
+          "ar": "أين يمكنني إعادة شحن بطاقة التنقل الإلكترونية الخاصة بي؟",
+          "fr": "Où puis-je recharger ma carte de transport électronique?",
+          "de": "Wo kann ich meine elektronische Fahrkarte aufladen?"
+        }
+      },
+      {
+        "id": "te10",
+        "expression": "Is this seat taken, or may I sit here?",
+        "contextNote": "Politely asking fellow passenger about empty seat.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "এই সিটে কি কেউ বসবেন, নাকি আমি বসতে পারি?",
+          "hi": "क्या यह सीट खाली है, या क्या मैं यहाँ बैठ सकता हूँ?",
+          "es": "¿Está ocupado este asiento, o puedo sentarme aquí?",
+          "ar": "هل هذا المقعد مشغول، أم يمكنني الجلوس هنا؟",
+          "fr": "Ce siège est-il occupé, ou puis-je m'asseoir ici?",
+          "de": "Ist dieser Platz besetzt, oder darf ich mich hierhin setzen?"
+        }
+      },
+      {
+        "id": "te11",
+        "expression": "How many stops are there until we reach Central Park Station?",
+        "contextNote": "Inquiring about remaining stop count.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "সেন্ট্রাল পার্ক স্টেশনে পৌঁছানো পর্যন্ত আর কয়টি স্টপ বাকি আছে?",
+          "hi": "सेंट्रल पार्क स्टेशन पहुँचने तक कितने स्टॉप हैं?",
+          "es": "¿Cuántas paradas faltan para llegar a la Estación Central Park?",
+          "ar": "كم عدد المحطات المتبقية حتى نصل إلى محطة سنترال بارك؟",
+          "fr": "Combien d'arrêts reste-t-il jusqu'à la station Central Park?",
+          "de": "Wie viele Haltestellen sind es noch bis zum Bahnhof Central Park?"
+        }
+      },
+      {
+        "id": "te12",
+        "expression": "Is there an elevator available for passengers carrying heavy luggage?",
+        "contextNote": "Asking station staff for elevator access.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ভারী লাগেজ বহনকারী যাত্রীদের জন্য কি লিফট সুবিধা রয়েছে?",
+          "hi": "क्या भारी सामान ले जाने वाले यात्रियों के लिए लिफ्ट की सुविधा है?",
+          "es": "¿Hay un ascensor disponible para pasajeros con equipaje pesado?",
+          "ar": "هل يوجد مصعد متاح للركاب الذين يحملون أمتعة ثقيلة؟",
+          "fr": "Y a-t-il un ascenseur disponible pour les passagers chargés de bagages lourds?",
+          "de": "Gibt es einen Aufzug für Fahrgäste mit schwerem Gepäck?"
+        }
+      },
+      {
+        "id": "te13",
+        "expression": "What is the fare for a child under six years old?",
+        "contextNote": "Inquiring about children's transit ticket pricing.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ছয় বছরের কম বয়সী শিশুর ভাড়া কত?",
+          "hi": "छह साल से कम उम्र के बच्चे का किराया क्या है?",
+          "es": "¿Cuál es la tarifa para un niño menor de seis años?",
+          "ar": "ما هي أجرة الطفل الذي يقل عمره عن ست سنوات؟",
+          "fr": "Quel est le tarif pour un enfant de moins de six ans?",
+          "de": "Wie hoch ist der Fahrpreis für ein Kind unter sechs Jahren?"
+        }
+      },
+      {
+        "id": "te14",
+        "expression": "Which line should I transfer to for the International Airport?",
+        "contextNote": "Asking route transfer connection details.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আন্তর্জাতিক বিমানবন্দরের জন্য আমার কোন লাইনে ট্রান্সফার হওয়া উচিত?",
+          "hi": "अंतरराष्ट्रीय हवाई अड्डे के लिए मुझे किस लाइन में ट्रांसफर करना चाहिए?",
+          "es": "¿A qué línea debo hacer transbordo para ir al Aeropuerto Internacional?",
+          "ar": "إلى أي خط يجب أن أتحول للوصول إلى المطار الدولي؟",
+          "fr": "Vers quelle ligne dois-je faire une correspondance pour l'aéroport international?",
+          "de": "Auf welche Linie muss ich umsteigen, um zum internationalen Flughafen zu gelangen?"
+        }
+      },
+      {
+        "id": "te15",
+        "expression": "Is this the local train or the express train?",
+        "contextNote": "Confirming train stopping service type.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এটি কি লোকাল ট্রেন নাকি এক্সপ্রেস ট্রেন?",
+          "hi": "क्या यह लोकल ट्रेन है या एक्सप्रेस ट्रेन?",
+          "es": "¿Este es el tren local o el tren expreso?",
+          "ar": "هل هذا القطار المحلي أم القطار السريع؟",
+          "fr": "Est-ce le train omnibus ou le train express?",
+          "de": "Ist das der Regionalzug oder der Expresszug?"
+        }
+      },
+      {
+        "id": "te16",
+        "expression": "Could you tell me if this train goes all the way to Terminal 3?",
+        "contextNote": "Checking final destination route of train.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই ট্রেনটি টার্মিনাল ৩ পর্যন্ত পুরো পথ যায় কিনা বলতে পারবেন?",
+          "hi": "क्या आप मुझे बता सकते हैं कि क्या यह ट्रेन टर्मिनल 3 तक जाती है?",
+          "es": "¿Podría decirme si este tren llega hasta la Terminal 3?",
+          "ar": "هل يمكنك إخباري ما إذا كان هذا القطار يذهب حتى المجمع 3؟",
+          "fr": "Pourriez-vous me dire si ce train va jusqu'au Terminal 3?",
+          "de": "Könnten Sie mir sagen, ob dieser Zug bis zum Terminal 3 fährt?"
+        }
+      },
+      {
+        "id": "te17",
+        "expression": "Mind the gap between the train door and the platform edge.",
+        "contextNote": "Standard transit safety warning phrase.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ট্রেনের দরজা এবং প্ল্যাটফর্মের প্রান্তের মধ্যবর্তী ফাঁকা অংশ সম্পর্কে সতর্ক থাকুন।",
+          "hi": "ट्रेन के दरवाजे और प्लेटफॉर्म के किनारे के बीच की दूरी का ध्यान रखें।",
+          "es": "Tenga cuidado con el espacio entre el tren y el andén.",
+          "ar": "احذر الفجوة بين باب القطار وحافة الرصيف.",
+          "fr": "Attention à l'espace entre le marchepied et le quai.",
+          "de": "Achten Sie auf den Abstand zwischen Zugtür und Bahnsteigkante."
+        }
+      },
+      {
+        "id": "te18",
+        "expression": "What time does the last evening bus depart from this station?",
+        "contextNote": "Asking late night schedule times.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই স্টেশন থেকে শেষ সন্ধ্যার বাসটি কতটায় ছাড়বে?",
+          "hi": "इस स्टेशन से आखिरी शाम की बस कितने बजे रवाना होती है?",
+          "es": "¿A qué hora sale el último autobús de la noche de esta estación?",
+          "ar": "في أي وقت تغادر آخر حافلة مسائية من هذه المحطة؟",
+          "fr": "À quelle heure part le dernier bus de la soirée de cette station?",
+          "de": "Wann fährt der letzte Abendbus von diesem Bahnhof ab?"
+        }
+      },
+      {
+        "id": "te19",
+        "expression": "Is there a discount fare for university students with ID?",
+        "contextNote": "Asking about student pricing discounts.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আইডি কার্ডধারী বিশ্ববিদ্যালয় শিক্ষার্থীদের জন্য কি কোনো ছাড়ের ভাড়া আছে?",
+          "hi": "क्या आईडी कार्ड वाले विश्वविद्यालय के छात्रों के लिए रियायती किराया है?",
+          "es": "¿Hay una tarifa con descuento para estudiantes universitarios con identificación?",
+          "ar": "هل هناك أجرة مخفضة لطلاب الجامعة الذين يحملون بطاقة هوية؟",
+          "fr": "Y a-t-il un tarif réduit pour les étudiants universitaires munis d'une carte?",
+          "de": "Gibt es einen Ermäßigungstarif für Studenten mit Ausweis?"
+        }
+      },
+      {
+        "id": "te20",
+        "expression": "I think you dropped your transit card on the floor.",
+        "contextNote": "Politely notifying fellow passenger of dropped item.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার মনে হয় আপনার ট্রানজিট কার্ডটি মেঝেতে পড়ে গেছে।",
+          "hi": "मुझे लगता है कि आपका ट्रांज़िट कार्ड फर्श पर गिर गया है।",
+          "es": "Creo que se le cayó su tarjeta de transporte al suelo.",
+          "ar": "أعتقد أن بطاقة التنقل الخاصة بك سقطت على الأرض.",
+          "fr": "Je crois que vous avez fait tomber votre carte de transport par terre.",
+          "de": "Ich glaube, Sie haben Ihre Fahrkarte auf den Boden fallen lassen."
+        }
+      },
+      {
+        "id": "te21",
+        "expression": "Can I use contactless credit card payments on this bus route?",
+        "contextNote": "Inquiring about digital tap payment methods.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি কি এই বাস রুটে কনট্যাক্টলেস ক্রেডিট কার্ড পেমেন্ট ব্যবহার করতে পারি?",
+          "hi": "क्या मैं इस बस मार्ग पर संपर्क रहित क्रेडिट कार्ड भुगतान का उपयोग कर सकता हूँ?",
+          "es": "¿Puedo pagar con tarjeta de crédito sin contacto en esta ruta de autobús?",
+          "ar": "هل يمكنني استخدام دفع بطاقة الائتمان اللاتلامسية على مسار الحافلة هذا؟",
+          "fr": "Puis-je utiliser le paiement par carte sans contact sur cette ligne de bus?",
+          "de": "Kann ich auf dieser Buslinie kontaktlos mit Kreditkarte bezahlen?"
+        }
+      },
+      {
+        "id": "te22",
+        "expression": "Where can I find the lost and found office in this station?",
+        "contextNote": "Asking station staff for lost property desk.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি এই স্টেশনে হারিয়ে যাওয়া জিনিসপত্রের অফিসটি কোথায় পেতে পারি?",
+          "hi": "मुझे इस स्टेशन में खोया-पाया कार्यालय कहाँ मिल सकता है?",
+          "es": "¿Dónde puedo encontrar la oficina de objetos perdidos en esta estación?",
+          "ar": "أين يمكنني العثور على مكتب المفقودات في هذه المحطة؟",
+          "fr": "Où puis-je trouver le bureau des objets trouvés dans cette gare?",
+          "de": "Wo finde ich das Fundbüro in diesem Bahnhof?"
+        }
+      },
+      {
+        "id": "te23",
+        "expression": "Is this line experiencing any track maintenance work today?",
+        "contextNote": "Inquiring about service disruptions.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আজ কি এই লাইনে কোনো ট্র্যাক রক্ষণাবেক্ষণের কাজ চলছে?",
+          "hi": "क्या आज इस लाइन पर कोई ट्रैक रखरखाव कार्य चल रहा है?",
+          "es": "¿Esta línea está experimentando trabajos de mantenimiento hoy?",
+          "ar": "هل يشهد هذا الخط أي أعمال صيانة اليوم؟",
+          "fr": "Cette ligne subit-elle des travaux de maintenance aujourd'hui?",
+          "de": "Gibt es auf dieser Linie heute Gleiswartungsarbeiten?"
+        }
+      },
+      {
+        "id": "te24",
+        "expression": "Could you tell me how many zones this single ticket covers?",
+        "contextNote": "Asking zone boundary rules on ticket.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই সিঙ্গেল টিকিটটি কয়টি জোন কভার করে তা কি আমাকে বলতে পারবেন?",
+          "hi": "क्या आप मुझे बता सकते हैं कि यह सिंगल टिकट कितने ज़ोन कवर करता है?",
+          "es": "¿Podría decirme cuántas zonas cubre este billete sencillo?",
+          "ar": "هل يمكنك إخباري بعدد المناطق التي تغطيها هذه التذكرة المفردة؟",
+          "fr": "Pourriez-vous me dire combien de zones ce billet simple couvre?",
+          "de": "Könnten Sie mir sagen, wie viele Zonen diese Einzelkarte abdeckt?"
+        }
+      },
+      {
+        "id": "te25",
+        "expression": "Thank you for your help! Have a safe journey!",
+        "contextNote": "Polite farewell phrase on public transit.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আপনার সাহায্যের জন্য ধন্যবাদ! আপনার যাত্রা নিরাপদ হোক!",
+          "hi": "आपकी मदद के लिए धन्यवाद! आपकी यात्रा सुरक्षित हो!",
+          "es": "¡Gracias por su ayuda! ¡Buen viaje!",
+          "ar": "شكراً لك على مساعدتك! أتمنى لك رحلة آمنة!",
+          "fr": "Merci pour votre aide! Bon voyage!",
+          "de": "Vielen Dank für Ihre Hilfe! Gute Reise!"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "Could you tell me where + [Platform / Station / Bus Stop] + is?",
+        "usageExplanation": "Transferable formula for asking location of transit facilities.",
+        "examples": [
+          {
+            "textEn": "Could you tell me where Platform 4 is?",
+            "textBn": "৪ নম্বর প্ল্যাটফর্মটি কোথায় তা কি আমাকে বলতে পারবেন?",
+            "translations": {
+              "bn": "৪ নম্বর প্ল্যাটফর্মটি কোথায় তা কি আমাকে বলতে পারবেন?",
+              "hi": "क्या आप मुझे बता सकते हैं कि प्लेटफॉर्म 4 कहाँ है?",
+              "es": "¿Podría decirme dónde está el Andén 4?",
+              "ar": "هل يمكنك إخباري أين يقع الرصيف 4؟",
+              "fr": "Pourriez-vous me dire où se trouve le quai 4?",
+              "de": "Könnten Sie mir bitte sagen, wo Bahnsteig 4 ist?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Does this + [Bus / Train] + stop at + [Destination]?",
+        "usageExplanation": "Confirming whether a vehicle stops at a specific location.",
+        "examples": [
+          {
+            "textEn": "Does this bus stop at Central Hospital?",
+            "textBn": "এই বাসটি কি সেন্ট্রাল হাসপাতালে থামে?",
+            "translations": {
+              "bn": "এই বাসটি কি সেন্ট্রাল হাসপাতালে থামে?",
+              "hi": "क्या यह बस सेंट्रल अस्पताल पर रुकती है?",
+              "es": "¿Este autobús para en el Hospital Central?",
+              "ar": "هل تتوقف هذه الحافلة في المستشفى المركزي؟",
+              "fr": "Est-ce que ce bus s'arrête à l'hôpital central?",
+              "de": "Hält dieser Bus am Zentralkrankenhaus?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How much is a + [Ticket Type] + ticket to + [Destination]?",
+        "usageExplanation": "Asking pricing at ticket counters.",
+        "examples": [
+          {
+            "textEn": "How much is a return ticket to Oxford?",
+            "textBn": "অক্সফোর্ডের একটি রিটার্ন টিকিটের দাম কত?",
+            "translations": {
+              "bn": "অক্সফোর্ডের একটি রিটার্ন টিকিটের দাম কত?",
+              "hi": "ऑक्सफोर्ड के लिए रिटर्न टिकट कितने का है?",
+              "es": "¿Cuánto cuesta un billete de ida y vuelta a Oxford?",
+              "ar": "كم سعر تذكرة العودة إلى أكسفورد؟",
+              "fr": "Combien coûte un billet aller-retour pour Oxford?",
+              "de": "Wie viel kostet eine Rückfahrkarte nach Oxford?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Do I need to transfer at + [Station Name]?",
+        "usageExplanation": "Inquiring about connecting transfers.",
+        "examples": [
+          {
+            "textEn": "Do I need to transfer at Central Station?",
+            "textBn": "আমার কি সেন্ট্রাল স্টেশনে ট্রান্সফার হতে হবে?",
+            "translations": {
+              "bn": "আমার কি সেন্ট্রাল স্টেশনে ট্রান্সফার হতে হবে?",
+              "hi": "क्या मुझे सेंट्रल स्टेशन पर ट्रांसफर करने की आवश्यकता है?",
+              "es": "¿Necesito hacer transbordo en la Estación Central?",
+              "ar": "هل أحتاج إلى التحويل في المحطة المركزية؟",
+              "fr": "Dois-je faire une correspondance à la gare centrale?",
+              "de": "Muss ich am Hauptbahnhof umsteigen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How many stops until + [Destination]?",
+        "usageExplanation": "Asking how many remaining intermediate stops exist.",
+        "examples": [
+          {
+            "textEn": "How many stops until Airport Terminal 1?",
+            "textBn": "এয়ারপোর্ট টার্মিনাল ১ পর্যন্ত কয়টি স্টপ আছে?",
+            "translations": {
+              "bn": "এয়ারপোর্ট টার্মিনাল ১ পর্যন্ত কয়টি স্টপ আছে?",
+              "hi": "एयरपोर्ट टर्मिनल 1 तक कितने स्टॉप हैं?",
+              "es": "¿Cuántas paradas faltan para la Terminal 1 del Aeropuerto?",
+              "ar": "كم عدد المحطات حتى نصل إلى مجمع المطار 1؟",
+              "fr": "Combien d'arrêts reste-t-il jusqu'au Terminal 1 de l'aéroport?",
+              "de": "Wie viele Haltestellen sind es bis zum Flughafen Terminal 1?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please let me know when + [Condition]?",
+        "usageExplanation": "Politely requesting driver alert when stop arrives.",
+        "examples": [
+          {
+            "textEn": "Could you please let me know when we arrive at the museum?",
+            "textBn": "আমরা জাদুঘরে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+            "translations": {
+              "bn": "আমরা জাদুঘরে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+              "hi": "जब हम संग्रहालय पहुंचे तो क्या आप मुझे बता सकते हैं?",
+              "es": "¿Podría avisarme cuando lleguemos al museo, por favor?",
+              "ar": "هل يمكنك إخباري عندما نصل إلى المتحف من فضلك؟",
+              "fr": "Pourriez-vous me prévenir quand nous arriverons au musée?",
+              "de": "Könnten Sie mir bitte Bescheid geben, wenn wir am Museum ankommen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What time does the + [First / Last] + [Bus / Train] + depart?",
+        "usageExplanation": "Inquiring about daily transit operational times.",
+        "examples": [
+          {
+            "textEn": "What time does the last train depart?",
+            "textBn": "শেষ ট্রেনটি কয়টায় ছাড়বে?",
+            "translations": {
+              "bn": "শেষ ট্রেনটি কয়টায় ছাড়বে?",
+              "hi": "आखिरी ट्रेन कितने बजे छूटती है?",
+              "es": "¿A qué hora sale el último tren?",
+              "ar": "في أي وقت يغادر القطار الأخير؟",
+              "fr": "À quelle heure part le dernier train?",
+              "de": "Wann fährt der letzte Zug ab?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "My + [Card / Ticket] + failed to + [Action]",
+        "usageExplanation": "Reporting technical ticket scanning issues.",
+        "examples": [
+          {
+            "textEn": "My farecard failed to scan at the gate.",
+            "textBn": "গেটে আমার ফেয়ারকার্ডটি স্ক্যান করতে ব্যর্থ হয়েছে।",
+            "translations": {
+              "bn": "গেটে আমার ফেয়ারকার্ডটি স্ক্যান করতে ব্যর্থ হয়েছে।",
+              "hi": "गेट पर मेरा फेयरकार्ड स्कैन होने में विफल रहा।",
+              "es": "Mi tarjeta no se escaneó en la puerta.",
+              "ar": "فشل مسح بطاقة الأجرة الخاصة بي عند البوابة.",
+              "fr": "Ma carte de transport n'a pas été scannée au portillon.",
+              "de": "Meine Fahrkarte konnte an der Schranke nicht gelesen werden."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where can I + [Action] + my transit card?",
+        "usageExplanation": "Asking location for transit card operations.",
+        "examples": [
+          {
+            "textEn": "Where can I top up my transit card?",
+            "textBn": "আমি কোথায় আমার ট্রানজিট কার্ড রিচার্জ করতে পারি?",
+            "translations": {
+              "bn": "আমি কোথায় আমার ট্রানজিট কার্ড রিচার্জ করতে পারি?",
+              "hi": "मैं अपना ट्रांज़िट कार्ड कहाँ रीचार्ज कर सकता हूँ?",
+              "es": "¿Dónde puedo recargar mi tarjeta de transporte?",
+              "ar": "أين يمكنني إعادة شحن بطاقة التنقل الخاصة بي؟",
+              "fr": "Où puis-je recharger ma carte de transport?",
+              "de": "Wo kann ich meine Fahrkarte aufladen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How long is the delay for + [Line / Transport]?",
+        "usageExplanation": "Asking duration of late departures or arrivals.",
+        "examples": [
+          {
+            "textEn": "How long is the delay for the Red Line?",
+            "textBn": "রেড লাইনের বিলম্ব কত সময়ের?",
+            "translations": {
+              "bn": "রেড লাইনের বিলম্ব কত সময়ের?",
+              "hi": "रेड लाइन में कितनी देरी है?",
+              "es": "¿De cuánto es el retraso de la Línea Roja?",
+              "ar": "كم تبلغ مدة التأخير للخط الأحمر؟",
+              "fr": "Quel est le retard de la ligne rouge?",
+              "de": "Wie lang ist die Verspätung für die rote Linie?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is there a discount for + [Category]?",
+        "usageExplanation": "Inquiring about reduced ticket fares.",
+        "examples": [
+          {
+            "textEn": "Is there a discount for senior citizens?",
+            "textBn": "বয়স্ক নাগরিকদের জন্য কি কোনো ছাড় আছে?",
+            "translations": {
+              "bn": "বয়স্ক নাগরিকদের জন্য কি কোনো ছাড় আছে?",
+              "hi": "क्या वरिष्ठ नागरिकों के लिए कोई छूट है?",
+              "es": "¿Hay un descuento para personas mayores?",
+              "ar": "هل هناك خصم لكبار السن؟",
+              "fr": "Y a-t-il une réduction pour les personnes âgées?",
+              "de": "Gibt es eine Ermäßigung für Senioren?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Which line goes to + [Destination]?",
+        "usageExplanation": "Asking route matching destination.",
+        "examples": [
+          {
+            "textEn": "Which line goes to the airport?",
+            "textBn": "কোন লাইনটি এয়ারপোর্টে যায়?",
+            "translations": {
+              "bn": "কোন লাইনটি এয়ারপোর্টে যায়?",
+              "hi": "कौन सी लाइन हवाई अड्डे जाती है?",
+              "es": "¿Qué línea va al aeropuerto?",
+              "ar": "أي خط يذهب إلى المطار؟",
+              "fr": "Quelle ligne va à l'aéroport?",
+              "de": "Welche Linie fährt zum Flughafen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Excuse me, I missed my + [Stop / Connection]",
+        "usageExplanation": "Stating missed transit points.",
+        "examples": [
+          {
+            "textEn": "Excuse me, I missed my bus stop.",
+            "textBn": "ক্ষমা করবেন, আমি আমার বাস স্টপ মিস করেছি।",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আমি আমার বাস স্টপ মিস করেছি।",
+              "hi": "क्षमा करें, मैं अपना बस स्टॉप भूल गया।",
+              "es": "Disculpe, me pasé de mi parada de autobús.",
+              "ar": "عذراً، لقد فاتني موقف الحافلة الخاص بي.",
+              "fr": "Excusez-moi, j'ai raté mon arrêt de bus.",
+              "de": "Entschuldigung, ich habe meine Bushaltestelle verpasst."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is this seat + [Free / Occupied]?",
+        "usageExplanation": "Asking about open transit seating.",
+        "examples": [
+          {
+            "textEn": "Is this seat free?",
+            "textBn": "এই সিটটি কি খালি?",
+            "translations": {
+              "bn": "এই সিটটি কি খালি?",
+              "hi": "क्या यह सीट खाली है?",
+              "es": "¿Está libre este asiento?",
+              "ar": "هل هذا المقعد شاغر؟",
+              "fr": "Ce siège est-il libre?",
+              "de": "Ist dieser Platz frei?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Can I use + [Payment Method] + on this route?",
+        "usageExplanation": "Asking accepted payment methods.",
+        "examples": [
+          {
+            "textEn": "Can I use a credit card on this bus?",
+            "textBn": "আমি কি এই বাসে ক্রেডিট কার্ড ব্যবহার করতে পারি?",
+            "translations": {
+              "bn": "আমি কি এই বাসে ক্রেডিট কার্ড ব্যবহার করতে পারি?",
+              "hi": "क्या मैं इस बस में क्रेडिट कार्ड का उपयोग कर सकता हूँ?",
+              "es": "¿Puedo usar una tarjeta de crédito en este autobús?",
+              "ar": "هل يمكنني استخدام بطاقة الائتمان في هذه الحافلة؟",
+              "fr": "Puis-je utiliser une carte de crédit dans ce bus?",
+              "de": "Kann ich in diesem Bus eine Kreditkarte verwenden?"
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "tsb1",
+        "prompt": "Construct a sentence buying a single-ride subway ticket to Central Station.",
+        "scrambledChunks": [
+          "Good morning! I'd like to buy",
+          "a single-ride subway ticket",
+          "to Central Station,",
+          "please."
+        ],
+        "correctSentence": "Good morning! I'd like to buy a single-ride subway ticket to Central Station, please.",
+        "nativeHint": {
+          "bn": "শুভ সকাল! আমি সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চাই।",
+          "hi": "शुभ प्रभात! मैं सेंट्रल स्टेशन के लिए एक सिंगल-राइड सबवे टिकट खरीदना चाहता हूं।",
+          "es": "¡Buenos días! Me gustaría comprar un billete sencillo de metro a la Estación Central, por favor.",
+          "ar": "صباح الخير! أود شراء تذكرة مترو فردية إلى المحطة المركزية، من فضلك.",
+          "fr": "Bonjour! Je voudrais acheter un billet de métro aller simple pour la gare centrale, s'il vous plaît.",
+          "de": "Guten Morgen! Ich möchte bitte eine Einzelfahrkarte für die U-Bahn zum Hauptbahnhof kaufen."
+        }
+      },
+      {
+        "id": "tsb2",
+        "prompt": "Ask which platform the express train leaves from.",
+        "scrambledChunks": [
+          "Could you tell me which platform",
+          "the express train to the airport",
+          "leaves from,",
+          "please?"
+        ],
+        "correctSentence": "Could you tell me which platform the express train to the airport leaves from, please?",
+        "nativeHint": {
+          "bn": "এয়ারপোর্টের এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে তা কি আমাকে একটু বলবেন?",
+          "hi": "क्या आप मुझे बता सकते हैं कि हवाई अड्डे के लिए एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+          "es": "¿Podría decirme de qué plataforma sale el tren expreso al aeropuerto, por favor?",
+          "ar": "هل يمكنك إخباري من أي رصيف يغادر القطار السريع إلى المطار من فضلك؟",
+          "fr": "Pourriez-vous me dire de quel quai part le train express pour l'aéroport, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte sagen, von welchem Bahnsteig der Expresszug zum Flughafen abfährt?"
+        }
+      },
+      {
+        "id": "tsb3",
+        "prompt": "Ask bus driver if the bus stops at the museum.",
+        "scrambledChunks": [
+          "Excuse me, driver,",
+          "does this bus stop at",
+          "the City Art Museum?"
+        ],
+        "correctSentence": "Excuse me, driver, does this bus stop at the City Art Museum?",
+        "nativeHint": {
+          "bn": "ক্ষমা করবেন ড্রাইভার, এই বাসটি কি সিটি আর্ট মিউজিয়ামে থামে?",
+          "hi": "क्षमा करें ड्राइवर, क्या यह बस सिटी आर्ट म्यूजियम पर रुकती है?",
+          "es": "Disculpe, conductor, ¿este autobús para en el Museo de Arte de la Ciudad?",
+          "ar": "عذراً يا سائق، هل تتوقف هذه الحافلة في متحف الفنون في المدينة؟",
+          "fr": "Excusez-moi, chauffeur, est-ce que ce bus s'arrête au musée d'art de la ville?",
+          "de": "Entschuldigung, Fahrer, hält dieser Bus am Kunstmuseum der Stadt?"
+        }
+      },
+      {
+        "id": "tsb4",
+        "prompt": "Inquire if line transfer is needed to reach downtown.",
+        "scrambledChunks": [
+          "Do I need to transfer",
+          "to another subway line",
+          "to reach Downtown?"
+        ],
+        "correctSentence": "Do I need to transfer to another subway line to reach Downtown?",
+        "nativeHint": {
+          "bn": "ডাউনটাউন পৌঁছানোর জন্য আমার কি অন্য সাবওয়ে লাইনে ট্রান্সফার হতে হবে?",
+          "hi": "क्या मुझे डाउनटाउन पहुँचने के लिए दूसरी सबवे लाइन में ट्रांसफर करने की आवश्यकता है?",
+          "es": "¿Necesito hacer transbordo a otra línea de metro para llegar al centro?",
+          "ar": "هل أحتاج إلى التحويل إلى خط مترو آخر للوصول إلى وسط المدينة؟",
+          "fr": "Dois-je faire une correspondance pour une autre ligne de métro pour aller au centre-ville?",
+          "de": "Muss ich auf eine andere U-Bahn-Linie umsteigen, um in die Innenstadt zu gelangen?"
+        }
+      },
+      {
+        "id": "tsb5",
+        "prompt": "Ask driver to alert you when stop arrives.",
+        "scrambledChunks": [
+          "Could you please let me know",
+          "when we get to North Park Avenue?"
+        ],
+        "correctSentence": "Could you please let me know when we get to North Park Avenue?",
+        "nativeHint": {
+          "bn": "আমরা নর্থ পার্ক এভিনিউতে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+          "hi": "जब हम नॉर्थ पार्क एवेन्यू पहुंचे तो क्या आप कृपया मुझे बता सकते हैं?",
+          "es": "¿Podría avisarme cuando lleguemos a la Avenida North Park, por favor?",
+          "ar": "هل يمكنك إخباري عندما نصل إلى شارع نورث بارك من فضلك؟",
+          "fr": "Pourriez-vous me prévenir quand nous arriverons à North Park Avenue, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte Bescheid geben, wenn wir an der North Park Avenue ankommen?"
+        }
+      },
+      {
+        "id": "tsb6",
+        "prompt": "Ask how to get back after missing a stop.",
+        "scrambledChunks": [
+          "Excuse me, I missed my stop.",
+          "How can I get back to",
+          "Oxford Street?"
+        ],
+        "correctSentence": "Excuse me, I missed my stop. How can I get back to Oxford Street?",
+        "nativeHint": {
+          "bn": "ক্ষমা করবেন, আমি আমার স্টপ মিস করেছি। আমি কীভাবে অক্সফোর্ড স্ট্রিটে ফিরে যেতে পারি?",
+          "hi": "क्षमा करें, मैं अपना स्टॉप भूल गया। मैं ऑक्सफोर्ड स्ट्रीट वापस कैसे जा सकता हूं?",
+          "es": "Disculpe, me pasé de parada. ¿Cómo puedo volver a la calle Oxford?",
+          "ar": "عذراً، لقد فاتني موقفي. كيف يمكنني العودة إلى شارع أكسفورد؟",
+          "fr": "Excusez-moi, j'ai raté mon arrêt. Comment puis-je retourner à Oxford Street?",
+          "de": "Entschuldigung, ich habe meine Haltestelle verpasst. Wie komme ich zurück zur Oxford Street?"
+        }
+      },
+      {
+        "id": "tsb7",
+        "prompt": "Report turnstile card gate issue to staff.",
+        "scrambledChunks": [
+          "My farecard isn't working",
+          "at the turnstile gate.",
+          "Could you help me?"
+        ],
+        "correctSentence": "My farecard isn't working at the turnstile gate. Could you help me?",
+        "nativeHint": {
+          "bn": "টার্নস্টাইল গেটে আমার ফেয়ারকার্ডটি কাজ করছে না। আমাকে সাহায্য করবেন?",
+          "hi": "टर्नस्टाइल गेट पर मेरा फेयरकार्ड काम नहीं कर रहा है। क्या आप मेरी मदद कर सकते हैं?",
+          "es": "Mi tarjeta no funciona en el torniquete. ¿Podría ayudarme?",
+          "ar": "بطاقة الأجرة الخاصة بي لا تعمل عند بوابة الدوارة. هل يمكنك مساعدتي؟",
+          "fr": "Ma carte de transport ne fonctionne pas au portillon. Pourriez-vous m'aider?",
+          "de": "Meine Fahrkarte funktioniert nicht am Drehkreuz. Könnten Sie mir helfen?"
+        }
+      },
+      {
+        "id": "tsb8",
+        "prompt": "Ask location to top up transit smartcard.",
+        "scrambledChunks": [
+          "Where can I top up funds",
+          "on my electronic transit card?"
+        ],
+        "correctSentence": "Where can I top up funds on my electronic transit card?",
+        "nativeHint": {
+          "bn": "আমি কোথায় আমার ইলেকট্রনিক ট্রানজিট কার্ডে টাকা রিচার্জ করতে পারি?",
+          "hi": "मैं अपने इलेक्ट्रॉनिक ट्रांज़िट कार्ड में पैसे कहाँ रीचार्ज कर सकता हूँ?",
+          "es": "¿Dónde puedo recargar fondos en mi tarjeta electrónica de transporte?",
+          "ar": "أين يمكنني إعادة شحن بطاقة التنقل الإلكترونية الخاصة بي؟",
+          "fr": "Où puis-je recharger ma carte de transport électronique?",
+          "de": "Wo kann ich meine elektronische Fahrkarte aufladen?"
+        }
+      },
+      {
+        "id": "tsb9",
+        "prompt": "Ask passenger if empty seat is available.",
+        "scrambledChunks": [
+          "Excuse me, is this seat taken,",
+          "or may I sit here?"
+        ],
+        "correctSentence": "Excuse me, is this seat taken, or may I sit here?",
+        "nativeHint": {
+          "bn": "ক্ষমা করবেন, এই সিটে কি কেউ বসবেন, নাকি আমি বসতে পারি?",
+          "hi": "क्षमा करें, क्या यह सीट खाली है, या क्या मैं यहाँ बैठ सकता हूँ?",
+          "es": "Disculpe, ¿está ocupado este asiento, o puedo sentarme aquí?",
+          "ar": "عذراً، هل هذا المقعد مشغول، أم يمكنني الجلوس هنا؟",
+          "fr": "Excusez-moi, ce siège est-il occupé, ou puis-je m'asseoir ici?",
+          "de": "Entschuldigung, ist dieser Platz besetzt, oder darf ich mich hierhin setzen?"
+        }
+      },
+      {
+        "id": "tsb10",
+        "prompt": "Ask how many stops remain until destination.",
+        "scrambledChunks": [
+          "How many stops are there",
+          "until we reach Central Park Station?"
+        ],
+        "correctSentence": "How many stops are there until we reach Central Park Station?",
+        "nativeHint": {
+          "bn": "সেন্ট্রাল পার্ক স্টেশনে পৌঁছানো পর্যন্ত আর কয়টি স্টপ বাকি আছে?",
+          "hi": "सेंट्रल पार्क स्टेशन पहुँचने तक कितने स्टॉप हैं?",
+          "es": "¿Cuántas paradas faltan para llegar a la Estación Central Park?",
+          "ar": "كم عدد المحطات المتبقية حتى نصل إلى محطة سنترال بارك؟",
+          "fr": "Combien d'arrêts reste-t-il jusqu'à la station Central Park?",
+          "de": "Wie viele Haltestellen sind es noch bis zum Bahnhof Central Park?"
+        }
+      },
+      {
+        "id": "tsb11",
+        "prompt": "Ask time of last evening bus departure.",
+        "scrambledChunks": [
+          "What time does the last evening bus",
+          "depart from this terminal?"
+        ],
+        "correctSentence": "What time does the last evening bus depart from this terminal?",
+        "nativeHint": {
+          "bn": "এই টার্মিনাল থেকে শেষ সন্ধ্যার বাসটি কতটায় ছাড়বে?",
+          "hi": "इस टर्मिनल से आखिरी शाम की बस कितने बजे रवाना होती है?",
+          "es": "¿A qué hora sale el último autobús de la noche de esta terminal?",
+          "ar": "في أي وقت تغادر آخر حافلة مسائية من هذه المحطة؟",
+          "fr": "À quelle heure part le dernier bus de la soirée de ce terminus?",
+          "de": "Wann fährt der letzte Abendbus von dieser Endstation ab?"
+        }
+      },
+      {
+        "id": "tsb12",
+        "prompt": "Ask if student discount fare is available.",
+        "scrambledChunks": [
+          "Is there a discount fare",
+          "for university students with ID?"
+        ],
+        "correctSentence": "Is there a discount fare for university students with ID?",
+        "nativeHint": {
+          "bn": "আইডি কার্ডধারী বিশ্ববিদ্যালয় শিক্ষার্থীদের জন্য কি কোনো ছাড়ের ভাড়া আছে?",
+          "hi": "क्या आईडी कार्ड वाले विश्वविद्यालय के छात्रों के लिए रियायती किराया है?",
+          "es": "¿Hay una tarifa con descuento para estudiantes universitarios con identificación?",
+          "ar": "هل هناك أجرة مخفضة لطلاب الجامعة الذين يحملون بطاقة هوية؟",
+          "fr": "Y a-t-il un tarif réduit pour les étudiants universitaires munis d'une carte?",
+          "de": "Gibt es einen Ermäßigungstarif für Studenten mit Ausweis?"
+        }
+      },
+      {
+        "id": "tsb13",
+        "prompt": "Ask if train is express or local.",
+        "scrambledChunks": [
+          "Excuse me, is this the local train",
+          "or the express train?"
+        ],
+        "correctSentence": "Excuse me, is this the local train or the express train?",
+        "nativeHint": {
+          "bn": "ক্ষমা করবেন, এটি কি লোকাল ট্রেন নাকি এক্সপ্রেস ট্রেন?",
+          "hi": "क्षमा करें, क्या यह लोकल ट्रेन है या एक्सप्रेस ट्रेन?",
+          "es": "Disculpe, ¿este es el tren local o el tren expreso?",
+          "ar": "عذراً، هل هذا القطار المحلي أم القطار السريع؟",
+          "fr": "Excusez-moi, est-ce le train omnibus ou le train express?",
+          "de": "Entschuldigung, ist das der Regionalzug oder der Expresszug?"
+        }
+      },
+      {
+        "id": "tsb14",
+        "prompt": "Ask location of lost and found office.",
+        "scrambledChunks": [
+          "Where can I find the lost and found office",
+          "in this metro station?"
+        ],
+        "correctSentence": "Where can I find the lost and found office in this metro station?",
+        "nativeHint": {
+          "bn": "আমি এই মেট্রো স্টেশনে হারিয়ে যাওয়া জিনিসপত্রের অফিসটি কোথায় পেতে পারি?",
+          "hi": "मुझे इस मेट्रो स्टेशन में खोया-पाया कार्यालय कहाँ मिल सकता है?",
+          "es": "¿Dónde puedo encontrar la oficina de objetos perdidos en esta estación de metro?",
+          "ar": "أين يمكنني العثور على مكتب المفقودات في محطة المترو هذه؟",
+          "fr": "Où puis-je trouver le bureau des objets trouvés dans cette station de métro?",
+          "de": "Wo finde ich das Fundbüro in dieser U-Bahn-Station?"
+        }
+      },
+      {
+        "id": "tsb15",
+        "prompt": "Ask about contactless credit card bus payment.",
+        "scrambledChunks": [
+          "Can I use contactless credit card payments",
+          "on this bus route today?"
+        ],
+        "correctSentence": "Can I use contactless credit card payments on this bus route today?",
+        "nativeHint": {
+          "bn": "আমি কি আজ এই বাস রুটে কনট্যাক্টলেস ক্রেডিট কার্ড পেমেন্ট ব্যবহার করতে পারি?",
+          "hi": "क्या मैं आज इस बस मार्ग पर संपर्क रहित क्रेडिट कार्ड भुगतान का उपयोग कर सकता हूँ?",
+          "es": "¿Puedo pagar con tarjeta de crédito sin contacto en esta ruta de autobús hoy?",
+          "ar": "هل يمكنني استخدام دفع بطاقة الائتمان اللاتلامسية على مسار الحافلة هذا اليوم؟",
+          "fr": "Puis-je utiliser le paiement par carte sans contact sur cette ligne de bus aujourd'hui?",
+          "de": "Kann ich heute auf dieser Buslinie kontaktlos mit Kreditkarte bezahlen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["cash", "money", "ticket"],
+        "patternReference": "Can I use + [Payment Method] + on + [Route]?"
+      },
+      {
+        "id": "tsb16",
+        "prompt": "Ask if weekly pass includes all transit modes.",
+        "scrambledChunks": [
+          "Does this weekly transit pass",
+          "allow unlimited rides on",
+          "all buses and trains?"
+        ],
+        "correctSentence": "Does this weekly transit pass allow unlimited rides on all buses and trains?",
+        "nativeHint": {
+          "bn": "এই সাপ্তাহিক ট্রানজিট পাসে কি সব বাস ও ট্রেনে আনলিমিটেড যাতায়াত করা যাবে?",
+          "hi": "क्या यह साप्ताहिक ट्रांज़िट पास सभी बसों और ट्रेनों में असीमित यात्रा की अनुमति देता है?",
+          "es": "¿Este pase semanal de transporte permite viajes ilimitados en todos los autobuses y trenes?",
+          "ar": "هل تتيح بطاقة التنقل الأسبوعية هذه رحلات غير محدودة على جميع الحافلات والقطارات؟",
+          "fr": "Ce pass hebdomadaire permet-il des trajets illimités sur tous les bus et trains ?",
+          "de": "Ermöglicht dieses Wochenticket unbegrenzte Fahrten mit allen Bussen und Bahnen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["ticket", "metro", "card"],
+        "patternReference": "Does this + [Pass] + allow + [Benefit]?"
+      },
+      {
+        "id": "tsb17",
+        "prompt": "Ask which exit leads to connecting buses.",
+        "scrambledChunks": [
+          "Which exit door should I take",
+          "to reach the connecting",
+          "bus station?"
+        ],
+        "correctSentence": "Which exit door should I take to reach the connecting bus station?",
+        "nativeHint": {
+          "bn": "কানেক্টিং বাস স্টেশনে যেতে আমার কোন এক্সিট দরজা ব্যবহার করা উচিত?",
+          "hi": "कनेक्टिंग बस स्टेशन तक पहुँचने के लिए मुझे कौन सा निकास द्वार लेना चाहिए?",
+          "es": "¿Qué puerta de salida debo tomar para llegar a la estación de autobuses de conexión?",
+          "ar": "أي باب خروج يجب أن أسلكه للوصول إلى محطة الحافلات التبادلية؟",
+          "fr": "Quelle porte de sortie dois-je prendre pour rejoindre la gare routière de correspondance ?",
+          "de": "Welchen Ausgang sollte ich nehmen, um zum Anschlussbusbahnhof zu gelangen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["gate", "train", "where"],
+        "patternReference": "Which + [Location] + should I take to reach + [Destination]?"
+      },
+      {
+        "id": "tsb18",
+        "prompt": "Inquire about wheelchair accessibility on train.",
+        "scrambledChunks": [
+          "Could you tell me if",
+          "this train has wheelchair",
+          "accessible ramps?"
+        ],
+        "correctSentence": "Could you tell me if this train has wheelchair accessible ramps?",
+        "nativeHint": {
+          "bn": "এই ট্রেনে কি হুইলচেয়ার প্রবেশের র‍্যাম্প আছে তা বলতে পারবেন?",
+          "hi": "क्या आप बता सकते हैं कि क्या इस ट्रेन में व्हीलचेयर सुलभ रैंप हैं?",
+          "es": "¿Podría decirme si este tren tiene rampas accesibles para sillas de ruedas?",
+          "ar": "هل يمكنك إخباري إذا كان هذا القطار يحتوي على منحدرات لذوي الاحتياجات الخاصة؟",
+          "fr": "Pourriez-vous me dire si ce train est équipé de rampes accessibles aux fauteuils roulants ?",
+          "de": "Könnten Sie mir sagen, ob dieser Zug über rollstuhlgerechte Rampen verfügt?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["elevator", "seat", "help"],
+        "patternReference": "Could you tell me if + [Transport] + has + [Facility]?"
+      },
+      {
+        "id": "tsb19",
+        "prompt": "Purchase a family day transit pass.",
+        "scrambledChunks": [
+          "We would like to purchase",
+          "a family day pass for two",
+          "adults and two children."
+        ],
+        "correctSentence": "We would like to purchase a family day pass for two adults and two children.",
+        "nativeHint": {
+          "bn": "আমরা দুজন প্রাপ্তবয়স্ক ও দুই শিশুর জন্য ফ্যামিলি ডে পাস কিনতে চাই।",
+          "hi": "हम दो वयस्कों और दो बच्चों के लिए एक पारिवारिक डे पास खरीदना चाहते हैं।",
+          "es": "Nos gustaría comprar un pase de un día familiar para dos adultos y dos niños.",
+          "ar": "نود شراء تذكرة يومية عائلية لشخصين بالغين وطفلين.",
+          "fr": "Nous aimerions acheter un pass journée famille pour deux adultes et deux enfants.",
+          "de": "Wir möchten eine Familientageskarte für zwei Erwachsene und zwei Kinder kaufen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["ticket", "single", "metro"],
+        "patternReference": "We would like to purchase a + [Item] + for + [Beneficiary]"
+      },
+      {
+        "id": "tsb20",
+        "prompt": "Ask shuttle bus frequency during peak hours.",
+        "scrambledChunks": [
+          "Could you please tell me how often",
+          "the airport shuttle bus runs",
+          "during rush hour?"
+        ],
+        "correctSentence": "Could you please tell me how often the airport shuttle bus runs during rush hour?",
+        "nativeHint": {
+          "bn": "ব্যস্ত সময়ে এয়ারপোর্ট শাটল বাস কতক্ষণ পর পর চলে একটু বলবেন কি?",
+          "hi": "क्या आप कृपया मुझे बता सकते हैं कि भीड़ के समय हवाई अड्डा शटल बस कितनी बार चलती है?",
+          "es": "¿Podría decirme con qué frecuencia pasa el autobús al aeropuerto en hora punta?",
+          "ar": "هل يمكنك إخباري كم مرة تغادر حافلة المطار المكوكية خلال ساعات الذروة؟",
+          "fr": "Pourriez-vous me dire à quelle fréquence passe la navette aéroport pendant les heures de pointe ?",
+          "de": "Könnten Sie mir bitte sagen, wie oft der Flughafen-Shuttlebus zur Hauptverkehrszeit fährt?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["time", "stop", "train"],
+        "patternReference": "Could you please tell me how often + [Transport] + runs?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "td1",
+        "contextTitle": "Buying a Ticket at Kiosk Window",
+        "lines": [
+          {
+            "speaker": "Ticket Agent",
+            "textEn": "Next in line, please! Where are you traveling today?",
+            "translations": {
+              "bn": "পরবর্তী যাত্রী আসুন, দয়া করে! আজ কোথায় ভ্রমণ করছেন?",
+              "hi": "अगले यात्री आएं, कृपया! आज आप कहाँ यात्रा कर रहे हैं?",
+              "es": "¡Siguiente en la fila, por favor! ¿A dónde viaja hoy?",
+              "ar": "التالي في الصف، من فضلك! إلى أين تسافر اليوم؟",
+              "fr": "Au suivant, s'il vous plaît! Où voyagez-vous aujourd'hui?",
+              "de": "Der Nächste bitte! Wohin reisen Sie heute?"
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Good morning! I'd like to buy a single-ride subway ticket to Central Station.",
+            "translations": {
+              "bn": "শুভ সকাল! আমি সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চাই।",
+              "hi": "शुभ प्रभात! मैं सेंट्रल स्टेशन के लिए एक सिंगल-राइड सबवे टिकट खरीदना चाहता हूं।",
+              "es": "¡Buenos días! Me gustaría comprar un billete sencillo de metro a la Estación Central.",
+              "ar": "صباح الخير! أود شراء تذكرة مترو فردية إلى المحطة المركزية.",
+              "fr": "Bonjour! Je voudrais acheter un billet de métro aller simple pour la gare centrale.",
+              "de": "Guten Morgen! Ich möchte bitte eine Einzelfahrkarte für die U-Bahn zum Hauptbahnhof kaufen."
+            }
+          },
+          {
+            "speaker": "Ticket Agent",
+            "textEn": "That will be $2.75. Would you like a single ride or a 1-day unlimited pass for $7.00?",
+            "translations": {
+              "bn": "ভাড়া ২.৭৫ ডলার। আপনি কি একটি সিঙ্গেল রাইড নাকি ৭ ডলারের ১ দিনের আনলিমিটেড পাস নিতে চান?",
+              "hi": "यह $2.75 होगा। क्या आप सिंगल राइड चाहते हैं या $7.00 में 1-दिवसीय असीमित पास?",
+              "es": "Serán $2.75. ¿Desea un trayecto sencillo o un pase ilimitado de 1 día por $7.00?",
+              "ar": "سيكون ذلك 2.75 دولار. هل ترغب في رحلة واحدة أم تصريح يومي غير محدود بقيمة 7.00 دولارات؟",
+              "fr": "Cela fera 2,75 $. Souhaitez-vous un trajet simple ou un pass illimité d'un jour pour 7,00 $?",
+              "de": "Das macht 2,75 $. Möchten Sie eine Einzelfahrt oder eine 1-Tages-Tageskarte für 7,00 $?"
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "The 1-day pass sounds great. Here is my contactless credit card.",
+            "translations": {
+              "bn": "১ দিনের পাসটি চমৎকার মনে হচ্ছে। এই নিন আমার কনট্যাক্টলেস ক্রেডিট কার্ড।",
+              "hi": "1-दिवसीय पास बहुत बढ़िया लगता है। यह मेरा संपर्क रहित क्रेडिट कार्ड है।",
+              "es": "El pase de 1 día suena genial. Aquí está mi tarjeta de crédito sin contacto.",
+              "ar": "بطاقة اليوم الواحد تبدو رائعة. تفضل بطاقتي الائتمانية اللاتلامسية.",
+              "fr": "Le pass d'un jour a l'air parfait. Voici ma carte de crédit sans contact.",
+              "de": "Die 1-Tages-Tageskarte klingt super. Hier ist meine kontaktlose Kreditkarte."
+            }
+          },
+          {
+            "speaker": "Ticket Agent",
+            "textEn": "Here is your receipt and active transit pass. Head to Platform 2 on your right.",
+            "translations": {
+              "bn": "এই নিন আপনার রসিদ এবং সক্রিয় ট্রানজিট পাস। আপনার ডানদিকের ২ নম্বর প্ল্যাটফর্মে যান।",
+              "hi": "यह आपकी रसीद और सक्रिय ट्रांज़िट पास है। अपने दाईं ओर प्लेटफॉर्म 2 की ओर बढ़ें।",
+              "es": "Aquí está su recibo y su pase activo. Diríjase al Andén 2 a su derecha.",
+              "ar": "إليك إيصالك وتصريح التنقل النشط. توجه إلى الرصيف 2 على يمينك.",
+              "fr": "Voici votre reçu et votre pass actif. Dirigez-vous vers le quai 2 sur votre droite.",
+              "de": "Hier sind Ihre Quittung und Ihre aktive Fahrkarte. Gehen Sie zu Bahnsteig 2 zu Ihrer Rechten."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td2",
+        "contextTitle": "Asking Passenger for Platform Directions",
+        "lines": [
+          {
+            "speaker": "Passenger A",
+            "textEn": "Excuse me! Could you tell me which platform the express train to Airport Terminal 1 departs from?",
+            "translations": {
+              "bn": "ক্ষমা করবেন! এয়ারপোর্ট টার্মিনাল ১ এর এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে বলতে পারবেন?",
+              "hi": "क्षमा करें! क्या आप मुझे बता सकते हैं कि एयरपोर्ट टर्मिनल 1 के लिए एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+              "es": "Disculpe, ¿podría decirme de qué plataforma sale el tren expreso a la Terminal 1 del Aeropuerto?",
+              "ar": "عذراً! هل يمكنك إخباري من أي رصيف يغادر القطار السريع إلى مجمع المطار 1؟",
+              "fr": "Excusez-moi! Pourriez-vous me dire de quel quai part le train express pour le Terminal 1 de l'aéroport?",
+              "de": "Entschuldigung! Könnten Sie mir sagen, von welchem Bahnsteig der Expresszug zum Flughafen Terminal 1 abfährt?"
+            }
+          },
+          {
+            "speaker": "Passenger B",
+            "textEn": "Sure! You need Platform 4 down the stairs. The express train leaves every 15 minutes.",
+            "translations": {
+              "bn": "অবশ্যই! সিঁড়ি দিয়ে নিচে ৪ নম্বর প্ল্যাটফর্মে যান। এক্সপ্রেস ট্রেনটি প্রতি ১৫ মিনিট পর পর ছাড়ে।",
+              "hi": "ज़रूर! आपको सीढ़ियों के नीचे प्लेटफॉर्म 4 पर जाना होगा। एक्सप्रेस ट्रेन हर 15 मिनट में छूटती है।",
+              "es": "¡Claro! Necesita el Andén 4 bajando las escaleras. El tren expreso sale cada 15 minutos.",
+              "ar": "بالتأكيد! تحتاج إلى الرصيف 4 أسفل السلالم. يغادر القطار السريع كل 15 دقيقة.",
+              "fr": "Bien sûr! Il vous faut le quai 4 en bas des escaliers. Le train express part toutes les 15 minutes.",
+              "de": "Sicher! Sie müssen die Treppe hinunter zu Bahnsteig 4. Der Expresszug fährt alle 15 Minuten ab."
+            }
+          },
+          {
+            "speaker": "Passenger A",
+            "textEn": "Is this train express or local?",
+            "translations": {
+              "bn": "এই ট্রেনটি কি এক্সপ্রেস নাকি লোকাল?",
+              "hi": "क्या यह ट्रेन एक्सप्रेस है या लोकल?",
+              "es": "¿Este tren es expreso o local?",
+              "ar": "هل هذا القطار سريع أم محلي؟",
+              "fr": "Est-ce un train express ou omnibus?",
+              "de": "Ist das ein Expresszug oder ein Regionalzug?"
+            }
+          },
+          {
+            "speaker": "Passenger B",
+            "textEn": "The silver train on Track 4 is express. It only stops at City Center and the Airport.",
+            "translations": {
+              "bn": "৪ নম্বর ট্র্যাকে থাকা রুপালি রঙের ট্রেনটি এক্সপ্রেস। এটি শুধু সিটি সেন্টার এবং এয়ারপোর্টে থামে।",
+              "hi": "ट्रैक 4 पर चांदी के रंग की ट्रेन एक्सप्रेस है। यह केवल सिटी सेंटर और एयरपोर्ट पर रुकती है।",
+              "es": "El tren plateado en la Vía 4 es expreso. Solo para en el Centro de la Ciudad y el Aeropuerto.",
+              "ar": "القطار الفضي على المسار 4 هو القطار السريع. يتوقف فقط في وسط المدينة والمطار.",
+              "fr": "Le train argenté sur la voie 4 est express. Il ne s'arrête qu'au centre-ville et à l'aéroport.",
+              "de": "Der silberne Zug auf Gleis 4 ist der Expresszug. Er hält nur in der Innenstadt und am Flughafen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td3",
+        "contextTitle": "Talking to Bus Driver About Transfer",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Good morning driver! Does Bus Route 15 stop at the National Library?",
+            "translations": {
+              "bn": "শুভ সকাল ড্রাইভার! ১৫ নম্বর বাস রুটটি কি ন্যাশনাল লাইব্রেরিতে থামে?",
+              "hi": "शुभ प्रभात ड्राइवर! क्या बस रूट 15 नेशनल लाइब्रेरी पर रुकता है?",
+              "es": "¡Buenos días conductor! ¿La Ruta 15 de autobús para en la Biblioteca Nacional?",
+              "ar": "صباح الخير يا سائق! هل يتوقف مسار الحافلة 15 في المكتبة الوطنية؟",
+              "fr": "Bonjour chauffeur! Est-ce que la ligne 15 s'arrête à la bibliothèque nationale?",
+              "de": "Guten Morgen Fahrer! Hält die Buslinie 15 an der Nationalbibliothek?"
+            }
+          },
+          {
+            "speaker": "Bus Driver",
+            "textEn": "No, this bus goes straight to West End. You need to transfer to Bus 42 at Fifth Avenue.",
+            "translations": {
+              "bn": "না, এই বাসটি সরাসরি ওয়েস্ট এন্ডে যায়। আপনাকে ফিফথ এভিনিউতে ৪২ নম্বর বাসে ট্রান্সফার হতে হবে।",
+              "hi": "नहीं, यह बस सीधे वेस्ट एंड जाती है। आपको फिफ्थ एवेन्यू पर बस 42 में ट्रांसफर करना होगा।",
+              "es": "No, este autobús va directo a West End. Debe hacer transbordo al autobús 42 en la Quinta Avenida.",
+              "ar": "لا، هذه الحافلة تذهب مباشرة إلى ويست إند. تحتاج إلى التحويل إلى الحافلة 42 في الجادة الخامسة.",
+              "fr": "Non, ce bus va directement à West End. Vous devez changer pour le bus 42 à la 5ème Avenue.",
+              "de": "Nein, dieser Bus fährt direkt zum West End. Sie müssen an der Fifth Avenue in den Bus 42 umsteigen."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Could you please let me know when we arrive at Fifth Avenue?",
+            "translations": {
+              "bn": "আমরা ফিফথ এভিনিউতে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+              "hi": "जब हम फिफ्थ एवेन्यू पहुंचे तो क्या आप कृपया मुझे बता सकते हैं?",
+              "es": "¿Podría avisarme cuando lleguemos a la Quinta Avenida, por favor?",
+              "ar": "هل يمكنك إخباري عندما نصل إلى الجادة الخامسة من فضلك؟",
+              "fr": "Pourriez-vous me prévenir quand nous arriverons à la 5ème Avenue, s'il vous plaît?",
+              "de": "Könnten Sie mir bitte Bescheid geben, wenn wir an der Fifth Avenue ankommen?"
+            }
+          },
+          {
+            "speaker": "Bus Driver",
+            "textEn": "Sure! That will be in about four stops. I will announce it over the speaker.",
+            "translations": {
+              "bn": "অবশ্যই! প্রায় চারটি স্টপ পরে পৌঁছাবে। আমি স্পিকারে ঘোষণা করে জানিয়ে দেব।",
+              "hi": "ज़रूर! यह लगभग चार स्टॉप में होगा। मैं स्पीकर पर इसकी घोषणा कर दूंगा।",
+              "es": "¡Claro! Eso será en unas cuatro paradas. Lo anunciaré por el altavoz.",
+              "ar": "بالتأكيد! سيكون ذلك بعد حوالي أربع محطات. سأعلن عن ذلك عبر المكبر.",
+              "fr": "Bien sûr! Ce sera dans environ quatre arrêts. Je l'annoncerai au haut-parleur.",
+              "de": "Sicher! Das wird in etwa vier Haltestellen sein. Ich werde es über Lautsprecher durchsagen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td4",
+        "contextTitle": "Missing a Stop & Asking for Help",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Excuse me, driver! I missed my stop at Oxford Street. Where is the next stop?",
+            "translations": {
+              "bn": "ক্ষমা করবেন ড্রাইভার! আমি অক্সফোর্ড স্ট্রিটের স্টপটি মিস করেছি। পরবর্তী স্টপটি কোথায়?",
+              "hi": "क्षमा करें ड्राइवर! मैं ऑक्सफोर्ड स्ट्रीट पर अपना स्टॉप भूल गया। अगला स्टॉप कहाँ है?",
+              "es": "Disculpe, conductor. Me pasé de parada en la calle Oxford. ¿Dónde es la siguiente parada?",
+              "ar": "عذراً يا سائق! لقد فاتني موقفي في شارع أكسفورد. أين الموقف التالي؟",
+              "fr": "Excusez-moi, chauffeur! J'ai raté mon arrêt à Oxford Street. Où est le prochain arrêt?",
+              "de": "Entschuldigung, Fahrer! Ich habe meine Haltestelle in der Oxford Street verpasst. Wo ist die nächste Haltestelle?"
+            }
+          },
+          {
+            "speaker": "Bus Driver",
+            "textEn": "The next stop is Baker Street. You can get off there and catch Bus 15 heading in the opposite direction.",
+            "translations": {
+              "bn": "পরবর্তী স্টপটি বেকার স্ট্রিট। আপনি সেখানে নেমে বিপরীতমুখী ১৫ নম্বর বাসে উঠতে পারেন।",
+              "hi": "अगला स्टॉप बेकर स्ट्रीट है। आप वहां उतर सकते हैं और विपरीत दिशा में जाने वाली बस 15 पकड़ सकते हैं।",
+              "es": "La siguiente parada es Baker Street. Puede bajarse allí y tomar el autobús 15 en dirección opuesta.",
+              "ar": "الموقف التالي هو شارع بيكر. يمكنك النزول هناك واستقلال الحافلة 15 المتجهة في الاتجاه المعاكس.",
+              "fr": "Le prochain arrêt est Baker Street. Vous pouvez y descendre et prendre le bus 15 en sens inverse.",
+              "de": "Die nächste Haltestelle ist Baker Street. Sie können dort aussteigen und den Bus 15 in die Gegenrichtung nehmen."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Do I need to pay another fare to take the bus back?",
+            "translations": {
+              "bn": "বাসে ফিরে যাওয়ার জন্য কি আমাকে আবার নতুন ভাড়া দিতে হবে?",
+              "hi": "क्या मुझे बस से वापस जाने के लिए दूसरा किराया देना होगा?",
+              "es": "¿Tengo que pagar otra tarifa para tomar el autobús de regreso?",
+              "ar": "هل أحتاج إلى دفع أجرة أخرى لأخذ الحافلة عائداً؟",
+              "fr": "Dois-je payer un autre billet pour reprendre le bus dans l'autre sens?",
+              "de": "Muss ich eine weitere Fahrkarte bezahlen, um mit dem Bus zurückzufahren?"
+            }
+          },
+          {
+            "speaker": "Bus Driver",
+            "textEn": "No, your 1-day transit pass includes unlimited transfers within two hours.",
+            "translations": {
+              "bn": "না, আপনার ১ দিনের ট্রানজিট পাসে দুই ঘণ্টার মধ্যে বিনামূল্যে আনলিমিটেড ট্রান্সফার সুবিধা রয়েছে।",
+              "hi": "नहीं, आपके 1-दिवसीय ट्रांज़िट पास में दो घंटे के भीतर असीमित ट्रांसफर शामिल हैं।",
+              "es": "No, su pase de 1 día incluye transbordos ilimitados dentro de un plazo de dos horas.",
+              "ar": "لا، يتضمن تصريح المرور اليومي الخاص بك تحويلات غير محدودة خلال ساعتين.",
+              "fr": "Non, votre pass d'un jour inclut des correspondances illimitées pendant deux heures.",
+              "de": "Nein, Ihre 1-Tages-Tageskarte beinhaltet unbegrenztes Umsteigen innerhalb von zwei Stunden."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td5",
+        "contextTitle": "Handling Train Delays & Platform Change Announcements",
+        "lines": [
+          {
+            "speaker": "Station Announcement",
+            "textEn": "Attention passengers! The 9:15 train to Cambridge is delayed by 25 minutes due to track maintenance.",
+            "translations": {
+              "bn": "যাত্রীদের দৃষ্টি আকর্ষণ করা হচ্ছে! ট্র্যাক রক্ষণাবেক্ষণের কারণে কেমব্রিজগামী সকাল ৯:১৫ এর ট্রেনটি ২৫ মিনিট বিলম্বে চলবে।",
+              "hi": "यात्रियों पर ध्यान दें! ट्रैक रखरखाव के कारण कैम्ब्रिज के लिए सुबह 9:15 बजे की ट्रेन में 25 मिनट की देरी है।",
+              "es": "¡Atención pasajeros! El tren de las 9:15 a Cambridge se retrasa 25 minutos debido al mantenimiento de vías.",
+              "ar": "انتباه للركاب! تأخر قطار 9:15 المتجه إلى كامبريدج لمدة 25 دقيقة بسبب أعمال صيانة المسار.",
+              "fr": "Attention chers voyageurs! Le train de 9h15 pour Cambridge est retardé de 25 minutes en raison de travaux.",
+              "de": "Achtung Fahrgäste! Der Zug um 9:15 Uhr nach Cambridge verspätet sich wegen Gleisarbeiten um 25 Minuten."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Excuse me conductor! Is there an alternative connecting train leaving sooner?",
+            "translations": {
+              "bn": "ক্ষমা করবেন কন্ডাক্টর! শীঘ্রই ছাড়বে এমন কোনো বিকল্প কানেক্টিং ট্রেন আছে কি?",
+              "hi": "क्षमा करें कंडक्टर! क्या कोई वैकल्पिक कनेक्टिंग ट्रेन जल्दी छूट रही है?",
+              "es": "Disculpe conductor, ¿hay un tren de conexión alternativo que salga antes?",
+              "ar": "عذراً يا كمسرى! هل هناك قطار ربط بديل يغادر في وقت أقرب؟",
+              "fr": "Excusez-moi contrôleur! Y a-t-il un train de correspondance alternatif qui part plus tôt?",
+              "de": "Entschuldigung Schaffner! Fährt ein alternativer Anschlusszug früher ab?"
+            }
+          },
+          {
+            "speaker": "Conductor",
+            "textEn": "Yes, you can take the local train departing from Track 6 in five minutes. It stops at Cambridge too.",
+            "translations": {
+              "bn": "হ্যাঁ, আপনি পাঁচ মিনিটের মধ্যে ৬ নম্বর ট্র্যাক থেকে ছেড়ে যাওয়া লোকাল ট্রেনটি ধরতে পারেন। এটিও কেমব্রিজে থামে।",
+              "hi": "हाँ, आप पाँच मिनट में ट्रैक 6 से रवाना होने वाली लोकल ट्रेन ले सकते हैं। यह कैम्ब्रिज भी रुकती है।",
+              "es": "Sí, puede tomar el tren local que sale de la Vía 6 en cinco minutos. También para en Cambridge.",
+              "ar": "نعم، يمكنك استقلال القطار المحلي المغادر من المسار 6 خلال خمس دقائق. يتوقف في كامبريدج أيضاً.",
+              "fr": "Oui, vous pouvez prendre le train omnibus qui part de la voie 6 dans cinq minutes. Il s'arrête aussi à Cambridge.",
+              "de": "Ja, Sie können den Regionalzug nehmen, der in fünf Minuten von Gleis 6 abfährt. Er hält auch in Cambridge."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Thank you so much! Does my current ticket work on Track 6?",
+            "translations": {
+              "bn": "আপনাকে অনেক ধন্যবাদ! আমার বর্তমান টিকিটটি কি ৬ নম্বর ট্র্যাকে কাজ করবে?",
+              "hi": "आपका बहुत-बहुत धन्यवाद! क्या मेरा वर्तमान टिकट ट्रैक 6 पर काम करता है?",
+              "es": "¡Muchas gracias! ¿Mi billete actual sirve para la Vía 6?",
+              "ar": "شكراً جزيلاً لك! هل تذكرتي الحالية صالحة على المسار 6؟",
+              "fr": "Merci infiniment! Est-ce que mon billet actuel fonctionne sur la voie 6?",
+              "de": "Vielen Dank! Gilt meine aktuelle Fahrkarte auch für Gleis 6?"
+            }
+          },
+          {
+            "speaker": "Conductor",
+            "textEn": "Yes, all valid tickets are accepted on the local line during service delays.",
+            "translations": {
+              "bn": "হ্যাঁ, ট্রেন বিলম্বের সময় লোকাল লাইনে সব বৈধ টিকিট গ্রহণ করা হয়।",
+              "hi": "हाँ, सेवा में देरी के दौरान सभी वैध टिकट लोकल लाइन पर स्वीकार किए जाते हैं।",
+              "es": "Sí, todos los billetes válidos son aceptados en la línea local durante los retrasos.",
+              "ar": "نعم، تقبل جميع التذاكر الصالحة على الخط المحلي أثناء تأخير الخدمة.",
+              "fr": "Oui, tous les billets valides sont acceptés sur la ligne omnibus pendant les retards.",
+              "de": "Ja, alle gültigen Fahrkarten werden bei Verspätungen auf der Regionallinie akzeptiert."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td6",
+        "contextTitle": "Farecard Turnstile Issue at Gate",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Excuse me! My smartcard isn't reading at turnstile gate 3.",
+            "translations": {
+              "bn": "ক্ষমা করবেন! ৩ নম্বর টার্নস্টাইল গেটে আমার স্মার্টকার্ডটি রিড করছে না।",
+              "hi": "क्षमा करें! मेरा स्मार्टकार्ड टर्नस्टाइल गेट 3 पर रीड नहीं हो रहा है।",
+              "es": "Disculpe, mi tarjeta inteligente no se lee en el torniquete 3.",
+              "ar": "عذراً، بطاقتي الذكية لا تقرأ عند بوابة الدوارة 3.",
+              "fr": "Excusez-moi, ma carte intelligente ne s'affiche pas au portillon 3.",
+              "de": "Entschuldigung, meine Smartcard wird am Drehkreuz 3 nicht gelesen."
+            }
+          },
+          {
+            "speaker": "Station Officer",
+            "textEn": "Let me scan your card at the customer desk. You have an insufficient balance of $0.50.",
+            "translations": {
+              "bn": "কাস্টমার ডেস্কে আমাকে আপনার কার্ডটি স্ক্যান করতে দিন। আপনার কার্ডে ০.৫০ ডলারের অপর্যাপ্ত ব্যালেন্স রয়েছে।",
+              "hi": "मुझे ग्राहक डेस्क पर आपका कार्ड स्कैन करने दें। आपके पास $0.50 का अपर्याप्त शेष है।",
+              "es": "Déjeme escanear su tarjeta en el mostrador. Tiene un saldo insuficiente de $0.50.",
+              "ar": "دعني أمصح بطاقتك عند مكتب العملاء. لديك رصيد غير كافٍ قدره 0.50 دولار.",
+              "fr": "Laissez-moi scanner votre carte au guichet. Vous avez un solde insuffisant de 0,50 $.",
+              "de": "Lassen Sie mich Ihre Karte am Kundenschalter scannen. Sie haben ein unzureichendes Guthaben von 0,50 $."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Ah, I see! Where can I add funds or top up my transit smartcard?",
+            "translations": {
+              "bn": "আহা, বুঝতে পেরেছি! আমি কোথায় আমার ট্রানজিট স্মার্টকার্ডে টাকা রিচার্জ করতে পারি?",
+              "hi": "आह, समझ गया! मैं अपने ट्रांज़िट स्मार्टकार्ड में पैसे कहाँ रीचार्ज कर सकता हूँ?",
+              "es": "Ah, ¡ya entiendo! ¿Dónde puedo añadir fondos o recargar mi tarjeta?",
+              "ar": "آه، فهمت! أين يمكنني إضافة أموال أو إعادة شحن بطاقة التنقل الذكية الخاصة بي؟",
+              "fr": "Ah, je vois! Où puis-je ajouter des fonds ou recharger ma carte?",
+              "de": "Ah, ich verstehe! Wo kann ich Guthaben aufladen oder meine Smartcard aufladen?"
+            }
+          },
+          {
+            "speaker": "Station Officer",
+            "textEn": "You can use the blue self-service ticket machine right behind you. It accepts cash or card.",
+            "translations": {
+              "bn": "আপনি ঠিক আপনার পেছনের নীল রঙের সেলফ-সার্ভিস টিকিট মেশিনটি ব্যবহার করতে পারেন। এতে নগদ বা কার্ড দুটোই নেওয়া হয়।",
+              "hi": "आप ठीक अपने पीछे नीली स्व-सेवा टिकट मशीन का उपयोग कर सकते हैं। यह नकद या कार्ड स्वीकार करती है।",
+              "es": "Puede usar la máquina de billetes azul justo detrás de usted. Acepta efectivo o tarjeta.",
+              "ar": "يمكنك استخدام آلة التذاكر الذاتية الزرقاء خلفك تماماً. تقبل النقد أو البطاقات.",
+              "fr": "Vous pouvez utiliser la borne de billets bleue juste derrière vous. Elle accepte les espèces ou les cartes.",
+              "de": "Sie können den blauen Selbstbedienungsautomaten direkt hinter Ihnen benutzen. Er akzeptiert Bargeld oder Karte."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td7",
+        "contextTitle": "Finding the Right Metro Platform",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Hello! Could you tell me if this train goes all the way to the Westside Shopping Mall?",
+            "translations": {
+              "bn": "হ্যালো! এই ট্রেনটি ওয়েস্টসাইড শপিং মল পর্যন্ত পুরো পথ যায় কিনা বলতে পারবেন?",
+              "hi": "नमस्ते! क्या आप मुझे बता सकते हैं कि क्या यह ट्रेन वेस्टसाइड शॉपिंग मॉल तक जाती है?",
+              "es": "¡Hola! ¿Podría decirme si este tren llega hasta el Centro Comercial Westside?",
+              "ar": "مرحباً! هل يمكنك إخباري ما إذا كان هذا القطار يذهب حتى مركز وست سايد للتسوق؟",
+              "fr": "Bonjour! Pourriez-vous me dire si ce train va jusqu'au centre commercial Westside?",
+              "de": "Hallo! Könnten Sie mir sagen, ob dieser Zug bis zum Einkaufszentrum Westside fährt?"
+            }
+          },
+          {
+            "speaker": "Transit Guard",
+            "textEn": "No, this is the northbound line. You need to cross the footbridge to Platform 1 for the southbound line.",
+            "translations": {
+              "bn": "না, এটি উত্তরমুখী লাইন। দক্ষিণমুখী লাইনের জন্য আপনাকে ফুটব্রিজ পার হয়ে ১ নম্বর প্ল্যাটফর্মে যেতে হবে।",
+              "hi": "नहीं, यह उत्तर की ओर जाने वाली लाइन है। आपको दक्षिण की ओर जाने वाली लाइन के लिए प्लेटफॉर्म 1 पर फुटब्रिज पार करना होगा।",
+              "es": "No, esta es la línea en dirección norte. Debe cruzar la pasarela hacia el Andén 1 para la línea hacia el sur.",
+              "ar": "لا، هذا هو الخط المتجه شمالاً. تحتاج إلى عبور الجسر للوصول إلى الرصيف 1 للخط المتجه جنوباً.",
+              "fr": "Non, c'est la ligne en direction du nord. Vous devez traverser la passerelle vers le quai 1 pour la ligne sud.",
+              "de": "Nein, das ist die Linie nach Norden. Sie müssen über die Fußgängerbrücke zu Bahnsteig 1 für die Linie nach Süden."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Thank you! How often do southbound trains arrive on Platform 1?",
+            "translations": {
+              "bn": "ধন্যবাদ! ১ নম্বর প্ল্যাটফর্মে দক্ষিণমুখী ট্রেনগুলো কত সময় পর পর আসে?",
+              "hi": "धन्यवाद! प्लेटफॉर्म 1 पर दक्षिण की ओर जाने वाली ट्रेनें कितनी बार आती हैं?",
+              "es": "¡Gracias! ¿Con qué frecuencia llegan los trenes con dirección al sur al Andén 1?",
+              "ar": "شكراً لك! كم مرة تصل القطارات المتجهة جنوباً على الرصيف 1؟",
+              "fr": "Merci! À quelle fréquence les trains en direction du sud arrivent-ils sur le quai 1?",
+              "de": "Danke! Wie oft kommen die Züge nach Süden auf Bahnsteig 1 an?"
+            }
+          },
+          {
+            "speaker": "Transit Guard",
+            "textEn": "They run every 6 minutes during peak morning hours. Have a great journey!",
+            "translations": {
+              "bn": "সকালের ব্যস্ত সময়ে প্রতি ৬ মিনিট পর পর ট্রেন চলে। আপনার যাত্রা শুভ হোক!",
+              "hi": "वे सुबह के व्यस्त घंटों के दौरान हर 6 मिनट में चलती हैं। आपकी यात्रा सुखद हो!",
+              "es": "Pasan cada 6 minutos durante las horas pico de la mañana. ¡Que tenga un buen viaje!",
+              "ar": "إنها تعمل كل 6 دقائق خلال ساعات الذروة الصباحية. أتمنى لك رحلة سعيدة!",
+              "fr": "Ils circulent toutes les 6 minutes pendant les heures de pointe du matin. Bon voyage!",
+              "de": "Sie fahren während der morgendlichen Stoßzeiten alle 6 Minuten. Gute Fahrt!"
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "tls1",
+        "instruction": "Practice buying a single-ride subway ticket.",
+        "targetPhraseEn": "Good morning. I would like to buy a single-ride subway ticket to Central Station, please.",
+        "phoneticHint": "ɡʊd ˈmɔːr.nɪŋ aɪ wʊd laɪk tuː baɪ ə ˈsɪŋ.ɡəl raɪd ˈsʌb.weɪ ˈtɪk.ɪt tuː ˈsen.trəl ˈsteɪ.ʃən pliːz",
+        "translations": {
+          "bn": "শুভ সকাল। আমি সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চাই।",
+          "hi": "शुभ प्रभात। मैं सेंट्रल स्टेशन के लिए एक सिंगल-राइड सबवे टिकट खरीदना चाहता हूं।",
+          "es": "Buenos días. Me gustaría comprar un billete sencillo de metro a la Estación Central, por favor.",
+          "ar": "صباح الخير. أود شراء تذكرة مترو فردية إلى المحطة المركزية، من فضلك.",
+          "fr": "Bonjour. Je voudrais acheter un billet de métro aller simple pour la gare centrale, s'il vous plaît.",
+          "de": "Guten Morgen. Ich möchte bitte eine Einzelfahrkarte für die U-Bahn zum Hauptbahnhof kaufen."
+        }
+      },
+      {
+        "id": "tls2",
+        "instruction": "Practice asking for express train platform numbers.",
+        "targetPhraseEn": "Could you tell me which platform the express train to the airport leaves from?",
+        "phoneticHint": "kʊd juː tel miː wɪtʃ ˈplæt.fɔːrm ðə ɪkˈspres treɪn tuː ðə ˈer.pɔːrt liːvz frʌm",
+        "translations": {
+          "bn": "এয়ারপোর্টের এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে তা কি আমাকে একটু বলবেন?",
+          "hi": "क्या आप मुझे बता सकते हैं कि हवाई अड्डे के लिए एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+          "es": "¿Podría decirme de qué plataforma sale el tren expreso al aeropuerto?",
+          "ar": "هل يمكنك إخباري من أي رصيف يغادر القطار السريع إلى المطار؟",
+          "fr": "Pourriez-vous me dire de quel quai part le train express pour l'aéroport?",
+          "de": "Könnten Sie mir bitte sagen, von welchem Bahnsteig der Expresszug zum Flughafen abfährt?"
+        }
+      },
+      {
+        "id": "tls3",
+        "instruction": "Practice asking bus drivers about museum stops.",
+        "targetPhraseEn": "Excuse me driver, does this bus stop at the City Art Museum?",
+        "phoneticHint": "ɪkˈskjuːz miː ˈdraɪ.vɚ dʌz ðɪs bʌs stɑːp æt ðə ˈsɪt.i ɑːrt mjuːˈziː.əm",
+        "translations": {
+          "bn": "ক্ষমা করবেন ড্রাইভার, এই বাসটি কি সিটি আর্ট মিউজিয়ামে থামে?",
+          "hi": "क्षमा करें ड्राइवर, क्या यह बस सिटी आर्ट म्यूजियम पर रुकती है?",
+          "es": "Disculpe conductor, ¿este autobús para en el Museo de Arte de la Ciudad?",
+          "ar": "عذراً يا سائق، هل تتوقف هذه الحافلة في متحف الفنون في المدينة؟",
+          "fr": "Excusez-moi chauffeur, est-ce que ce bus s'arrête au musée d'art de la ville?",
+          "de": "Entschuldigung Fahrer, hält dieser Bus am Kunstmuseum der Stadt?"
+        }
+      },
+      {
+        "id": "tls4",
+        "instruction": "Practice asking about connecting line transfers.",
+        "targetPhraseEn": "Do I need to transfer to another subway line to reach Downtown?",
+        "phoneticHint": "duː aɪ niːd tuː ˈtræns.fɝː tuː əˈnʌð.ɚ ˈsʌb.weɪ laɪn tuː riːtʃ ˈdaʊn.taʊn",
+        "translations": {
+          "bn": "ডাউনটাউন পৌঁছানোর জন্য আমার কি অন্য সাবওয়ে লাইনে ট্রান্সফার হতে হবে?",
+          "hi": "क्या मुझे डाउनटाउन पहुँचने के लिए दूसरी सबवे लाइन में ट्रांसफर करने की आवश्यकता है?",
+          "es": "¿Necesito hacer transbordo a otra línea de metro para llegar al centro?",
+          "ar": "هل أحتاج إلى التحويل إلى خط مترو آخر للوصول إلى وسط المدينة؟",
+          "fr": "Dois-je faire une correspondance pour une autre ligne de métro pour aller au centre-ville?",
+          "de": "Muss ich auf eine andere U-Bahn-Linie umsteigen, um in die Innenstadt zu gelangen?"
+        }
+      },
+      {
+        "id": "tls5",
+        "instruction": "Practice asking driver for destination stop notification.",
+        "targetPhraseEn": "Could you please let me know when we get to North Park Avenue?",
+        "phoneticHint": "kʊd juː pliːz let miː noʊ wen wiː ɡet tuː nɔːrθ pɑːrk ˈæv.ə.njuː",
+        "translations": {
+          "bn": "আমরা নর্থ পার্ক এভিনিউতে পৌঁছালে কি আমাকে একটু জানিয়ে দেবেন?",
+          "hi": "जब हम नॉर्थ पार्क एवेन्यू पहुंचे तो क्या आप कृपया मुझे बता सकते हैं?",
+          "es": "¿Podría avisarme cuando lleguemos a la Avenida North Park, por favor?",
+          "ar": "هل يمكنك إخباري عندما نصل إلى شارع نورث بارك من فضلك؟",
+          "fr": "Pourriez-vous me prévenir quand nous arriverons à North Park Avenue, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte Bescheid geben, wenn wir an der North Park Avenue ankommen?"
+        }
+      },
+      {
+        "id": "tls6",
+        "instruction": "Practice asking how to return after missing a stop.",
+        "targetPhraseEn": "Excuse me, I missed my stop. How can I get back to Oxford Street?",
+        "phoneticHint": "ɪkˈskjuːz miː aɪ mɪst maɪ stɑːp haʊ kæn aɪ ɡet bæk tuː ˈɑːks.fɚd striːt",
+        "translations": {
+          "bn": "ক্ষমা করবেন, আমি আমার স্টপ মিস করেছি। আমি কীভাবে অক্সফোর্ড স্ট্রিটে ফিরে যেতে পারি?",
+          "hi": "क्षमा करें, मैं अपना स्टॉप भूल गया। मैं ऑक्सफोर्ड स्ट्रीट वापस कैसे जा सकता हूं?",
+          "es": "Disculpe, me pasé de parada. ¿Cómo puedo volver a la calle Oxford?",
+          "ar": "عذراً، لقد فاتني موقفي. كيف يمكنني العودة إلى شارع أكسفورد؟",
+          "fr": "Excusez-moi, j'ai raté mon arrêt. Comment puis-je retourner à Oxford Street?",
+          "de": "Entschuldigung, ich habe meine Haltestelle verpasst. Wie komme ich zurück zur Oxford Street?"
+        }
+      },
+      {
+        "id": "tls7",
+        "instruction": "Practice reporting smartcard turnstile errors.",
+        "targetPhraseEn": "My farecard isn't working at the turnstile gate. Could you help me?",
+        "phoneticHint": "maɪ ˈfer.kɑːrd ˈɪz.ənt ˈwɝː.kɪŋ æt ðə ˈtɝːn.staɪl ɡeɪt kʊd juː help miː",
+        "translations": {
+          "bn": "টার্নস্টাইল গেটে আমার ফেয়ারকার্ডটি কাজ করছে না। আমাকে কি সাহায্য করবেন?",
+          "hi": "टर्नस्टाइल गेट पर मेरा फेयरकार्ड काम नहीं कर रहा है। क्या आप मेरी मदद कर सकते हैं?",
+          "es": "Mi tarjeta no funciona en el torniquete. ¿Podría ayudarme?",
+          "ar": "بطاقة الأجرة الخاصة بي لا تعمل عند بوابة الدوارة. هل يمكنك مساعدتي؟",
+          "fr": "Ma carte de transport ne fonctionne pas au portillon. Pourriez-vous m'aider?",
+          "de": "Meine Fahrkarte funktioniert nicht am Drehkreuz. Könnten Sie mir helfen?"
+        }
+      },
+      {
+        "id": "tls8",
+        "instruction": "Practice asking where to recharge smartcard funds.",
+        "targetPhraseEn": "Where can I top up funds on my electronic transit card?",
+        "phoneticHint": "wer kæn aɪ tɑːp ʌp fʌndz ɑːn maɪ ˌi.lekˈtrɑː.nɪk ˈtræn.sɪt kɑːrd",
+        "translations": {
+          "bn": "আমি কোথায় আমার ইলেকট্রনিক ট্রানজিট কার্ডে টাকা রিচার্জ করতে পারি?",
+          "hi": "मैं अपने इलेक्ट्रॉनिक ट्रांज़िट कार्ड में पैसे कहाँ रीचार्ज कर सकता हूँ?",
+          "es": "¿Dónde puedo recargar fondos en mi tarjeta electrónica de transporte?",
+          "ar": "أين يمكنني إعادة شحن بطاقة التنقل الإلكترونية الخاصة بي؟",
+          "fr": "Où puis-je recharger ma carte de transport électronique?",
+          "de": "Wo kann ich meine elektronische Fahrkarte aufladen?"
+        }
+      },
+      {
+        "id": "tls9",
+        "instruction": "Practice asking passenger for open seat permission.",
+        "targetPhraseEn": "Is this seat taken, or may I sit here?",
+        "phoneticHint": "ɪz ðɪs siːt ˈteɪ.kən ɔːr meɪ aɪ sɪt hɪr",
+        "translations": {
+          "bn": "এই সিটে কি কেউ বসবেন, নাকি আমি বসতে পারি?",
+          "hi": "क्या यह सीट खाली है, या क्या मैं यहाँ बैठ सकता हूँ?",
+          "es": "¿Está ocupado este asiento, o puedo sentarme aquí?",
+          "ar": "هل هذا المقعد مشغول، أم يمكنني الجلوس هنا؟",
+          "fr": "Ce siège est-il occupé, ou puis-je m'asseoir ici?",
+          "de": "Ist dieser Platz besetzt, oder darf ich mich hierhin setzen?"
+        }
+      },
+      {
+        "id": "tls10",
+        "instruction": "Practice inquiring about remaining stop count.",
+        "targetPhraseEn": "How many stops are there until we reach Central Park Station?",
+        "phoneticHint": "haʊ ˈmen.i stɑːps ɑːr ðer ʌnˈtɪl wiː riːtʃ ˈsen.trəl pɑːrk ˈsteɪ.ʃən",
+        "translations": {
+          "bn": "সেন্ট্রাল পার্ক স্টেশনে পৌঁছানো পর্যন্ত আর কয়টি স্টপ বাকি আছে?",
+          "hi": "सेंट्रल पार्क स्टेशन पहुँचने तक कितने स्टॉप हैं?",
+          "es": "¿Cuántas paradas faltan para llegar a la Estación Central Park?",
+          "ar": "كم عدد المحطات المتبقية حتى نصل إلى محطة سنترال بارك؟",
+          "fr": "Combien d'arrêts reste-t-il jusqu'à la station Central Park?",
+          "de": "Wie viele Haltestellen sind es noch bis zum Bahnhof Central Park?"
+        }
+      },
+      {
+        "id": "tls11",
+        "instruction": "Practice asking last evening bus departure timing.",
+        "targetPhraseEn": "What time does the last evening bus depart from this station?",
+        "phoneticHint": "wɑːt taɪm dʌz ðə læst ˈiːv.nɪŋ bʌs dɪˈpɑːrt frʌm ðɪs ˈsteɪ.ʃən",
+        "translations": {
+          "bn": "এই স্টেশন থেকে শেষ সন্ধ্যার বাসটি কতটায় ছাড়বে?",
+          "hi": "इस स्टेशन से आखिरी शाम की बस कितने बजे रवाना होती है?",
+          "es": "¿A qué hora sale el último autobús de la noche de esta estación?",
+          "ar": "في أي وقت تغادر آخر حافلة مسائية من هذه المحطة؟",
+          "fr": "À quelle heure part le dernier bus de la soirée de cette station?",
+          "de": "Wann fährt der letzte Abendbus von diesem Bahnhof ab?"
+        }
+      },
+      {
+        "id": "tls12",
+        "instruction": "Practice asking about student discount pricing.",
+        "targetPhraseEn": "Is there a discount fare for university students with ID?",
+        "phoneticHint": "ɪz ðer ə ˈdɪs.kaʊnt fer fɔːr ˌjuː.nəˈvɝː.sə.t̬i ˈstuː.dənts wɪð aɪ-diː",
+        "translations": {
+          "bn": "আইডি কার্ডধারী বিশ্ববিদ্যালয় শিক্ষার্থীদের জন্য কি কোনো ছাড়ের ভাড়া আছে?",
+          "hi": "क्या आईडी कार्ड वाले विश्वविद्यालय के छात्रों के लिए रियायती किराया है?",
+          "es": "¿Hay una tarifa con descuento para estudiantes universitarios con identificación?",
+          "ar": "هل هناك أجرة مخفضة لطلاب الجامعة الذين يحملون بطاقة هوية؟",
+          "fr": "Y a-t-il un tarif réduit pour les étudiants universitaires munis d'une carte?",
+          "de": "Gibt es einen Ermäßigungstarif für Studenten mit Ausweis?"
+        }
+      },
+      {
+        "id": "tls13",
+        "instruction": "Practice confirming local vs express train type.",
+        "targetPhraseEn": "Excuse me, is this the local train or the express train?",
+        "phoneticHint": "ɪkˈskjuːz miː ɪz ðɪs ðə ˈloʊ.kəl treɪn ɔːr ðə ɪkˈspres treɪn",
+        "translations": {
+          "bn": "ক্ষমা করবেন, এটি কি লোকাল ট্রেন নাকি এক্সপ্রেস ট্রেন?",
+          "hi": "क्षमा करें, क्या यह लोकल ट्रेन है या एक्सप्रेस ट्रेन?",
+          "es": "Disculpe, ¿este es el tren local o el tren expreso?",
+          "ar": "عذراً، هل هذا القطار المحلي أم القطار السريع؟",
+          "fr": "Excusez-moi, est-ce le train omnibus ou le train express?",
+          "de": "Entschuldigung, ist das der Regionalzug oder der Expresszug?"
+        }
+      },
+      {
+        "id": "tls14",
+        "instruction": "Practice asking station guard for elevator locations.",
+        "targetPhraseEn": "Is there an elevator available for passengers carrying heavy luggage?",
+        "phoneticHint": "ɪz ðer ən ˈel.ə.veɪ.t̬ɚ əˈveɪ.lə.bəl fɔːr ˈpæs.ən.dʒɚz ˈkær.i.ɪŋ ˈhev.i ˈlʌɡ.ɪdʒ",
+        "translations": {
+          "bn": "ভারী লাগেজ বহনকারী যাত্রীদের জন্য কি লিফট সুবিধা রয়েছে?",
+          "hi": "क्या भारी सामान ले जाने वाले यात्रियों के लिए लिफ्ट की सुविधा है?",
+          "es": "¿Hay un ascensor disponible para pasajeros con equipaje pesado?",
+          "ar": "هل يوجد مصعد متاح للركاب الذين يحملون أمتعة ثقيلة؟",
+          "fr": "Y a-t-il un ascenseur disponible pour les passagers chargés de bagages lourds?",
+          "de": "Gibt es einen Aufzug für Fahrgäste mit schwerem Gepäck?"
+        }
+      },
+      {
+        "id": "tls15",
+        "instruction": "Practice asking about contactless digital payments.",
+        "targetPhraseEn": "Can I use contactless credit card payments on this bus route?",
+        "phoneticHint": "kæn aɪ juːz ˈkɑːn.tæk.ləs ˈkred.ɪt kɑːrd ˈpeɪ.mənts ɑːn ðɪs bʌs ruːt",
+        "translations": {
+          "bn": "আমি কি এই বাস রুটে কনট্যাক্টলেস ক্রেডিট কার্ড পেমেন্ট ব্যবহার করতে পারি?",
+          "hi": "क्या मैं इस बस मार्ग पर संपर्क रहित क्रेडिट कार्ड भुगतान का उपयोग कर सकता हूँ?",
+          "es": "¿Puedo pagar con tarjeta de crédito sin contacto en esta ruta de autobús?",
+          "ar": "هل يمكنني استخدام دفع بطاقة الائتمان اللاتلامسية على مسار الحافلة هذا؟",
+          "fr": "Puis-je utiliser le paiement par carte sans contact sur cette ligne de bus?",
+          "de": "Kann ich auf dieser Buslinie kontaktlos mit Kreditkarte bezahlen?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "tmcq1",
+        "prompt": "What is the polite way to ask for train platform directions at a station?",
+        "options": [
+          "Where train goes now?",
+          "Excuse me, could you tell me which platform the express train leaves from?",
+          "Hey driver open gate!",
+          "I want jump on train."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Could you tell me which platform...' is standard polite phrasing."
+      },
+      {
+        "id": "tmcq2",
+        "prompt": "What does a 'return ticket' permit you to do?",
+        "options": [
+          "Travel to a destination and return back to your starting point",
+          "Return a broken bus seat",
+          "Travel to one city forever without coming back",
+          "Refund money for food"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A return ticket covers both outgoing and return journeys."
+      },
+      {
+        "id": "tmcq3",
+        "prompt": "What does 'transfer' mean when taking public transit?",
+        "options": [
+          "Changing from one bus or train line to another to complete your trip",
+          "Buying food inside the train station",
+          "Paying a fine for losing your card",
+          "Sleeping on the train seat"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Transferring means changing transit lines to reach your destination."
+      },
+      {
+        "id": "tmcq4",
+        "prompt": "What should you ask the bus driver if you aren't sure if the bus stops at your destination?",
+        "options": [
+          "Does this bus stop at the City Art Museum?",
+          "Where do you drive car?",
+          "Are you my driver?",
+          "Bus goes everywhere fast?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Does this bus stop at [Location]?' clarifies route stop locations."
+      },
+      {
+        "id": "tmcq5",
+        "prompt": "What does 'express' mean regarding a train or bus service?",
+        "options": [
+          "A fast train service making very few intermediate stops",
+          "A slow train stopping at every small village",
+          "A train reserved for carrying packages only",
+          "A free bus for tourists"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Express transit skips minor stops to travel between major hubs faster."
+      },
+      {
+        "id": "tmcq6",
+        "prompt": "What is a 'turnstile' at a subway entrance?",
+        "options": [
+          "A mechanical revolving gate that unlocks when a card is scanned",
+          "The train driver's steering wheel",
+          "A bench for waiting passengers",
+          "The ticket price monitor"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Turnstiles control faregate access at transit stations."
+      },
+      {
+        "id": "tmcq7",
+        "prompt": "How do you politely ask a bus driver to alert you when your stop arrives?",
+        "options": [
+          "Could you please let me know when we get to North Park Avenue?",
+          "Shout my name loudly!",
+          "Driver don't forget me!",
+          "Stop bus when I stand up."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Could you please let me know when we get to [Stop]?' is polite and clear."
+      },
+      {
+        "id": "tmcq8",
+        "prompt": "What should you ask if you miss your destination bus stop?",
+        "options": [
+          "Excuse me, I missed my stop. How can I get back to Oxford Street?",
+          "Stop the bus in middle of highway!",
+          "I live on this bus now.",
+          "You drove bad driver."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Politely inform the driver and ask for the best return route."
+      },
+      {
+        "id": "tmcq9",
+        "prompt": "What is a 'timetable' in a transit terminal?",
+        "options": [
+          "A schedule showing vehicle departure and arrival times",
+          "A clock hanging on the wall",
+          "A watch worn by conductors",
+          "A list of ticket prices"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Timetables display exact arrival and departure schedules."
+      },
+      {
+        "id": "tmcq10",
+        "prompt": "What does 'fare' mean on public transportation?",
+        "options": [
+          "The price of money paid for a transit ride ticket",
+          "The speed of the train",
+          "The length of the bus",
+          "The name of the station"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fare is the monetary cost charged for a journey."
+      },
+      {
+        "id": "tmcq11",
+        "prompt": "How do you ask another passenger if an empty seat is available?",
+        "options": [
+          "Is this seat taken, or may I sit here?",
+          "Move away from this chair!",
+          "This seat is mine.",
+          "Get up now."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Is this seat taken, or may I sit here?' is polite transit etiquette."
+      },
+      {
+        "id": "tmcq12",
+        "prompt": "What is a 'connecting train'?",
+        "options": [
+          "A secondary train you transfer onto to complete your journey",
+          "A train carrying coal fuel",
+          "A toy train set",
+          "An empty train in the yard"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting trains provide onward journey transfers."
+      },
+      {
+        "id": "tmcq13",
+        "prompt": "What should you do if your farecard fails to scan at a turnstile?",
+        "options": [
+          "Report: 'My farecard isn't working at the turnstile gate' to station staff",
+          "Climb over the turnstile gate",
+          "Break the plastic card",
+          "Run away quickly"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Ask station staff for assistance with card gate errors."
+      },
+      {
+        "id": "tmcq14",
+        "prompt": "What does 'on time' mean on transit schedule monitors?",
+        "options": [
+          "Operating punctually according to the timetable",
+          "Arriving two hours late",
+          "Cancelled due to rain",
+          "Free ride hours"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'On time' means operating exactly as scheduled."
+      },
+      {
+        "id": "tmcq15",
+        "prompt": "What is a '1-day transit pass'?",
+        "options": [
+          "A pass allowing unlimited rides on buses and trains for a full day",
+          "A ticket valid for only one single stop",
+          "A pass for parking cars overnight",
+          "A free coffee coupon"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Transit passes offer unlimited rides within a specified duration."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "tfib1",
+        "sentenceWithBlank": "I'd like to buy a single-ride ___ ticket to Central Station.",
+        "options": [
+          "subway",
+          "plane",
+          "taxi",
+          "hotel"
+        ],
+        "correctAnswer": "subway",
+        "explanation": "'Subway ticket' is for underground transit rides."
+      },
+      {
+        "id": "tfib2",
+        "sentenceWithBlank": "Could you tell me which ___ the express train leaves from?",
+        "options": [
+          "platform",
+          "room",
+          "desk",
+          "gate"
+        ],
+        "correctAnswer": "platform",
+        "explanation": "Trains depart from station 'platforms'."
+      },
+      {
+        "id": "tfib3",
+        "sentenceWithBlank": "Does this bus ___ at the City Museum?",
+        "options": [
+          "stop",
+          "drive",
+          "fly",
+          "run"
+        ],
+        "correctAnswer": "stop",
+        "explanation": "Buses 'stop' at designated pickup stops."
+      },
+      {
+        "id": "tfib4",
+        "sentenceWithBlank": "Do I need to ___ to another line to reach Downtown?",
+        "options": [
+          "transfer",
+          "change",
+          "walk",
+          "jump"
+        ],
+        "correctAnswer": "transfer",
+        "explanation": "'Transfer' means changing transit lines."
+      },
+      {
+        "id": "tfib5",
+        "sentenceWithBlank": "Could you please let me know when my stop is ___?",
+        "options": [
+          "approaching",
+          "coming",
+          "leaving",
+          "going"
+        ],
+        "correctAnswer": "approaching",
+        "explanation": "'Approaching' means drawing near in travel."
+      },
+      {
+        "id": "tfib6",
+        "sentenceWithBlank": "Excuse me, I ___ my stop. How can I get back?",
+        "options": [
+          "missed",
+          "lost",
+          "forgot",
+          "left"
+        ],
+        "correctAnswer": "missed",
+        "explanation": "Use 'missed my stop' when failing to get off in time."
+      },
+      {
+        "id": "tfib7",
+        "sentenceWithBlank": "How long is the ___ for the incoming train?",
+        "options": [
+          "delay",
+          "wait",
+          "time",
+          "break"
+        ],
+        "correctAnswer": "delay",
+        "explanation": "'Delay' describes how late a vehicle is."
+      },
+      {
+        "id": "tfib8",
+        "sentenceWithBlank": "My smartcard failed to scan at the ___ gate.",
+        "options": [
+          "turnstile",
+          "door",
+          "window",
+          "fence"
+        ],
+        "correctAnswer": "turnstile",
+        "explanation": "Subway entrance gates are called 'turnstiles'."
+      },
+      {
+        "id": "tfib9",
+        "sentenceWithBlank": "Where can I top ___ funds on my transit card?",
+        "options": [
+          "up",
+          "on",
+          "in",
+          "with"
+        ],
+        "correctAnswer": "up",
+        "explanation": "'Top up' is the phrasal verb for adding card balance."
+      },
+      {
+        "id": "tfib10",
+        "sentenceWithBlank": "Is this seat ___, or may I sit here?",
+        "options": [
+          "taken",
+          "occupied",
+          "full",
+          "kept"
+        ],
+        "correctAnswer": "taken",
+        "explanation": "'Is this seat taken?' asks if someone is sitting there."
+      },
+      {
+        "id": "tfib11",
+        "sentenceWithBlank": "How many stops are there ___ we reach Central Station?",
+        "options": [
+          "until",
+          "since",
+          "for",
+          "during"
+        ],
+        "correctAnswer": "until",
+        "explanation": "'Until' expresses remaining duration to a point."
+      },
+      {
+        "id": "tfib12",
+        "sentenceWithBlank": "The bus fare to downtown is two dollars and fifty ___.",
+        "options": [
+          "cents",
+          "pennies",
+          "cash",
+          "coins"
+        ],
+        "correctAnswer": "cents",
+        "explanation": "Cents specify monetary fractional currency."
+      },
+      {
+        "id": "tfib13",
+        "sentenceWithBlank": "The conductor checked my ___ after the train departed.",
+        "options": [
+          "ticket",
+          "passport",
+          "card",
+          "form"
+        ],
+        "correctAnswer": "ticket",
+        "explanation": "Conductors check transit 'tickets'."
+      },
+      {
+        "id": "tfib14",
+        "sentenceWithBlank": "Check the departure screen for track ___.",
+        "options": [
+          "numbers",
+          "prices",
+          "times",
+          "names"
+        ],
+        "correctAnswer": "numbers",
+        "explanation": "Track 'numbers' indicate boarding locations."
+      },
+      {
+        "id": "tfib15",
+        "sentenceWithBlank": "Mind the ___ between the train door and the platform edge.",
+        "options": [
+          "gap",
+          "space",
+          "hole",
+          "step"
+        ],
+        "correctAnswer": "gap",
+        "explanation": "'Mind the gap' is standard transit safety advice."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "tas1",
+        "prompt": "Arrange the tokens to request buying a single-ride subway ticket:",
+        "scrambledTokens": [
+          "ticket,",
+          "buy",
+          "like",
+          "single-ride",
+          "a",
+          "to",
+          "I'd",
+          "please."
+        ],
+        "correctSentence": "I'd like to buy a single-ride ticket, please.",
+        "explanation": "Subject + verb + infinitive + object + polite tag."
+      },
+      {
+        "id": "tas2",
+        "prompt": "Arrange the tokens to ask for express train platform number:",
+        "scrambledTokens": [
+          "leaves?",
+          "platform",
+          "the",
+          "train",
+          "express",
+          "Which"
+        ],
+        "correctSentence": "Which platform the express train leaves?",
+        "explanation": "Question phrase + subject + verb."
+      },
+      {
+        "id": "tas3",
+        "prompt": "Arrange the tokens to ask if bus stops at museum:",
+        "scrambledTokens": [
+          "museum?",
+          "bus",
+          "Does",
+          "at",
+          "stop",
+          "this",
+          "the"
+        ],
+        "correctSentence": "Does this bus stop at the museum?",
+        "explanation": "Auxiliary + subject + verb + preposition phrase."
+      },
+      {
+        "id": "tas4",
+        "prompt": "Arrange the tokens to ask about line transfer requirement:",
+        "scrambledTokens": [
+          "to",
+          "transfer",
+          "need",
+          "Do",
+          "lines?",
+          "another",
+          "I"
+        ],
+        "correctSentence": "Do I need to transfer to another lines?",
+        "explanation": "Auxiliary + subject + verb + infinitive + phrase."
+      },
+      {
+        "id": "tas5",
+        "prompt": "Arrange the tokens to ask driver to notify about stop:",
+        "scrambledTokens": [
+          "know",
+          "approaching.",
+          "let",
+          "my",
+          "me",
+          "stop",
+          "Please",
+          "is"
+        ],
+        "correctSentence": "Please let me know my stop is approaching.",
+        "explanation": "Polite marker + verb + object + clause."
+      },
+      {
+        "id": "tas6",
+        "prompt": "Arrange the tokens to state missed stop problem:",
+        "scrambledTokens": [
+          "my",
+          "missed",
+          "I",
+          "stop.",
+          "bus"
+        ],
+        "correctSentence": "I missed my bus stop.",
+        "explanation": "Subject + past verb + object phrase."
+      },
+      {
+        "id": "tas7",
+        "prompt": "Arrange the tokens to report farecard turnstile issue:",
+        "scrambledTokens": [
+          "working.",
+          "isn't",
+          "card",
+          "My",
+          "gate",
+          "the",
+          "at"
+        ],
+        "correctSentence": "My card isn't working at the gate.",
+        "explanation": "Subject + auxiliary + verb + locative phrase."
+      },
+      {
+        "id": "tas8",
+        "prompt": "Arrange the tokens to ask location to recharge transit card:",
+        "scrambledTokens": [
+          "top",
+          "Where",
+          "card?",
+          "I",
+          "my",
+          "up",
+          "can"
+        ],
+        "correctSentence": "Where can I top up my card?",
+        "explanation": "Question word + modal + subject + phrasal verb + object."
+      },
+      {
+        "id": "tas9",
+        "prompt": "Arrange the tokens to ask passenger if seat is free:",
+        "scrambledTokens": [
+          "taken,",
+          "this",
+          "or",
+          "here?",
+          "Is",
+          "seat",
+          "sit",
+          "may",
+          "I"
+        ],
+        "correctSentence": "Is this seat taken, or may I sit here?",
+        "explanation": "Question clause + conjunction + modal clause."
+      },
+      {
+        "id": "tas10",
+        "prompt": "Arrange the tokens to ask remaining stop count:",
+        "scrambledTokens": [
+          "many",
+          "until",
+          "How",
+          "station?",
+          "stops",
+          "the"
+        ],
+        "correctSentence": "How many stops until the station?",
+        "explanation": "Question phrase + noun + preposition phrase."
+      },
+      {
+        "id": "tas11",
+        "prompt": "Arrange the tokens to ask last bus departure time:",
+        "scrambledTokens": [
+          "depart?",
+          "last",
+          "does",
+          "the",
+          "When",
+          "bus"
+        ],
+        "correctSentence": "When does the last bus depart?",
+        "explanation": "Question word + auxiliary + subject + verb."
+      },
+      {
+        "id": "tas12",
+        "prompt": "Arrange the tokens to ask about student ticket discount:",
+        "scrambledTokens": [
+          "discount",
+          "a",
+          "students?",
+          "there",
+          "for",
+          "Is"
+        ],
+        "correctSentence": "Is there a discount for students?",
+        "explanation": "Verb + expletive + noun phrase + prepositional phrase."
+      },
+      {
+        "id": "tas13",
+        "prompt": "Arrange the tokens to ask if train is local or express:",
+        "scrambledTokens": [
+          "train?",
+          "this",
+          "Is",
+          "express",
+          "local",
+          "or"
+        ],
+        "correctSentence": "Is this local or express train?",
+        "explanation": "Verb + subject + predicate choices."
+      },
+      {
+        "id": "tas14",
+        "prompt": "Arrange the tokens to ask for lost and found desk:",
+        "scrambledTokens": [
+          "lost",
+          "and",
+          "Where",
+          "found?",
+          "is",
+          "the"
+        ],
+        "correctSentence": "Where is the lost and found?",
+        "explanation": "Question word + verb + subject phrase."
+      },
+      {
+        "id": "tas15",
+        "prompt": "Arrange the tokens to ask about contactless card payment:",
+        "scrambledTokens": [
+          "use",
+          "Can",
+          "card?",
+          "credit",
+          "I",
+          "my"
+        ],
+        "correctSentence": "Can I use my credit card?",
+        "explanation": "Modal + subject + verb + object."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "trlr1",
+        "situationPrompt": "The ticket agent asks: 'Where are you traveling today?'",
+        "partnerStatement": "Where are you traveling today?",
+        "responseOptions": [
+          "Good morning! I would like to buy a single-ride subway ticket to Central Station, please.",
+          "I travel anywhere.",
+          "Give me ticket.",
+          "No travel today."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your destination and ticket type politely."
+      },
+      {
+        "id": "trlr2",
+        "situationPrompt": "You need to find the platform for the express airport train.",
+        "partnerStatement": "Welcome to Central Transit Station. How can I help you?",
+        "responseOptions": [
+          "Could you tell me which platform the express train to the airport leaves from?",
+          "Where is plane?",
+          "Train leaves now.",
+          "I want airport."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Could you tell me which platform...'."
+      },
+      {
+        "id": "trlr3",
+        "situationPrompt": "You board a bus and want to confirm if it stops at the City Museum.",
+        "partnerStatement": "Good morning, step right in.",
+        "responseOptions": [
+          "Excuse me driver, does this bus stop at the City Art Museum?",
+          "You drive fast?",
+          "Where is driver?",
+          "Museum is good."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Does this bus stop at [Destination]?'."
+      },
+      {
+        "id": "trlr4",
+        "situationPrompt": "You want to know if you must change lines to reach Downtown.",
+        "partnerStatement": "The Red Line goes to North Station.",
+        "responseOptions": [
+          "Do I need to transfer to another subway line to reach Downtown?",
+          "Red Line is bad.",
+          "I stay on train forever.",
+          "Where is street?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire whether a transfer is required."
+      },
+      {
+        "id": "trlr5",
+        "situationPrompt": "You ask the bus driver to notify you when North Park Avenue arrives.",
+        "partnerStatement": "This route gets crowded during peak hours.",
+        "responseOptions": [
+          "Could you please let me know when we get to North Park Avenue?",
+          "Call my phone.",
+          "Tell me now.",
+          "Don't miss it."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask the driver for a stop reminder."
+      },
+      {
+        "id": "trlr6",
+        "situationPrompt": "You realize you missed your bus stop.",
+        "partnerStatement": "We are now arriving at Baker Street.",
+        "responseOptions": [
+          "Excuse me, I missed my stop. How can I get back to Oxford Street?",
+          "Turn bus around!",
+          "I am lost forever.",
+          "Bad bus."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inform the driver and ask for return directions."
+      },
+      {
+        "id": "trlr7",
+        "situationPrompt": "Your farecard refuses to read at the gate.",
+        "partnerStatement": "Station Officer: 'Is there a problem at gate 3?'",
+        "responseOptions": [
+          "My farecard isn't working at the turnstile gate. Could you help me?",
+          "Gate is broken.",
+          "I kick turnstile.",
+          "No problem."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Report farecard gate errors politely to staff."
+      },
+      {
+        "id": "trlr8",
+        "situationPrompt": "You need to add money to your transit smartcard.",
+        "partnerStatement": "Your card balance is too low to enter.",
+        "responseOptions": [
+          "Where can I top up funds on my electronic transit card?",
+          "Give me free balance.",
+          "I pay no money.",
+          "Card has money."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Where can I top up funds on my card?'."
+      },
+      {
+        "id": "trlr9",
+        "situationPrompt": "You see an empty seat next to a passenger on a crowded train.",
+        "partnerStatement": "Passenger looks up as you stand nearby.",
+        "responseOptions": [
+          "Excuse me, is this seat taken, or may I sit here?",
+          "I sit here now.",
+          "Move your bag!",
+          "Get up."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask 'Is this seat taken, or may I sit here?'."
+      },
+      {
+        "id": "trlr10",
+        "situationPrompt": "You want to know how many stops remain before Central Park.",
+        "partnerStatement": "This is an express train to East Hub.",
+        "responseOptions": [
+          "How many stops are there until we reach Central Park Station?",
+          "Train stops many times.",
+          "When we stop?",
+          "Central Park is far."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'How many stops are there until [Destination]?'."
+      },
+      {
+        "id": "trlr11",
+        "situationPrompt": "You want to know when the last night bus leaves.",
+        "partnerStatement": "Buses run less frequently late at night.",
+        "responseOptions": [
+          "What time does the last evening bus depart from this station?",
+          "Night bus is late.",
+          "When bus stop?",
+          "No more buses."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about last evening bus departure timing."
+      },
+      {
+        "id": "trlr12",
+        "situationPrompt": "You are a university student buying a monthly pass.",
+        "partnerStatement": "Single tickets are $2.50 per ride.",
+        "responseOptions": [
+          "Is there a discount fare for university students with ID?",
+          "I am student, give free pass.",
+          "Student pays zero.",
+          "Discount for all."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about student discount fares with ID."
+      },
+      {
+        "id": "trlr13",
+        "situationPrompt": "You board a train and want to confirm if it is express.",
+        "partnerStatement": "This train is preparing to depart Track 4.",
+        "responseOptions": [
+          "Excuse me, is this the local train or the express train?",
+          "Train go fast?",
+          "Is train good?",
+          "Stop everywhere?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Confirm whether the service is local or express."
+      },
+      {
+        "id": "trlr14",
+        "situationPrompt": "You need an elevator because of heavy suitcases.",
+        "partnerStatement": "Stairs lead down to the sub-platform.",
+        "responseOptions": [
+          "Is there an elevator available for passengers carrying heavy luggage?",
+          "I cannot walk stairs.",
+          "Lift me up.",
+          "Luggage heavy."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask station staff for elevator access."
+      },
+      {
+        "id": "trlr15",
+        "situationPrompt": "You want to pay your bus fare using a credit card tap.",
+        "partnerStatement": "Bus driver: 'Fare please!'",
+        "responseOptions": [
+          "Can I use contactless credit card payments on this bus route?",
+          "I tap phone.",
+          "No cash here.",
+          "Take plastic."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about contactless card payment acceptance."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "tmc1",
+        "incorrectPhrase": "❌ Give me ticket for go train.",
+        "naturalPhrase": "✅ I'd like to buy a single-ride subway ticket, please.",
+        "explanation": "Use 'I'd like to buy a ticket, please' for polite counter purchases."
+      },
+      {
+        "id": "tmc2",
+        "incorrectPhrase": "❌ Where train stand platform?",
+        "naturalPhrase": "✅ Could you tell me which platform the train leaves from?",
+        "explanation": "Ask 'Which platform does the train leave from?'."
+      },
+      {
+        "id": "tmc3",
+        "incorrectPhrase": "❌ This bus stop museum place?",
+        "naturalPhrase": "✅ Does this bus stop at the City Museum?",
+        "explanation": "Use 'Does this bus stop at [Destination]?'."
+      },
+      {
+        "id": "tmc4",
+        "incorrectPhrase": "❌ I must change train body?",
+        "naturalPhrase": "✅ Do I need to transfer to another line?",
+        "explanation": "Use 'transfer to another line' for transit changes."
+      },
+      {
+        "id": "tmc5",
+        "incorrectPhrase": "❌ Driver tell me when my stop come.",
+        "naturalPhrase": "✅ Could you please let me know when my stop is approaching?",
+        "explanation": "Politely ask 'Could you please let me know when...'"
+      },
+      {
+        "id": "tmc6",
+        "incorrectPhrase": "❌ I lost my stop on bus.",
+        "naturalPhrase": "✅ I missed my stop. How can I get back?",
+        "explanation": "Say 'I missed my stop' rather than 'lost my stop'."
+      },
+      {
+        "id": "tmc7",
+        "incorrectPhrase": "❌ Card broken turnstile gate.",
+        "naturalPhrase": "✅ My farecard isn't working at the turnstile gate.",
+        "explanation": "Use 'isn't working at the turnstile gate'."
+      },
+      {
+        "id": "tmc8",
+        "incorrectPhrase": "❌ Put money card machine where?",
+        "naturalPhrase": "✅ Where can I top up funds on my transit card?",
+        "explanation": "Use 'top up funds' for recharging smartcard balances."
+      },
+      {
+        "id": "tmc9",
+        "incorrectPhrase": "❌ I sit this chair ok?",
+        "naturalPhrase": "✅ Is this seat taken, or may I sit here?",
+        "explanation": "'Is this seat taken?' is polite transit etiquette."
+      },
+      {
+        "id": "tmc10",
+        "incorrectPhrase": "❌ How many stations left to go?",
+        "naturalPhrase": "✅ How many stops are there until Central Station?",
+        "explanation": "Ask 'How many stops until [Destination]?'."
+      },
+      {
+        "id": "tmc11",
+        "incorrectPhrase": "❌ What clock night bus leave?",
+        "naturalPhrase": "✅ What time does the last evening bus depart?",
+        "explanation": "Use 'What time does the last bus depart?'."
+      },
+      {
+        "id": "tmc12",
+        "incorrectPhrase": "❌ Give cheap ticket for student.",
+        "naturalPhrase": "✅ Is there a discount fare for students with ID?",
+        "explanation": "Ask 'Is there a discount fare for students?'."
+      },
+      {
+        "id": "tmc13",
+        "incorrectPhrase": "❌ Train fast or slow?",
+        "naturalPhrase": "✅ Is this the local train or the express train?",
+        "explanation": "The proper transit terms are 'local train' and 'express train'."
+      },
+      {
+        "id": "tmc14",
+        "incorrectPhrase": "❌ Mind the floor hole between train.",
+        "naturalPhrase": "✅ Mind the gap between the train and platform edge.",
+        "explanation": "The safety announcement phrase is 'Mind the gap'."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Buy tickets politely: 'I'd like to buy a single-ride subway ticket to Central Station'",
+        "Ask platform numbers: 'Could you tell me which platform the express train leaves from?'",
+        "Verify bus stops: 'Does this bus stop at the City Museum?'",
+        "Ask driver for alerts: 'Could you please let me know when my stop is approaching?'",
+        "Handle card errors: 'My farecard isn't working at the turnstile gate'",
+        "Recharge card balance: 'Where can I top up funds on my electronic transit card?'"
+      ],
+      "essentialVocabularyRecap": [
+        "Ticket",
+        "Fare",
+        "Platform",
+        "Transfer",
+        "Route",
+        "Departure",
+        "Arrival",
+        "One-way",
+        "Return",
+        "Conductor",
+        "Bus Stop",
+        "Station",
+        "Delay",
+        "Destination",
+        "Timetable",
+        "Express",
+        "Turnstile",
+        "Transit Pass"
+      ],
+      "topExpressionsRecap": [
+        "Excuse me, I'd like to buy a single-ride ticket, please.",
+        "Could you tell me which platform the express train leaves from?",
+        "Does this bus stop at the City Museum?",
+        "Do I need to transfer to another line to reach Downtown?",
+        "Could you please let me know when my stop is approaching?",
+        "Excuse me, I missed my stop. How can I get back?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Public Transportation Final Mastery Test",
+      "description": "Demonstrate complete English fluency in ticket purchasing, platform navigation, transfers, driver requests, and handling delays.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_t1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are at a transit ticket window.",
+          "partnerStatement": "Ticket Agent: 'Where are you traveling today?'",
+          "prompt": "State politely that you would like to buy a single-ride subway ticket to Central Station.",
+          "expectedAnswer": "Good morning! I would like to buy a single-ride subway ticket to Central Station, please.",
+          "acceptedVariants": [
+            "Good morning! I would like to buy a single-ride subway ticket to Central Station, please",
+            "I would like to buy a single-ride subway ticket to Central Station, please",
+            "I'd like to buy a single-ride subway ticket to Central Station, please"
+          ],
+          "requiredKeywords": [
+            "buy",
+            "single-ride",
+            "Central Station"
+          ],
+          "explanation": "Use 'I'd like to buy a single-ride subway ticket to Central Station, please'.",
+          "nativeHint": {
+            "bn": "সেন্ট্রাল স্টেশনের জন্য একটি সিঙ্গেল-রাইড সাবওয়ে টিকিট কিনতে চান বলুন।",
+            "hi": "कहें कि आप सेंट्रल स्टेशन के लिए एक सिंगल-राइड सबवे टिकट खरीदना चाहते हैं।",
+            "es": "Diga que le gustaría comprar un billete sencillo de metro a la Estación Central.",
+            "ar": "اذكر أنك ترغب في شراء تذكرة مترو فردية إلى المحطة المركزية.",
+            "fr": "Dites que vous aimeriez acheter un billet de métro aller simple pour la gare centrale.",
+            "de": "Sagen Sie, dass Sie eine Einzelfahrkarte für die U-Bahn zum Hauptbahnhof kaufen möchten."
+          }
+        },
+        {
+          "id": "fmt_t2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You need to find the platform for the express train to the airport.",
+          "partnerStatement": "Station Guard: 'How can I help you in the terminal?'",
+          "prompt": "Ask which platform the express train to the airport leaves from.",
+          "expectedAnswer": "Could you tell me which platform the express train to the airport leaves from?",
+          "acceptedVariants": [
+            "Could you tell me which platform the express train to the airport leaves from",
+            "Could you please tell me which platform the express train leaves from",
+            "Which platform does the express train to the airport leave from"
+          ],
+          "requiredKeywords": [
+            "which platform",
+            "express train",
+            "airport"
+          ],
+          "explanation": "Ask 'Could you tell me which platform the express train to the airport leaves from?'.",
+          "nativeHint": {
+            "bn": "এয়ারপোর্টের এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়ে তা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि हवाई अड्डे के लिए एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है।",
+            "es": "Pregunte de qué plataforma sale el tren expreso al aeropuerto.",
+            "ar": "اسأل من أي رصيف يغادر القطار السريع إلى المطار.",
+            "fr": "Demandez de quel quai part le train express pour l'aéroport.",
+            "de": "Fragen Sie, von welchem Bahnsteig der Expresszug zum Flughafen abfährt."
+          }
+        },
+        {
+          "id": "fmt_t3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You board a bus and want the driver to notify you when North Park Avenue arrives.",
+          "partnerStatement": "Bus Driver: 'Boarding now!'",
+          "prompt": "Ask the bus driver politely to let you know when we get to North Park Avenue.",
+          "expectedAnswer": "Could you please let me know when we get to North Park Avenue?",
+          "acceptedVariants": [
+            "Could you please let me know when we get to North Park Avenue",
+            "Could you let me know when we arrive at North Park Avenue",
+            "Please let me know when we get to North Park Avenue"
+          ],
+          "requiredKeywords": [
+            "let me know",
+            "North Park Avenue"
+          ],
+          "explanation": "Ask 'Could you please let me know when we get to North Park Avenue?'.",
+          "nativeHint": {
+            "bn": "নর্থ পার্ক এভিনিউতে পৌঁছালে আপনাকে জানিয়ে দিতে ড্রাইভারকে অনুরোধ করুন।",
+            "hi": "ड्राइवर से अनुरोध करें कि जब आप नॉर्थ पार्क एवेन्यू पहुँचें तो आपको बता दें।",
+            "es": "Pida por favor al conductor que le avise cuando lleguen a la Avenida North Park.",
+            "ar": "اطلب من السائق إخباركم عند الوصول إلى شارع نورث بارك.",
+            "fr": "Demandez poliment au chauffeur de vous prévenir lorsque vous arriverez à North Park Avenue.",
+            "de": "Bitten Sie den Fahrer höflich, Ihnen Bescheid zu geben, wenn Sie an der North Park Avenue ankommen."
+          }
+        },
+        {
+          "id": "fmt_t4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "Your smartcard gate fails at turnstile gate 3.",
+          "partnerStatement": "Station Officer: 'Can I assist you at the faregate?'",
+          "prompt": "State that your farecard isn't working at the turnstile gate.",
+          "expectedAnswer": "My farecard isn't working at the turnstile gate. Could you help me?",
+          "acceptedVariants": [
+            "My farecard isn't working at the turnstile gate",
+            "My smartcard isn't working at the turnstile gate",
+            "My farecard is not working at the turnstile gate"
+          ],
+          "requiredKeywords": [
+            "farecard",
+            "working",
+            "turnstile"
+          ],
+          "explanation": "Report 'My farecard isn't working at the turnstile gate'.",
+          "nativeHint": {
+            "bn": "টার্নস্টাইল গেটে আপনার ফেয়ারকার্ড কাজ করছে না তা অফিসারকে বলুন।",
+            "hi": "अधिकारी को बताएं कि टर्नस्टाइल गेट पर आपका फेयरकार्ड काम नहीं कर रहा है।",
+            "es": "Diga al oficial que su tarjeta de transporte no funciona en el torniquete.",
+            "ar": "أخبر الموظف أن بطاقة الأجرة الخاصة بك لا تعمل عند بوابة الدوارة.",
+            "fr": "Dites à l'agent que votre carte de transport ne fonctionne pas au portillon.",
+            "de": "Sagen Sie dem Beamten, dass Ihre Fahrkarte am Drehkreuz nicht funktioniert."
+          }
+        },
+        {
+          "id": "fmt_t5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'return ticket' cover?",
+          "options": [
+            "Travel to a destination and return back to the starting station",
+            "A ticket valid for one stop only",
+            "A refund coupon for food",
+            "A seat reservation on a plane"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Return tickets cover both outgoing and return transit legs.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'transfer' mean in public transit?",
+          "options": [
+            "Changing from one bus or subway line to another line",
+            "Buying a new wallet",
+            "Sleeping on a bench",
+            "Paying a parking fee"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Transferring means changing transit lines.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'express' train?",
+          "options": [
+            "A fast train service making very few intermediate stops",
+            "A slow train stopping at every station",
+            "A luggage-only train",
+            "A free night train"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Express trains skip minor stops to travel faster between major hubs.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I'd like to buy a single-ride ___ ticket to Central Station.",
+          "options": [
+            "subway",
+            "plane",
+            "taxi",
+            "hotel"
+          ],
+          "correctAnswer": "subway",
+          "explanation": "'Subway ticket' is proper transit vocabulary.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Could you tell me which ___ the express train leaves from?",
+          "options": [
+            "platform",
+            "room",
+            "desk",
+            "gate"
+          ],
+          "correctAnswer": "platform",
+          "explanation": "Trains leave from station 'platforms'.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Does this bus ___ at the City Museum?",
+          "options": [
+            "stop",
+            "drive",
+            "fly",
+            "run"
+          ],
+          "correctAnswer": "stop",
+          "explanation": "Buses 'stop' at designated stops.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request buying a single-ride ticket:",
+          "scrambledTokens": [
+            "ticket,",
+            "buy",
+            "like",
+            "single-ride",
+            "a",
+            "to",
+            "I'd",
+            "please."
+          ],
+          "correctSentence": "I'd like to buy a single-ride ticket, please.",
+          "explanation": "Subject + verb + infinitive + object + polite tag.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask if bus stops at museum:",
+          "scrambledTokens": [
+            "museum?",
+            "bus",
+            "Does",
+            "at",
+            "stop",
+            "this",
+            "the"
+          ],
+          "correctSentence": "Does this bus stop at the museum?",
+          "explanation": "Auxiliary + subject + verb + preposition phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to report farecard gate issue:",
+          "scrambledTokens": [
+            "working.",
+            "isn't",
+            "card",
+            "My",
+            "gate",
+            "the",
+            "at"
+          ],
+          "correctSentence": "My card isn't working at the gate.",
+          "explanation": "Subject + auxiliary + verb + locative phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'turnstile'?",
+          "options": [
+            "A mechanical gate permitting entry upon scanning a farecard",
+            "A bus driver steering wheel",
+            "A passenger waiting bench",
+            "A ticket price tag"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Turnstiles control faregate access.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What should you ask if you miss your destination stop on a bus?",
+          "options": [
+            "Excuse me, I missed my stop. How can I get back?",
+            "Turn the bus around!",
+            "I live here now.",
+            "Bad driver!"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Politely inform the driver and ask for return directions.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Do I need to ___ to another line to reach Downtown?",
+          "options": [
+            "transfer",
+            "change",
+            "walk",
+            "jump"
+          ],
+          "correctAnswer": "transfer",
+          "explanation": "'Transfer' means changing transit lines.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "My smartcard failed to scan at the ___ gate.",
+          "options": [
+            "turnstile",
+            "door",
+            "window",
+            "fence"
+          ],
+          "correctAnswer": "turnstile",
+          "explanation": "Subway entrance gates are turnstiles.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask location to top up transit card:",
+          "scrambledTokens": [
+            "top",
+            "Where",
+            "card?",
+            "I",
+            "my",
+            "up",
+            "can"
+          ],
+          "correctSentence": "Where can I top up my card?",
+          "explanation": "Question word + modal + subject + phrasal verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask passenger if seat is free:",
+          "scrambledTokens": [
+            "taken,",
+            "this",
+            "or",
+            "here?",
+            "Is",
+            "seat",
+            "sit",
+            "may",
+            "I"
+          ],
+          "correctSentence": "Is this seat taken, or may I sit here?",
+          "explanation": "Question clause + conjunction + modal clause.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'connecting train'?",
+          "options": [
+            "A secondary train you transfer onto to complete your journey",
+            "A freight train for coal",
+            "A toy model train",
+            "An empty train in depot"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Connecting trains provide onward transfer journeys.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'on time' mean on transit schedule monitors?",
+          "options": [
+            "Operating punctually according to the timetable",
+            "Arriving two hours late",
+            "Cancelled due to snow",
+            "Free fare hours"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'On time' means operating punctually as scheduled.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Where can I top ___ funds on my transit card?",
+          "options": [
+            "up",
+            "on",
+            "in",
+            "with"
+          ],
+          "correctAnswer": "up",
+          "explanation": "'Top up' is the phrasal verb for card balance recharge.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Mind the ___ between the train door and the platform edge.",
+          "options": [
+            "gap",
+            "space",
+            "hole",
+            "step"
+          ],
+          "correctAnswer": "gap",
+          "explanation": "'Mind the gap' is standard transit safety advice.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask remaining stop count:",
+          "scrambledTokens": [
+            "many",
+            "until",
+            "How",
+            "station?",
+            "stops",
+            "the"
+          ],
+          "correctSentence": "How many stops until the station?",
+          "explanation": "Question phrase + noun + preposition phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask last bus departure time:",
+          "scrambledTokens": [
+            "depart?",
+            "last",
+            "does",
+            "the",
+            "When",
+            "bus"
+          ],
+          "correctSentence": "When does the last bus depart?",
+          "explanation": "Question word + auxiliary + subject + verb.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'fare' refer to on public transit?",
+          "options": [
+            "The monetary cost charged for travel",
+            "The vehicle length",
+            "The driver's age",
+            "The station name"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Fare is the money charged for a transit ride.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a '1-day transit pass'?",
+          "options": [
+            "A pass offering unlimited rides on buses and trains for a full day",
+            "A single ride ticket for one stop",
+            "A parking space ticket",
+            "A discount coupon for food"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Transit passes offer unlimited rides within a time window.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The conductor checked my ___ after the train departed.",
+          "options": [
+            "ticket",
+            "passport",
+            "card",
+            "form"
+          ],
+          "correctAnswer": "ticket",
+          "explanation": "Conductors check transit tickets.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

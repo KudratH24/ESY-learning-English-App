@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Adverbs of Manner (কাজের ধরন বা পদ্ধতি)",
+        "explanation": "কাজটি কীভাবে করা হচ্ছে তা বোঝাতে Adverb of Manner ব্যবহৃত হয়। সাধারণত Adjective-এর শেষে -ly যুক্ত করে এটি গঠিত হয় (quick → quickly, slow → slowly, happy → happily)।",
+        "formula": "Subject + Verb + Adverb of Manner  (He walks slowly / She speaks clearly)",
+        "examples": [
+          {
+            "textEn": "She drives the car carefully on busy roads.",
+            "translations": {
+              "bn": "সে ব্যস্ত রাস্তায় সতর্কতার সাথে গাড়ি চালায়।",
+              "hi": "वह व्यस्त सड़कों पर सावधानी से गाड़ी चलाती है।",
+              "es": "Ella conduce el coche con cuidado en carreteras transitadas."
+            },
+            "audioPhrase": "She drives the car carefully on busy roads."
+          },
+          {
+            "textEn": "The children laughed happily at the puppet show.",
+            "translations": {
+              "bn": "পুতুলনাচ দেখে শিশুরা আনন্দের সাথে হেসে উঠল।",
+              "hi": "कठपुतली शो देखकर बच्चे खुशी से हंस पड़े।",
+              "es": "Los niños se rieron alegremente con el espectáculo de títeres."
+            },
+            "audioPhrase": "The children laughed happily at the puppet show."
+          },
+          {
+            "textEn": "He speaks English fluently after practicing daily.",
+            "translations": {
+              "bn": "প্রতিদিন অনুশীলনের পর সে সাবলীলভাবে ইংরেজি বলে।",
+              "hi": "रोजाना अभ्यास करने के बाद वह धाराप्रवाह अंग्रेजी बोलता है।",
+              "es": "Él habla inglés con fluidez después de practicar a diario."
+            },
+            "audioPhrase": "He speaks English fluently after practicing daily."
+          }
+        ]
+      },
+      {
+        "title": "2. Adverbs of Frequency & Position (পৌনঃপুনিকতা ও অবস্থান)",
+        "explanation": "কোনো কাজ কত ঘনঘন ঘটে তা নির্দেশ করতে Always (সবসময়), Usually (সাধারণত), Often (প্রায়ই), Sometimes (মাঝে মাঝে), Seldom (কদাচিৎ), Never (কখনোই না) ব্যবহৃত হয়। এগুলো Main Verb-এর আগে কিন্তু Be-Verb/Auxiliary-এর পরে বসে।",
+        "formula": "Subject + Adverb of Frequency + Main Verb  OR  Subject + be-verb + Adverb of Frequency",
+        "examples": [
+          {
+            "textEn": "I always drink warm water in the morning.",
+            "translations": {
+              "bn": "আমি সবসময় সকালে কুসুম গরম পানি পান করি।",
+              "hi": "मैं सुबह हमेशा गुनगुना पानी पीता हूँ।",
+              "es": "Siempre bebo agua tibia por la mañana."
+            },
+            "audioPhrase": "I always drink warm water in the morning."
+          },
+          {
+            "textEn": "She is usually punctual for all meetings.",
+            "translations": {
+              "bn": "সে সাধারণত সব মিটিংয়ে সময়মতো উপস্থিত থাকে।",
+              "hi": "वह आमतौर पर सभी बैठकों के लिए समय पर होती है।",
+              "es": "Ella suele ser puntual en todas las reuniones."
+            },
+            "audioPhrase": "She is usually punctual for all meetings."
+          },
+          {
+            "textEn": "They never eat fast food on weekdays.",
+            "translations": {
+              "bn": "তারা কাজের দিনগুলোতে কখনোই ফাস্টফুড খায় না।",
+              "hi": "वे सप्ताह के दिनों में कभी भी फास्ट फूड नहीं खाते हैं।",
+              "es": "Ellos nunca comen comida rápida en días laborables."
+            },
+            "audioPhrase": "They never eat fast food on weekdays."
+          }
+        ]
+      },
+      {
+        "title": "3. Adverbs of Time & Place (সময় ও স্থানের নির্দেশক)",
+        "explanation": "কাজটি কখন (Time: now, yesterday, soon, late) এবং কোথায় (Place: here, there, outside, upstairs) ঘটেছে তা প্রকাশ করে। এগুলো বাক্যের শেষে বসে।",
+        "formula": "Subject + Verb + Object + Adverb of Place/Time  (We arrived late / She is waiting outside)",
+        "examples": [
+          {
+            "textEn": "Please leave your shoes outside the door.",
+            "translations": {
+              "bn": "দয়া করে দরজার বাইরে আপনার জুতো রাখুন।",
+              "hi": "कृपया अपने जूते दरवाजे के बाहर छोड़ दें।",
+              "es": "Por favor, deje sus zapatos fuera de la puerta."
+            },
+            "audioPhrase": "Please leave your shoes outside the door."
+          },
+          {
+            "textEn": "We will start our journey early tomorrow.",
+            "translations": {
+              "bn": "আমরা আগামীকাল ভোরে আমাদের যাত্রা শুরু করব।",
+              "hi": "हम कल सुबह जल्दी अपनी यात्रा शुरू करेंगे।",
+              "es": "Comenzaremos nuestro viaje temprano mañana."
+            },
+            "audioPhrase": "We will start our journey early tomorrow."
+          },
+          {
+            "textEn": "The manager is working upstairs in his office.",
+            "translations": {
+              "bn": "ম্যানেজার ওপরের তলায় তার অফিসে কাজ করছেন।",
+              "hi": "मैनेजर ऊपर अपने दफ्तर में काम कर रहे हैं।",
+              "es": "El gerente está trabajando arriba en su oficina."
+            },
+            "audioPhrase": "The manager is working upstairs in his office."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "She drives carefully, He speaks fluently",
+      "I always drink warm water, She is usually punctual",
+      "Leave shoes outside, We start early tomorrow"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Identify the Adverb of Manner in: 'The boy solved the math puzzle easily.'",
+      "options": ["boy", "puzzle", "easily", "solved"],
+      "correctOptionIndex": 2,
+      "explanation": "'easily' describes how the puzzle was solved (manner)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Where should the adverb of frequency 'always' be placed?",
+      "options": ["I always arrive early.", "I arrive early always.", "Always I arrive early.", "I arrive always early."],
+      "correctOptionIndex": 0,
+      "explanation": "Adverbs of frequency go before the main verb 'arrive'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Form the adverb from the adjective 'quick':",
+      "options": ["quicker", "quickest", "quickness", "quickly"],
+      "correctOptionIndex": 3,
+      "explanation": "Adverbs of manner are formed by adding '-ly' to adjectives (quick → quickly)."
+    },
+    {
+      "id": "q4",
+      "prompt": "Which sentence correctly places the adverb of frequency with 'be' verb?",
+      "options": ["He is late always.", "He always is late.", "He is always late.", "Always he is late."],
+      "correctOptionIndex": 2,
+      "explanation": "With be-verbs (is/am/are), the frequency adverb comes AFTER the be-verb."
+    },
+    {
+      "id": "q5",
+      "prompt": "Select the Adverb of Place:",
+      "options": ["outside", "yesterday", "carefully", "always"],
+      "correctOptionIndex": 0,
+      "explanation": "'outside' tells us WHERE the action occurs (place)."
+    },
+    {
+      "id": "q6",
+      "prompt": "Fill in the blank: 'She speaks so ______ that everyone can understand her.'",
+      "options": ["clear", "clearness", "clearly", "clearest"],
+      "correctOptionIndex": 2,
+      "explanation": "'clearly' is the adverb modifying the verb 'speaks'."
+    },
+    {
+      "id": "q7",
+      "prompt": "Which of these means '0% of the time'?",
+      "options": ["Sometimes", "Often", "Usually", "Never"],
+      "correctOptionIndex": 3,
+      "explanation": "'Never' indicates an action that occurs 0% of the time."
+    },
+    {
+      "id": "q8",
+      "prompt": "Select the sentence with an INCORRECT adverb position:",
+      "options": ["She slowly walked home.", "He speaks fluently English.", "They arrived late yesterday.", "I always eat breakfast."],
+      "correctOptionIndex": 1,
+      "explanation": "'He speaks fluently English' is incorrect because the adverb should not separate the verb 'speaks' from its direct object 'English' (should be 'speaks English fluently')."
+    }
+  ]
+}

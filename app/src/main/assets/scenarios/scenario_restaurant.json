@@ -1,0 +1,1587 @@
+{
+  "id": "scenario_restaurant",
+  "title": "How to Speak English at a Restaurant",
+  "subtitle": "Master seating, food & drink ordering, dietary requests, bill splitting, and complaints.",
+  "category": "Dining & Socializing",
+  "difficulty": "Beginner / Intermediate",
+  "estimatedMinutes": 25,
+  "iconName": "restaurant",
+  "imageResName": "img_restaurant_scenario",
+  "sortOrder": 1,
+  "prerequisiteScenarioId": null,
+  "content": {
+    "situationIntro": {
+      "title": "Full Dining Mastery in English-Speaking Restaurants",
+      "location": "Restaurant / Cafe / Bistro",
+      "description": "Comprehensive practical course for dining out: requesting tables for different group sizes, inquiring about reservations, asking about daily specials and chef recommendations, handling dietary restrictions (vegan, gluten-free, allergy, spicy levels), ordering multi-course meals and beverages, requesting modifications politely, reporting order issues, splitting bills, paying by card/cash, tipping standards, and requesting receipts.",
+      "communicationGoals": [
+        "Request seating, check reservation status, and ask for specific table locations (window, booth, outdoor)",
+        "Inquire about menu items, daily specials, chef recommendations, and ingredients",
+        "Express dietary restrictions, food allergies, and custom preparation requests politely",
+        "Order appetizers, main courses, desserts, and beverages with proper modal phrasing",
+        "Communicate politely with servers during the meal (asking for refills, extra napkins, condiment requests)",
+        "Handle order mistakes or food preparation issues with polite assertiveness",
+        "Request the bill, ask about payment methods, split the check, calculate tips, and request receipts"
+      ],
+      "culturalTips": [
+        "Use polite modal phrasing: 'Could I have...' or 'I'd like...' instead of direct commands like 'Bring me...'",
+        "Say 'Excuse me' to politely grab a server's attention rather than calling out loudly or snapping fingers.",
+        "Server tipping varies by region: 15-20% in North America, 10-12% optional service charge in the UK/Europe.",
+        "When asking for water in North America, 'tap water' is typically free, whereas bottled or sparkling water is charged."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Arrival & Seating Requests",
+        "exampleSentences": [
+          {
+            "textEn": "Good evening. Table for two, please.",
+            "textBn": "শুভ সন্ধ্যা। দয়া করে দুজনের জন্য একটি টেবিল।",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা। দয়া করে দুজনের জন্য একটি টেবিল।",
+              "hi": "शुभ संध्या। दो लोगों के लिए एक टेबल, कृपया।",
+              "es": "Buenas noches. Mesa para dos, por favor.",
+              "ar": "مساء الخير. طاولة لشخصين، من فضلك.",
+              "fr": "Bonsoir. Une table pour deux, s'il vous plaît.",
+              "de": "Guten Abend. Einen Tisch für zwei, bitte."
+            }
+          },
+          {
+            "textEn": "We have a reservation under the name Miller for 7:00 PM.",
+            "textBn": "আমাদের সন্ধ্যা ৭টায় মিলার নামে একটি বুকিং আছে।",
+            "translations": {
+              "bn": "আমাদের সন্ধ্যা ৭টায় মিলার নামে একটি বুকিং আছে।",
+              "hi": "हमारे पास शाम 7:00 बजे मिलर के नाम से एक आरक्षण है।",
+              "es": "Tenemos una reserva a nombre de Miller para las 7:00 PM.",
+              "ar": "لدينا حجز باسم ميلر في الساعة 7:00 مساءً.",
+              "fr": "Nous avons une réservation au nom de Miller pour 19h00.",
+              "de": "Wir haben eine Reservierung auf den Namen Miller für 19:00 Uhr."
+            }
+          },
+          {
+            "textEn": "Could we sit in a booth near the window?",
+            "textBn": "আমরা কি জানালার পাশের বুথ সিটে বসতে পারি?",
+            "translations": {
+              "bn": "আমরা কি জানালার পাশের বুথ সিটে বসতে পারি?",
+              "hi": "क्या हम खिड़की के पास वाले बूथ में बैठ सकते हैं?",
+              "es": "¿Podríamos sentarnos en un reservado cerca de la ventana?",
+              "ar": "هل يمكننا الجلوس في مقصورة بجانب النافذة؟",
+              "fr": "Pourrions-nous nous asseoir dans una banquette près de la fenêtre ?",
+              "de": "Könnten wir in einer Nische am Fenster sitzen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Inquiring About Menu & Daily Specials",
+        "exampleSentences": [
+          {
+            "textEn": "What is the soup of the day?",
+            "textBn": "আজকের স্যুপ কী?",
+            "translations": {
+              "bn": "আজকের স্যুপ কী?",
+              "hi": "आज का सूप क्या है?",
+              "es": "¿Cuál es la sopa del día?",
+              "ar": "ما هي شوربة اليوم؟",
+              "fr": "Quelle est la soupe du jour ?",
+              "de": "Was ist die Tagessuppe?"
+            }
+          },
+          {
+            "textEn": "What do you recommend for someone who likes seafood?",
+            "textBn": "সামুদ্রিক খাবার পছন্দ করে এমন কারও জন্য আপনি কী সুপারিশ করবেন?",
+            "translations": {
+              "bn": "সামুদ্রিক খাবার পছন্দ করে এমন কারও জন্য আপনি কী সুপারিশ করবেন?",
+              "hi": "सीफूड पसंद करने वाले के लिए आप क्या सलाह देंगे?",
+              "es": "¿Qué me recomienda para alguien a quien le gustan los mariscos?",
+              "ar": "بماذا توصي لشخص يحب المأكولات البحرية؟",
+              "fr": "Que recommandez-vous pour quelqu'un qui aime les fruits de mer ?",
+              "de": "Was empfehlen Sie für jemandem, der Meeresfrüchte mag?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Dietary Restrictions & Custom Ordering",
+        "exampleSentences": [
+          {
+            "textEn": "Is this dish vegetarian or vegan?",
+            "textBn": "এই ডিশটি কি নিরামিষ নাকি ভেগান?",
+            "translations": {
+              "bn": "এই ডিশটি কি নিরামিষ নাকি ভেগান?",
+              "hi": "क्या यह व्यंजन शाकाहारी या वीगन है?",
+              "es": "¿Este plato es vegetariano o vegano?",
+              "ar": "هل هذا الطبق نباتي أم فيجان؟",
+              "fr": "Ce plat est-il végétarien ou végétalien ?",
+              "de": "Ist dieses Gericht vegetarisch oder vegan?"
+            }
+          },
+          {
+            "textEn": "I have a severe peanut allergy. Does this contain nuts?",
+            "textBn": "আমার বাদামে মারাত্মক অ্যালার্জি আছে। এতে কি বাদাম আছে?",
+            "translations": {
+              "bn": "আমার বাদামে মারাত্মক অ্যালার্জি আছে। এতে কি বাদাম আছে?",
+              "hi": "मुझे मूंगफली से गंभीर एलर्जी है। क्या इसमें नट्स हैं?",
+              "es": "Tengo una alergia severa a los cacahuates. ¿Esto contiene frutos secos?",
+              "ar": "لدي حساسية شديدة من الفول السوداني. هل يحتوي هذا على مكسرات؟",
+              "fr": "J'ai une grave allergie aux arachides. Cela contient-il des fruits à coque ?",
+              "de": "Ich habe eine schwere Erdnussallergie. Enthält das Nüsse?"
+            }
+          },
+          {
+            "textEn": "Could I get the salad dressing on the side?",
+            "textBn": "সালাডের ড্রেসিং কি আলাদা পাত্রে দেওয়া যাবে?",
+            "translations": {
+              "bn": "সালাডের ড্রেসিং কি আলাদা পাত্রে দেওয়া যাবে?",
+              "hi": "क्या सलाद का ड्रेसिंग अलग से मिल सकता है?",
+              "es": "¿Podría ponerme el aderezo de la ensalada aparte?",
+              "ar": "هل يمكنني الحصول على تتبيلة السلطة جانباً؟",
+              "fr": "Puis-je avoir la sauce de la salade à côté ?",
+              "de": "Kann ich das Salatdressing separat bekommen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Ordering Meals & Drinks",
+        "exampleSentences": [
+          {
+            "textEn": "To start, we'll share the garlic bread.",
+            "textBn": "শুরুতে আমরা রসুনের রুটি শেয়ার করব।",
+            "translations": {
+              "bn": "শুরুতে আমরা রসুনের রুটি শেয়ার করব।",
+              "hi": "शुरुआत के लिए, हम गार्लिक ब्रेड शेयर करेंगे।",
+              "es": "Para empezar, compartiremos el pan de ajo.",
+              "ar": "للبدء، سنشارك خبز الثوم.",
+              "fr": "Pour commencer, nous partagerons le pain à l'ail.",
+              "de": "Zum Auftakt teilen wir das Knoblauchbrot."
+            }
+          },
+          {
+            "textEn": "For my main course, I'd like the ribeye steak medium-rare with baked potato.",
+            "textBn": "মূল খাবার হিসেবে আমি বেকড পটেটোসহ রিবআই স্টেক মিডিয়াম-রেয়ার চাই।",
+            "translations": {
+              "bn": "মূল খাবার হিসেবে আমি বেকড পটেটোসহ রিবআই স্টেক মিডিয়াম-রেয়ার চাই।",
+              "hi": "मुख्य व्यंजन के लिए, मुझे बेक्ड आलू के साथ रिबआई स्टेक मीडियम-दुर्लभ चाहिए।",
+              "es": "De plato principal, me gustaría el bistec ribeye a término medio con papa al horno.",
+              "ar": "للتقيم الرئيسي، أود ستيك ريب آي متوسط النضج مع بطاطس مخبوزة.",
+              "fr": "Comme plat principal, je voudrais le ribeye saignant avec une pomme de terre au four.",
+              "de": "Als Hauptgang hätte gerne das Ribeye-Steak rosa gebraten mit Ofenkartoffel."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Handling Problems & Requests During the Meal",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, could we get some extra napkins and cold water?",
+            "textBn": "ক্ষমা করবেন, কিছু অতিরিক্ত ন্যাপকিন এবং ঠাণ্ডা পানি পাওয়া যাবে?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, কিছু অতিরিক্ত ন্যাপকিন এবং ঠাণ্ডা পানি পাওয়া যাবে?",
+              "hi": "माफ कीजियेगा, क्या हमें कुछ अतिरिक्त नैपकिन और ठंडा पानी मिल सकता है?",
+              "es": "Disculpe, ¿nos da unas servilletas extra y agua fría?",
+              "ar": "معذرة، هل يمكننا الحصول على بعض المناديل الإضافية والماء البارد؟",
+              "fr": "Excusez-moi, pourrions-nous avoir des serviettes supplémentaires et de l'eau fraîche ?",
+              "de": "Entschuldigung, könnten wir zusätzliche Servietten und kaltes Wasser bekommen?"
+            }
+          },
+          {
+            "textEn": "Excuse me, I ordered the grilled chicken, but this is beef.",
+            "textBn": "ক্ষমা করবেন, আমি গ্রিল্ড চিকেন অর্ডার করেছিলাম, কিন্তু এটা বিফ।",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আমি গ্রিল্ড চিকেন অর্ডার করেছিলাম, কিন্তু এটা বিফ।",
+              "hi": "माफ कीजियेगा, मैंने ग्रिल्ड चिकन ऑर्डर किया था, लेकिन यह बीफ है।",
+              "es": "Disculpe, pedí pollo a la parrilla, pero esto es carne de res.",
+              "ar": "معذرة، لقد طلبت الدجاج المشوي، لكن هذا لحم بقر.",
+              "fr": "Excusez-moi, j'ai commandé le poulet grillé, mais c'est du bœuf.",
+              "de": "Entschuldigung, ich habe gegrilltes Hähnchen bestellt, aber das ist Rindfleisch."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Bill Payment, Splitting & Departure",
+        "exampleSentences": [
+          {
+            "textEn": "Could we have the bill, please? We'd like to split it evenly.",
+            "textBn": "বিলটা দেওয়া যাবে, দয়া করে? আমরা সমানভাবে ভাগ করে দিতে চাই।",
+            "translations": {
+              "bn": "বিলটা দেওয়া যাবে, দয়া করে? আমরা সমানভাবে ভাগ করে দিতে চাই।",
+              "hi": "क्या हमें बिल मिल सकता है? हम इसे बराबर बांटना चाहते हैं।",
+              "es": "¿Nos da la cuenta, por favor? Nos gustaría dividirla en partes iguales.",
+              "ar": "هل يمكننا الحصول على الفاتورة، من فضلك؟ نود تقسيمها بالتساوي.",
+              "fr": "L'addition, s'il vous plaît. Nous aimerions diviser la note équitablement.",
+              "de": "Können wir bitte die Rechnung haben? Wir möchten sie zu gleichen Teilen aufteilen."
+            }
+          },
+          {
+            "textEn": "Do you accept credit cards, or is it cash only?",
+            "textBn": "আপনারা কি ক্রেডিট কার্ড নেন, নাকি শুধু ক্যাশ?",
+            "translations": {
+              "bn": "আপনারা কি ক্রেডিট কার্ড নেন, নাকি শুধু ক্যাশ?",
+              "hi": "क्या आप क्रेडिट कार्ड स्वीकार करते हैं, या केवल नकद?",
+              "es": "¿Aceptan tarjetas de crédito o solo efectivo?",
+              "ar": "هل تقبلون بطاقات الائتمان أم نقدًا فقط؟",
+              "fr": "Acceptez-vous les cartes de crédit ou est-ce uniquement en espèces ?",
+              "de": "Akzeptieren Sie Kreditkarten oder nur Bargeld?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "rv1",
+        "word": "Reservation",
+        "ipa": "/ˌrez.əˈveɪ.ʃən/",
+        "meaning": "An arrangement to have a table kept for you in advance.",
+        "exampleSentence": "I made a reservation for four people at 8:00 PM.",
+        "translations": {
+          "bn": "অগ্রিম বুকিং (রিজার্ভেশন)",
+          "hi": "आरक्षण (रिजर्वेशन)",
+          "es": "Reserva",
+          "ar": "حجز",
+          "fr": "Réservation",
+          "de": "Reservierung"
+        }
+      },
+      {
+        "id": "rv2",
+        "word": "Appetizer / Starter",
+        "ipa": "/ˈæp.ə.taɪ.zər/",
+        "meaning": "A small portion of food served before the main course.",
+        "exampleSentence": "We ordered spring rolls as an appetizer.",
+        "translations": {
+          "bn": "মূল খাবারের আগের হালকা খাবার (স্টার্টার)",
+          "hi": "स्टार्टर / शुरुआती व्यंजन",
+          "es": "Aperitivo / Entrada",
+          "ar": "مقبلات",
+          "fr": "Entrée / Hors-d'œuvre",
+          "de": "Vorspeise"
+        }
+      },
+      {
+        "id": "rv3",
+        "word": "Main Course / Entree",
+        "ipa": "/meɪn kɔːs/",
+        "meaning": "The main, primary dish of a meal.",
+        "exampleSentence": "For my main course, I chose the grilled salmon.",
+        "translations": {
+          "bn": "প্রধান খাবার",
+          "hi": "मुख्य व्यंजन",
+          "es": "Plato principal",
+          "ar": "الطبق الرئيسي",
+          "fr": "Plat principal",
+          "de": "Hauptgericht"
+        }
+      },
+      {
+        "id": "rv4",
+        "word": "Beverage",
+        "ipa": "/ˈbev.ər.ɪdʒ/",
+        "meaning": "A drink other than plain water.",
+        "exampleSentence": "What beverages would you like with your dinner?",
+        "translations": {
+          "bn": "পানীয (ড্রিংকস)",
+          "hi": "पेय पदार्थ",
+          "es": "Bebida",
+          "ar": "مشروب",
+          "fr": "Boisson",
+          "de": "Getränk"
+        }
+      },
+      {
+        "id": "rv5",
+        "word": "Dietary restriction",
+        "ipa": "/ˈdaɪ.ə.ter.i rɪˈstrɪk.ʃən/",
+        "meaning": "Limitations on food due to allergies, religion, or health.",
+        "exampleSentence": "Does anyone in your party have any dietary restrictions?",
+        "translations": {
+          "bn": "খাবারের বিধিনিষেধ (অ্যালার্জি বা স্বাস্থ্যগত)",
+          "hi": "खान-पान संबंधी परहेज",
+          "es": "Restricción dietética",
+          "ar": "قيود غذائية",
+          "fr": "Restriction alimentaire",
+          "de": "Diätetische Einschränkung"
+        }
+      },
+      {
+        "id": "rv6",
+        "word": "Allergy",
+        "ipa": "/ˈæl.ə.dʒi/",
+        "meaning": "A medical condition causing illness when eating certain foods.",
+        "exampleSentence": "I have a severe shell-fish allergy.",
+        "translations": {
+          "bn": "অ্যালার্জি",
+          "hi": "एलर्जी",
+          "es": "Alergia",
+          "ar": "حساسية",
+          "fr": "Allergie",
+          "de": "Allergie"
+        }
+      },
+      {
+        "id": "rv7",
+        "word": "Vegetarian / Vegan",
+        "ipa": "/ˌvedʒ.ɪˈteə.ri.ən/",
+        "meaning": "Eating no meat / eating no animal products at all.",
+        "exampleSentence": "Do you have any vegan pasta options?",
+        "translations": {
+          "bn": "নিরামিষ / ভেগান",
+          "hi": "शाकाहारी / वीगन",
+          "es": "Vegetariano / Vegano",
+          "ar": "نباتي / فيجان",
+          "fr": "Végétarien / Végétalien",
+          "de": "Vegetarisch / Vegan"
+        }
+      },
+      {
+        "id": "rv8",
+        "word": "Spicy / Mild",
+        "ipa": "/ˈspaɪ.si/ , /maɪld/",
+        "meaning": "Hot with pepper / light and gentle flavor.",
+        "exampleSentence": "Could you make my curry mild, please?",
+        "translations": {
+          "bn": "ঝাল / কম ঝাল",
+          "hi": "मसालेदार / हल्का",
+          "es": "Picante / Suave",
+          "ar": "حار / خفيف",
+          "fr": "Épicé / Doux",
+          "de": "Scharf / Mild"
+        }
+      },
+      {
+        "id": "rv9",
+        "word": "Bill / Check",
+        "ipa": "/bɪl/ , /tʃek/",
+        "meaning": "The written document showing cost of food eaten.",
+        "exampleSentence": "Could you bring us the bill when you have a moment?",
+        "translations": {
+          "bn": "বিল (খাবারের খরচের হিসাব)",
+          "hi": "बिल / रसीद",
+          "es": "La cuenta",
+          "ar": "الفاتورة",
+          "fr": "L'addition",
+          "de": "Die Rechnung"
+        }
+      },
+      {
+        "id": "rv10",
+        "word": "Receipt",
+        "ipa": "/rɪˈsiːt/",
+        "meaning": "Proof of payment issued after paying the bill.",
+        "exampleSentence": "May I have a receipt for business expense purposes?",
+        "translations": {
+          "bn": "রশিদ (মানি রিসিট)",
+          "hi": "भुगतान की रसीद",
+          "es": "Recibo / Comprobante",
+          "ar": "إيصال الاستلام",
+          "fr": "Reçu / Ticket de caisse",
+          "de": "Quittung"
+        }
+      },
+      {
+        "id": "rv11",
+        "word": "Split the bill",
+        "ipa": "/splɪt ðə bɪl/",
+        "meaning": "Divide payment among people in the dining group.",
+        "exampleSentence": "Can we split the bill three ways?",
+        "translations": {
+          "bn": "বিল ভাগ করে দেওয়া",
+          "hi": "बिल बांटना",
+          "es": "Dividir la cuenta",
+          "ar": "تقسيم الفاتورة",
+          "fr": "Partager l'addition",
+          "de": "Die Rechnung teilen"
+        }
+      },
+      {
+        "id": "rv12",
+        "word": "Tip / Gratuity",
+        "ipa": "/tɪp/ , /ɡrəˈtʃuː.ə.ti/",
+        "meaning": "Money given to service staff for good service.",
+        "exampleSentence": "Is service charge included, or should we leave a tip?",
+        "translations": {
+          "bn": "টিপস / বকশিশ",
+          "hi": "टिप / बख्शीश",
+          "es": "Propina",
+          "ar": "إكرامية",
+          "fr": "Pourboire",
+          "de": "Trinkgeld"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "re1",
+        "expression": "Could we get a table by the window, please?",
+        "contextNote": "Polite seating preference request upon arrival.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "জানালার পাশে কি একটি টেবিল দেওয়া যাবে?",
+          "hi": "क्या खिड़की के पास टेबल मिल सकती है?",
+          "es": "¿Podríamos tener una mesa junto a la ventana, por favor?",
+          "ar": "هل يمكننا الحصول على طاولة بجانب النافذة، من فضلك؟",
+          "fr": "Pourrions-nous avoir une table près de la fenêtre, s'il vous plaît ?",
+          "de": "Könnten wir bitte einen Tisch am Fenster haben?"
+        }
+      },
+      {
+        "id": "re2",
+        "expression": "What do you recommend for the main course?",
+        "contextNote": "Asking server for dish recommendation.",
+        "politenessLevel": "Natural / Friendly",
+        "translations": {
+          "bn": "মূল খাবারের জন্য আপনার পছন্দ কোনটি?",
+          "hi": "मुख्य व्यंजन के लिए आपकी क्या सलाह है?",
+          "es": "¿Qué recomienda como plato principal?",
+          "ar": "بماذا توصي للطبق الرئيسي؟",
+          "fr": "Que recommandez-vous comme plat principal ?",
+          "de": "Was empfehlen Sie als Hauptspeise?"
+        }
+      },
+      {
+        "id": "re3",
+        "expression": "Could I get this without onions, please?",
+        "contextNote": "Custom ingredient exclusion request.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এটা কি পেঁয়াজ ছাড়া তৈরি করা যাবে?",
+          "hi": "क्या यह बिना प्याज के मिल सकता है?",
+          "es": "¿Podría pedir esto sin cebolla, por favor?",
+          "ar": "هل يمكنني الحصول على هذا بدون بصل، من فضلك؟",
+          "fr": "Puis-je avoir cela sans oignons, s'il vous plaît ?",
+          "de": "Kann ich das bitte ohne Zwiebeln bekommen?"
+        }
+      },
+      {
+        "id": "re4",
+        "expression": "Excuse me, we are ready to order.",
+        "contextNote": "Politely attracting server's attention.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ক্ষমা করবেন, আমরা অর্ডার দিতে প্রস্তুত।",
+          "hi": "माफ कीजियेगा, हम ऑर्डर देने के लिए तैयार हैं।",
+          "es": "Disculpe, estamos listos para ordenar.",
+          "ar": "معذرة، نحن جاهزون للطلب.",
+          "fr": "Excusez-moi, nous sommes prêts à commander.",
+          "de": "Entschuldigung, wir sind bereit zu bestellen."
+        }
+      },
+      {
+        "id": "re5",
+        "expression": "Could we have the bill, please?",
+        "contextNote": "Standard polite request for payment total.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "বিলটা দেওয়া যাবে, দয়া করে?",
+          "hi": "क्या हमें बिल मिल सकता है, कृपया?",
+          "es": "¿Nos da la cuenta, por favor?",
+          "ar": "هل يمكننا الحصول على الفاتورة، من فضلك؟",
+          "fr": "L'addition, s'il vous plaît.",
+          "de": "Können wir bitte die Rechnung haben?"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "Could I / we have + [Item] + please?",
+        "usageExplanation": "The core polite pattern for requesting seating, menus, items, or the bill.",
+        "examples": [
+          {
+            "textEn": "Could we have a table for four, please?",
+            "textBn": "দয়া করে চারজনের জন্য একটি টেবিল দেওয়া যাবে?",
+            "translations": {
+              "bn": "দয়া করে চারজনের জন্য একটি টেবিল দেওয়া যাবে?",
+              "hi": "क्या चार लोगों के लिए टेबल मिल सकती है?",
+              "es": "¿Podríamos tener una mesa para cuatro, por favor?",
+              "ar": "هل يمكننا الحصول على طاولة لأربعة أشخاص، من فضلك؟",
+              "fr": "Pourrions-nous avoir une table pour quatre, s'il vous plaît ?",
+              "de": "Könnten wir bitte einen Tisch für vier haben?"
+            }
+          },
+          {
+            "textEn": "Could I have the check, please?",
+            "textBn": "বিলটা পাওয়া যাবে, দয়া করে?",
+            "translations": {
+              "bn": "বিলটা পাওয়া যাবে, দয়া করে?",
+              "hi": "क्या मुझे बिल मिल सकता है, कृपया?",
+              "es": "¿Podría traerme la cuenta, por favor?",
+              "ar": "هل يمكنني الحصول على الفاتورة، من فضلك؟",
+              "fr": "Puis-je avoir l'addition, s'il vous plaît ?",
+              "de": "Könnte ich bitte die Rechnung haben?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I'd like + [Dish / Drink] + please.",
+        "usageExplanation": "Natural, polite formula for placing food and drink orders.",
+        "examples": [
+          {
+            "textEn": "I'd like the grilled salmon with a side salad, please.",
+            "textBn": "আমি সাইড সালাডসহ গ্রিল্ড স্যামন নিতে চাই।",
+            "translations": {
+              "bn": "আমি সাইড সালাডসহ গ্রিল্ড স্যামন নিতে চাই।",
+              "hi": "मैं साइड सलाद के साथ ग्रिल्ड साल्मन लेना चाहूँगा।",
+              "es": "Me gustaría el salmón a la parrilla con ensalada, por favor.",
+              "ar": "أود السلمون المشوي مع سلطة جانبية، من فضلك.",
+              "fr": "Je voudrais le saumon grillé avec une salade accompagnement.",
+              "de": "Ich hätte gerne den gegrillten Lachs mit Beilagensalat."
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "rsb1",
+        "prompt": "Construct a polite request for a table for two near the window.",
+        "scrambledChunks": [
+          "Could we get",
+          "a table for two",
+          "near the window,",
+          "please?"
+        ],
+        "correctSentence": "Could we get a table for two near the window, please?",
+        "nativeHint": {
+          "bn": "জানালার কাছে দুজনের জন্য টেবিল দেওয়া যাবে?",
+          "hi": "क्या खिड़की के पास दो लोगों के लिए टेबल मिलेगी?",
+          "es": "¿Podríamos tener una mesa para dos cerca de la ventana?",
+          "ar": "هل يمكننا الحصول على طاولة لشخصين بجانب النافذة؟",
+          "fr": "Pourrions-nous avoir une table pour deux près de la fenêtre ?",
+          "de": "Könnten wir bitte einen Tisch für zwei am Fenster bekommen?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["menu", "door", "three"],
+        "patternReference": "Could we get + [Item] + please?"
+      },
+      {
+        "id": "rsb2",
+        "prompt": "Construct a request asking to split the bill evenly.",
+        "scrambledChunks": [
+          "Could we",
+          "split",
+          "the bill",
+          "evenly,",
+          "please?"
+        ],
+        "correctSentence": "Could we split the bill evenly, please?",
+        "nativeHint": {
+          "bn": "বিলটা সমানভাবে ভাগ করে দেওয়া যাবে?",
+          "hi": "क्या हम बिल बराबर बांट सकते हैं?",
+          "es": "¿Podríamos dividir la cuenta en partes iguales?",
+          "ar": "هل يمكننا تقسيم الفاتورة بالتساوي، من فضلك؟",
+          "fr": "Pourrions-nous diviser l'addition équitablement ?",
+          "de": "Könnten wir bitte die Rechnung zu gleichen Teilen aufteilen?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["pay", "card", "together"],
+        "patternReference": "Could we + [Verb] + [Item] + please?"
+      },
+      {
+        "id": "rsb3",
+        "prompt": "Ask politely to see the beverage and drink menu.",
+        "scrambledChunks": [
+          "Could I see",
+          "the drink menu,",
+          "please?"
+        ],
+        "correctSentence": "Could I see the drink menu, please?",
+        "nativeHint": {
+          "bn": "পানীয়ের মেনুটা কি একটু দেখতে পারি?",
+          "hi": "क्या मैं ड्रिंक मेनू देख सकता हूं?",
+          "es": "¿Podría ver la carta de bebidas, por favor?",
+          "ar": "هل يمكنني رؤية قائمة المشروبات، من فضلك؟",
+          "fr": "Pourrais-je voir la carte des boissons, s'il vous plaît ?",
+          "de": "Könnte ich bitte die Getränkekarte sehen?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["food", "dessert", "order"],
+        "patternReference": "Could I have + [Item] + please?"
+      },
+      {
+        "id": "rsb4",
+        "prompt": "State that you have a reservation under a specific name.",
+        "scrambledChunks": [
+          "We have",
+          "a reservation",
+          "under the name",
+          "David."
+        ],
+        "correctSentence": "We have a reservation under the name David.",
+        "nativeHint": {
+          "bn": "আমাদের ডেভিড নামে একটি বুকিং আছে।",
+          "hi": "हमारे पास डेविड के नाम से एक आरक्षण है।",
+          "es": "Tenemos una reserva a nombre de David.",
+          "ar": "لدينا حجز باسم ديفيد.",
+          "fr": "Nous avons une réservation au nom de David.",
+          "de": "Wir haben eine Reservierung auf den Namen David."
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["table", "booked", "tonight"],
+        "patternReference": "We have a reservation under + [Name]"
+      },
+      {
+        "id": "rsb5",
+        "prompt": "Ask for tap water for the whole table.",
+        "scrambledChunks": [
+          "Could we get",
+          "some tap water",
+          "for the table,",
+          "please?"
+        ],
+        "correctSentence": "Could we get some tap water for the table, please?",
+        "nativeHint": {
+          "bn": "টেবিলের জন্য কিছুটা খাবার পানি দেওয়া যাবে?",
+          "hi": "क्या टेबल के लिए सादा पानी मिल सकता है?",
+          "es": "¿Podríamos pedir agua del grifo para la mesa, por favor?",
+          "ar": "هل يمكننا الحصول على ماء الصنبور للطاولة، من فضلك؟",
+          "fr": "Pourrions-nous avoir de l'eau du robinet pour la table, s'il vous plaît ?",
+          "de": "Könnten wir bitte etwas Leitungswasser für den Tisch bekommen?"
+        },
+        "difficulty": "Easy",
+        "contextualDistractors": ["bottle", "warm", "juice"],
+        "patternReference": "Could we get + [Item] + please?"
+      },
+      {
+        "id": "rsb6",
+        "prompt": "Ask the server for a main course recommendation.",
+        "scrambledChunks": [
+          "What do you recommend",
+          "for the",
+          "main course?"
+        ],
+        "correctSentence": "What do you recommend for the main course?",
+        "nativeHint": {
+          "bn": "প্রধান খাবারের জন্য আপনি কী সুপারিশ করবেন?",
+          "hi": "मुख्य भोजन के लिए आप क्या सुझाव देते हैं?",
+          "es": "¿Qué recomienda para el plato principal?",
+          "ar": "ماذا تقترح للطبق الرئيسي؟",
+          "fr": "Que recommandez-vous comme plat principal ?",
+          "de": "Was empfehlen Sie als Hauptgericht?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["starter", "dessert", "like"],
+        "patternReference": "What do you recommend for + [Category]?"
+      },
+      {
+        "id": "rsb7",
+        "prompt": "Order grilled salmon with vegetables politely.",
+        "scrambledChunks": [
+          "I would like to order",
+          "the grilled salmon",
+          "with vegetables."
+        ],
+        "correctSentence": "I would like to order the grilled salmon with vegetables.",
+        "nativeHint": {
+          "bn": "আমি সবজিসহ গ্রিলড স্যামন মাছ অর্ডার করতে চাই।",
+          "hi": "मैं सब्जियों के साथ ग्रिल्ड सैल्मन ऑर्डर करना चाहूंगा।",
+          "es": "Me gustaría pedir el salmón a la plancha con verduras.",
+          "ar": "أود طلب السلمون المشوي مع الخضار.",
+          "fr": "Je voudrais commander le saumon grillé avec des légumes.",
+          "de": "Ich möchte den gegrillten Lachs mit Gemüse bestellen."
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["chicken", "rice", "take"],
+        "patternReference": "I would like to order + [Item]"
+      },
+      {
+        "id": "rsb8",
+        "prompt": "Request salad dressing on the side.",
+        "scrambledChunks": [
+          "Could you bring",
+          "the dressing",
+          "on the side,",
+          "please?"
+        ],
+        "correctSentence": "Could you bring the dressing on the side, please?",
+        "nativeHint": {
+          "bn": "ড্রেসিংটা কি আলাদা পাত্রে দেওয়া যাবে?",
+          "hi": "क्या ड्रेसिंग अलग से मिल सकती है?",
+          "es": "¿Podría traer el aderezo aparte, por favor?",
+          "ar": "هل يمكنك إحضار التتبيلة جانباً، من فضلك؟",
+          "fr": "Pourriez-vous apporter la sauce à part, s'il vous plaît ?",
+          "de": "Könnten Sie bitte das Dressing separat bringen?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["salad", "extra", "bowl"],
+        "patternReference": "Could you bring + [Item] + on the side?"
+      },
+      {
+        "id": "rsb9",
+        "prompt": "Inquire if a dish contains nuts or dairy.",
+        "scrambledChunks": [
+          "Does this pasta dish",
+          "contain any nuts",
+          "or dairy?"
+        ],
+        "correctSentence": "Does this pasta dish contain any nuts or dairy?",
+        "nativeHint": {
+          "bn": "এই পাস্তায় কি কোনো বাদাম বা দুগ্ধজাত উপাদান আছে?",
+          "hi": "क्या इस पास्ता में मेवे या डेयरी उत्पाद हैं?",
+          "es": "¿Este plato de pasta contiene frutos secos o lácteos?",
+          "ar": "هل يحتوي طبق المعكرونة هذا على أي مكسرات أو منتجات ألبان؟",
+          "fr": "Ce plat de pâtes contient-il des fruits à coque ou des produits laitiers ?",
+          "de": "Enthält dieses Pastagericht Nüsse oder Milchprodukte?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["meat", "gluten", "have"],
+        "patternReference": "Does this + [Item] + contain + [Allergen]?"
+      },
+      {
+        "id": "rsb10",
+        "prompt": "Ask for extra napkins and forks politely.",
+        "scrambledChunks": [
+          "Could we have",
+          "some extra napkins",
+          "and forks,",
+          "please?"
+        ],
+        "correctSentence": "Could we have some extra napkins and forks, please?",
+        "nativeHint": {
+          "bn": "আমাদের কিছু অতিরিক্ত ন্যাপকিন এবং কাঁটাচামচ দেওয়া যাবে?",
+          "hi": "क्या हमें कुछ अतिरिक्त नैपकिन और कांटे मिल सकते हैं?",
+          "es": "¿Podríamos tener servilletas y tenedores adicionales, por favor?",
+          "ar": "هل يمكننا الحصول على بعض المناديل والشوك الإضافية، من فضلك؟",
+          "fr": "Pourrions-nous avoir des serviettes et des fourchettes supplémentaires, s'il vous plaît ?",
+          "de": "Könnten wir bitte zusätzliche Servietten und Gabeln bekommen?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["spoons", "plates", "bring"],
+        "patternReference": "Could we have + [Item] + please?"
+      },
+      {
+        "id": "rsb11",
+        "prompt": "Inform the waiter that you are ready to order.",
+        "scrambledChunks": [
+          "Excuse me, we are",
+          "ready to order",
+          "our food now."
+        ],
+        "correctSentence": "Excuse me, we are ready to order our food now.",
+        "nativeHint": {
+          "bn": "মাফ করবেন, আমরা এখন খাবার অর্ডার করার জন্য প্রস্তুত।",
+          "hi": "माफ कीजिए, हम अब खाना ऑर्डर करने के लिए तैयार हैं।",
+          "es": "Disculpe, ya estamos listos para pedir nuestra comida.",
+          "ar": "عفواً، نحن جاهزون لطلب طعامنا الآن.",
+          "fr": "Excusez-moi, nous sommes prêts à commander notre repas maintenant.",
+          "de": "Entschuldigung, wir sind jetzt bereit zu bestellen."
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["drinks", "pay", "here"],
+        "patternReference": "Excuse me, we are ready to + [Verb]"
+      },
+      {
+        "id": "rsb12",
+        "prompt": "Ask for the check when the server has a moment.",
+        "scrambledChunks": [
+          "Could we please get",
+          "the check when you",
+          "have a moment?"
+        ],
+        "correctSentence": "Could we please get the check when you have a moment?",
+        "nativeHint": {
+          "bn": "সময় সুযোগমতো আমাদের বিলটা কি একটু দেওয়া যাবে?",
+          "hi": "समय मिलने पर क्या हमें बिल मिल सकता है?",
+          "es": "¿Podríamos pedir la cuenta cuando tenga un momento?",
+          "ar": "هل يمكننا الحصول على الفاتورة عندما يتوفر لديك وقت؟",
+          "fr": "Pourrions-nous avoir l'addition quand vous aurez un moment ?",
+          "de": "Könnten wir bitte die Rechnung bekommen, wenn Sie Zeit haben?"
+        },
+        "difficulty": "Medium",
+        "contextualDistractors": ["menu", "money", "now"],
+        "patternReference": "Could we please get the check when you have a moment?"
+      },
+      {
+        "id": "rsb13",
+        "prompt": "Ask if it is possible to substitute fries for salad.",
+        "scrambledChunks": [
+          "Is it possible to",
+          "substitute fries for",
+          "a side salad?"
+        ],
+        "correctSentence": "Is it possible to substitute fries for a side salad?",
+        "nativeHint": {
+          "bn": "ফ্রাইজের পরিবর্তে সাইড সালাদ নেওয়া কি সম্ভব?",
+          "hi": "क्या फ्राइज़ की जगह सलाद लेना संभव है?",
+          "es": "¿Es posible cambiar las patatas fritas por una ensalada?",
+          "ar": "هل من الممكن استبدال البطاطس المقلية بسلطة جانبية؟",
+          "fr": "Est-il possible de remplacer les frites par une salade ?",
+          "de": "Ist es möglich, die Pommes durch einen Beilagensalat zu ersetzen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["rice", "change", "order"],
+        "patternReference": "Is it possible to substitute + [Item A] + for + [Item B]?"
+      },
+      {
+        "id": "rsb14",
+        "prompt": "Compliment the food and thank the staff for service.",
+        "scrambledChunks": [
+          "Everything was delicious,",
+          "thank you for",
+          "the wonderful service."
+        ],
+        "correctSentence": "Everything was delicious, thank you for the wonderful service.",
+        "nativeHint": {
+          "bn": "সবকিছু দারুণ সুস্বাদু ছিল, চমৎকার সেবার জন্য ধন্যবাদ।",
+          "hi": "सब कुछ बहुत स्वादिष्ट था, शानदार सेवा के लिए धन्यवाद।",
+          "es": "Todo estuvo delicioso, gracias por el maravilloso servicio.",
+          "ar": "كان كل شيء لذيذاً، شكراً جزيلاً على الخدمة الرائعة.",
+          "fr": "Tout était délicieux, merci pour cet excellent service.",
+          "de": "Alles war köstlich, vielen Dank für den wunderbaren Service."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["good", "meal", "chef"],
+        "patternReference": "Everything was + [Adjective], thank you for + [Noun]"
+      },
+      {
+        "id": "rsb15",
+        "prompt": "Ask if payment with a credit card is accepted.",
+        "scrambledChunks": [
+          "Can I pay for",
+          "this meal with",
+          "a credit card?"
+        ],
+        "correctSentence": "Can I pay for this meal with a credit card?",
+        "nativeHint": {
+          "bn": "আমি কি ক্রেডিট কার্ড দিয়ে খাবারের বিল পরিশোধ করতে পারি?",
+          "hi": "क्या मैं इस भोजन का भुगतान क्रेडिट कार्ड से कर सकता हूं?",
+          "es": "¿Puedo pagar esta comida con tarjeta de crédito?",
+          "ar": "هل يمكنني دفع ثمن هذه الوجبة ببطاقة الائتمان؟",
+          "fr": "Puis-je payer ce repas avec une carte de crédit ?",
+          "de": "Kann ich dieses Essen mit Kreditkarte bezahlen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["cash", "bill", "give"],
+        "patternReference": "Can I pay for + [Item] + with + [Method]?"
+      },
+      {
+        "id": "rsb16",
+        "prompt": "Inquire about today's daily chef special.",
+        "scrambledChunks": [
+          "Could you tell us",
+          "what the daily chef special",
+          "is today?"
+        ],
+        "correctSentence": "Could you tell us what the daily chef special is today?",
+        "nativeHint": {
+          "bn": "আজকের শেফ স্পেশাল কী তা কি আমাদের বলা যাবে?",
+          "hi": "क्या आप बता सकते हैं कि आज का शेफ स्पेशल क्या है?",
+          "es": "¿Podría decirnos cuál es la especialidad del chef hoy?",
+          "ar": "هل يمكنك إخبارنا بما هو الطبق الخاص للشيف اليوم؟",
+          "fr": "Pourriez-vous nous dire quelle est la spécialité du chef aujourd'hui ?",
+          "de": "Könnten Sie uns sagen, was heute die Empfehlung des Küchenchefs ist?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["soup", "menu", "tonight"],
+        "patternReference": "Could you tell us what + [Item] + is?"
+      },
+      {
+        "id": "rsb17",
+        "prompt": "Express a severe shellfish allergy clearly.",
+        "scrambledChunks": [
+          "I am allergic to shellfish,",
+          "so please make sure",
+          "my food is safe."
+        ],
+        "correctSentence": "I am allergic to shellfish, so please make sure my food is safe.",
+        "nativeHint": {
+          "bn": "আমার শেলফিশে অ্যালার্জি আছে, খাবারটি যেন নিরাপদ হয় খেয়াল রাখবেন।",
+          "hi": "मुझे शेलफिश से एलर्जी है, कृपया ध्यान रखें कि भोजन सुरक्षित हो।",
+          "es": "Soy alérgico a los mariscos, por favor asegúrese de que mi comida sea segura.",
+          "ar": "أعاني من حساسية تجاه المحار، لذا يرجى التأكد من أن طعامي آمن.",
+          "fr": "Je suis allergique aux crustacés, veuillez vous assurer que mon plat est sans danger.",
+          "de": "Ich bin allergisch gegen Schalentiere, bitte achten Sie darauf, dass mein Essen sicher ist."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["nuts", "clean", "cook"],
+        "patternReference": "I am allergic to + [Allergen], so please + [Instruction]"
+      },
+      {
+        "id": "rsb18",
+        "prompt": "Request the dessert menu and two hot coffees.",
+        "scrambledChunks": [
+          "Could we please have",
+          "the dessert menu and",
+          "two hot coffees?"
+        ],
+        "correctSentence": "Could we please have the dessert menu and two hot coffees?",
+        "nativeHint": {
+          "bn": "আমাদের ডেজার্ট মেনু এবং দুটি গরম কফি দেওয়া যাবে?",
+          "hi": "क्या हमें डेज़र्ट मेनू और दो गर्म कॉफी मिल सकती हैं?",
+          "es": "¿Podríamos pedir la carta de postres y dos cafés calientes, por favor?",
+          "ar": "هل يمكننا الحصول على قائمة الحلويات واثنين من القهوة الساخنة؟",
+          "fr": "Pourrions-nous avoir la carte des desserts et deux cafés chauds ?",
+          "de": "Könnten wir bitte die Dessertkarte und zwei heiße Kaffees bekommen?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["tea", "cake", "bill"],
+        "patternReference": "Could we please have + [Items]?"
+      },
+      {
+        "id": "rsb19",
+        "prompt": "Ask politely to box and pack leftover food to take home.",
+        "scrambledChunks": [
+          "We would like to pack",
+          "the leftover food",
+          "to take home, please."
+        ],
+        "correctSentence": "We would like to pack the leftover food to take home, please.",
+        "nativeHint": {
+          "bn": "আমরা অবশিষ্ট খাবারগুলো পার্সেল করে বাড়ি নিয়ে যেতে চাই।",
+          "hi": "हम बचा हुआ खाना घर ले जाने के लिए पैक करवाना चाहते हैं।",
+          "es": "Nos gustaría empacar la comida sobrante para llevar a casa, por favor.",
+          "ar": "نود تعبئة الطعام المتبقي لأخذه إلى المنزل، من فضلك.",
+          "fr": "Nous aimerions emporter les restes à la maison, s'il vous plaît.",
+          "de": "Wir würden gerne das restliche Essen zum Mitnehmen einpacken lassen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["box", "bag", "order"],
+        "patternReference": "We would like to + [Verb] + [Item]"
+      },
+      {
+        "id": "rsb20",
+        "prompt": "Politely ask the server to check a suspected bill error.",
+        "scrambledChunks": [
+          "Could you please check",
+          "the bill because there",
+          "seems to be a mistake?"
+        ],
+        "correctSentence": "Could you please check the bill because there seems to be a mistake?",
+        "nativeHint": {
+          "bn": "বিলে একটি ভুল মনে হচ্ছে, একটু পুনরায় দেখে দেবেন কি?",
+          "hi": "क्या आप कृपया बिल जांच सकते हैं क्योंकि इसमें कोई गलती लग रही है?",
+          "es": "¿Podría revisar la cuenta porque parece haber un error?",
+          "ar": "هل يمكنك مراجعة الفاتورة حيث يبدو أن هناك خطأ ما؟",
+          "fr": "Pourriez-vous vérifier l'addition car il semble y avoir une erreur ?",
+          "de": "Könnten Sie bitte die Rechnung überprüfen, da es einen Fehler zu geben scheint?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["receipt", "charge", "wrong"],
+        "patternReference": "Could you please check + [Item] + because + [Reason]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "rd1",
+        "contextTitle": "Host Greeting & Seating",
+        "lines": [
+          {
+            "speaker": "Host",
+            "textEn": "Welcome to Bistro Bella! Do you have a reservation tonight?",
+            "translations": {
+              "bn": "বিস্ট্রো বেলাতে স্বাগতম! আজ রাতে কি বুকিং আছে?",
+              "hi": "बिस्ट्रो बेला में आपका स्वागत है! क्या आज रात आपका आरक्षण है?",
+              "es": "¡Bienvenidos a Bistro Bella! ¿Tienen una reserva esta noche?",
+              "ar": "مرحباً بكم في بيسترو بيلا! هل لديكم حجز الليلة؟",
+              "fr": "Bienvenue au Bistro Bella ! Avez-vous une réservation ce soir ?",
+              "de": "Willkommen im Bistro Bella! Haben Sie heute Abend eine Reservierung?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "You",
+            "textEn": "Yes, we have a reservation for two under the name Davis for 7:30 PM.",
+            "translations": {
+              "bn": "হ্যাঁ, ডেভিস নামে রাত ৭:৩০ টায় ২ জনের বুকিং আছে।",
+              "hi": "हाँ, डेविस के नाम से शाम 7:30 बजे 2 लोगों का आरक्षण है।",
+              "es": "Sí, tenemos una reserva para dos a nombre de Davis a las 7:30 PM.",
+              "ar": "نعم، لدينا حجز لشخصين باسم ديفيس في الساعة 7:30 مساءً.",
+              "fr": "Oui, nous avons une réservation pour deux au nom de Davis pour 19h30.",
+              "de": "Ja, wir haben eine Reservierung für zwei auf den Namen Davis für 19:30 Uhr."
+            },
+            "isUserRole": true
+          }
+        ]
+      },
+      {
+        "dialogueId": "rd2",
+        "contextTitle": "Ordering Special Requests & Meals",
+        "lines": [
+          {
+            "speaker": "Waiter",
+            "textEn": "Are you ready to order main courses, or do you have questions about the menu?",
+            "translations": {
+              "bn": "আপনারা কি মেইন কোর্স অর্ডার করতে প্রস্তুত?",
+              "hi": "क्या आप मुख्य व्यंजन ऑर्डर करने के लिए तैयार हैं?",
+              "es": "¿Están listos para ordenar el plato principal?",
+              "ar": "هل أنتم جاهزون لطلب الأطباق الرئيسية؟",
+              "fr": "Êtes-vous prêts à commander les plats principaux ?",
+              "de": "Sind Sie bereit, die Hauptspeisen zu bestellen?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "You",
+            "textEn": "We're ready. I'd like the chicken mushroom pasta, but could I get it without cheese?",
+            "translations": {
+              "bn": "আমরা প্রস্তুত। আমি চিকেন মাশরুম পাস্তা চাই, তবে পনির ছাড়া দেওয়া যাবে?",
+              "hi": "हम तैयार हैं। मुझे चिकन मशरूम पास्ता चाहिए, लेकिन क्या यह बिना पनीर के मिल सकता है?",
+              "es": "Estamos listos. Me gustaría la pasta con pollo y champiñones, pero ¿podría ser sin queso?",
+              "ar": "نحن جاهزون. أود باستا الدجاج والفطر، لكن هل يمكنني الحصول عليها بدون جبن؟",
+              "fr": "Nous sommes prêts. Je voudrais les pâtes poulet champignons, mais sans fromage ?",
+              "de": "Wir sind bereit. Ich hätte gerne die Hähnchen-Pilz-Pasta, aber ohne Käse?"
+            },
+            "isUserRole": true
+          }
+        ]
+      },
+      {
+        "dialogueId": "rd10",
+        "contextTitle": "Asking for Food Recommendations & Chef Specials",
+        "lines": [
+          {
+            "speaker": "Server",
+            "textEn": "Good evening! Welcome. Are you ready to order or would you like a recommendation?",
+            "translations": {
+              "bn": "শুভ সন্ধ্যা! স্বাগতম। আপনি কি অর্ডার দিতে প্রস্তুত নাকি কোনো পরামর্শ চান?",
+              "hi": "शुभ संध्या! स्वागत है। क्या आप ऑर्डर करने के लिए तैयार हैं या कोई सिफारिश चाहेंगे?",
+              "es": "¡Buenas noches! Bienvenido. ¿Está listo para pedir o desea una recomendación?",
+              "ar": "مساء الخير! مرحباً بك. هل أنت مستعد للطلب أم ترغب في توصية؟",
+              "fr": "Bonsoir! Bienvenue. Êtes-vous prêt à commander ou souhaitez-vous une recommandation?",
+              "de": "Guten Abend! Willkommen. Sind Sie bereit zu bestellen oder möchten Sie eine Empfehlung?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "I'd love a recommendation! What is your house specialty tonight?",
+            "translations": {
+              "bn": "আমি একটি পরামর্শ পেতে খুব পছন্দ করব! আজ রাতে আপনাদের প্রধান স্পেশাল ডিশ কোনটি?",
+              "hi": "मुझे एक सिफारिश पसंद आएगी! आज रात आपकी मुख्य विशेषता क्या है?",
+              "es": "¡Me encantaría una recomendación! ¿Cuál es la especialidad de la casa esta noche?",
+              "ar": "أود الحصول على توصية! ما هو طبق البيت المميز الليلة؟",
+              "fr": "J'aimerais bien une recommandation! Quelle est la spécialité de la maison ce soir?",
+              "de": "Ich hätte gerne eine Empfehlung! Was ist Ihre Hausspezialität heute Abend?"
+            },
+            "isUserRole": true
+          },
+          {
+            "speaker": "Server",
+            "textEn": "Our roasted lamb shank served with garlic mash is extraordinary tonight.",
+            "translations": {
+              "bn": "রসুন দিয়ে তৈরি আলুর ভর্তা সহ আমাদের রোস্টেড ল্যাম্ব শ্যাঙ্ক আজ রাতে অসাধারণ হয়েছে।",
+              "hi": "गार्लिक मैश के साथ परोसा गया हमारा रोस्टेड लैम्ब शैंक आज रात असाधारण है।",
+              "es": "Nuestro jarrete de cordero asado servido con puré de ajo está extraordinario esta noche.",
+              "ar": "ساق الضأن المحمصة مع بطاطس مهروسة بالثوم استثنائية الليلة.",
+              "fr": "Notre jarret d'agneau rôti servi avec de la purée à l'ail est extraordinaire ce soir.",
+              "de": "Unsere geschmorte Lammkeule serviert mit Knoblauchpüree ist heute Abend außergewöhnlich."
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "That sounds delicious! I will go with the roasted lamb shank, please.",
+            "translations": {
+              "bn": "সেটা শুনে দারুণ লাগছে! আমি রোস্টেড ল্যাম্ব শ্যাঙ্কটিই নেব, দয়া করে।",
+              "hi": "यह स्वादिष्ट लगता है! मैं कृपया रोस्टेड लैम्ब शैंक लूँगा।",
+              "es": "¡Eso suena delicioso! Me quedaré con el jarrete de cordero asado, por favor.",
+              "ar": "هذا يبدو لذيذاً! سآخذ ساق الضأن المحمصة من فضلك.",
+              "fr": "Cela a l'air délicieux! Je vais prendre le jarret d'agneau rôti, s'il vous plaît.",
+              "de": "Das klingt köstlich! Ich nehme die geschmorte Lammkeule, bitte."
+            },
+            "isUserRole": true
+          },
+          {
+            "speaker": "Server",
+            "textEn": "Excellent choice! Would you like a glass of house red wine to pair with that?",
+            "translations": {
+              "bn": "চমৎকার পছন্দ! আপনি কি এটির সাথে খাওয়ার জন্য এক গ্লাস হাউজ রেড ওয়াইন চান?",
+              "hi": "उत्कृष्ट विकल्प! क्या आप इसके साथ रेड वाइन का गिलास लेना चाहेंगे?",
+              "es": "¡Excelente elección! ¿Desea una copa de vino tinto de la casa para acompañar?",
+              "ar": "خيار ممتاز! هل ترغب في كأس من النبيذ الأحمر يتماشى مع ذلك؟",
+              "fr": "Excellent choix! Aimeriez-vous un verre de vin rouge de la maison pour l'accompagner?",
+              "de": "Ausgezeichnete Wahl! Möchten Sie ein Glas Haus-Rotwein dazu?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "Yes, a glass of Cabernet Sauvignon would be wonderful. Thank you!",
+            "translations": {
+              "bn": "হ্যাঁ, এক গ্লাস ক্যাবারনেট সভিগনন হলে খুব ভালো হয়। ধন্যবাদ!",
+              "hi": "हाँ, कैबरनेट सोविग्नॉन का एक गिलास अद्भुत रहेगा। धन्यवाद!",
+              "es": "Sí, una copa de Cabernet Sauvignon estaría de maravilla. ¡Gracias!",
+              "ar": "نعم، كأس من كابيرنت صوفينيون سيكون رائعاً. شكراً لك!",
+              "fr": "Oui, un verre de Cabernet Sauvignon sera formidable. Merci!",
+              "de": "Ja, ein Glas Cabernet Sauvignon wäre wunderbar. Vielen Dank!"
+            },
+            "isUserRole": true
+          }
+        ]
+      },
+      {
+        "dialogueId": "rd11",
+        "contextTitle": "Inquiring About Dessert Options & Ordering Coffee",
+        "lines": [
+          {
+            "speaker": "Server",
+            "textEn": "Did you enjoy your meal? Can I interest you in our dessert menu?",
+            "translations": {
+              "bn": "আপনার খাবার কি ভালো লেগেছে? আমি কি আপনাকে আমাদের ডেজার্ট মেনু দেখাতে পারি?",
+              "hi": "क्या आपने अपने भोजन का आनंद लिया? क्या मैं आपको हमारा मिठाई मेनू दिखा सकता हूँ?",
+              "es": "¿Disfrutó de su comida? ¿Le interesa ver nuestro menú de postres?",
+              "ar": "هل استمتعت بوجبتك؟ هل يمكنني إثارة اهتمامك بقائمة الحلويات لدينا؟",
+              "fr": "Avez-vous apprécié votre repas? Puis-je vous proposer notre carte des desserts?",
+              "de": "Hat Ihnen das Essen geschmeckt? Darf ich Ihnen unsere Dessertkarte bringen?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "The meal was incredible. Do you have any gluten-free desserts available?",
+            "translations": {
+              "bn": "খাবারটি অসাধারণ ছিল। আপনাদের কাছে কি কোনো গ্লুটেন-মুক্ত ডেজার্ট আছে?",
+              "hi": "भोजन अविश्वसनीय था। क्या आपके पास कोई लस मुक्त मिठाई उपलब्ध है?",
+              "es": "La comida estuvo increíble. ¿Tienen algún postre sin gluten disponible?",
+              "ar": "الوجبة كانت رائعة. هل لديكم أي حلويات خالية من الغلوتين؟",
+              "fr": "Le repas était incroyable. Avez-vous des desserts sans gluten disponibles?",
+              "de": "Das Essen war unglaublich. Haben Sie glutenfreie Desserts im Angebot?"
+            },
+            "isUserRole": true
+          },
+          {
+            "speaker": "Server",
+            "textEn": "Yes, our raspberry sorbet and flourless chocolate torte are both completely gluten-free.",
+            "translations": {
+              "bn": "হ্যাঁ, আমাদের রাস্পবেরি শরবত এবং আটা ছাড়া তৈরি চকলেট টর্ট দুটিই সম্পূর্ণ গ্লুটেন-মুক্ত।",
+              "hi": "हाँ, हमारा रास्पबेरी सॉरबे और बिना आटे का चॉकलेट टॉर्ते दोनों पूरी तरह से लस मुक्त हैं।",
+              "es": "Sí, nuestro sorbete de frambuesa y la tarta de chocolate sin harina son totalmente sin gluten.",
+              "ar": "نعم، شربات التوت وكعكة الشوكولاتة الخالية من الدقيق كلاهما خالٍ تماماً من الغلوتين.",
+              "fr": "Oui, notre sorbet à la frambouse et notre tourte au chocolat sans farine sont sans gluten.",
+              "de": "Ja, unser Himbeersorbet und unsere mehlfreie Schokoladentorte sind beide komplett glutenfrei."
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "The flourless chocolate torte sounds perfect, along with a hot cappuccino.",
+            "translations": {
+              "bn": "আটা ছাড়া চকলেট টর্ট এবং একটি গরম ক্যাপুচিনো হলে দারুণ হয়।",
+              "hi": "बिना आटे का चॉकलेट टॉर्ते और गर्म कैपुचीनो एकदम सही लगता है।",
+              "es": "La tarta de chocolate sin harina suena perfecta, junto con un capuchino caliente.",
+              "ar": "كعكة الشوكولاتة الخالية من الدقيق تبدو مثالية، مع كابوتشينو ساخن.",
+              "fr": "La tourte au chocolat sans farine semble parfaite, avec un cappuccino chaud.",
+              "de": "Die mehlfreie Schokoladentorte klingt perfekt, zusammen mit einem heißen Cappuccino."
+            },
+            "isUserRole": true
+          },
+          {
+            "speaker": "Server",
+            "textEn": "I will have that brought right out for you. Enjoy!",
+            "translations": {
+              "bn": "আমি এখনই আপনার জন্য সেগুলো নিয়ে আসছি। উপভোগ করুন!",
+              "hi": "मैं इसे तुरंत आपके लिए लेकर आता हूँ। आनंद लें!",
+              "es": "Se lo traeré de inmediato. ¡Que lo disfrute!",
+              "ar": "سأحضر ذلك لك فوراً. استمتع!",
+              "fr": "Je vous apporte cela immédiatement. Profitez-en!",
+              "de": "Ich bringe Ihnen das sofort. Genießen Sie es!"
+            },
+            "isUserRole": false
+          }
+        ]
+      },
+      {
+        "dialogueId": "rd12",
+        "contextTitle": "Requesting the Check & Leaving Tip",
+        "lines": [
+          {
+            "speaker": "Diner",
+            "textEn": "Excuse me, could we please have the bill when you have a moment?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, সময় পেলে আমাদের বিলটি কি একটু দেওয়া যাবে?",
+              "hi": "क्षमा करें, जब आपके पास समय हो तो क्या हमें बिल मिल सकता है?",
+              "es": "Disculpe, ¿nos trae la cuenta cuando tenga un momento, por favor?",
+              "ar": "عذراً، هل يمكننا الحصول على الفاتورة عندما تتاح لك الفرصة؟",
+              "fr": "Excusez-moi, pourrions-nous avoir l'addition quand vous aurez un moment, s'il vous plaît?",
+              "de": "Entschuldigung, könnten wir bitte die Rechnung haben, wenn Sie Zeit haben?"
+            },
+            "isUserRole": true
+          },
+          {
+            "speaker": "Server",
+            "textEn": "Here is your total bill. Would you like to pay with cash or credit card?",
+            "translations": {
+              "bn": "এই নিন আপনাদের মোট বিল। আপনারা কি নগদ টাকায় পেমেন্ট করবেন নাকি ক্রেডিট কার্ডে?",
+              "hi": "यह आपका कुल बिल है। क्या आप नकद या क्रेडिट कार्ड से भुगतान करना चाहेंगे?",
+              "es": "Aquí tiene su cuenta total. ¿Desea pagar en efectivo o con tarjeta de crédito?",
+              "ar": "إليك الفاتورة الإجمالية. هل ترغب في الدفع نقداً أم ببطاقة الائتمان؟",
+              "fr": "Voici votre addition totale. Souhaitez-vous payer en espèces ou par carte?",
+              "de": "Hier ist Ihre Gesamtrechnung. Möchten Sie bar oder mit Karte zahlen?"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "I will pay with credit card. Can I add a twenty percent gratuity on the machine?",
+            "translations": {
+              "bn": "আমি ক্রেডিট কার্ডে পেমেন্ট করব। আমি কি মেশিনে ২০ শতাংশ বকশিশ যোগ করতে পারি?",
+              "hi": "मैं क्रेडिट कार्ड से भुगतान करूँगा। क्या मैं मशीन पर बीस प्रतिशत टिप जोड़ सकता हूँ?",
+              "es": "Pagaré con tarjeta. ¿Puedo añadir una propina del veinte por ciento en el datáfono?",
+              "ar": "سأدفع ببطاقة الائتمان. هل يمكنني إضافة إكرامية بنسبة عشرين في المائة على الجهاز؟",
+              "fr": "Je vais payer par carte. Puis-je ajouter un pourboire de vingt pour cent sur le terminal?",
+              "de": "Ich zahle mit Kreditkarte. Kann ich 20 Prozent Trinkgeld auf dem Gerät hinzufügen?"
+            },
+            "isUserRole": true
+          },
+          {
+            "speaker": "Server",
+            "textEn": "Yes, the tip options will appear on the payment screen. Thank you so much!",
+            "translations": {
+              "bn": "হ্যাঁ, পেমেন্ট স্ক্রিনে বকশিশের অপশনগুলো চলে আসবে। আপনাকে অনেক ধন্যবাদ!",
+              "hi": "हाँ, टिप के विकल्प भुगतान स्क्रीन पर दिखाई देंगे। आपका बहुत-बहुत धन्यवाद!",
+              "es": "Sí, las opciones de propina aparecerán en la pantalla. ¡Muchas gracias!",
+              "ar": "نعم، ستظهر خيارات الإكرامية على شاشة الدفع. شكراً جزيلاً لك!",
+              "fr": "Oui, les options de pourboire apparaîtront sur l'écran. Merci beaucoup!",
+              "de": "Ja, die Trinkgeldoptionen erscheinen auf dem Bildschirm. Vielen Dank!"
+            },
+            "isUserRole": false
+          },
+          {
+            "speaker": "Diner",
+            "textEn": "Payment completed. Thank you for the outstanding service!",
+            "translations": {
+              "bn": "পেমেন্ট সম্পন্ন হয়েছে। অসাধারণ সার্ভিসের জন্য আপনাকে ধন্যবাদ!",
+              "hi": "भुगतान पूरा हुआ। उत्कृष्ट सेवा के लिए धन्यवाद!",
+              "es": "Pago completado. ¡Gracias por el servicio excepcional!",
+              "ar": "تم الدفع. شكراً لك على الخدمة الممتازة!",
+              "fr": "Paiement effectué. Merci pour ce service exceptionnel!",
+              "de": "Zahlung abgeschlossen. Vielen Dank für den hervorragenden Service!"
+            },
+            "isUserRole": true
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "rls1",
+        "instruction": "Practice asking for table seating politely.",
+        "targetPhraseEn": "Could we get a table for two near the window, please?",
+        "phoneticHint": "kʊd wiː ɡet ə ˈteɪ.bəl fɔːr tuː nɪər ðə ˈwɪn.dəʊ pliːz",
+        "translations": {
+          "bn": "জানালার কাছে ২ জনের জন্য একটি টেবিল দেওয়া যাবে?",
+          "hi": "क्या खिड़की के पास दो लोगों के लिए टेबल मिलेगी?",
+          "es": "¿Podríamos tener una mesa para dos cerca de la ventana, por favor?",
+          "ar": "هل يمكننا الحصول على طاولة لشخصين بجانب النافذة؟",
+          "fr": "Pourrions-nous avoir une table pour deux près de la fenêtre ?",
+          "de": "Könnten wir bitte einen Tisch für zwei am Fenster bekommen?"
+        }
+      },
+      {
+        "id": "rls2",
+        "instruction": "Practice requesting the bill and split payment.",
+        "targetPhraseEn": "Could we have the bill, please? We would like to split it.",
+        "phoneticHint": "kʊd wiː hæv ðə bɪl pliːz wiː wʊd laɪk tuː splɪt ɪt",
+        "translations": {
+          "bn": "বিলটা দেওয়া যাবে? আমরা এটা ভাগ করে দিতে চাই।",
+          "hi": "क्या हमें बिल मिल सकता है? हम इसे बांटना चाहते हैं।",
+          "es": "¿Nos da la cuenta, por favor? Nos gustaría dividirla.",
+          "ar": "هل يمكننا الحصول على الفاتورة، من فضلك؟ نود تقسيمها.",
+          "fr": "L'addition, s'il vous plaît. Nous aimerions diviser la note.",
+          "de": "Können wir bitte die Rechnung haben? Wir möchten sie teilen."
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "rmcq1",
+        "prompt": "How do you ask for seating when arriving at a restaurant?",
+        "options": [
+          "I sit at table two now.",
+          "Could I have a table for two, please?",
+          "Give me chair for human.",
+          "Where is food table?"
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Could I have a table for two, please?' is the standard polite request."
+      },
+      {
+        "id": "rmcq2",
+        "prompt": "What is the best way to notify the server about a severe food allergy?",
+        "options": [
+          "I don't like nuts.",
+          "I have a severe peanut allergy. Does this dish contain nuts?",
+          "Food is danger.",
+          "No eat bad items."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "Stating your allergy clearly and asking if the dish contains the allergen ensures safety."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "rfib1",
+        "sentenceWithBlank": "Could I get the salad dressing ___ the side, please?",
+        "options": [
+          "on",
+          "in",
+          "by",
+          "at"
+        ],
+        "correctAnswer": "on",
+        "explanation": "'on the side' is the standard culinary idiom for serving sauce separately."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "ras1",
+        "prompt": "Arrange the tokens to request the bill:",
+        "scrambledTokens": [
+          "the check,",
+          "we",
+          "Could",
+          "have",
+          "please?"
+        ],
+        "correctSentence": "Could we have the check, please?",
+        "explanation": "Modal (Could) + subject (we) + verb (have) + object (the check) + please."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "rrlr1",
+        "situationPrompt": "The server asks: 'Are you ready to order, or do you need a few more minutes?'",
+        "partnerStatement": "Are you ready to order, or do you need a few more minutes?",
+        "responseOptions": [
+          "We need a few more minutes, please.",
+          "Food is good.",
+          "I am human eating.",
+          "Give me menu again."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "'We need a few more minutes, please' is the natural polite phrase when you need time."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "rmc1",
+        "incorrectPhrase": "❌ Bring me a menu right now.",
+        "naturalPhrase": "✅ Could we see the menu, please?",
+        "explanation": "Imperative commands sound aggressive to servers. Always use modal phrasing ('Could we see...')."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Always use polite modal requests: 'Could I have...', 'I'd like...'",
+        "Use 'Excuse me' to attract server attention politely",
+        "Specify dietary restrictions clearly ('without [ingredient]' / 'I have an allergy to...')",
+        "Ask for 'the bill' (UK/Global) or 'the check' (US) when ready to pay"
+      ],
+      "essentialVocabularyRecap": [
+        "Reservation",
+        "Appetizer",
+        "Main Course",
+        "Beverage",
+        "Dietary restriction",
+        "Allergy",
+        "Bill / Check",
+        "Receipt",
+        "Split the bill",
+        "Tip"
+      ],
+      "topExpressionsRecap": [
+        "Table for two, please.",
+        "What do you recommend?",
+        "Could I get this without onions, please?",
+        "Could we have the bill, please?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Restaurant Final Mastery Test",
+      "description": "Demonstrate that you can communicate confidently in real-life restaurant situations.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_r1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You enter a restaurant without a reservation and want seating for two people.",
+          "partnerStatement": "Host: Good evening! Welcome to Bella Bistro. Do you have a reservation?",
+          "prompt": "Type your response to the host asking for a table for two:",
+          "expectedAnswer": "No, we don't. Could we have a table for two, please?",
+          "acceptedVariants": [
+            "Table for two, please.",
+            "No, we don't. Table for two, please.",
+            "Could we get a table for two, please?",
+            "No, we do not. Table for two, please.",
+            "Could I have a table for two, please?"
+          ],
+          "requiredKeywords": [
+            "table",
+            "two"
+          ],
+          "explanation": "'Table for two, please' or 'Could we get a table for two, please?' is natural and polite.",
+          "nativeHint": {
+            "bn": "দয়া করে ২ জনের জন্য টেবিল চাওয়া বোঝাচ্ছে"
+          }
+        },
+        {
+          "id": "fmt_r2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "The waiter comes to your table and asks if you are ready to order your food.",
+          "partnerStatement": "Waiter: Are you ready to order your meals?",
+          "prompt": "Type your response ordering the grilled chicken salad:",
+          "expectedAnswer": "Yes. I'd like the grilled chicken salad, please.",
+          "acceptedVariants": [
+            "I'd like the grilled chicken salad, please.",
+            "I would like the grilled chicken salad, please.",
+            "Could I have the grilled chicken salad, please?",
+            "Yes, I'd like the grilled chicken salad, please.",
+            "I'll have the grilled chicken salad, please."
+          ],
+          "requiredKeywords": [
+            "chicken",
+            "salad"
+          ],
+          "explanation": "'I'd like the grilled chicken salad, please' or 'Could I have...' is the correct natural ordering pattern.",
+          "nativeHint": {
+            "bn": "গ্রিল্ড চিকেন সালাড নেওয়ার জন্য ভদ্রভাবে বলুন"
+          }
+        },
+        {
+          "id": "fmt_r3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You finished your meal and want to pay for the food.",
+          "partnerStatement": "Waiter: Is there anything else I can get for you tonight?",
+          "prompt": "Type your response requesting the bill:",
+          "expectedAnswer": "No, thank you. Could we have the bill, please?",
+          "acceptedVariants": [
+            "Could we have the bill, please?",
+            "Could I get the bill, please?",
+            "Could we get the check, please?",
+            "No thanks. Could we have the bill, please?",
+            "Could I have the check, please?"
+          ],
+          "requiredKeywords": [
+            "bill"
+          ],
+          "explanation": "'Could we have the bill, please?' or 'Could I get the check, please?' is standard polite usage.",
+          "nativeHint": {
+            "bn": "ভদ্রভাবে খাবারের বিল চান"
+          }
+        },
+        {
+          "id": "fmt_r4",
+          "type": "MULTIPLE_CHOICE",
+          "situationContext": "Inquiring about daily specials",
+          "partnerStatement": "Host: Here are your menus.",
+          "prompt": "What is the most natural way to ask about the daily special soup?",
+          "options": [
+            "What is soup of day?",
+            "What is the soup of the day?",
+            "Give me soup now.",
+            "Which liquid is hot?"
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "'What is the soup of the day?' is standard phraseology for daily specials."
+        },
+        {
+          "id": "fmt_r5",
+          "type": "FILL_IN_BLANK",
+          "situationContext": "Dietary exclusion request",
+          "partnerStatement": "Waiter: How would you like your salad prepared?",
+          "prompt": "Complete the sentence: Could I get the dressing ___ the side, please?",
+          "options": [
+            "on",
+            "in",
+            "by",
+            "at"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'on the side' means serving the dressing in a separate container."
+        },
+        {
+          "id": "fmt_r6",
+          "type": "ARRANGE_SENTENCE",
+          "situationContext": "Asking for recommendations",
+          "partnerStatement": "Waiter: What kind of food are you in the mood for?",
+          "prompt": "Arrange the tokens to ask what the waiter recommends:",
+          "scrambledTokens": [
+            "recommend",
+            "What",
+            "do",
+            "you",
+            "for main course?"
+          ],
+          "correctSentence": "What do you recommend for main course?",
+          "explanation": "Question word (What) + auxiliary (do) + subject (you) + verb (recommend)."
+        },
+        {
+          "id": "fmt_r7",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You cannot eat peanuts because of a health condition.",
+          "partnerStatement": "Waiter: Our chef special today is the Asian Noodle Bowl.",
+          "prompt": "Type your question asking if the dish contains peanuts:",
+          "expectedAnswer": "I have a peanut allergy. Does this contain peanuts?",
+          "acceptedVariants": [
+            "Does this contain peanuts?",
+            "Does this dish contain peanuts?",
+            "I'm allergic to peanuts. Does this contain peanuts?",
+            "I have a peanut allergy. Does it contain nuts?"
+          ],
+          "requiredKeywords": [
+            "peanuts"
+          ],
+          "explanation": "Asking 'Does this contain peanuts?' directly protects your health politely.",
+          "nativeHint": {
+            "bn": "বাদামের অ্যালার্জির বিষয়টি জিজ্ঞেস করুন"
+          }
+        },
+        {
+          "id": "fmt_r8",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You and your friend want to pay your share of the bill separately.",
+          "partnerStatement": "Waiter: Here is your total bill of $60.",
+          "prompt": "Type your request asking to split the bill:",
+          "expectedAnswer": "Could we split the bill, please?",
+          "acceptedVariants": [
+            "Can we split the bill, please?",
+            "Could we split the check, please?",
+            "Could we split it evenly, please?",
+            "We'd like to split the bill, please."
+          ],
+          "requiredKeywords": [
+            "split",
+            "bill"
+          ],
+          "explanation": "'Could we split the bill, please?' is the standard phrase for individual/shared payment.",
+          "nativeHint": {
+            "bn": "বিল ভাগ করে দিতে বলুন"
+          }
+        },
+        {
+          "id": "fmt_r9",
+          "type": "MULTIPLE_CHOICE",
+          "situationContext": "Correcting a wrong order",
+          "partnerStatement": "Waiter: Here is your beef burger.",
+          "prompt": "How do you politely inform the waiter that you ordered chicken instead?",
+          "options": [
+            "You made bad mistake!",
+            "Excuse me, I ordered the chicken burger, but this is beef.",
+            "I don't eat beef go away.",
+            "Wrong food now."
+          ],
+          "correctOptionIndex": 1,
+          "explanation": "'Excuse me, I ordered X but this is Y' communicates order errors politely."
+        },
+        {
+          "id": "fmt_r10",
+          "type": "FILL_IN_BLANK",
+          "situationContext": "Asking about payment methods",
+          "prompt": "Complete: Do you accept credit cards, or is it cash ___?",
+          "options": [
+            "only",
+            "just",
+            "single",
+            "alone"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'cash only' is the standard expression when cards are not accepted."
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

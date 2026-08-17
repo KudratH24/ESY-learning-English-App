@@ -1,0 +1,3718 @@
+{
+  "id": "scenario_trainstation",
+  "title": "How to Speak English at a Train Station",
+  "subtitle": "Learn how to buy tickets, ask about platforms and departure schedules, reserve seats, handle direct vs connecting trains, and deal with delays or missed trains.",
+  "category": "Travel & Transport",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 45,
+  "iconName": "train",
+  "imageResName": "img_trainstation_scenario",
+  "sortOrder": 10,
+  "prerequisiteScenarioId": "scenario_workplace",
+  "content": {
+    "situationIntro": {
+      "title": "Train Station Navigation & Ticket Purchase",
+      "location": "Central Railway Station",
+      "description": "Navigating a train station in English requires knowing how to ask for platform locations, buy single or return tickets, reserve specific window/aisle seats, check departure boards for live delay updates, inquire about direct versus connecting trains, and handle unexpected train cancellations or missed connections politely at the information counter.",
+      "communicationGoals": [
+        "Inquire about train schedules, ticket prices, and departure times to your destination",
+        "Buy one-way (single) or return (round-trip) tickets at the ticket window or automated kiosk",
+        "Ask staff for platform locations, track numbers, and coach/carriage numbers",
+        "Differentiate between direct high-speed express trains and connecting local services",
+        "Reserve preferred seats (window, aisle, quiet zone) and inquire about luggage storage",
+        "Understand station audio announcements regarding train delays, track changes, or cancellations",
+        "Ask for assistance when missing a connection or requesting ticket exchanges and refunds"
+      ],
+      "culturalTips": [
+        "Always double-check the platform number on digital departure boards shortly before boarding as track assignments can change.",
+        "When buying tickets, specify whether you want standard class or first class, and if you have any discount rail passes.",
+        "Keep your ticket accessible during the entire journey because conductors check tickets onboard and automated gates require them at exit barriers.",
+        "Inquire if your train requires mandatory seat reservation before boarding to avoid fines or standing in aisles."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Buying Single & Return Tickets",
+        "exampleSentences": [
+          {
+            "textEn": "Good morning. I'd like a return ticket to Manchester for tomorrow morning, please.",
+            "textBn": "শুভ সকাল। আমি আগামীকাল সকালের জন্য ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+            "translations": {
+              "bn": "শুভ সকাল। আমি আগামীকাল সকালের জন্য ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+              "hi": "शुभ प्रभात। मुझे कल सुबह के लिए मैनचेस्टर का एक रिटर्न टिकट चाहिए, कृपया।",
+              "es": "Buenos días. Me gustaría un billete de ida y vuelta a Mánchester para mañana por la mañana, por favor.",
+              "ar": "صباح الخير. أود تذكرة عودة إلى مانشستر لصباح الغد، من فضلك.",
+              "fr": "Bonjour. Je voudrais un billet aller-retour pour Manchester pour demain matin, s'il vous plaît.",
+              "de": "Guten Morgen. Ich hätte gerne eine Hin- und Rückfahrkarte nach Manchester für morgen Früh, bitte."
+            }
+          },
+          {
+            "textEn": "Is this a direct train to Edinburgh, or do I need to change trains?",
+            "textBn": "এটি কি এডিনবার্গের সরাসরি ট্রেন, নাকি আমাকে ট্রেন পরিবর্তন করতে হবে?",
+            "translations": {
+              "bn": "এটি কি এডিনবার্গের সরাসরি ট্রেন, নাকি আমাকে ট্রেন পরিবর্তন করতে হবে?",
+              "hi": "क्या यह एडिनबर्ग के लिए सीधी ट्रेन है, या मुझे ट्रेन बदलनी होगी?",
+              "es": "¿Es este un tren directo a Edimburgo o necesito cambiar de tren?",
+              "ar": "هل هذا قطار مباشر إلى أدنبرة، أم أنني بحاجة إلى تغيير القطار؟",
+              "fr": "Est-ce un train direct pour Édimbourg ou dois-je changer de train?",
+              "de": "Ist das ein direkter Zug nach Edinburgh oder muss ich umsteigen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Finding Platforms & Coach Numbers",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, which platform does the 10:30 express train to London leave from?",
+            "textBn": "ক্ষমা করবেন, লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+              "hi": "क्षमा करें, लंदन के लिए 10:30 बजे की एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+              "es": "Disculpe, ¿de qué plataforma sale el tren exprés de las 10:30 a Londres?",
+              "ar": "عذراً، من أي رصيف يغادر القطار السريع المتجه إلى لندن في الساعة 10:30؟",
+              "fr": "Excusez-moi, de quel quai part le train express de 10h30 pour Londres?",
+              "de": "Entschuldigung, von welchem Bahnsteig fährt der Expresszug um 10:30 Uhr nach London ab?"
+            }
+          },
+          {
+            "textEn": "Where can I find Coach B for standard reserved seating?",
+            "textBn": "সাধারণ সংরক্ষিত আসনের জন্য কোচ বি কোথায় পাব?",
+            "translations": {
+              "bn": "সাধারণ সংরক্ষিত আসনের জন্য কোচ বি কোথায় পাব?",
+              "hi": "मानक आरक्षित सीटों के लिए मुझे कोच बी कहां मिल सकता है?",
+              "es": "¿Dónde puedo encontrar el vagón B para los asientos reservados estándar?",
+              "ar": "أين يمكنني العثور على العربة B للمقاعد المحجوزة العادية؟",
+              "fr": "Où puis-je trouver la voiture B pour les places réservées standard?",
+              "de": "Wo finde ich Wagen B für die Standard-Sitzplatzreservierung?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Inquiring About Schedules & Arrival Times",
+        "exampleSentences": [
+          {
+            "textEn": "What time does the next train to Oxford arrive at the destination?",
+            "textBn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় গন্তব্যে পৌঁছাবে?",
+            "translations": {
+              "bn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় গন্তব্যে পৌঁছাবে?",
+              "hi": "ऑक्सफोर्ड के लिए अगली ट्रेन किस समय गंतव्य पर पहुंचती है?",
+              "es": "¿A qué hora llega a destino el próximo tren a Oxford?",
+              "ar": "في أي وقت يصل القطار التالي إلى أكسفورد إلى الوجهة؟",
+              "fr": "À quelle heure le prochain train pour Oxford arrive-t-il à destination?",
+              "de": "Wann kommt der nächste Zug nach Oxford am Zielort an?"
+            }
+          },
+          {
+            "textEn": "How often do trains run between Birmingham and London on weekdays?",
+            "textBn": "সাপ্তাহিক কর্মদিবসগুলোতে বার্মিংহাম এবং লন্ডনের মধ্যে কত পরপর ট্রেন চলে?",
+            "translations": {
+              "bn": "সাপ্তাহিক কর্মদিবসগুলোতে বার্মিংহাম এবং লন্ডনের মধ্যে কত পরপর ট্রেন চলে?",
+              "hi": "सप्ताह के दिनों में बर्मिंघम और लंदन के बीच ट्रेनें कितनी बार चलती हैं?",
+              "es": "¿Con qué frecuencia corren los trenes entre Birmingham y Londres los días laborables?",
+              "ar": "كم مرة تتردد القطارات بين برمنغهام ولندن في أيام العمل؟",
+              "fr": "À quelle fréquence les trains circulent-ils entre Birmingham et Londres en semaine?",
+              "de": "Wie oft fahren die Züge an Werktagen zwischen Birmingham und London?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Managing Delays & Cancellations",
+        "exampleSentences": [
+          {
+            "textEn": "Why has the 11:15 train to York been delayed by forty minutes?",
+            "textBn": "ইয়র্কের ১১:১৫ মিনিটের ট্রেনটি কেন ৪০ মিনিট দেরি করছে?",
+            "translations": {
+              "bn": "ইয়র্কের ১১:১৫ মিনিটের ট্রেনটি কেন ৪০ মিনিট দেরি করছে?",
+              "hi": "यॉर्क के लिए 11:15 बजे की ट्रेन चालीस मिनट से क्यों विलंबित है?",
+              "es": "¿Por qué el tren de las 11:15 a York se ha retrasado cuarenta minutos?",
+              "ar": "لماذا تأخر قطار 11:15 المتجه إلى يورك لمدة أربعين دقيقة؟",
+              "fr": "Pourquoi le train de 11h15 pour York a-t-il été retardé de quarante minutes?",
+              "de": "Warum hat sich der Zug um 11:15 Uhr nach York um vierzig Minuten verspätet?"
+            }
+          },
+          {
+            "textEn": "Since my connecting train was cancelled, can I board the next service with this ticket?",
+            "textBn": "যেহেতু আমার সংযোগকারী ট্রেনটি বাতিল করা হয়েছে, আমি কি এই টিকিট দিয়ে পরবর্তী ট্রেনে উঠতে পারি?",
+            "translations": {
+              "bn": "যেহেতু আমার সংযোগকারী ট্রেনটি বাতিল করা হয়েছে, আমি কি এই টিকিট দিয়ে পরবর্তী ট্রেনে উঠতে পারি?",
+              "hi": "चूंकि मेरी कनेक्टिंग ट्रेन रद्द कर दी गई थी, क्या मैं इस टिकट के साथ अगली सेवा में सवार हो सकता हूं?",
+              "es": "Como mi tren de conexión fue cancelado, ¿puedo subir al siguiente servicio con este billete?",
+              "ar": "بما أن قطاري المواصل تم إلغاؤه، هل يمكنني ركوب الخدمة التالية بهذه التذكرة؟",
+              "fr": "Comme mon train de correspondance a été annulé, puis-je monter dans le service suivant avec ce billet?",
+              "de": "Da mein Anschlusszug ausgefallen ist, kann ich mit dieser Fahrkarte den nächsten Zug nehmen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Seat Reservations & Luggage Assistance",
+        "exampleSentences": [
+          {
+            "textEn": "I would like a window seat in a quiet coach, please.",
+            "textBn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+            "translations": {
+              "bn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+              "hi": "मुझे एक शांत कोच में खिड़की वाली सीट चाहिए, कृपया।",
+              "es": "Me gustaría un asiento de ventana en un vagón silencioso, por favor.",
+              "ar": "أود مقعداً بجوار النافذة في عربة هادئة، من فضلك.",
+              "fr": "Je voudrais un siège côté fenêtre dans une voiture silencieuse, s'il vous plaît.",
+              "de": "Ich hätte gerne einen Fensterplatz in einem Ruhebereich, bitte."
+            }
+          },
+          {
+            "textEn": "Is there enough luggage rack space onboard for two large suitcases?",
+            "textBn": "ট্রেনের ভেতরে দুটি বড় স্যুটকেসের জন্য পর্যাপ্ত লাগেজ র‍্যাকের জায়গা আছে কি?",
+            "translations": {
+              "bn": "ট্রেনের ভেতরে দুটি বড় স্যুটকেসের জন্য পর্যাপ্ত লাগেজ র‍্যাকের জায়গা আছে কি?",
+              "hi": "क्या बोर्ड पर दो बड़े सूटकेस के लिए पर्याप्त सामान रैक जगह है?",
+              "es": "¿Hay suficiente espacio en el portaequipajes a bordo para dos maletas grandes?",
+              "ar": "هل هناك مساحة كافية على رف أمتعة القطار لحقيبتين كبيرتين؟",
+              "fr": "Y a-t-il assez d'espace dans el porte-bagages à bord pour deux grandes valises?",
+              "de": "Gibt es an Bord genügend Platz in der Gepäckablage für zwei große Koffer?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Lost Items & Ticket Refunds",
+        "exampleSentences": [
+          {
+            "textEn": "Hello. I left my backpack on Platform 4 about twenty minutes ago.",
+            "textBn": "হ্যালো। আমি প্রায় বিশ মিনিট আগে ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+            "translations": {
+              "bn": "হ্যালো। আমি প্রায় বিশ মিনিট আগে ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+              "hi": "नमस्ते। मैंने लगभग बीस मिनट पहले प्लेटफॉर्म 4 पर अपना बैकपैक छोड़ दिया था।",
+              "es": "Hola. Olvidé mi mochila en la plataforma 4 hace unos veinte minutos.",
+              "ar": "مرحباً. لقد تركت حقيبة ظهري على الرصيف 4 منذ حوالي عشرين دقيقة.",
+              "fr": "Bonjour. J'ai laissé mon sac à dos sur le quai 4 il y a environ vingt minutes.",
+              "de": "Hallo. Ich habe meinen Rucksack vor etwa zwanzig Minuten auf Bahnsteig 4 vergessen."
+            }
+          },
+          {
+            "textEn": "Can I get a full ticket refund due to the major train cancellation?",
+            "textBn": "ট্রেন বাতিলের কারণে আমি কি টিকিটের পুরো অর্থ ফেরত (রিফান্ড) পেতে পারি?",
+            "translations": {
+              "bn": "ট্রেন বাতিলের কারণে আমি কি টিকিটের পুরো অর্থ ফেরত (রিফান্ড) পেতে পারি?",
+              "hi": "क्या प्रमुख ट्रेन रद्दीकरण के कारण मुझे पूरा टिकट रिफंड मिल सकता है?",
+              "es": "¿Puedo obtener un reembolso completo del billete debido a la cancelación principal del tren?",
+              "ar": "هل يمكنني الحصول على استرداد كامل لسعر التذكرة بسبب إلغاء القطار الرئيسي؟",
+              "fr": "Puis-je obtenir un remboursement complet du billet en raison de l'annulation majeure du train?",
+              "de": "Kann ich wegen des Zugausfalls eine vollständige Erstattung des Fahrpreises erhalten?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "tv1",
+        "word": "Platform",
+        "ipa": "/ˈplæt.fɔːrm/",
+        "meaning": "The raised structure beside railway tracks where passengers board or exit trains.",
+        "exampleSentence": "The train to Manchester departs from Platform 3 in five minutes.",
+        "translations": {
+          "bn": "প্ল্যাটফর্ম (ট্রেন ছাড়ার বা নামার স্থান)",
+          "hi": "प्लेटफॉर्म",
+          "es": "Andén / Plataforma",
+          "ar": "رصيف القطار",
+          "fr": "Quai de gare",
+          "de": "Bahnsteig"
+        }
+      },
+      {
+        "id": "tv2",
+        "word": "Ticket Office",
+        "ipa": "/ˈtɪk.ɪt ˌɑː.fɪs/",
+        "meaning": "The counter or booth at a train station where rail tickets are purchased.",
+        "exampleSentence": "Buy your single or return ticket at the main ticket office.",
+        "translations": {
+          "bn": "টিকিট অফিস (টিকিট বিক্রয় কেন্দ্র)",
+          "hi": "टिकट घर / काउंटर",
+          "es": "Taquilla de billetes",
+          "ar": "شباك التذاكر / مكتب التذاكر",
+          "fr": "Guichet des billets",
+          "de": "Fahrkartenschalter"
+        }
+      },
+      {
+        "id": "tv3",
+        "word": "Departure Board",
+        "ipa": "/dɪˈpɑːr.tʃɚ bɔːrd/",
+        "meaning": "A large electronic screen displaying upcoming train times, platforms, and delay status.",
+        "exampleSentence": "Check the departure board to confirm your train's platform number.",
+        "translations": {
+          "bn": "ডিপার্চার বোর্ড (ট্রেন ছাড়ার সময়সূচি বোর্ড)",
+          "hi": "प्रस्थान बोर्ड (डिपार्चर बोर्ड)",
+          "es": "Pantalla de salidas",
+          "ar": "لوحة المغادرة الرقمية",
+          "fr": "Panneau des départs",
+          "de": "Abfahrtstafel / Anzeige"
+        }
+      },
+      {
+        "id": "tv4",
+        "word": "One-way Ticket",
+        "ipa": "/wʌn weɪ ˈtɪk.ɪt/",
+        "meaning": "A travel ticket allowing a journey to a destination without a return leg.",
+        "exampleSentence": "I need a one-way ticket to Bristol because I am staying there.",
+        "translations": {
+          "bn": "ওয়ান-ওয়ে টিকিট (একমুখী যাত্রার টিকিট)",
+          "hi": "एक तरफा टिकट (वन-वे)",
+          "es": "Billete de solo ida",
+          "ar": "تذكرة ذهاب فقط",
+          "fr": "Billet aller simple",
+          "de": "Einzelfahrkarte / einfache Fahrt"
+        }
+      },
+      {
+        "id": "tv5",
+        "word": "Return Ticket",
+        "ipa": "/rɪˈtɝːn ˈtɪk.ɪt/",
+        "meaning": "A ticket for travel to a place and back to the starting point.",
+        "exampleSentence": "A return ticket is cheaper than buying two single tickets separately.",
+        "translations": {
+          "bn": "রিটার্ন টিকিট (আসা-যাওয়ার দুইমুখী টিকিট)",
+          "hi": "वापसी का टिकट (रिटर्न टिकट)",
+          "es": "Billete de ida y vuelta",
+          "ar": "تذكرة ذهاب وعودة",
+          "fr": "Billet aller-retour",
+          "de": "Rückfahrkarte / Hin- und Rückfahrt"
+        }
+      },
+      {
+        "id": "tv6",
+        "word": "Direct Train",
+        "ipa": "/daɪˈrekt treɪn/",
+        "meaning": "A train journey requiring no changes of train between origin and destination.",
+        "exampleSentence": "Take the direct train to London for a faster journey.",
+        "translations": {
+          "bn": "ডাইরেক্ট ট্রেন (সরাসরি ট্রেন)",
+          "hi": "सीधी ट्रेन (डायरेक्ट ट्रेन)",
+          "es": "Tren directo",
+          "ar": "قطار مباشر",
+          "fr": "Train direct",
+          "de": "Direktzug"
+        }
+      },
+      {
+        "id": "tv7",
+        "word": "Connecting Train",
+        "ipa": "/kəˈnek.tɪŋ treɪn/",
+        "meaning": "A secondary train taken after transferring at an intermediate junction station.",
+        "exampleSentence": "If you miss your connecting train, ask staff for an updated itinerary.",
+        "translations": {
+          "bn": "কানেক্টিং ট্রেন (পরিবর্তন করে ধরার পরবর্তী ট্রেন)",
+          "hi": "कनेक्टिंग ट्रेन (बदलने वाली ट्रेन)",
+          "es": "Tren de conexión",
+          "ar": "قطار المواصلة / الترانزيت",
+          "fr": "Train de correspondance",
+          "de": "Anschlusszug"
+        }
+      },
+      {
+        "id": "tv8",
+        "word": "Carriage / Coach",
+        "ipa": "/ˈkær.ɪdʒ / koʊtʃ/",
+        "meaning": "An individual railway vehicle forming part of a passenger train.",
+        "exampleSentence": "Our assigned reserved seats are located in Coach D.",
+        "translations": {
+          "bn": "কোচ / ট্রেনের বগি",
+          "hi": "कोच / डिब्बा",
+          "es": "Vagón del tren",
+          "ar": "عربة القطار",
+          "fr": "Wagon / Voiture de train",
+          "de": "Wagen / Eisenbahnwagen"
+        }
+      },
+      {
+        "id": "tv9",
+        "word": "Seat Reservation",
+        "ipa": "/siːt ˌrez.ɚˈveɪ.ʃən/",
+        "meaning": "A guaranteed assigned seat on a specific train service.",
+        "exampleSentence": "A seat reservation is recommended during peak Friday afternoon travel.",
+        "translations": {
+          "bn": "সিট রিজার্ভেশন (আসন সংরক্ষণ)",
+          "hi": "सीट आरक्षण (सीट रिजर्वेशन)",
+          "es": "Reserva de asiento",
+          "ar": "حجز المقعد",
+          "fr": "Réservation de siège",
+          "de": "Sitzplatzreservierung"
+        }
+      },
+      {
+        "id": "tv10",
+        "word": "Timetable",
+        "ipa": "/ˈtaɪmˌteɪ.bəl/",
+        "meaning": "A schedule showing arrival and departure times of trains.",
+        "exampleSentence": "Consult the printed railway timetable for weekend train frequencies.",
+        "translations": {
+          "bn": "টাইমটেবিল (সময়সূচি সূচি)",
+          "hi": "समय सारणी (टाइमटेबल)",
+          "es": "Horario de trenes",
+          "ar": "جدول المواعيد",
+          "fr": "Horaires des trains",
+          "de": "Fahrplan"
+        }
+      },
+      {
+        "id": "tv11",
+        "word": "Delay",
+        "ipa": "/dɪˈleɪ/",
+        "meaning": "A period of time by which a train is late.",
+        "exampleSentence": "Severe weather caused a thirty-minute delay on the main rail line.",
+        "translations": {
+          "bn": "বিলম্ব / দেরি (ডিলে)",
+          "hi": "विलंब / देरी (डिले)",
+          "es": "Retraso / Demora",
+          "ar": "تأخير القطار",
+          "fr": "Retard de train",
+          "de": "Verspätung"
+        }
+      },
+      {
+        "id": "tv12",
+        "word": "Cancellation",
+        "ipa": "/ˌkæn.səlˈeɪ.ʃən/",
+        "meaning": "The decision that a scheduled train service will not run.",
+        "exampleSentence": "The sudden cancellation forced passengers to take a bus replacement.",
+        "translations": {
+          "bn": "বাতিলকরণ (ক্যান্সেলেশন)",
+          "hi": "रद्दीकरण (कैंसिलेशन)",
+          "es": "Cancelación de servicio",
+          "ar": "إلغاء الرحلة",
+          "fr": "Annulation du train",
+          "de": "Zugausfall / Stornierung"
+        }
+      },
+      {
+        "id": "tv13",
+        "word": "Conductor",
+        "ipa": "/kənˈdʌk.tɚ/",
+        "meaning": "A railway employee who checks tickets and manages safety onboard.",
+        "exampleSentence": "The conductor checked our tickets shortly after the train departed.",
+        "translations": {
+          "bn": "কন্ডাকটর (ট্রেনের টিকিট পরিদর্শক)",
+          "hi": "कंडक्टर (टिकट चेकर)",
+          "es": "Revisor del tren / Conductor",
+          "ar": "مفتش التذاكر / الكمساري",
+          "fr": "Contrôleur de train",
+          "de": "Zugbegleiter / Schaffner"
+        }
+      },
+      {
+        "id": "tv14",
+        "word": "Track",
+        "ipa": "/træk/",
+        "meaning": "The pair of parallel metal rails upon which trains run.",
+        "exampleSentence": "Stand behind the yellow safety line on Track 2.",
+        "translations": {
+          "bn": "ট্র্যাক / রেললাইন",
+          "hi": "रेल पटरी (ट्रैक)",
+          "es": "Vía de tren",
+          "ar": "مسار الـسكة الحديدية",
+          "fr": "Voie ferrée",
+          "de": "Gleis / Schiene"
+        }
+      },
+      {
+        "id": "tv15",
+        "word": "Luggage Rack",
+        "ipa": "/ˈlʌɡ.ɪdʒ ræk/",
+        "meaning": "A shelf or overhead compartment in a carriage used for storing bags.",
+        "exampleSentence": "Place heavy suitcases in the end-of-car luggage rack.",
+        "translations": {
+          "bn": "লাগেজ র‍্যাক (মালামাল রাখার তাক)",
+          "hi": "सामान रखने की रैक",
+          "es": "Portaequipajes",
+          "ar": "رف الأمتعة",
+          "fr": "Porte-bagages",
+          "de": "Gepäckablage"
+        }
+      },
+      {
+        "id": "tv16",
+        "word": "Express Train",
+        "ipa": "/ɪkˈspres treɪn/",
+        "meaning": "A fast train making few stops between major stations.",
+        "exampleSentence": "The express train reaches London in under two hours.",
+        "translations": {
+          "bn": "এক্সপ্রেস ট্রেন (দ্রুতগামী ট্রেন)",
+          "hi": "एक्सप्रेस ट्रेन (तेज गति ट्रेन)",
+          "es": "Tren exprés / Rápido",
+          "ar": "القطار السريع",
+          "fr": "Train express / TGV",
+          "de": "Expresszug / Schnellzug"
+        }
+      },
+      {
+        "id": "tv17",
+        "word": "Local Train",
+        "ipa": "/ˈloʊ.kəl treɪn/",
+        "meaning": "A train stopping at all intermediate minor stations along a route.",
+        "exampleSentence": "The local train takes longer because it stops at every small village.",
+        "translations": {
+          "bn": "লোকাল ট্রেন (প্রতিটি স্টেশনে থামা ট্রেন)",
+          "hi": "लोकल ट्रेन (सब स्टेशनों पर रुकने वाली)",
+          "es": "Tren local / Regional",
+          "ar": "القطار المحلي / الإقليمي",
+          "fr": "Train omnibus / Regional",
+          "de": "Regionalzug / Bimmelbahn"
+        }
+      },
+      {
+        "id": "tv18",
+        "word": "Fare",
+        "ipa": "/fer/",
+        "meaning": "The price charged for traveling on a train.",
+        "exampleSentence": "Off-peak travel offers a discounted rail fare.",
+        "translations": {
+          "bn": "ভাড়া (ফেয়ার)",
+          "hi": "किराया (फेयर)",
+          "es": "Tarifa de viaje / Pasaje",
+          "ar": "أجرة السفر",
+          "fr": "Tarif de transport / Prix du billet",
+          "de": "Fahrpreis / Tarif"
+        }
+      },
+      {
+        "id": "tv19",
+        "word": "Refund",
+        "ipa": "/ˈriː.fʌnd/",
+        "meaning": "A repayment of money to a passenger for a cancelled train service.",
+        "exampleSentence": "Request a full refund at the ticket office if your train is cancelled.",
+        "translations": {
+          "bn": "অর্থ ফেরত (রিফান্ড)",
+          "hi": "धनवापसी (रिफंड)",
+          "es": "Reembolso de dinero",
+          "ar": "استرداد المبلغ",
+          "fr": "Remboursement de billet",
+          "de": "Rückerstattung"
+        }
+      },
+      {
+        "id": "tv20",
+        "word": "Transfer",
+        "ipa": "/trænsˈfɝː/",
+        "meaning": "Changing from one train to another at a connecting station.",
+        "exampleSentence": "Allow at least fifteen minutes for your transfer at Central Station.",
+        "translations": {
+          "bn": "ট্রান্সফার (ট্রেন পরিবর্তন করা)",
+          "hi": "स्थानांतरण / ट्रांसफर",
+          "es": "Transbordo de tren",
+          "ar": "التحويل بين القطارات",
+          "fr": "Correspondance / Transbordement",
+          "de": "Umstieg / Umsteigen"
+        }
+      },
+      {
+        "id": "tv21",
+        "word": "Ticket Vending Machine",
+        "ipa": "/ˈtɪk.ɪt ˈven.dɪŋ məˈʃiːn/",
+        "meaning": "An automated touch-screen kiosk where passengers buy tickets self-service.",
+        "exampleSentence": "Use the ticket vending machine to bypass long counter queues.",
+        "translations": {
+          "bn": "স্বয়ংক্রিয় টিকিট মেশিন",
+          "hi": "स्वचालित टिकट मशीन",
+          "es": "Máquina expendedora de billetes",
+          "ar": "آلة بيع التذاكر الآلية",
+          "fr": "Distributeur automatique de billets",
+          "de": "Fahrkartenautomat"
+        }
+      },
+      {
+        "id": "tv22",
+        "word": "Lost and Found",
+        "ipa": "/lɑːst ænd faʊnd/",
+        "meaning": "The office where lost items left on trains or platforms are retrieved.",
+        "exampleSentence": "Inquire at the lost and found desk if you misplaced your jacket.",
+        "translations": {
+          "bn": "লস্ট অ্যান্ড ফাউন্ড (হারানো জিনিসে দপ্তর)",
+          "hi": "खोया-पाया विभाग (लॉस्ट एंड फाउंड)",
+          "es": "Oficina de objetos perdidos",
+          "ar": "مكتب المفقودات",
+          "fr": "Bureau des objets trouvés",
+          "de": "Fundbüro"
+        }
+      },
+      {
+        "id": "tv23",
+        "word": "Rail Pass",
+        "ipa": "/reɪl pæs/",
+        "meaning": "A special ticket giving unlimited train travel in a specified area or period.",
+        "exampleSentence": "The Eurail pass offers unlimited rail travel across Europe.",
+        "translations": {
+          "bn": "রেল পাস (নির্দিষ্ট সময়ের ভ্রমণ কার্ড)",
+          "hi": "रेल पास",
+          "es": "Pase de tren / Eurail",
+          "ar": "تصريح السفر بالقطار",
+          "fr": "Pass ferroviaire",
+          "de": "Bahnpass / Netzkarte"
+        }
+      },
+      {
+        "id": "tv24",
+        "word": "Commuter",
+        "ipa": "/kəˈmjuː.t̬ɚ/",
+        "meaning": "A person who travels daily between work and home by train.",
+        "exampleSentence": "Morning trains are usually crowded with daily office commuters.",
+        "translations": {
+          "bn": "দৈনিক যাত্রী (কম্যুটার)",
+          "hi": "दैनिक यात्री (कम्यूटर)",
+          "es": "Viajero diario / Conmutador",
+          "ar": "مسافر يومي للعمل",
+          "fr": "Navetteur / Banlieusard",
+          "de": "Pendler"
+        }
+      },
+      {
+        "id": "tv25",
+        "word": "Peak Hours",
+        "ipa": "/piːk aʊ.ɚz/",
+        "meaning": "The busiest travel times during morning and evening rush hour.",
+        "exampleSentence": "Fares are higher during morning peak hours between 7 AM and 9 AM.",
+        "translations": {
+          "bn": "পিক আওয়ার (ব্যস্ততম ভ্রমণের সময়)",
+          "hi": "व्यस्त समय (पीक आवर्स)",
+          "es": "Horas punta / Horas de mayor afluencia",
+          "ar": "أوقات الذروة",
+          "fr": "Heures de pointe",
+          "de": "Stoßzeiten / Hauptverkehrszeit"
+        }
+      },
+      {
+        "id": "tv26",
+        "word": "Off-peak",
+        "ipa": "/ˌɑːfˈpiːk/",
+        "meaning": "Travel times outside of busy rush hour when tickets are cheaper.",
+        "exampleSentence": "Travel off-peak to save up to thirty percent on your train ticket.",
+        "translations": {
+          "bn": "অফ-পিক (কম চাপের ভ্রমণের সময়)",
+          "hi": "ऑफ-पीक (कम भीड़ वाला समय)",
+          "es": "Hora valle / Horario fuera de punta",
+          "ar": "خارج أوقات الذروة",
+          "fr": "Heures creuses",
+          "de": "Nebenzeiten / Sparpreiszeit"
+        }
+      },
+      {
+        "id": "tv27",
+        "word": "Terminal",
+        "ipa": "/ˈtɝː.mə.nəl/",
+        "meaning": "The end station of a railway line.",
+        "exampleSentence": "This train terminates at Grand Central Terminal.",
+        "translations": {
+          "bn": "টার্মিনাল (শেষ স্টেশন)",
+          "hi": "टर्मिनल (अंतिम स्टेशन)",
+          "es": "Estación terminal",
+          "ar": "المحطة النهائية / المحطة الأخير",
+          "fr": "Terminus de gare",
+          "de": "Endstation / Kopfbahnhof"
+        }
+      },
+      {
+        "id": "tv28",
+        "word": "Connection Time",
+        "ipa": "/kəˈnek.ʃən taɪm/",
+        "meaning": "The minutes available between train arrival and departure of a connecting train.",
+        "exampleSentence": "Make sure you have at least ten minutes of connection time at the interchange.",
+        "translations": {
+          "bn": "কানেকশন টাইম (ট্রেন পরিবর্তনের উপলব্ধ সময়)",
+          "hi": "कनेक्शन समय",
+          "es": "Tiempo de enlace / Conexión",
+          "ar": "وقت الانتقال بين القطارين",
+          "fr": "Temps de correspondance",
+          "de": "Umsteigezeit"
+        }
+      },
+      {
+        "id": "tv29",
+        "word": "Left Luggage",
+        "ipa": "/left ˈlʌɡ.ɪdʒ/",
+        "meaning": "A facility where passengers can leave luggage temporarily for a fee.",
+        "exampleSentence": "Store your heavy bags at the left luggage counter while exploring.",
+        "translations": {
+          "bn": "লেফট লাগেজিং (সাময়িক লাগেজ রাখার স্থান)",
+          "hi": "सामान घर (लेफ्ट लगेज)",
+          "es": "Consigna de equipaje",
+          "ar": "مكتب أمانات الأمتعة المؤقت",
+          "fr": "Consigne à bagages",
+          "de": "Gepäckaufbewahrung"
+        }
+      },
+      {
+        "id": "tv30",
+        "word": "Announcement",
+        "ipa": "/əˈnaʊns.mənt/",
+        "meaning": "A public spoken message broadcast through station loudspeakers.",
+        "exampleSentence": "Listen carefully to the station announcement for platform changes.",
+        "translations": {
+          "bn": "ঘোষণা (লাউডস্পিকার অ্যানাউন্সমেন্ট)",
+          "hi": "घोषणा (अनाउंसमेंट)",
+          "es": "Anuncio por altavoz",
+          "ar": "إعلان الصوتي في المحطة",
+          "fr": "Annonce sonore",
+          "de": "Durchsage / Lautsprecherdurchsage"
+        }
+      },
+      {
+        "id": "tv31",
+        "word": "Information Desk",
+        "ipa": "/ˌɪn.fɚˈmeɪ.ʃən desk/",
+        "meaning": "A counter where station staff answer passenger questions.",
+        "exampleSentence": "Ask staff at the information desk if you cannot locate your track.",
+        "translations": {
+          "bn": "তথ্য কেন্দ্র (ইনফরমেশন ডেস্ক)",
+          "hi": "सूचना केंद्र",
+          "es": "Punto de información",
+          "ar": "مكتب الاستعلامات",
+          "fr": "Bureau d'information",
+          "de": "Informationsschalter"
+        }
+      },
+      {
+        "id": "tv32",
+        "word": "First Class",
+        "ipa": "/ˌfɝːst ˈklæs/",
+        "meaning": "The premium seating carriage offering extra legroom and complimentary services.",
+        "exampleSentence": "First class tickets include quiet seating and free wifi.",
+        "translations": {
+          "bn": "ফার্স্ট ক্লাস (প্রথম শ্রেণী)",
+          "hi": "प्रथम श्रेणी (फर्स्ट क्लास)",
+          "es": "Primera clase",
+          "ar": "الدرجة الأولى",
+          "fr": "Première classe",
+          "de": "Erste Klasse"
+        }
+      },
+      {
+        "id": "tv33",
+        "word": "Standard Class",
+        "ipa": "/ˈstæn.dɚd klæs/",
+        "meaning": "Regular passenger seating carriage.",
+        "exampleSentence": "Standard class offers comfortable seating at affordable fares.",
+        "translations": {
+          "bn": "স্ট্যান্ডার্ড ক্লাস (সাধারণ শ্রেণী)",
+          "hi": "मानक श्रेणी (स्टैंडर्ड क्लास)",
+          "es": "Clase estándar / Turista",
+          "ar": "الدرجة العادية",
+          "fr": "Seconde classe / Classe standard",
+          "de": "Zweite Klasse / Standardklasse"
+        }
+      },
+      {
+        "id": "tv34",
+        "word": "Barrier / Turnstile",
+        "ipa": "/ˈbær.i.ɚ / ˈtɝːn.staɪl/",
+        "meaning": "Automated ticket gates regulating entry to train platforms.",
+        "exampleSentence": "Scan your ticket QR code at the barrier to open the gate.",
+        "translations": {
+          "bn": "টিকিট গেট / ব্যারিয়ার",
+          "hi": "टिकट गेट (टर्नस्टाइल)",
+          "es": "Torno de acceso / Barrera de billetes",
+          "ar": "بوابة التذاكر الإلكترونية",
+          "fr": "Tourniquet / Portillon d'accès",
+          "de": "Fahrkartensperre / Drehkreuz"
+        }
+      },
+      {
+        "id": "tv35",
+        "word": "Aisle Seat",
+        "ipa": "/aɪl siːt/",
+        "meaning": "A seat located next to the passageway inside the carriage.",
+        "exampleSentence": "I prefer an aisle seat so I can stretch my legs easily.",
+        "translations": {
+          "bn": "আইল সিট (গলি বা পথের পাশের আসন)",
+          "hi": "गलियारे वाली सीट (आइसल सीट)",
+          "es": "Asiento de pasillo",
+          "ar": "مقعد على الممر",
+          "fr": "Siège côté couloir",
+          "de": "Gangplatz"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "te1",
+        "expression": "Good morning. I'd like a return ticket to Manchester, please.",
+        "contextNote": "Polite initial request at ticket office counter.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "শুভ সকাল। আমি ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+          "hi": "शुभ प्रभात। मुझे मैनचेस्टर का एक रिटर्न टिकट चाहिए, कृपया।",
+          "es": "Buenos días. Me gustaría un billete de ida y vuelta a Mánchester, por favor.",
+          "ar": "صباح الخير. أود تذكرة عودة إلى مانشستر، من فضلك.",
+          "fr": "Bonjour. Je voudrais un billet aller-retour pour Manchester, s'il vous plaît.",
+          "de": "Guten Morgen. Ich hätte gerne eine Hin- und Rückfahrkarte nach Manchester, bitte."
+        }
+      },
+      {
+        "id": "te2",
+        "expression": "Is this a direct train, or do I need to change trains?",
+        "contextNote": "Asking about direct vs connecting services.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এটি কি ডাইরেক্ট ট্রেন, নাকি আমাকে ট্রেন পরিবর্তন করতে হবে?",
+          "hi": "क्या यह एक सीधी ट्रेन है, या मुझे ट्रेन बदलनी होगी?",
+          "es": "¿Es este un tren directo o necesito cambiar de tren?",
+          "ar": "هل هذا قطار مباشر، أم أنني بحاجة إلى تغيير القطار؟",
+          "fr": "Est-ce un train direct ou dois-je changer de train?",
+          "de": "Ist das ein direkter Zug oder muss ich umsteigen?"
+        }
+      },
+      {
+        "id": "te3",
+        "expression": "Which platform does the 10:30 express train to London leave from?",
+        "contextNote": "Inquiring about platform departure location.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+          "hi": "लंदन के लिए 10:30 बजे की एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+          "es": "¿De qué plataforma sale el tren exprés de las 10:30 a Londres?",
+          "ar": "من أي رصيف يغادر القطار السريع المتجه إلى لندن في الساعة 10:30؟",
+          "fr": "De quel quai part le train express de 10h30 pour Londres?",
+          "de": "Von welchem Bahnsteig fährt der Expresszug um 10:30 Uhr nach London ab?"
+        }
+      },
+      {
+        "id": "te4",
+        "expression": "Where can I find Coach B on the platform?",
+        "contextNote": "Asking coach location along train track.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "প্ল্যাটফর্মের কোথায় কোচ বি পাওয়া যাবে?",
+          "hi": "मुझे प्लेटफॉर्म पर कोच बी कहां मिल सकता है?",
+          "es": "¿Dónde puedo encontrar el vagón B en el andén?",
+          "ar": "أين يمكنني العثور على العربة B على الرصيف؟",
+          "fr": "Où puis-je trouver la voiture B sur le quai?",
+          "de": "Wo finde ich Wagen B auf dem Bahnsteig?"
+        }
+      },
+      {
+        "id": "te5",
+        "expression": "What time does the next train to Oxford arrive at destination?",
+        "contextNote": "Asking arrival timeframe for upcoming train.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় গন্তব্যে পৌঁছাবে?",
+          "hi": "ऑक्सफोर्ड के लिए अगली ट्रेन किस समय गंतव्य पर पहुंचती है?",
+          "es": "¿A qué hora llega a destino el próximo tren a Oxford?",
+          "ar": "في أي وقت يصل القطار التالي إلى أكسفورد إلى الوجهة؟",
+          "fr": "À quelle heure le prochain train pour Oxford arrive-t-il à destination?",
+          "de": "Wann kommt der nächste Zug nach Oxford am Zielort an?"
+        }
+      },
+      {
+        "id": "te6",
+        "expression": "Why has the train been delayed, and how long is the delay?",
+        "contextNote": "Inquiring about delay reasons and estimated wait time.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ট্রেনটি কেন দেরি করছে, এবং বিলম্বের সময় কতক্ষণ?",
+          "hi": "ट्रेन में विलंब क्यों हुआ है, और देरी कितनी है?",
+          "es": "¿Por qué se ha retrasado el tren y cuánto tiempo dura el retraso?",
+          "ar": "لماذا تأخر القطار، وكم ستستغرق مدة التأخير؟",
+          "fr": "Pourquoi le train a-t-il été retardé et quelle est la durée du retard?",
+          "de": "Warum hat sich der Zug verspätet und wie lange dauert die Verspätung?"
+        }
+      },
+      {
+        "id": "te7",
+        "expression": "My connecting train was cancelled. What should I do now?",
+        "contextNote": "Asking staff for alternative options after cancellation.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার কানেক্টিং ট্রেনটি বাতিল হয়েছে। এখন আমার কী করা উচিত?",
+          "hi": "मेरी कनेक्टिंग ट्रेन रद्द कर दी गई थी। अब मुझे क्या करना चाहिए?",
+          "es": "Mi tren de conexión fue cancelado. ¿Qué debo hacer ahora?",
+          "ar": "تم إلغاء قطار المواصلة الخاص بي. ماذا يجب أن أفعل الآن؟",
+          "fr": "Mon train de correspondance a été annulé. Que dois-je faire maintenant?",
+          "de": "Mein Anschlusszug wurde abgesagt. Was soll ich jetzt tun?"
+        }
+      },
+      {
+        "id": "te8",
+        "expression": "I would like a window seat in a quiet coach, please.",
+        "contextNote": "Specifying seat reservation preferences.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+          "hi": "मुझे एक शांत कोच में खिड़की वाली सीट चाहिए, कृपया।",
+          "es": "Me gustaría un asiento de ventana en un vagón silencioso, por favor.",
+          "ar": "أود مقعداً بجوار النافذة في عربة هادئة، من فضلك.",
+          "fr": "Je voudrais un siège côté fenêtre dans une voiture silencieuse, s'il vous plaît.",
+          "de": "Ich hätte gerne einen Fensterplatz in einem Ruhebereich, bitte."
+        }
+      },
+      {
+        "id": "te9",
+        "expression": "Is there space for heavy suitcases on the luggage rack?",
+        "contextNote": "Inquiring about baggage storage inside train.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "লাগেজ র‍্যাকে ভারী স্যুটকেস রাখার জায়গা আছে কি?",
+          "hi": "क्या सामान रैक पर भारी सूटकेस के लिए जगह है?",
+          "es": "¿Hay espacio para maletas pesadas en el portaequipajes?",
+          "ar": "هل هناك مساحة للحقائب الثقيلة على رف الأمتعة؟",
+          "fr": "Y a-t-il de la place pour de lourdes valises sur le porte-bagages?",
+          "de": "Gibt es Platz für schwere Koffer in der Gepäckablage?"
+        }
+      },
+      {
+        "id": "te10",
+        "expression": "Hello. I left my backpack on Platform 4 about twenty minutes ago.",
+        "contextNote": "Reporting misplaced luggage to Lost & Found desk.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "হ্যালো। আমি প্রায় বিশ মিনিট আগে ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+          "hi": "नमस्ते। मैंने लगभग बीस मिनट पहले प्लेटफॉर्म 4 पर अपना बैकपैक छोड़ दिया था।",
+          "es": "Hola. Olvidé mi mochila en la plataforma 4 hace unos veinte minutos.",
+          "ar": "مرحباً. لقد تركت حقيبة ظهري على الرصيف 4 منذ حوالي عشرين دقيقة.",
+          "fr": "Bonjour. J'ai laissé mon sac à dos sur le quai 4 il y a environ vingt minutes.",
+          "de": "Hallo. Ich habe meinen Rucksack vor etwa zwanzig Minuten auf Bahnsteig 4 vergessen."
+        }
+      },
+      {
+        "id": "te11",
+        "expression": "Can I get a ticket refund or exchange for the next departure?",
+        "contextNote": "Requesting refund or exchange at ticket office.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি কি রিফান্ড পেতে পারি নাকি পরবর্তী ট্রেনের টিকিটের সাথে বিনিময় করতে পারি?",
+          "hi": "क्या मुझे अगले प्रस्थान के लिए टिकट रिफंड या एक्सचेंज मिल सकता है?",
+          "es": "¿Puedo obtener un reembolso o cambiar el billete para la próxima salida?",
+          "ar": "هل يمكنني الحصول على استرداد للتذكرة أو استبدالها للرحلة التالية؟",
+          "fr": "Puis-je obtenir un remboursement ou un échange de billet pour le prochain départ?",
+          "de": "Kann ich eine Erstattung oder einen Umtausch der Fahrkarte für die nächste Abfahrt bekommen?"
+        }
+      },
+      {
+        "id": "te12",
+        "expression": "Does this train stop at Cambridge or is it non-stop?",
+        "contextNote": "Asking about intermediate station stops.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই ট্রেনটি কি কেমব্রিজে থামে নাকি বিরতিহীন?",
+          "hi": "क्या यह ट्रेन कैम्ब्रिज में रुकती है या नॉन-स्टॉप है?",
+          "es": "¿Este tren para en Cambridge o es sin paradas?",
+          "ar": "هل يتوقف هذا القطار في كامبريدج أم أنه لا يتوقف حتى النهاية؟",
+          "fr": "Est-ce que ce train s'arrête à Cambridge ou est-il sans arrêt?",
+          "de": "Hält dieser Zug in Cambridge oder fährt er durch?"
+        }
+      },
+      {
+        "id": "te13",
+        "expression": "Is off-peak pricing available for afternoon travel?",
+        "contextNote": "Inquiring about discounted off-peak fares.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "বিকেলের ভ্রমণের জন্য কি অফ-পিক ভাড়া পাওয়া যাবে?",
+          "hi": "क्या दोपहर की यात्रा के लिए ऑफ-पीक मूल्य निर्धारण उपलब्ध है?",
+          "es": "¿Está disponible la tarifa fuera de hora punta para el viaje de la tarde?",
+          "ar": "هل يتوفر تسعير خارج أوقات الذروة للسفر بعد الظهر؟",
+          "fr": "Le tarif heures creuses est-il disponible pour les voyages de l'après-midi?",
+          "de": "Gibt es für Fahrten am Nachmittag den Sparpreis/Off-peak-Tarif?"
+        }
+      },
+      {
+        "id": "te14",
+        "expression": "Excuse me, where is the ticket vending machine located?",
+        "contextNote": "Asking directions to automated kiosk.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ক্ষমা করবেন, স্বয়ংক্রিয় টিকিট বিক্রয় মেশিনটি কোথায় অবস্থিত?",
+          "hi": "क्षमा करें, स्वचालित टिकट बिक्री की मशीन कहाँ स्थित है?",
+          "es": "Disculpe, ¿dónde se encuentra la máquina expendedora de billetes?",
+          "ar": "عذراً، أين تقع آلة بيع التذاكر الآلية؟",
+          "fr": "Excusez-moi, où se trouve le distributeur automatique de billets?",
+          "de": "Entschuldigung, wo befindet sich der Fahrkartenautomat?"
+        }
+      },
+      {
+        "id": "te15",
+        "expression": "Could you help me scan my digital ticket at the gate barrier?",
+        "contextNote": "Asking staff for assistance at automated barriers.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "গেট ব্যারিয়ারে আমার ডিজিটাল টিকিট স্ক্যান করতে একটু সাহায্য করবেন?",
+          "hi": "क्या आप गेट बैरियर पर मेरा डिजिटल टिकट स्कैन करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a escanear mi billete digital en el torno de acceso, por favor?",
+          "ar": "هل يمكنك مساعدتي في مسح تذكرتي الرقمية عند البوابة المغلقة؟",
+          "fr": "Pourriez-vous m'aider à scanner mon billet numérique au portillon d'accès?",
+          "de": "Könnten Sie mir bitte helfen, mein digitales Ticket an der Sperre zu scannen?"
+        }
+      },
+      {
+        "id": "te16",
+        "expression": "How long is the connection time between the two trains?",
+        "contextNote": "Inquiring about transfer time interval.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "দুটি ট্রেনের মধ্যে সংযোগের সময় (কানেকশন টাইম) কতটুকু?",
+          "hi": "दोनों ट्रेनों के बीच कनेक्शन का समय कितना लंबा है?",
+          "es": "¿Cuánto tiempo dura el transbordo entre los dos trenes?",
+          "ar": "ما هي مدة وقت الانتقال بين القطارين؟",
+          "fr": "Combien de temps dure la correspondance entre les deux trains?",
+          "de": "Wie lange ist die Umsteigezeit zwischen den beiden Zügen?"
+        }
+      },
+      {
+        "id": "te17",
+        "expression": "Is there a dining car onboard for buying coffee and meals?",
+        "contextNote": "Asking about onboard food services.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "কফি এবং খাবার কেনার জন্য ট্রেনের ভেতরে কি ডাইনিং কার আছে?",
+          "hi": "क्या कॉफी और भोजन खरीदने के लिए ट्रेन में डाइनिंग कार है?",
+          "es": "¿Hay un coche comedor a bordo para comprar café y comidas?",
+          "ar": "هل توجد عربة طعام على متن القطار لشراء القهوة الوجبات؟",
+          "fr": "Y a-t-il une voiture-restaurant à bord pour acheter du café et des repas?",
+          "de": "Gibt es an Bord einen Speisewagen für Kaffee und Mahlzeiten?"
+        }
+      },
+      {
+        "id": "te18",
+        "expression": "Can I upgrade my standard ticket to first class onboard?",
+        "contextNote": "Asking conductor about class upgrade.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি কি ট্রেনের ভেতরে আমার সাধারণ টিকিটটি ফার্স্ট ক্লাসে আপগ্রেড করতে পারি?",
+          "hi": "क्या मैं ट्रेन में ही अपने मानक टिकट को प्रथम श्रेणी में अपग्रेड कर सकता हूँ?",
+          "es": "¿Puedo cambiar mi billete estándar a primera clase a bordo?",
+          "ar": "هل يمكنني ترقية تذكرتي العادية إلى الدرجة الأولى داخل القطار؟",
+          "fr": "Puis-je surclasser mon billet standard en première classe à bord?",
+          "de": "Kann ich mein Standardticket an Bord auf die 1. Klasse upgraden?"
+        }
+      },
+      {
+        "id": "te19",
+        "expression": "Where is the left luggage office for storing bags?",
+        "contextNote": "Asking directions to luggage storage office.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "মালামাল রাখার জন্য লেফট লাগেজিং অফিসটি কোথায়?",
+          "hi": "सामान रखने के लिए लेफ्ट लगेज ऑफिस कहाँ है?",
+          "es": "¿Dónde está la consigna de equipaje para guardar bolsas?",
+          "ar": "أين يقع مكتب أمانات الأمتعة لتخزين الحقائب؟",
+          "fr": "Où se trouve la consigne à bagages pour déposer des sacs?",
+          "de": "Wo ist die Gepäckaufbewahrung zum Abstellen von Taschen?"
+        }
+      },
+      {
+        "id": "te20",
+        "expression": "What happens if I miss the last train tonight?",
+        "contextNote": "Asking emergency advice for late night missed trains.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আজ রাতে আমি শেষ ট্রেনটি মিস করলে কী হবে?",
+          "hi": "यदि मैं आज रात की अंतिम ट्रेन से चूक जाऊं तो क्या होगा?",
+          "es": "¿Qué pasa si pierdo el último tren de esta noche?",
+          "ar": "ماذا يحدث إذا فوت آخر قطار ليلة اليوم؟",
+          "fr": "Que se passe-t-il si je rate le dernier train ce soir?",
+          "de": "Was passiert, wenn ich den letzten Zug heute Abend verpasse?"
+        }
+      },
+      {
+        "id": "te21",
+        "expression": "Is this seat taken, or is it free for passengers?",
+        "contextNote": "Politely asking fellow passenger onboard.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই আসনটি কি খালি, নাকি কেউ বসেছেন?",
+          "hi": "क्या यह सीट आरक्षित है, या यात्रियों के लिए खाली है?",
+          "es": "¿Está ocupado este asiento o está libre para pasajeros?",
+          "ar": "هل هذا المقعد مشغول، أم أنه فارغ للركاب؟",
+          "fr": "Ce siège est-il occupé ou est-il libre pour les passagers?",
+          "de": "Ist dieser Platz besetzt oder frei?"
+        }
+      },
+      {
+        "id": "te22",
+        "expression": "Could you please print a written delay certificate for my employer?",
+        "contextNote": "Requesting official proof of train delay.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমার নিয়োগকর্তার জন্য কি একটি লিখিত বিলম্বের সার্টিফিকেট প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप कृपया मेरे नियोक्ता के लिए एक लिखित विलंब प्रमाणपत्र प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un certificado escrito de retraso para mi empleador, por favor?",
+          "ar": "هل يمكنك طباعة شهادة تأخير خطية لرب عملي من فضلك؟",
+          "fr": "Pourriez-vous imprimer une attestation de retard écrite pour mon employeur, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte eine schriftliche Verspätungsbescheinigung für meinen Arbeitgeber ausstellen?"
+        }
+      },
+      {
+        "id": "te23",
+        "expression": "Where can I find electrical power outlets in Coach C?",
+        "contextNote": "Inquiring about charging outlets onboard.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "কোচ সি-তে পাওয়ার আউটলেট (চার্জিং পয়েন্ট) কোথায় পাব?",
+          "hi": "मुझे कोच सी में इलेक्ट्रिकल पावर सॉकेट कहाँ मिल सकते हैं?",
+          "es": "¿Dónde puedo encontrar enchufes eléctricos en el vagón C?",
+          "ar": "أين يمكنني العثور على مآخذ الطاقة الكهربائية في العربة C؟",
+          "fr": "Où puis-je trouver des prises électriques dans la voiture C?",
+          "de": "Wo finde ich Steckdosen in Wagen C?"
+        }
+      },
+      {
+        "id": "te24",
+        "expression": "Do children under five years old need a separate rail ticket?",
+        "contextNote": "Asking child ticket fare rules.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "পাঁচ বছরের কম বয়সী শিশুদের কি আলাদা রেল টিকিটের প্রয়োজন হয়?",
+          "hi": "क्या पांच साल से कम उम्र के बच्चों को अलग रेल टिकट की आवश्यकता होती है?",
+          "es": "¿Los niños menores de cinco años necesitan un billete de tren separado?",
+          "ar": "هل يحتاج الأطفال دون سن الخامسة إلى تذكرة قطار منفصلة؟",
+          "fr": "Les enfants de moins de cinq ans ont-ils besoin d'un billet séparé?",
+          "de": "Benötigen Kinder unter fünf Jahren eine eigene Fahrkarte?"
+        }
+      },
+      {
+        "id": "te25",
+        "expression": "Thank you very much for your assistance with my train connection!",
+        "contextNote": "Polite closing remark to station staff.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমার ট্রেনের সংযোগে সাহায্য করার জন্য আপনাকে অসংখ্য ধন্যবাদ!",
+          "hi": "मेरी ट्रेन कनेक्शन में सहायता के लिए आपका बहुत-बहुत धन्यवाद!",
+          "es": "¡Muchas gracias por su ayuda con la conexión de mi tren!",
+          "ar": "شكراً جزيلاً لك على مساعدتك في مواصلة قطاري!",
+          "fr": "Merci beaucoup pour votre aide concernant ma correspondance de train!",
+          "de": "Vielen Dank für Ihre Hilfe mit meiner Zugverbindung!"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "I'd like a + [One-way / Return] + ticket to + [Destination]",
+        "usageExplanation": "Essential formula for ordering train tickets at ticket counters.",
+        "examples": [
+          {
+            "textEn": "I'd like a return ticket to Manchester, please.",
+            "textBn": "আমি ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+            "translations": {
+              "bn": "আমি ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+              "hi": "मुझे मैनचेस्टर का एक रिटर्न टिकट चाहिए, कृपया।",
+              "es": "Me gustaría un billete de ida y vuelta a Mánchester, por favor.",
+              "ar": "أود تذكرة عودة إلى مانشستر، من فضلك.",
+              "fr": "Je voudrais un billet aller-retour pour Manchester, s'il vous plaît.",
+              "de": "Ich hätte gerne eine Hin- und Rückfahrkarte nach Manchester, bitte."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is this a + [Direct / Express] + train to + [Destination]?",
+        "usageExplanation": "Asking if train goes straight without transfer stops.",
+        "examples": [
+          {
+            "textEn": "Is this a direct train to Edinburgh?",
+            "textBn": "এটি কি এডিনবার্গের সরাসরি ট্রেন?",
+            "translations": {
+              "bn": "এটি কি এডিনবার্গের সরাসরি ট্রেন?",
+              "hi": "क्या यह एडिनबर्ग के लिए सीधी ट्रेन है?",
+              "es": "¿Es este un tren directo a Edimburgo?",
+              "ar": "هل هذا قطار مباشر إلى أدنبرة؟",
+              "fr": "Est-ce un train direct pour Édimbourg?",
+              "de": "Ist das ein direkter Zug nach Edinburgh?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Which platform does the + [Time] + train to + [Destination] + leave from?",
+        "usageExplanation": "Asking for specific train platform departure numbers.",
+        "examples": [
+          {
+            "textEn": "Which platform does the 10:30 train to London leave from?",
+            "textBn": "লন্ডনের ১০:৩০ টার ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+            "translations": {
+              "bn": "লন্ডনের ১০:৩০ টার ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+              "hi": "लंदन के लिए 10:30 बजे की ट्रेन किस प्लेटफॉर्म से छूटती है?",
+              "es": "¿De qué plataforma sale el tren de las 10:30 a Londres?",
+              "ar": "من أي رصيف يغادر القطار المتجه إلى لندن في الساعة 10:30؟",
+              "fr": "De quel quai part le train de 10h30 pour Londres?",
+              "de": "Von welchem Bahnsteig fährt der Zug um 10:30 Uhr nach London ab?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where can I find + [Coach / Facility] + on the platform?",
+        "usageExplanation": "Asking location of coaches or facilities along the track.",
+        "examples": [
+          {
+            "textEn": "Where can I find Coach B on the platform?",
+            "textBn": "প্ল্যাটফর্মে কোচ বি কোথায় পাব?",
+            "translations": {
+              "bn": "প্ল্যাটফর্মে কোচ বি কোথায় পাব?",
+              "hi": "मुझे प्लेटफॉर्म पर कोच बी कहां मिल सकता है?",
+              "es": "¿Dónde puedo encontrar el vagón B en el andén?",
+              "ar": "أين يمكنني العثور على العربة B على الرصيف؟",
+              "fr": "Où puis-je trouver la voiture B sur le quai?",
+              "de": "Wo finde ich Wagen B auf dem Bahnsteig?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What time does the next train to + [Destination] + arrive?",
+        "usageExplanation": "Asking departure and arrival schedules.",
+        "examples": [
+          {
+            "textEn": "What time does the next train to Oxford arrive?",
+            "textBn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় পৌঁছাবে?",
+            "translations": {
+              "bn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় পৌঁছাবে?",
+              "hi": "ऑक्सफोर्ड के लिए अगली ट्रेन किस समय पहुंचती है?",
+              "es": "¿A qué hora llega el próximo tren a Oxford?",
+              "ar": "في أي وقت يصل القطار التالي إلى أكسفورد؟",
+              "fr": "À quelle heure le prochain train pour Oxford arrive-t-il?",
+              "de": "Wann kommt der nächste Zug nach Oxford an?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Why has the train to + [Destination] + been delayed?",
+        "usageExplanation": "Inquiring about delay reasons with staff.",
+        "examples": [
+          {
+            "textEn": "Why has the train to York been delayed?",
+            "textBn": "ইয়র্কের ট্রেনটি কেন দেরি করছে?",
+            "translations": {
+              "bn": "ইয়র্কের ট্রেনটি কেন দেরি করছে?",
+              "hi": "यॉर्क के लिए ट्रेन में देरी क्यों हुई है?",
+              "es": "¿Por qué se ha retrasado el tren a York?",
+              "ar": "لماذا تأخر القطار المتجه إلى يورك؟",
+              "fr": "Pourquoi le train pour York a-t-il été retardé?",
+              "de": "Warum hat sich der Zug nach York verspätet?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "My connecting train was + [Cancelled / Delayed]. What should I do?",
+        "usageExplanation": "Reporting missed connections due to service disruptions.",
+        "examples": [
+          {
+            "textEn": "My connecting train was cancelled. What should I do?",
+            "textBn": "আমার কানেক্টিং ট্রেনটি বাতিল হয়েছে। এখন আমার কী করা উচিত?",
+            "translations": {
+              "bn": "আমার কানেক্টিং ট্রেনটি বাতিল হয়েছে। এখন আমার কী করা উচিত?",
+              "hi": "मेरी कनेक्टिंग ट्रेन रद्द कर दी गई थी। मुझे क्या करना चाहिए?",
+              "es": "Mi tren de conexión fue cancelado. ¿Qué debo hacer?",
+              "ar": "تم إلغاء قطار المواصلة الخاص بي. ماذا يجب أن أفعل؟",
+              "fr": "Mon train de correspondance a été annulé. Que dois-je faire?",
+              "de": "Mein Anschlusszug wurde abgesagt. Was soll ich tun?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I would like a + [Window / Aisle] + seat in + [Coach Type]",
+        "usageExplanation": "Requesting specific seat types during ticketing.",
+        "examples": [
+          {
+            "textEn": "I would like a window seat in a quiet coach.",
+            "textBn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+            "translations": {
+              "bn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+              "hi": "मुझे एक शांत कोच में खिड़की वाली सीट चाहिए।",
+              "es": "Me gustaría un asiento de ventana en un vagón silencioso.",
+              "ar": "أود مقعداً بجوار النافذة في عربة هادئة.",
+              "fr": "Je voudrais un siège côté fenêtre dans une voiture silencieuse.",
+              "de": "Ich hätte gerne einen Fensterplatz in einem Ruhebereich."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is there space for + [Item / Suitcase] + on the + [Rack / Compartment]?",
+        "usageExplanation": "Asking about luggage space capacity onboard.",
+        "examples": [
+          {
+            "textEn": "Is there space for heavy suitcases on the luggage rack?",
+            "textBn": "লাগেজ র‍্যাকে ভারী স্যুটকেস রাখার জায়গা আছে কি?",
+            "translations": {
+              "bn": "লাগেজ র‍্যাকে ভারী স্যুটকেস রাখার জায়গা আছে কি?",
+              "hi": "क्या सामान रैक पर भारी सूटकेस के लिए जगह है?",
+              "es": "¿Hay espacio para maletas pesadas en el portaequipajes?",
+              "ar": "هل هناك مساحة للحقائب الثقيلة على رف الأمتعة؟",
+              "fr": "Y a-t-il de la place pour de lourdes valises sur le porte-bagages?",
+              "de": "Gibt es Platz für schwere Koffer in der Gepäckablage?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I left my + [Belonging] + on + [Location / Platform]",
+        "usageExplanation": "Reporting lost items to station staff.",
+        "examples": [
+          {
+            "textEn": "I left my backpack on Platform 4.",
+            "textBn": "আমি ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+            "translations": {
+              "bn": "আমি ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+              "hi": "मैंने प्लेटफॉर्म 4 पर अपना बैकपैक छोड़ दिया।",
+              "es": "Olvidé mi mochila en la plataforma 4.",
+              "ar": "لقد تركت حقيبة ظهري على الرصيف 4.",
+              "fr": "J'ai laissé mon sac à dos sur le quai 4.",
+              "de": "Ich habe meinen Rucksack auf Bahnsteig 4 vergessen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Can I get a + [Refund / Exchange] + for this ticket?",
+        "usageExplanation": "Requesting ticket refunds or exchanges.",
+        "examples": [
+          {
+            "textEn": "Can I get a refund for this ticket?",
+            "textBn": "আমি কি এই টিকিটের টাকা ফেরত পেতে পারি?",
+            "translations": {
+              "bn": "আমি কি এই টিকিটের টাকা ফেরত পেতে পারি?",
+              "hi": "क्या मुझे इस टिकट का रिफंड मिल सकता है?",
+              "es": "¿Puedo obtener un reembolso por este billete?",
+              "ar": "هل يمكنني الحصول على استرداد لهذه التذكرة؟",
+              "fr": "Puis-je obtenir un remboursement pour ce billet?",
+              "de": "Kann ich eine Erstattung für diese Fahrkarte bekommen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Does this train stop at + [Station Name]?",
+        "usageExplanation": "Asking if train makes intermediate stops.",
+        "examples": [
+          {
+            "textEn": "Does this train stop at Cambridge?",
+            "textBn": "এই ট্রেনটি কি কেমব্রিজে থামে?",
+            "translations": {
+              "bn": "এই ট্রেনটি কি কেমব্রিজে থামে?",
+              "hi": "क्या यह ट्रेन कैम्ब्रिज में रुकती है?",
+              "es": "¿Este tren para en Cambridge?",
+              "ar": "هل يتوقف هذا القطار في كامبريدج؟",
+              "fr": "Est-ce que ce train s'arrête à Cambridge?",
+              "de": "Hält dieser Zug in Cambridge?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where is the + [Facility Name] + located?",
+        "usageExplanation": "Asking directions to station facilities.",
+        "examples": [
+          {
+            "textEn": "Where is the ticket vending machine located?",
+            "textBn": "স্বয়ংক্রিয় টিকিট বিক্রয় মেশিনটি কোথায় অবস্থিত?",
+            "translations": {
+              "bn": "স্বয়ংক্রিয় টিকিট বিক্রয় মেশিনটি কোথায় অবস্থিত?",
+              "hi": "स्वचालित टिकट मशीन कहाँ स्थित है?",
+              "es": "¿Dónde se encuentra la máquina expendedora de billetes?",
+              "ar": "أين تقع آلة بيع التذاكر الآلية؟",
+              "fr": "Où se trouve le distributeur automatique de billets?",
+              "de": "Wo befindet sich der Fahrkartenautomat?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How long is the connection time between + [Train 1] + and + [Train 2]?",
+        "usageExplanation": "Asking transfer connection windows.",
+        "examples": [
+          {
+            "textEn": "How long is the connection time between the two trains?",
+            "textBn": "দুটি ট্রেনের মধ্যে সংযোগের সময় কতটুকু?",
+            "translations": {
+              "bn": "দুটি ট্রেনের মধ্যে সংযোগের সময় কতটুকু?",
+              "hi": "दोनों ट्रेनों के बीच कनेक्शन का समय कितना है?",
+              "es": "¿Cuánto tiempo dura el transbordo entre los dos trenes?",
+              "ar": "ما هي مدة وقت الانتقال بين القطارين؟",
+              "fr": "Combien de temps dure la correspondance entre les deux trains?",
+              "de": "Wie lange ist die Umsteigezeit zwischen den beiden Zügen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you help me + [Action / Scan] + at the + [Location / Barrier]?",
+        "usageExplanation": "Asking staff for physical assistance.",
+        "examples": [
+          {
+            "textEn": "Could you help me scan my digital ticket at the gate barrier?",
+            "textBn": "গেট ব্যারিয়ারে আমার ডিজিটাল টিকিট স্ক্যান করতে একটু সাহায্য করবেন?",
+            "translations": {
+              "bn": "গেট ব্যারিয়ারে আমার ডিজিটাল টিকিট স্ক্যান করতে একটু সাহায্য করবেন?",
+              "hi": "क्या आप गेट बैरियर पर मेरा डिजिटल टिकट स्कैन करने में मदद कर सकते हैं?",
+              "es": "¿Podría ayudarme a escanear mi billete digital en el torno de acceso?",
+              "ar": "هل يمكنك مساعدتي في مسح تذكرتي الرقمية عند البوابة المغلقة؟",
+              "fr": "Pourriez-vous m'aider à scanner mon billet numérique au portillon d'accès?",
+              "de": "Könnten Sie mir helfen, mein digitales Ticket an der Sperre zu scannen?"
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "tsb1",
+        "prompt": "Construct a sentence requesting a return ticket to Manchester.",
+        "scrambledChunks": [
+          "Good morning! I would like",
+          "a return ticket to Manchester,",
+          "please."
+        ],
+        "correctSentence": "Good morning! I would like a return ticket to Manchester, please.",
+        "nativeHint": {
+          "bn": "শুভ সকাল! আমি ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+          "hi": "शुभ प्रभात! मुझे मैनचेस्टर का एक रिटर्न टिकट चाहिए, कृपया।",
+          "es": "¡Buenos días! Me gustaría un billete de ida y vuelta a Mánchester, por favor.",
+          "ar": "صباح الخير! أود تذكرة عودة إلى مانشستر، من فضلك.",
+          "fr": "Bonjour! Je voudrais un billet aller-retour pour Manchester, s'il vous plaît.",
+          "de": "Guten Morgen! Ich hätte gerne eine Hin- und Rückfahrkarte nach Manchester, bitte."
+        }
+      },
+      {
+        "id": "tsb2",
+        "prompt": "Ask if the train is direct to Edinburgh.",
+        "scrambledChunks": [
+          "Is this a direct train to Edinburgh,",
+          "or do I need to change trains?"
+        ],
+        "correctSentence": "Is this a direct train to Edinburgh, or do I need to change trains?",
+        "nativeHint": {
+          "bn": "এটি কি এডিনবার্গের সরাসরি ট্রেন, নাকি ট্রেন পরিবর্তন করতে হবে?",
+          "hi": "क्या यह एडिनबर्ग के लिए सीधी ट्रेन है, या मुझे ट्रेन बदलनी होगी?",
+          "es": "¿Es este un tren directo a Edimburgo o necesito cambiar de tren?",
+          "ar": "هل هذا قطار مباشر إلى أدنبرة، أم أنني بحاجة إلى تغيير القطار؟",
+          "fr": "Est-ce un train direct pour Édimbourg ou dois-je changer de train?",
+          "de": "Ist das ein direkter Zug nach Edinburgh oder muss ich umsteigen?"
+        }
+      },
+      {
+        "id": "tsb3",
+        "prompt": "Ask which platform the 10:30 express train leaves from.",
+        "scrambledChunks": [
+          "Which platform does",
+          "the 10:30 express train to London",
+          "leave from?"
+        ],
+        "correctSentence": "Which platform does the 10:30 express train to London leave from?",
+        "nativeHint": {
+          "bn": "লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+          "hi": "लंदन के लिए 10:30 बजे की एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+          "es": "¿De qué plataforma sale el tren exprés de las 10:30 a Londres?",
+          "ar": "من أي رصيف يغادر القطار السريع المتجه إلى لندن في الساعة 10:30؟",
+          "fr": "De quel quai part le train express de 10h30 pour Londres?",
+          "de": "Von welchem Bahnsteig fährt der Expresszug um 10:30 Uhr nach London ab?"
+        }
+      },
+      {
+        "id": "tsb4",
+        "prompt": "Ask where Coach B is located on the platform.",
+        "scrambledChunks": [
+          "Where can I find",
+          "Coach B for standard reserved seating",
+          "on the platform?"
+        ],
+        "correctSentence": "Where can I find Coach B for standard reserved seating on the platform?",
+        "nativeHint": {
+          "bn": "প্ল্যাটফর্মে সাধারণ সংরক্ষিত আসনের জন্য কোচ বি কোথায় পাব?",
+          "hi": "मुझे प्लेटफॉर्म पर मानक आरक्षित सीटों के लिए कोच बी कहां मिल सकता है?",
+          "es": "¿Dónde puedo encontrar el vagón B para los asientos reservados estándar en el andén?",
+          "ar": "أين يمكنني العثور على العربة B للمقاعد المحجوزة العادية على الرصيف؟",
+          "fr": "Où puis-je trouver la voiture B pour les places réservées standard sur le quai?",
+          "de": "Wo finde ich Wagen B für die Standard-Sitzplatzreservierung auf dem Bahnsteig?"
+        }
+      },
+      {
+        "id": "tsb5",
+        "prompt": "Inquire about next train arrival time in Oxford.",
+        "scrambledChunks": [
+          "What time does the next train to Oxford",
+          "arrive at the destination?"
+        ],
+        "correctSentence": "What time does the next train to Oxford arrive at the destination?",
+        "nativeHint": {
+          "bn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় গন্তব্যে পৌঁছাবে?",
+          "hi": "ऑक्सफोर्ड के लिए अगली ट्रेन किस समय गंतव्य पर पहुंचती है?",
+          "es": "¿A qué hora llega a destino el próximo tren a Oxford?",
+          "ar": "في أي وقت يصل القطار التالي إلى أكسفورد إلى الوجهة؟",
+          "fr": "À quelle heure le prochain train pour Oxford arrive-t-il à destination?",
+          "de": "Wann kommt der nächste Zug nach Oxford am Zielort an?"
+        }
+      },
+      {
+        "id": "tsb6",
+        "prompt": "Ask why the 11:15 train has been delayed.",
+        "scrambledChunks": [
+          "Why has the 11:15 train to York",
+          "been delayed by forty minutes?"
+        ],
+        "correctSentence": "Why has the 11:15 train to York been delayed by forty minutes?",
+        "nativeHint": {
+          "bn": "ইয়র্কের ১১:১৫ মিনিটের ট্রেনটি কেন ৪০ মিনিট দেরি করছে?",
+          "hi": "यॉर्क के लिए 11:15 बजे की ट्रेन चालीस मिनट से क्यों विलंबित है?",
+          "es": "¿Por qué el tren de las 11:15 a York se ha retrasado cuarenta minutos?",
+          "ar": "لماذا تأخر قطار 11:15 المتجه إلى يورك لمدة أربعين دقيقة؟",
+          "fr": "Pourquoi le train de 11h15 pour York a-t-il été retardé de quarante minutes?",
+          "de": "Warum hat sich der Zug um 11:15 Uhr nach York um vierzig Minuten verspätet?"
+        }
+      },
+      {
+        "id": "tsb7",
+        "prompt": "Ask if you can board next train after connection cancellation.",
+        "scrambledChunks": [
+          "Since my connecting train was cancelled,",
+          "can I board the next service",
+          "with this ticket?"
+        ],
+        "correctSentence": "Since my connecting train was cancelled, can I board the next service with this ticket?",
+        "nativeHint": {
+          "bn": "যেহেতু সংযোগকারী ট্রেনটি বাতিল হয়েছে, আমি কি এই টিকিট দিয়ে পরবর্তী ট্রেনে উঠতে পারি?",
+          "hi": "चूंकि मेरी कनेक्टिंग ट्रेन रद्द कर दी गई थी, क्या मैं इस टिकट के साथ अगली सेवा में सवार हो सकता हूं?",
+          "es": "Como mi tren de conexión fue cancelado, ¿puedo subir al siguiente servicio con este billete?",
+          "ar": "بما أن قطاري المواصل تم إلغاؤه، هل يمكنني ركوب الخدمة التالية بهذه التذكرة؟",
+          "fr": "Comme mon train de correspondance a été annulé, puis-je monter dans le service suivant avec ce billet?",
+          "de": "Da mein Anschlusszug ausgefallen ist, kann ich mit dieser Fahrkarte den nächsten Zug nehmen?"
+        }
+      },
+      {
+        "id": "tsb8",
+        "prompt": "Request a window seat in a quiet coach.",
+        "scrambledChunks": [
+          "I would like a window seat",
+          "in a quiet coach,",
+          "please."
+        ],
+        "correctSentence": "I would like a window seat in a quiet coach, please.",
+        "nativeHint": {
+          "bn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+          "hi": "मुझे एक शांत कोच में खिड़की वाली सीट चाहिए, कृपया।",
+          "es": "Me gustaría un asiento de ventana en un vagón silencioso, por favor.",
+          "ar": "أود مقعداً بجوار النافذة في عربة هادئة، من فضلك.",
+          "fr": "Je voudrais un siège côté fenêtre dans une voiture silencieuse, s'il vous plaît.",
+          "de": "Ich hätte gerne einen Fensterplatz in einem Ruhebereich, bitte."
+        }
+      },
+      {
+        "id": "tsb9",
+        "prompt": "Inquire about luggage rack space for suitcases.",
+        "scrambledChunks": [
+          "Is there enough luggage rack space onboard",
+          "for two large suitcases?"
+        ],
+        "correctSentence": "Is there enough luggage rack space onboard for two large suitcases?",
+        "nativeHint": {
+          "bn": "ট্রেনের ভেতরে দুটি বড় স্যুটকেসের জন্য পর্যাপ্ত লাগেজ র‍্যাকের জায়গা আছে কি?",
+          "hi": "क्या बोर्ड पर दो बड़े सूटकेस के लिए पर्याप्त सामान रैक जगह है?",
+          "es": "¿Hay suficiente espacio en el portaequipajes a bordo para dos maletas grandes?",
+          "ar": "هل هناك مساحة كافية على رف أمتعة القطار لحقيبتين كبيرتين؟",
+          "fr": "Y a-t-il assez d'espace dans le porte-bagages à bord pour deux grandes valises?",
+          "de": "Gibt es an Bord genügend Platz in der Gepäckablage für zwei große Koffer?"
+        }
+      },
+      {
+        "id": "tsb10",
+        "prompt": "Report forgotten backpack on Platform 4.",
+        "scrambledChunks": [
+          "Hello. I left my backpack on Platform 4",
+          "about twenty minutes ago."
+        ],
+        "correctSentence": "Hello. I left my backpack on Platform 4 about twenty minutes ago.",
+        "nativeHint": {
+          "bn": "হ্যালো। আমি প্রায় বিশ মিনিট আগে ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+          "hi": "नमस्ते। मैंने लगभग बीस मिनट पहले प्लेटफॉर्म 4 पर अपना बैकपैक छोड़ दिया था।",
+          "es": "Hola. Olvidé mi mochila en la plataforma 4 hace unos veinte minutos.",
+          "ar": "مرحباً. لقد تركت حقيبة ظهري على الرصيف 4 منذ حوالي عشرين دقيقة.",
+          "fr": "Bonjour. J'ai laissé mon sac à dos sur le quai 4 il y a environ vingt minutes.",
+          "de": "Hallo. Ich habe meinen Rucksack vor etwa zwanzig Minuten auf Bahnsteig 4 vergessen."
+        }
+      },
+      {
+        "id": "tsb11",
+        "prompt": "Ask for full ticket refund after major cancellation.",
+        "scrambledChunks": [
+          "Can I get a full ticket refund",
+          "due to the major train cancellation?"
+        ],
+        "correctSentence": "Can I get a full ticket refund due to the major train cancellation?",
+        "nativeHint": {
+          "bn": "ট্রেন বাতিলের কারণে আমি কি টিকিটের পুরো অর্থ ফেরত পেতে পারি?",
+          "hi": "क्या प्रमुख ट्रेन रद्दीकरण के कारण मुझे पूरा टिकट रिफंड मिल सकता है?",
+          "es": "¿Puedo obtener un reembolso completo del billete debido a la cancelación principal del tren?",
+          "ar": "هل يمكنني الحصول على استرداد كامل لسعر التذكرة بسبب إلغاء القطار الرئيسي؟",
+          "fr": "Puis-je obtenir un remboursement complet du billet en raison de l'annulation majeure du train?",
+          "de": "Kann ich wegen des Zugausfalls eine vollständige Erstattung des Fahrpreises erhalten?"
+        }
+      },
+      {
+        "id": "tsb12",
+        "prompt": "Inquire if train stops at Cambridge or is non-stop.",
+        "scrambledChunks": [
+          "Does this train stop at Cambridge",
+          "or is it non-stop?"
+        ],
+        "correctSentence": "Does this train stop at Cambridge or is it non-stop?",
+        "nativeHint": {
+          "bn": "এই ট্রেনটি কি কেমব্রিজে থামে নাকি বিরতিহীন?",
+          "hi": "क्या यह ट्रेन कैम्ब्रिज में रुकती है या नॉन-स्टॉप है?",
+          "es": "¿Este tren para en Cambridge o es sin paradas?",
+          "ar": "هل يتوقف هذا القطار في كامبريدج أم أنه لا يتوقف حتى النهاية؟",
+          "fr": "Est-ce que ce train s'arrête à Cambridge ou est-il sans arrêt?",
+          "de": "Hält dieser Zug in Cambridge oder fährt er durch?"
+        }
+      },
+      {
+        "id": "tsb13",
+        "prompt": "Ask where automated ticket vending machine is.",
+        "scrambledChunks": [
+          "Excuse me, where is the ticket vending machine",
+          "located in the concourse?"
+        ],
+        "correctSentence": "Excuse me, where is the ticket vending machine located in the concourse?",
+        "nativeHint": {
+          "bn": "ক্ষমা করবেন, চত্বরে স্বয়ংক্রিয় টিকিট বিক্রয় মেশিনটি কোথায় অবস্থিত?",
+          "hi": "क्षमा करें, कॉनकोर्स में स्वचालित टिकट बिक्री की मशीन कहाँ स्थित है?",
+          "es": "Disculpe, ¿dónde se encuentra la máquina expendedora de billetes en el vestíbulo?",
+          "ar": "عذراً، أين تقع آلة بيع التذاكر الآلية في البهو الرئيسي؟",
+          "fr": "Excusez-moi, où se trouve le distributeur automatique de billets dans la salle des pas perdus?",
+          "de": "Entschuldigung, wo befindet sich der Fahrkartenautomat in der Bahnhofshalle?"
+        }
+      },
+      {
+        "id": "tsb14",
+        "prompt": "Ask staff for help scanning digital ticket at barrier.",
+        "scrambledChunks": [
+          "Could you help me scan my digital ticket",
+          "at the gate barrier?"
+        ],
+        "correctSentence": "Could you help me scan my digital ticket at the gate barrier?",
+        "nativeHint": {
+          "bn": "গেট ব্যারিয়ারে আমার ডিজিটাল টিকিট স্ক্যান করতে একটু সাহায্য করবেন?",
+          "hi": "क्या आप गेट बैरियर पर मेरा डिजिटल टिकट स्कैन करने में मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a escanear mi billete digital en el torno de acceso?",
+          "ar": "هل يمكنك مساعدتي في مسح تذكرتي الرقمية عند البوابة المغلقة؟",
+          "fr": "Pourriez-vous m'aider à scanner mon billet numérique au portillon d'accès?",
+          "de": "Könnten Sie mir helfen, mein digitales Ticket an der Sperre zu scannen?"
+        }
+      },
+      {
+        "id": "tsb15",
+        "prompt": "Ask written delay certificate for employer.",
+        "scrambledChunks": [
+          "Could you please print a written delay certificate",
+          "for my employer?"
+        ],
+        "correctSentence": "Could you please print a written delay certificate for my employer?",
+        "nativeHint": {
+          "bn": "আমার নিয়োগকর্তার জন্য কি একটি লিখিত বিলম্বের সার্টিফিকেট প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप कृपया मेरे नियोक्ता के लिए एक लिखित विलंब प्रमाणपत्र प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un certificado escrito de retraso para mi empleador, por favor?",
+          "ar": "هل يمكنك طباعة شهادة تأخير خطية لرب عملي من فضلك؟",
+          "fr": "Pourriez-vous imprimer une attestation de retard écrite pour mon employeur, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte eine schriftliche Verspätungsbescheinigung für meinen Arbeitgeber ausstellen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["ticket", "train", "late"],
+        "patternReference": "Could you please print a + [Document] + for + [Recipient]?"
+      },
+      {
+        "id": "tsb16",
+        "prompt": "Ask which coach has power outlets and Wi-Fi.",
+        "scrambledChunks": [
+          "Could you tell me which coach",
+          "has power outlets and free",
+          "onboard Wi-Fi?"
+        ],
+        "correctSentence": "Could you tell me which coach has power outlets and free onboard Wi-Fi?",
+        "nativeHint": {
+          "bn": "কোন কোচে পাওয়ার সকেট ও ফ্রি অনবোর্ড ওয়াই-ফাই আছে তা বলতে পারবেন?",
+          "hi": "क्या आप बता सकते हैं कि किस कोच में पावर आउटलेट और मुफ्त ऑनबोर्ड वाई-फाई है?",
+          "es": "¿Podría decirme qué vagón tiene tomas de corriente y Wi-Fi gratuito a bordo?",
+          "ar": "هل يمكنك إخباري أي عربة تحتوي على مقابس كهرباء وواي فاي مجاني على متن القطار؟",
+          "fr": "Pourriez-vous me dire quelle voiture a des prises de courant et le Wi-Fi gratuit à bord ?",
+          "de": "Könnten Sie mir sagen, welcher Wagen über Steckdosen und kostenloses WLAN an Bord verfügt?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["seat", "train", "ticket"],
+        "patternReference": "Could you tell me which + [Coach] + has + [Facility]?"
+      },
+      {
+        "id": "tsb17",
+        "prompt": "Inquire about onboard dining car amenities.",
+        "scrambledChunks": [
+          "Is there a dining car serving",
+          "hot coffee and breakfast meals",
+          "on this express train?"
+        ],
+        "correctSentence": "Is there a dining car serving hot coffee and breakfast meals on this express train?",
+        "nativeHint": {
+          "bn": "এই এক্সপ্রেস ট্রেনে কি গরম কফি ও সকালের নাস্তা পরিবেশনকারী কোনো ডাইনিং কার আছে?",
+          "hi": "क्या इस एक्सप्रेस ट्रेन में गर्म कॉफी और नाश्ता परोसने वाला कोई डाइनिंग कार है?",
+          "es": "¿Hay un coche comedor que sirva café caliente y desayunos en este tren expreso?",
+          "ar": "هل هناك عربة طعام تقدم القهوة الساخنة ووجبات الإفطار في هذا القطار السريع؟",
+          "fr": "Y a-t-il une voiture-restaurant servant du café chaud et des petits-déjeuners dans ce train express ?",
+          "de": "Gibt es in diesem Expresszug einen Speisewagen mit heißem Kaffee und Frühstück?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["food", "seat", "cart"],
+        "patternReference": "Is there a + [Facility] + on + [Train]?"
+      },
+      {
+        "id": "tsb18",
+        "prompt": "Ask help locating elevator for underground platform access.",
+        "scrambledChunks": [
+          "Could you please help me locate",
+          "the elevator to access the",
+          "underground platforms?"
+        ],
+        "correctSentence": "Could you please help me locate the elevator to access the underground platforms?",
+        "nativeHint": {
+          "bn": "পাতাল প্ল্যাটফর্মে যাওয়ার লিফটটি কোথায় তা খুঁজে পেতে সাহায্য করবেন কি?",
+          "hi": "क्या आप भूमिगत प्लेटफार्मों तक पहुँचने के लिए लिफ्ट खोजने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a encontrar el ascensor para acceder a los andenes subterráneos?",
+          "ar": "هل يمكنك مساعدتي في تحديد موقع المصعد للوصول إلى الأرصفة تحت الأرض؟",
+          "fr": "Pourriez-vous m'aider à localiser l'ascenseur pour accéder aux quais souterrains ?",
+          "de": "Könnten Sie mir bitte helfen, den Aufzug zu den Tiefbahnsteigen zu finden?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["stairs", "gate", "ticket"],
+        "patternReference": "Could you please help me locate + [Facility] + to access + [Location]?"
+      },
+      {
+        "id": "tsb19",
+        "prompt": "Upgrade standard train tickets to first class.",
+        "scrambledChunks": [
+          "We would like to upgrade",
+          "our standard tickets to first class",
+          "for extra comfort."
+        ],
+        "correctSentence": "We would like to upgrade our standard tickets to first class for extra comfort.",
+        "nativeHint": {
+          "bn": "আমরা অতিরিক্ত আরামের জন্য আমাদের সাধারণ টিকিটগুলো ফার্স্ট ক্লাসে আপগ্রেড করতে চাই।",
+          "hi": "हम अतिरिक्त आराम के लिए अपने मानक टिकटों को प्रथम श्रेणी में अपग्रेड करना चाहते हैं।",
+          "es": "Nos gustaría ascender nuestros billetes estándar a primera clase para mayor comodidad.",
+          "ar": "نود ترقية تذاكرنا العادية إلى الدرجة الأولى لمزيد من الراحة.",
+          "fr": "Nous aimerions surclasser nos billets standard en première classe pour plus de confort.",
+          "de": "Wir möchten unsere Standardtickets für mehr Komfort in die erste Klasse upgraden."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["buy", "seat", "coach"],
+        "patternReference": "We would like to upgrade + [Tickets] + to + [Class] + for + [Reason]"
+      },
+      {
+        "id": "tsb20",
+        "prompt": "Verify sleeper train seat reservation.",
+        "scrambledChunks": [
+          "Could you please verify if my",
+          "seat reservation is valid for the",
+          "overnight sleeper train?"
+        ],
+        "correctSentence": "Could you please verify if my seat reservation is valid for the overnight sleeper train?",
+        "nativeHint": {
+          "bn": "রাতের স্লিপার ট্রেনের জন্য আমার আসন সংরক্ষণটি বৈধ কিনা তা যাচাই করবেন কি?",
+          "hi": "क्या आप कृपया सत्यापित कर सकते हैं कि क्या मेरा सीट आरक्षण रात की स्लीपर ट्रेन के लिए वैध है?",
+          "es": "¿Podría verificar si mi reserva de asiento es válida para el tren nocturno con literas?",
+          "ar": "هل يمكنك التحقق مما إذا كان حجز مقعدي صالحاً لقطار النوم الليلي؟",
+          "fr": "Pourriez-vous vérifier si ma réservation de place est valide pour le train de nuit couchette ?",
+          "de": "Könnten Sie bitte überprüfen, ob meine Sitzplatzreservierung für den Nachtzug gültig ist?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["ticket", "bed", "check"],
+        "patternReference": "Could you please verify if + [Reservation] + is valid for + [Service]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "td1",
+        "contextTitle": "Buying Single vs Return Ticket at Counter",
+        "lines": [
+          {
+            "speaker": "Ticket Clerk",
+            "textEn": "Good morning! Welcome to Central Station. Where are you traveling today?",
+            "translations": {
+              "bn": "শুভ সকাল! সেন্ট্রাল স্টেশনে স্বাগতম। আপনি আজ কোথায় যাচ্ছেন?",
+              "hi": "शुभ प्रभात! सेंट्रल स्टेशन में आपका स्वागत है। आज आप कहाँ यात्रा कर रहे हैं?",
+              "es": "¡Buenos días! Bienvenido a la Estación Central. ¿A dónde viaja hoy?",
+              "ar": "صباح الخير! أهلاً بك في المحطة المركزية. إلى أين تسافر اليوم؟",
+              "fr": "Bonjour! Bienvenue à la gare centrale. Où voyagez-vous aujourd'hui?",
+              "de": "Guten Morgen! Willkommen im Hauptbahnhof. Wohin reisen Sie heute?"
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Hello! I'd like to buy a ticket to Manchester for this morning, please.",
+            "translations": {
+              "bn": "হ্যালো! আমি আজকের সকালের জন্য ম্যানচেস্টারের একটি টিকিট কিনতে চাই।",
+              "hi": "नमस्ते! मैं आज सुबह के लिए मैनचेस्टर का टिकट खरीदना चाहता हूं, कृपया।",
+              "es": "¡Hola! Me gustaría comprar un billete para Mánchester para esta mañana, por favor.",
+              "ar": "مرحباً! أود شراء تذكرة إلى مانشستر لصباح اليوم، من فضلك.",
+              "fr": "Bonjour! Je voudrais acheter un billet pour Manchester pour ce matin, s'il vous plaît.",
+              "de": "Hallo! Ich möchte bitte eine Fahrkarte nach Manchester für heute Morgen kaufen."
+            }
+          },
+          {
+            "speaker": "Ticket Clerk",
+            "textEn": "Would you prefer a one-way single ticket or an off-peak return ticket?",
+            "translations": {
+              "bn": "আপনি কি ওয়ান-ওয়ে সিঙ্গেল টিকিট নাকি অফ-পিক রিটার্ন টিকিট পছন্দ করবেন?",
+              "hi": "क्या आप एक तरफा सिंगल टिकट या ऑफ-पीक रिटर्न टिकट पसंद करेंगे?",
+              "es": "¿Prefiere un billete sencillo de solo ida o un billete de ida y vuelta fuera de hora punta?",
+              "ar": "هل تفضل تذكرة ذهاب فقط أم تذكرة عودة خارج أوقات الذروة؟",
+              "fr": "Préfériez-vous un billet simple ou un billet aller-retour heures creuses?",
+              "de": "Bevorzugen Sie eine einfache Fahrt oder eine Rückfahrkarte außerhalb der Stoßzeiten?"
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "A return ticket, please. Does it allow me to come back on Sunday afternoon?",
+            "translations": {
+              "bn": "একটি রিটার্ন টিকিট দিন। এটি কি আমাকে রবিবার বিকেলে ফিরে আসার অনুমতি দেবে?",
+              "hi": "एक रिटर्न टिकट, कृपया। क्या यह मुझे रविवार दोपहर को वापस आने की अनुमति देता है?",
+              "es": "Un billete de ida y vuelta, por favor. ¿Me permite volver el domingo por la tarde?",
+              "ar": "تذكرة عودة، من فضلك. هل تسمح لي بالعودة بعد ظهر يوم الأحد؟",
+              "fr": "Un billet aller-retour, s'il vous plaît. Me permet-il de revenir dimanche après-midi?",
+              "de": "Eine Rückfahrkarte, bitte. Erlaubt sie mir, am Sonntagnachmittag zurückzufahren?"
+            }
+          },
+          {
+            "speaker": "Ticket Clerk",
+            "textEn": "Yes! Off-peak returns are valid for any off-peak train within one month. That will be $38.00.",
+            "translations": {
+              "bn": "হ্যাঁ! অফ-পিক রিটার্ন টিকিট এক মাসের মধ্যে যেকোনো অফ-পিক ট্রেনের জন্য বৈধ। মোট ৩৮.০০ ডলার হবে।",
+              "hi": "हाँ! ऑफ-पीक रिटर्न टिकट एक महीने के भीतर किसी भी ऑफ-पीक ट्रेन के लिए मान्य हैं। वह $38.00 होगा।",
+              "es": "¡Sí! Los billetes de ida y vuelta fuera de hora punta son válidos durante un mes. Serán $38.00.",
+              "ar": "نعم! تذاكر العودة خارج أوقات الذروة صالحة لأي قطار لمدة شهر واحد. سيكون ذلك 38.00 دولاراً.",
+              "fr": "Oui! Les allers-retours heures creuses sont valables un mois. Cela fera 38,00 $.",
+              "de": "Ja! Rückfahrkarten für Nebenzeiten sind einen Monat lang gültig. Das macht 38,00 $."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td2",
+        "contextTitle": "Finding Platform & Reserved Coach Number",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Excuse me, which platform does the 10:30 express train to London leave from?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+              "hi": "क्षमा करें, लंदन के लिए 10:30 बजे की एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+              "es": "Disculpe, ¿de qué plataforma sale el tren exprés de las 10:30 a Londres?",
+              "ar": "عذراً، من أي رصيف يغادر القطار السريع المتجه إلى لندن في الساعة 10:30؟",
+              "fr": "Excusez-moi, de quel quai part le train express de 10h30 pour Londres?",
+              "de": "Entschuldigung, von welchem Bahnsteig fährt der Expresszug um 10:30 Uhr nach London ab?"
+            }
+          },
+          {
+            "speaker": "Station Staff",
+            "textEn": "It departs from Platform 3 at the far end of the concourse.",
+            "translations": {
+              "bn": "এটি চত্বরের শেষ মাথায় অবস্থিত ৩ নম্বর প্ল্যাটফর্ম থেকে ছাড়ে।",
+              "hi": "यह कॉनकोर्स के सुदूर छोर पर प्लेटफॉर्म 3 से प्रस्थान करती है।",
+              "es": "Sale de la plataforma 3 en el extremo del vestíbulo.",
+              "ar": "يغادر من الرصيف 3 في الطرف البعيد من البهو الرئيسي.",
+              "fr": "Il part du quai 3 au fond de la salle des pas perdus.",
+              "de": "Er fährt von Bahnsteig 3 am Ende der Bahnhofshalle ab."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "My ticket says Seat 42 in Coach B. Where should I stand on Platform 3?",
+            "translations": {
+              "bn": "আমার টিকিটে কোচ বি-এর ৪২ নম্বর সিট লেখা আছে। ৩ নম্বর প্ল্যাটফর্মে আমার কোথায় দাঁড়ানো উচিত?",
+              "hi": "मेरे टिकट पर कोच बी में सीट 42 लिखा है। मुझे प्लेटफॉर्म 3 पर कहां खड़ा होना चाहिए?",
+              "es": "Mi billete dice Asiento 42 en el vagón B. ¿Dónde debo ponerme en la plataforma 3?",
+              "ar": "تذكرتي تقول المقعد 42 في العربة B. أين يجب أن أقف على الرصيف 3؟",
+              "fr": "Mon billet indique le siège 42 dans la voiture B. Où dois-je me placer sur le quai 3?",
+              "de": "Auf meinem Ticket steht Sitz 42 in Wagen B. Wo soll ich auf Bahnsteig 3 warten?"
+            }
+          },
+          {
+            "speaker": "Station Staff",
+            "textEn": "Coach B stops near Zone Red near the front section of the platform.",
+            "translations": {
+              "bn": "কোচ বি প্ল্যাটফর্মের সামনের অংশের জোন রেড-এর কাছে থামে।",
+              "hi": "कोच बी प्लेटफॉर्म के आगे के हिस्से में ज़ोन रेड के पास रुकता है।",
+              "es": "El vagón B se detiene cerca de la Zona Roja en la parte delantera del andén.",
+              "ar": "تقف العربة B بالقرب من المنطقة الحمراء في الجزء الأمامي من الرصيف.",
+              "fr": "La voiture B s'arrête près de la zone rouge à l'avant du quai.",
+              "de": "Wagen B hält in der Nähe von Sektor Red im vorderen Bereich des Bahnsteigs."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td3",
+        "contextTitle": "Inquiring About a Delayed Train",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Excuse me, the departure board says the 11:15 train to York is delayed. How long will it be?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, ডিপার্চার বোর্ডে দেখাচ্ছে ইয়র্কের ১১:১৫ মিনিটের ট্রেনটি দেরিতে চলছে। কত দেরি হবে?",
+              "hi": "क्षमा करें, प्रस्थान बोर्ड कहता है कि 11:15 की ट्रेन विलंबित है। कितनी देर होगी?",
+              "es": "Disculpe, la pantalla de salidas dice que el tren de las 11:15 a York está retrasado. ¿Cuánto tardará?",
+              "ar": "عذراً، تشير لوحة المغادرة إلى تأخر قطار 11:15 المتجه إلى يورك. كم سيمتد التأخير؟",
+              "fr": "Excusez-moi, le panneau des départs indique que le train de 11h15 pour York est retardé. De combien?",
+              "de": "Entschuldigung, auf der Abfahrtstafel steht, dass der Zug um 11:15 Uhr nach York Verspätung hat. Wie lange dauert es?"
+            }
+          },
+          {
+            "speaker": "Station Staff",
+            "textEn": "There is a minor signal issue near Leeds. The train is delayed by approximately thirty-five minutes.",
+            "translations": {
+              "bn": "লিডসের কাছে একটি সামান্য সিগন্যাল সমস্যা হয়েছে। ট্রেনটি প্রায় ৩৫ মিনিট দেরিতে চলছে।",
+              "hi": "लीड्स के पास एक छोटी सिग्नल समस्या है। ट्रेन लगभग 35 मिनट विलंबित है।",
+              "es": "Hay un problema menor de señalización cerca de Leeds. El tren se ha retrasado unos treinta y cinco minutos.",
+              "ar": "هناك مشكلة بسيطة في الإشارات بالقرب من ليدز. تأخر القطار حوالي خمس وثلاثين دقيقة.",
+              "fr": "Il y a un problème de signalisation près de Leeds. Le train est retardé d'environ trente-cinq minutes.",
+              "de": "Es gibt ein kleines Signalproblem bei Leeds. Der Zug verspätet sich um etwa 35 Minuten."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Will I still make my connecting train to Newcastle at 1:00 PM?",
+            "translations": {
+              "bn": "আমি কি দুপুর ১:০০ টায় নিউক্যাসেলে আমার সংযোগকারী ট্রেনটি ধরতে পারব?",
+              "hi": "क्या मैं अभी भी दोपहर 1:00 बजे न्यूकैसल के लिए अपनी कनेक्टिंग ट्रेन पकड़ पाऊंगा?",
+              "es": "¿Todavía podré tomar mi tren de conexión a Newcastle a la 1:00 PM?",
+              "ar": "هل سألحق بقطار المواصلة المتجه إلى نيوكاسل في الساعة 1:00 ظهراً؟",
+              "fr": "Vais-je quand même avoir ma correspondance pour Newcastle à 13h00?",
+              "de": "Erreiche ich dann noch meinen Anschlusszug nach Newcastle um 13:00 Uhr?"
+            }
+          },
+          {
+            "speaker": "Station Staff",
+            "textEn": "It will be tight. If you miss it, your ticket will be valid on the 1:45 PM Newcastle service.",
+            "translations": {
+              "bn": "সময়টা খুব কম হবে। যদি মিস করেন, আপনার টিকিটটি ১:৪৫ মিনিটের নিউক্যাসেল ট্রেনে প্রযোজ্য হবে।",
+              "hi": "समय बहुत कम रहेगा। यदि आप चूक जाते हैं, तो आपका टिकट दोपहर 1:45 बजे की न्यूकैसल सेवा पर मान्य होगा।",
+              "es": "Estará justo. Si lo pierde, su billete será válido en el servicio de Newcastle de la 1:45 PM.",
+              "ar": "سيكون الوقت ضيقاً جداً. إذا فوّته، فستكون تذكرتك صالحة لقطار نيوكاسل في الساعة 1:45 ظهراً.",
+              "fr": "Ce sera juste. Si vous la ratez, votre billet sera valable sur le train de 13h45 pour Newcastle.",
+              "de": "Das wird knapp. Falls Sie ihn verpassen, gilt Ihr Ticket für den Zug um 13:45 Uhr nach Newcastle."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td4",
+        "contextTitle": "Changing Trains & Connection Time Window",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Is fifteen minutes of connection time enough to change trains at Birmingham New Street?",
+            "translations": {
+              "bn": "বার্মিংহাম নিউ স্ট্রিটে ট্রেন পরিবর্তন করার জন্য ১৫ মিনিটের সংযোগ সময় কি যথেষ্ট?",
+              "hi": "क्या बर्मिंघम न्यू स्ट्रीट पर ट्रेन बदलने के लिए 15 मिनट का कनेक्शन समय पर्याप्त है?",
+              "es": "¿Son suficientes quince minutos de tiempo de enlace para cambiar de tren en Birmingham New Street?",
+              "ar": "هل خمس عشرة دقيقة من وقت الانتقال كافية لتغيير القطار في برمنغهام نيو ستريت؟",
+              "fr": "Est-ce que quinze minutes de correspondance suffisent pour changer de train à Birmingham New Street?",
+              "de": "Reichen 15 Minuten Umsteigezeit aus, um am Bahnhof Birmingham New Street umzusteigen?"
+            }
+          },
+          {
+            "speaker": "Information Officer",
+            "textEn": "Yes, as long as your incoming train arrives on time. Both platforms are on the same upper concourse level.",
+            "translations": {
+              "bn": "হ্যাঁ, যতক্ষণ আপনার আগের ট্রেনটি সময়মত পৌঁছাবে। উভয় প্ল্যাটফর্মই একই উপরের চত্বরে অবস্থিত।",
+              "hi": "हाँ, जब तक आपकी आने वाली ट्रेन समय पर पहुँचती है। दोनों प्लेटफॉर्म एक ही ऊपरी कॉनकोर्स स्तर पर हैं।",
+              "es": "Sí, siempre que su tren de llegada llegue a tiempo. Ambos andenes están en el mismo nivel superior del vestíbulo.",
+              "ar": "نعم، طالما وصل قطارك القادم في الوقت المحدد. يقع كلا الرصيفين في نفس المستوى العلوي للبهو.",
+              "fr": "Oui, tant que votre train arrive à l'heure. Les deux quais sont au même niveau de la salle des pas perdus.",
+              "de": "Ja, solange Ihr ankommender Zug pünktlich ist. Beide Bahnsteige befinden sich auf derselben Ebene."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Do I need to scan my ticket again at the transit gates during the transfer?",
+            "translations": {
+              "bn": "ট্রান্সফারের সময় ট্রান্সিট গেটে আমার টিকিট কি আবার স্ক্যান করতে হবে?",
+              "hi": "क्या मुझे ट्रांसफर के दौरान ट्रांजिट गेट्स पर अपना टिकट फिर से स्कैन करने की आवश्यकता है?",
+              "es": "¿Necesito escanear mi billete nuevamente en las puertas de tránsito durante el transbordo?",
+              "ar": "هل أحتاج إلى مسح تذكرتي مرة أخرى عند بوابات الترانزيت أثناء التحويل؟",
+              "fr": "Dois-je scanner à nouveau mon billet aux portes de transit pendant la correspondance?",
+              "de": "Muss ich mein Ticket beim Umsteigen an den Durchgangssperren erneut scannen?"
+            }
+          },
+          {
+            "speaker": "Information Officer",
+            "textEn": "No, stay inside the ticket barriers and follow signs directly for Platform 8.",
+            "translations": {
+              "bn": "না, টিকিট ব্যারিয়ারের ভেতরে থাকুন এবং সরাসরি ৮ নম্বর প্ল্যাটফর্মের নির্দেশক চিহ্নগুলো অনুসরণ করুন।",
+              "hi": "नहीं, टिकट बाधाओं के भीतर रहें और सीधे प्लेटफॉर्म 8 के लिए संकेतों का पालन करें।",
+              "es": "No, permanezca dentro de los tornos de acceso y siga las señales directamente a la plataforma 8.",
+              "ar": "لا، ابق داخل بوابات التذاكر واتبع اللوحات الإرشادية مباشرة إلى الرصيف 8.",
+              "fr": "Non, restez à l'intérieur des portillons et suivez les panneaux directement vers le quai 8.",
+              "de": "Nein, bleiben Sie innerhalb der Sperren und folgen Sie den Schildern direkt zu Bahnsteig 8."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td5",
+        "contextTitle": "Seat Reservation & Quiet Coach Etiquette",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Excuse me, is this seat 24 reserved, or is it free for anyone to sit?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, ২৪ নম্বর আসনটি কি সংরক্ষিত, নাকি যে কেউ বসতে পারবে?",
+              "hi": "क्षमा करें, क्या यह सीट 24 आरक्षित है, या कोई भी बैठ सकता है?",
+              "es": "Disculpe, ¿está reservado este asiento 24 o está libre para sentarse?",
+              "ar": "عذراً، هل هذا المقعد 24 محجوز، أم أنه فارغ لجلوس أي شخص؟",
+              "fr": "Excusez-moi, ce siège 24 est-il réservé ou libre de s'y asseoir?",
+              "de": "Entschuldigung, ist dieser Platz 24 reserviert oder frei?"
+            }
+          },
+          {
+            "speaker": "Conductor",
+            "textEn": "Let me check the electronic seat display. This seat is free until Leeds station.",
+            "translations": {
+              "bn": "আমাকে ডিজিটাল সিট ডিসপ্লেটি দেখতে দিন। লিডস স্টেশন পর্যন্ত এই আসনটি খালি আছে।",
+              "hi": "मुझे इलेक्ट्रॉनिक सीट डिस्प्ले देखने दें। यह सीट लीड्स स्टेशन तक खाली है।",
+              "es": "Déjeme revisar la pantalla electrónica del asiento. Este asiento está libre hasta la estación de Leeds.",
+              "ar": "دعني أتحقق من الشاشة الإلكترونية للمقعد. هذا المقعد فارغ حتى محطة ليدز.",
+              "fr": "Laissez-moi vérifier l'affichage électronique. Ce siège est libre jusqu'à la gare de Leeds.",
+              "de": "Ich schaue auf die elektronische Anzeige. Dieser Platz ist bis zum Bahnhof Leeds frei."
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "Great! Also, is phone calling permitted inside this coach?",
+            "translations": {
+              "bn": "দুর্দান্ত! এছাড়া, এই কামরার ভেতরে ফোনে কথা বলা কি অনুমোদিত?",
+              "hi": "बढ़िया! इसके अलावा, क्या इस कोच के अंदर फोन पर बात करने की अनुमति है?",
+              "es": "¡Genial! Además, ¿se permiten las llamadas telefónicas dentro de este vagón?",
+              "ar": "رائع! أيضاً، هل يُسمح بالمكالمات الهاتفية داخل هذه العربة؟",
+              "fr": "Génial! De plus, les appels téléphoniques sont-ils autorisés dans cette voiture?",
+              "de": "Toll! Ist das Telefonieren in diesem Wagen erlaubt?"
+            }
+          },
+          {
+            "speaker": "Conductor",
+            "textEn": "This is a quiet coach, so please keep phone calls muted and use headphones for audio.",
+            "translations": {
+              "bn": "এটি একটি শান্ত কামরা (কোয়েট কোচ), তাই ফোনের কল মিউট রাখুন এবং অডিও শুনতে হেডফোন ব্যবহার করুন।",
+              "hi": "यह एक शांत कोच है, इसलिए कृपया फोन कॉल म्यूट रखें और ऑडियो के लिए हेडफ़ोन का उपयोग करें।",
+              "es": "Este es un vagón silencioso, así que mantenga las llamadas en silencio y use auriculares.",
+              "ar": "هذه عربة هادئة، لذا يرجى كتم المكالمات الهاتفية واستخدام السماعات للاستماع.",
+              "fr": "C'est une voiture silencieuse, veuillez donc couper les appels et utiliser des écouteurs.",
+              "de": "Dies ist ein Ruhebereich. Bitte stellen Sie Anrufe stumm und nutzen Sie Kopfhörer."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td6",
+        "contextTitle": "Handling a Missed Train & Ticket Exchange",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Hello. I missed my scheduled 9:00 AM train because my connecting bus was delayed.",
+            "translations": {
+              "bn": "হ্যালো। কানেক্টিং বাস দেরি করায় আমি সকাল ৯:০০ টার নির্ধারিত ট্রেনটি মিস করেছি।",
+              "hi": "नमस्ते। मेरी कनेक्टिंग बस में देरी होने के कारण मैं अपनी निर्धारित सुबह 9:00 बजे की ट्रेन से चूक गया।",
+              "es": "Hola. Perdí mi tren programado de las 9:00 AM porque mi autobús de conexión se retrasó.",
+              "ar": "مرحباً. لقد فوّت قطاري المقرر في الساعة 9:00 صباحاً بسبب تأخر حافلة المواصلة.",
+              "fr": "Bonjour. J'ai raté mon train de 9h00 parce que mon bus de correspondance a été retardé.",
+              "de": "Hallo. Ich habe meinen Zug um 9:00 Uhr verpasst, weil mein Anschlussbus Verspätung hatte."
+            }
+          },
+          {
+            "speaker": "Ticket Agent",
+            "textEn": "Do you hold an advance single ticket or a flexible anytime ticket?",
+            "translations": {
+              "bn": "আপনার কাছে কি অ্যাডভান্স সিঙ্গেল টিকিট নাকি যেকোনো সময়ে ভ্রমণের নমনীয় (ফ্লেক্সিবল) টিকিট আছে?",
+              "hi": "क्या आपके पास एडवांस सिंगल टिकट है या फ्लेक्सिबल एनीटाइम टिकट?",
+              "es": "¿Tiene un billete sencillo anticipado o un billete flexible para cualquier horario?",
+              "ar": "هل تحمل تذكرة فردية مسبقة أم تذكرة مرنة لأي وقت؟",
+              "fr": "Avez-vous un billet simple à l'avance ou un billet flexible à tout moment?",
+              "de": "Haben Sie ein Sparpreis-Ticket oder ein flexibles Flexpreis-Ticket?"
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "I have an advance ticket. Can I pay an admin fee to exchange it for the 10:15 AM train?",
+            "translations": {
+              "bn": "আমার কাছে একটি অ্যাডভান্স টিকিট আছে। ১০:১৫ এর ট্রেনের সাথে পরিবর্তনের জন্য কি কোনো সার্ভিস ফি দিয়ে পরিবর্তন করা যাবে?",
+              "hi": "मेरे पास एडवांस टिकट है। क्या मैं सुबह 10:15 बजे की ट्रेन के लिए एक्सचेंज शुल्क दे सकता हूं?",
+              "es": "Tengo un billete anticipado. ¿Puedo pagar una tarifa de gestión para cambiarlo por el tren de las 10:15 AM?",
+              "ar": "لدي تذكرة مسبقة. هل يمكنني دفع رسوم إدارية لاستبدالها بقطار 10:15 صباحاً؟",
+              "fr": "J'ai un billet à l'avance. Puis-je payer des frais para l'échanger contre le train de 10h15?",
+              "de": "Ich habe ein Sparpreis-Ticket. Kann ich gegen eine Gebühr auf den Zug um 10:15 Uhr umbuchen?"
+            }
+          },
+          {
+            "speaker": "Ticket Agent",
+            "textEn": "Yes! The exchange fee is $10.00 plus fare difference. Here is your new boarding ticket.",
+            "translations": {
+              "bn": "হ্যাঁ! পরিবর্তনের ফি ১০.০০ ডলারের সাথে ভাড়ার তারতম্য। এই নিন আপনার নতুন বোর্ডিং টিকিট।",
+              "hi": "हाँ! एक्सचेंज शुल्क $10.00 प्लस किराया अंतर है। यह आपका नया बोर्डिंग टिकट है।",
+              "es": "¡Sí! La tarifa de cambio es de $10.00 más la diferencia de tarifa. Aquí tiene su nuevo billete.",
+              "ar": "نعم! رسوم التغيير هي 10.00 دولارات بالإضافة إلى فارق التكلفة. إليك تذكرتك الجديدة.",
+              "fr": "Oui! Les frais d'échange sont de 10,00 $ plus la différence de tarif. Voici votre nouveau billet.",
+              "de": "Ja! Die Umbuchungsgebühr beträgt 10,00 $ plus Tarifdifferenz. Hier ist Ihr neues Ticket."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "td7",
+        "contextTitle": "Lost Luggage Report at Station Office",
+        "lines": [
+          {
+            "speaker": "Passenger",
+            "textEn": "Hello. I accidentally left my black laptop briefcase on Platform 4 twenty minutes ago.",
+            "translations": {
+              "bn": "হ্যালো। আমি প্রায় বিশ মিনিট আগে ৪ নম্বর প্ল্যাটফর্মে ভুলবশত আমার কালো ল্যাপটপের ব্যাগটি ফেলে রেখে এসেছি।",
+              "hi": "नमस्ते। मैंने गलती से बीस मिनट पहले प्लेटफॉर्म 4 पर अपना काला लैपटॉप ब्रीफकेस छोड़ दिया।",
+              "es": "Hola. Accidentalmente dejé mi maletín negro para portátil en el andén 4 hace veinte minutos.",
+              "ar": "مرحباً. لقد تركت حقيبة الكمبيوتر المحمول السوداء على الرصيف 4 منذ عشرين دقيقة عن طريق الخطأ.",
+              "fr": "Bonjour. J'ai laissé par erreur ma mallette noire pour ordinateur sur le quai 4 il y a vingt minutes.",
+              "de": "Hallo. Ich habe vor zwanzig Minuten versehentlich meine schwarze Laptoptasche auf Bahnsteig 4 vergessen."
+            }
+          },
+          {
+            "speaker": "Lost Property Clerk",
+            "textEn": "Platform staff handed in a black bag ten minutes ago. Could you describe the contents inside?",
+            "translations": {
+              "bn": "প্ল্যাটফর্মের কর্মী দশ মিনিট আগে একটি কালো ব্যাগ জমা দিয়েছেন। ভেতরে কী কী আছে একটু বর্ণনা করবেন?",
+              "hi": "प्लेटफॉर्म स्टाफ ने दस मिनट पहले एक काला बैग जमा कराया। क्या आप अंदर की सामग्री का वर्णन कर सकते हैं?",
+              "es": "El personal del andén entregó una bolsa negra hace diez minutos. ¿Podría describir el contenido?",
+              "ar": "سلّم موظفو الرصيف حقيبة سوداء منذ عشر دقائق. هل يمكنك وصف محتوياتها بالداخل؟",
+              "fr": "Le personnel du quai a déposé un sac noir il y a dix minutes. Pouvez-vous décrire le contenu?",
+              "de": "Bahnsteigmitarbeiter haben vor zehn Minuten eine schwarze Tasche abgegeben. Können Sie den Inhalt beschreiben?"
+            }
+          },
+          {
+            "speaker": "Passenger",
+            "textEn": "It contains a silver 15-inch laptop, my passport, and a dark blue notebook.",
+            "translations": {
+              "bn": "এতে একটি রূপালী ১৫-ইঞ্চি ল্যাপটপ, আমার পাসপোর্ট এবং একটি গাঢ় নীল রঙের নোটবুক রয়েছে।",
+              "hi": "इसमें एक सिल्वर 15-इंच का लैपटॉप, मेरा पासपोर्ट और एक गहरे नीले रंग की नोटबुक है।",
+              "es": "Contiene un portátil plateado de 15 pulgadas, mi pasaporte y un cuaderno azul oscuro.",
+              "ar": "تحتوي على كمبيوتر محمول فضي مقاس 15 بوصة، وجواز سفري، ودفتر ملاحظات أزرق داكن.",
+              "fr": "Il contient un ordinateur portable argenté de 15 pouces, mon passeport et un carnet bleu foncé.",
+              "de": "Es enthält einen silbernen 15-Zoll-Laptop, meinen Reisepass und ein dunkelblaues Notizbuch."
+            }
+          },
+          {
+            "speaker": "Lost Property Clerk",
+            "textEn": "That matches perfectly! Please present your photo ID and sign here to reclaim your bag.",
+            "translations": {
+              "bn": "একদম হুবহু মিলে গেছে! ব্যাগটি ফেরত নিতে দয়া করে আপনার ফটো আইডি দেখান এবং এখানে স্বাক্ষর করুন।",
+              "hi": "यह पूरी तरह से मेल खाता है! कृपया अपनी बैग वापस पाने के लिए अपनी फोटो आईडी प्रस्तुत करें और यहां हस्ताक्षर करें।",
+              "es": "¡Coincide perfectamente! Por favor presente su identificación con foto y firme aquí para reclamar su bolsa.",
+              "ar": "هذا متطابق تماماً! يرجى تقديم بطاقة هويتك الحكومية والتوقيع هنا لاستعادة حقيبتك.",
+              "fr": "Cela correspond parfaitement! Veuillez présenter votre pièce d'identité et signer ici pour récupérer votre sac.",
+              "de": "Das stimmt perfekt überein! Bitte zeigen Sie Ihren Ausweis und unterschreiben Sie hier zum Erhalt."
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "tls1",
+        "instruction": "Practice requesting a return train ticket at the window.",
+        "targetPhraseEn": "Good morning. I would like a return ticket to Manchester, please.",
+        "phoneticHint": "ɡʊd ˈmɔːr.nɪŋ aɪ wʊd laɪk ə rɪˈtɝːn ˈtɪk.ɪt tuː ˈmæn.tʃes.tɚ pliːz",
+        "translations": {
+          "bn": "শুভ সকাল। আমি ম্যানচেস্টারের একটি রিটার্ন টিকিট চাই।",
+          "hi": "शुभ प्रभात। मुझे मैनचेस्टर का एक रिटर्न टिकट चाहिए, कृपया।",
+          "es": "Buenos días. Me gustaría un billete de ida y vuelta a Mánchester, por favor.",
+          "ar": "صباح الخير. أود تذكرة عودة إلى مانشستر، من فضلك.",
+          "fr": "Bonjour. Je voudrais un billet aller-retour pour Manchester, s'il vous plaît.",
+          "de": "Guten Morgen. Ich hätte gerne eine Hin- und Rückfahrkarte nach Manchester, bitte."
+        }
+      },
+      {
+        "id": "tls2",
+        "instruction": "Practice asking if a train service is direct.",
+        "targetPhraseEn": "Is this a direct train to Edinburgh, or do I need to change trains?",
+        "phoneticHint": "ɪz ðɪs ə daɪˈrekt treɪn tuː ˈed.ɪn.bɚ.ə ɔːr duː aɪ niːd tuː tʃeɪndʒ treɪnz",
+        "translations": {
+          "bn": "এটি কি এডিনবার্গের সরাসরি ট্রেন, নাকি ট্রেন পরিবর্তন করতে হবে?",
+          "hi": "क्या यह एडিনबर्ग के लिए सीधी ट्रेन है, या मुझे ट्रेन बदलनी होगी?",
+          "es": "¿Es este un tren directo a Edimburgo o necesito cambiar de tren?",
+          "ar": "هل هذا قطار مباشر إلى أدنبرة، أم أنني بحاجة إلى تغيير القطار؟",
+          "fr": "Est-ce un train direct pour Édimbourg ou dois-je changer de train?",
+          "de": "Ist das ein direkter Zug nach Edinburgh oder muss ich umsteigen?"
+        }
+      },
+      {
+        "id": "tls3",
+        "instruction": "Practice asking for express train platform departure details.",
+        "targetPhraseEn": "Which platform does the 10:30 express train to London leave from?",
+        "phoneticHint": "wɪtʃ ˈplæt.fɔːrm dʌz ðə ten θɝː.t̬i ɪkˈspres treɪn tuː ˈlʌn.dən liːv frʌm",
+        "translations": {
+          "bn": "লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে?",
+          "hi": "लंदन के लिए 10:30 बजे की एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है?",
+          "es": "¿De qué plataforma sale el tren exprés de las 10:30 a Londres?",
+          "ar": "من أي رصيف يغادر القطار السريع المتجه إلى لندن في الساعة 10:30؟",
+          "fr": "De quel quai part le train express de 10h30 pour Londres?",
+          "de": "Von welchem Bahnsteig fährt der Expresszug um 10:30 Uhr nach London ab?"
+        }
+      },
+      {
+        "id": "tls4",
+        "instruction": "Practice asking coach location along the train track.",
+        "targetPhraseEn": "Where can I find Coach B for standard reserved seating?",
+        "phoneticHint": "wer kæn aɪ faɪnd koʊtʃ biː fɔːr ˈstæn.dɚd rɪˈzɝːvd ˈsiː.t̬ɪŋ",
+        "translations": {
+          "bn": "সাধারণ সংরক্ষিত আসনের জন্য কোচ বি কোথায় পাব?",
+          "hi": "मानक आरक्षित सीटों के लिए मुझे कोच बी कहां मिल सकता है?",
+          "es": "¿Dónde puedo encontrar el vagón B para los asientos reservados estándar?",
+          "ar": "أين يمكنني العثور على العربة B للمقاعد المحجوزة العادية؟",
+          "fr": "Où puis-je trouver la voiture B pour les places réservées standard?",
+          "de": "Wo finde ich Wagen B für die Standard-Sitzplatzreservierung?"
+        }
+      },
+      {
+        "id": "tls5",
+        "instruction": "Practice asking arrival timeframe for next train.",
+        "targetPhraseEn": "What time does the next train to Oxford arrive at destination?",
+        "phoneticHint": "wɑːt taɪm dʌz ðə nekst treɪn tuː ˈɑːks.fɚd əˈraɪv æt ˌdes.təˈneɪ.ʃən",
+        "translations": {
+          "bn": "অক্সফোর্ডের পরবর্তী ট্রেনটি কতটায় গন্তব্যে পৌঁছাবে?",
+          "hi": "ऑक्सफोर्ड के लिए अगली ट्रेन किस समय गंतव्य पर पहुंचती है?",
+          "es": "¿A qué hora llega a destino el próximo tren a Oxford?",
+          "ar": "في أي وقت يصل القطار التالي إلى أكسفورد إلى الوجهة؟",
+          "fr": "À quelle heure le prochain train pour Oxford arrive-t-il à destination?",
+          "de": "Wann kommt der nächste Zug nach Oxford am Zielort an?"
+        }
+      },
+      {
+        "id": "tls6",
+        "instruction": "Practice asking delay reason and wait duration.",
+        "targetPhraseEn": "Why has the 11:15 train to York been delayed by forty minutes?",
+        "phoneticHint": "waɪ hæz ðə ɪˈlev.ən fɪfˈtiːn treɪn tuː jɔːrk biːn dɪˈleɪd baɪ ˈfɔːr.t̬i ˈmɪn.ɪts",
+        "translations": {
+          "bn": "ইয়র্কের ১১:১৫ মিনিটের ট্রেনটি কেন ৪০ মিনিট দেরি করছে?",
+          "hi": "यॉर्क के लिए 11:15 बजे की ट्रेन चालीस मिनट से क्यों विलंबित है?",
+          "es": "¿Por qué el tren de las 11:15 a York se ha retrasado cuarenta minutos?",
+          "ar": "لماذا تأخر قطار 11:15 المتجه إلى يورك لمدة أربعين دقيقة؟",
+          "fr": "Pourquoi le train de 11h15 pour York a-t-il été retardé de quarante minutes?",
+          "de": "Warum hat sich der Zug um 11:15 Uhr nach York um vierzig Minuten verspätet?"
+        }
+      },
+      {
+        "id": "tls7",
+        "instruction": "Practice asking to board next service after train cancellation.",
+        "targetPhraseEn": "Since my connecting train was cancelled, can I board the next service?",
+        "phoneticHint": "sɪns maɪ kəˈnek.tɪŋ treɪn wɑːz ˈkæn.səld kæn aɪ bɔːrd ðə nekst ˈsɝː.vɪs",
+        "translations": {
+          "bn": "যেহেতু কানেক্টিং ট্রেনটি বাতিল হয়েছে, আমি কি পরবর্তী ট্রেনে উঠতে পারি?",
+          "hi": "चूंकि मेरी कनेक्टिंग ट्रेन रद्द कर दी गई थी, क्या मैं अगली सेवा में सवार हो सकता हूं?",
+          "es": "Como mi tren de conexión fue cancelado, ¿puedo subir al siguiente servicio?",
+          "ar": "بما أن قطاري المواصل تم إلغاؤه، هل يمكنني ركوب الخدمة التالية؟",
+          "fr": "Comme mon train de correspondance a été annulé, puis-je monter dans le service suivant?",
+          "de": "Da mein Anschlusszug ausgefallen ist, kann ich den nächsten Zug nehmen?"
+        }
+      },
+      {
+        "id": "tls8",
+        "instruction": "Practice requesting window seat in quiet coach.",
+        "targetPhraseEn": "I would like a window seat in a quiet coach, please.",
+        "phoneticHint": "aɪ wʊd laɪk ə ˈwɪn.doʊ siːt ɪn ə kwaɪət koʊtʃ pliːz",
+        "translations": {
+          "bn": "আমি একটি শান্ত কামরায় জানালার পাশের সিট চাই।",
+          "hi": "मुझे एक शांत कोच में खिड़की वाली सीट चाहिए, कृपया।",
+          "es": "Me gustaría un asiento de ventana en un vagón silencioso, por favor.",
+          "ar": "أود مقعداً بجوار النافذة في عربة هادئة، من فضلك.",
+          "fr": "Je voudrais un siège côté fenêtre dans une voiture silencieuse, s'il vous plaît.",
+          "de": "Ich hätte gerne einen Fensterplatz in einem Ruhebereich, bitte."
+        }
+      },
+      {
+        "id": "tls9",
+        "instruction": "Practice asking luggage rack space onboard.",
+        "targetPhraseEn": "Is there enough luggage rack space onboard for two large suitcases?",
+        "phoneticHint": "ɪz ðer iˈnʌf ˈlʌɡ.ɪdʒ ræk speɪs ˈɑːn.bɔːrd fɔːr tuː lɑːrdʒ ˈsuːt.keɪ.sɪz",
+        "translations": {
+          "bn": "ট্রেনের ভেতরে দুটি বড় স্যুটকেসের জন্য পর্যাপ্ত লাগেজ র‍্যাকের জায়গা আছে কি?",
+          "hi": "क्या बोर्ड पर दो बड़े सूटकेस के लिए पर्याप्त सामान रैक जगह है?",
+          "es": "¿Hay suficiente espacio en el portaequipajes a bordo para dos maletas grandes?",
+          "ar": "هل هناك مساحة كافية على رف أمتعة القطار لحقيبتين كبيرتين؟",
+          "fr": "Y a-t-il assez d'espace dans le porte-bagages à bord pour deux grandes valises?",
+          "de": "Gibt es an Bord genügend Platz in der Gepäckablage für zwei große Koffer?"
+        }
+      },
+      {
+        "id": "tls10",
+        "instruction": "Practice reporting lost backpack on platform.",
+        "targetPhraseEn": "Hello. I left my backpack on Platform 4 about twenty minutes ago.",
+        "phoneticHint": "həˈloʊ aɪ left maɪ ˈbæk.pæk ɑːn ˈplæt.fɔːrm fɔːr əˈbaʊt ˈtwen.ti ˈmɪn.ɪts əˈɡoʊ",
+        "translations": {
+          "bn": "হ্যালো। আমি প্রায় বিশ মিনিট আগে ৪ নম্বর প্ল্যাটফর্মে আমার ব্যাকপ্যাকটি ফেলে রেখে এসেছি।",
+          "hi": "नमस्ते। मैंने लगभग बीस मिनट पहले प्लेटफॉर्म 4 पर अपना बैकपैक छोड़ दिया था।",
+          "es": "Hola. Olvidé mi mochila en la plataforma 4 hace unos veinte minutos.",
+          "ar": "مرحباً. لقد تركت حقيبة ظهري على الرصيف 4 منذ حوالي عشرين دقيقة.",
+          "fr": "Bonjour. J'ai laissé mon sac à dos sur le quai 4 il y a environ vingt minutes.",
+          "de": "Hallo. Ich habe meinen Rucksack vor etwa zwanzig Minuten auf Bahnsteig 4 vergessen."
+        }
+      },
+      {
+        "id": "tls11",
+        "instruction": "Practice asking for full ticket refund due to cancellation.",
+        "targetPhraseEn": "Can I get a full ticket refund due to the major train cancellation?",
+        "phoneticHint": "kæn aɪ ɡet ə fʊl ˈtɪk.ɪt ˈriː.fʌnd duː tuː ðə ˈmeɪ.dʒɚ treɪn ˌkæn.səlˈeɪ.ʃən",
+        "translations": {
+          "bn": "ট্রেন বাতিলের কারণে আমি কি টিকিটের পুরো অর্থ ফেরত পেতে পারি?",
+          "hi": "क्या प्रमुख ट्रेन रद्दीकरण के कारण मुझे पूरा टिकट रिफंड मिल सकता है?",
+          "es": "¿Puedo obtener un reembolso completo del billete debido a la cancelación principal del tren?",
+          "ar": "هل يمكنني الحصول على استرداد كامل لسعر التذكرة بسبب إلغاء القطار الرئيسي؟",
+          "fr": "Puis-je obtenir un remboursement complet du billet en raison de l'annulation majeure du train?",
+          "de": "Kann ich wegen des Zugausfalls eine vollständige Erstattung des Fahrpreises erhalten?"
+        }
+      },
+      {
+        "id": "tls12",
+        "instruction": "Practice asking if train makes intermediate stops.",
+        "targetPhraseEn": "Does this train stop at Cambridge or is it non-stop?",
+        "phoneticHint": "dʌz ðɪs treɪn stɑːp æt ˈkeɪm.brɪdʒ ɔːr ɪz ɪt nɑːn stɑːp",
+        "translations": {
+          "bn": "এই ট্রেনটি কি কেমব্রিজে থামে নাকি বিরতিহীন?",
+          "hi": "क्या यह ट्रेन कैम्ब्रिज में रुकती है या नॉन-स्टॉप है?",
+          "es": "¿Este tren para en Cambridge o es sin paradas?",
+          "ar": "هل يتوقف هذا القطار في كامبريدج أم أنه لا يتوقف حتى النهاية؟",
+          "fr": "Est-ce que ce train s'arrête à Cambridge ou est-il sans arrêt?",
+          "de": "Hält dieser Zug in Cambridge oder fährt er durch?"
+        }
+      },
+      {
+        "id": "tls13",
+        "instruction": "Practice asking automated ticket vending machine location.",
+        "targetPhraseEn": "Excuse me, where is the ticket vending machine located?",
+        "phoneticHint": "ɪkˈskjuːz miː wer ɪz ðə ˈtɪk.ɪt ˈven.dɪŋ məˈʃiːn loʊˈkeɪ.t̬ɪd",
+        "translations": {
+          "bn": "ক্ষমা করবেন, স্বয়ংক্রিয় টিকিট বিক্রয় মেশিনটি কোথায় অবস্থিত?",
+          "hi": "क्षमा करें, स्वचालित टिकट बिक्री की मशीन कहाँ स्थित है?",
+          "es": "Disculpe, ¿dónde se encuentra la máquina expendedora de billetes?",
+          "ar": "عذراً، أين تقع آلة بيع التذاكر الآلية؟",
+          "fr": "Excusez-moi, où se trouve le distributeur automatique de billets?",
+          "de": "Entschuldigung, wo befindet sich der Fahrkartenautomat?"
+        }
+      },
+      {
+        "id": "tls14",
+        "instruction": "Practice asking staff for assistance scanning ticket at gate barrier.",
+        "targetPhraseEn": "Could you help me scan my digital ticket at the gate barrier?",
+        "phoneticHint": "kʊd juː help miː skæn maɪ ˈdɪdʒ.ə.t̬əl ˈtɪk.ɪt æt ðə ɡeɪt ˈbær.i.ɚ",
+        "translations": {
+          "bn": "গেট ব্যারিয়ারে আমার ডিজিটাল টিকিট স্ক্যান করতে একটু সাহায্য করবেন?",
+          "hi": "क्या आप गेट बैरियर पर मेरा डिजिटल टिकट स्कैन करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a escanear mi billete digital en el torno de acceso, por favor?",
+          "ar": "هل يمكنك مساعدتي في مسح تذكرتي الرقمية عند البوابة المغلقة؟",
+          "fr": "Pourriez-vous m'aider à scanner mon billet numérique au portillon d'accès?",
+          "de": "Könnten Sie mir bitte helfen, mein digitales Ticket an der Sperre zu scannen?"
+        }
+      },
+      {
+        "id": "tls15",
+        "instruction": "Practice asking for written delay certificate for employer.",
+        "targetPhraseEn": "Could you please print a written delay certificate for my employer?",
+        "phoneticHint": "kʊd juː pliːz prɪnt ə ˈrɪt.ən dɪˈleɪ sɚˈtɪf.ə.kət fɔːr maɪ ɪmˈplɔɪ.ɚ",
+        "translations": {
+          "bn": "আমার নিয়োগকর্তার জন্য কি একটি লিখিত বিলম্বের সার্টিফিকেট প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप कृपया मेरे नियोक्ता के लिए एक लिखित विलंब प्रमाणपत्र प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un certificado escrito de retraso para mi empleador, por favor?",
+          "ar": "هل يمكنك طباعة شهادة تأخير خطية لرب عملي من فضلك؟",
+          "fr": "Pourriez-vous imprimer une attestation de retard écrite pour mon employeur, s'il vous plaît?",
+          "de": "Könnten Sie mir bitte eine schriftliche Verspätungsbescheinigung für meinen Arbeitgeber ausstellen?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "tmcq1",
+        "prompt": "What is the polite way to ask to buy a return train ticket?",
+        "options": [
+          "Good morning. I'd like a return ticket to Manchester, please.",
+          "Give me ticket train now!",
+          "Where is paper box?",
+          "I want travel free."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I'd like a return ticket to [Destination], please' is standard polite phrasing."
+      },
+      {
+        "id": "tmcq2",
+        "prompt": "What does a 'direct train' mean?",
+        "options": [
+          "A train journey requiring no train changes between origin and destination",
+          "A train that travels backwards",
+          "A bus taking train passengers",
+          "A train with no seats"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Direct trains go straight to destination without passenger train transfers."
+      },
+      {
+        "id": "tmcq3",
+        "prompt": "Where do you board or exit a train at the station?",
+        "options": [
+          "On the platform",
+          "Inside the cafe kitchen",
+          "At the parking gate",
+          "On top of the roof"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Passengers board and alight from trains at designated platforms."
+      },
+      {
+        "id": "tmcq4",
+        "prompt": "What is a 'return ticket'?",
+        "options": [
+          "A ticket covering both the outward and return journey back",
+          "A ticket thrown in the trash",
+          "A receipt for train coffee",
+          "A ticket only for one direction"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Return tickets cover travel to a destination and back to starting point."
+      },
+      {
+        "id": "tmcq5",
+        "prompt": "What screen displays train departure times, platforms, and delay updates?",
+        "options": [
+          "Departure board",
+          "Ticket scanner",
+          "Bus timetable",
+          "Cinema poster"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Electronic departure boards list live platform and schedule details."
+      },
+      {
+        "id": "tmcq6",
+        "prompt": "What is a railway 'carriage' or 'coach'?",
+        "options": [
+          "An individual passenger car forming part of a train",
+          "A horse cart outside station",
+          "The station master's office",
+          "The engine motor"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Carriages (or coaches) are the passenger cars of a train."
+      },
+      {
+        "id": "tmcq7",
+        "prompt": "What does 'off-peak' travel refer to?",
+        "options": [
+          "Travel during less busy hours outside of morning and evening rush hours",
+          "Travel during peak morning rush hour",
+          "Travel on mountain tops",
+          "Night train sleeping berths"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Off-peak travel occurs outside busy rush hours, often at cheaper fares."
+      },
+      {
+        "id": "tmcq8",
+        "prompt": "What is a 'connecting train'?",
+        "options": [
+          "A secondary train taken after changing at a transfer station",
+          "The main engine train",
+          "A toy train set",
+          "A freight cargo train"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Connecting trains are taken after transferring at an intermediate station."
+      },
+      {
+        "id": "tmcq9",
+        "prompt": "What employee checks passenger tickets onboard the train?",
+        "options": [
+          "Conductor",
+          "Flight attendant",
+          "Taxi driver",
+          "Hotel receptionist"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The train conductor inspects tickets onboard during transit."
+      },
+      {
+        "id": "tmcq10",
+        "prompt": "Where can you temporarily store bags for a fee at a station?",
+        "options": [
+          "Left luggage office",
+          "Platform track",
+          "Ticket gate",
+          "Train engine"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Left luggage offices provide temporary baggage storage facilities."
+      },
+      {
+        "id": "tmcq11",
+        "prompt": "How do you ask which platform a train departs from?",
+        "options": [
+          "Which platform does the 10:30 train to London leave from?",
+          "Where train goes?",
+          "Track is where?",
+          "Why train move?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Ask 'Which platform does the [Time] train to [Destination] leave from?'."
+      },
+      {
+        "id": "tmcq12",
+        "prompt": "What is a 'delay certificate'?",
+        "options": [
+          "An official document proving train delay for work or school excuses",
+          "A birthday card",
+          "A train ticket receipt",
+          "A luggage tag"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Delay certificates prove late arrival caused by railway delays."
+      },
+      {
+        "id": "tmcq13",
+        "prompt": "What should you do if your connecting train is cancelled?",
+        "options": [
+          "Ask station staff if your ticket is valid for the next service",
+          "Walk home immediately",
+          "Throw away your ticket",
+          "Scream at fellow passengers"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Consult staff to revalidate your ticket on the next available train."
+      },
+      {
+        "id": "tmcq14",
+        "prompt": "What is an 'express train'?",
+        "options": [
+          "A fast train making few stops between major cities",
+          "A slow train stopping at every station",
+          "A freight delivery train",
+          "A steam train"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Express trains bypass small local stations to reduce total journey time."
+      },
+      {
+        "id": "tmcq15",
+        "prompt": "Where do lost items left on trains get taken?",
+        "options": [
+          "Lost and Found office",
+          "Ticket counter garbage",
+          "Conductor's home",
+          "Train roof"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Lost items are handed into the station's Lost and Found department."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "tfib1",
+        "sentenceWithBlank": "The train to London departs from ___ 3 in five minutes.",
+        "options": [
+          "platform",
+          "ticket",
+          "seat",
+          "flight"
+        ],
+        "correctAnswer": "platform",
+        "explanation": "Trains depart from designated 'platforms'."
+      },
+      {
+        "id": "tfib2",
+        "sentenceWithBlank": "I'd like to buy a ___ ticket to Manchester and back.",
+        "options": [
+          "return",
+          "bus",
+          "flight",
+          "blank"
+        ],
+        "correctAnswer": "return",
+        "explanation": "A 'return' ticket covers both outward and return legs."
+      },
+      {
+        "id": "tfib3",
+        "sentenceWithBlank": "Is this a ___ train to Edinburgh, or do I change?",
+        "options": [
+          "direct",
+          "slow",
+          "broken",
+          "late"
+        ],
+        "correctAnswer": "direct",
+        "explanation": "A 'direct' train requires no train transfers."
+      },
+      {
+        "id": "tfib4",
+        "sentenceWithBlank": "Check the departure ___ to confirm your track number.",
+        "options": [
+          "board",
+          "desk",
+          "seat",
+          "car"
+        ],
+        "correctAnswer": "board",
+        "explanation": "The 'departure board' displays train schedule details."
+      },
+      {
+        "id": "tfib5",
+        "sentenceWithBlank": "Our reserved seats are located in ___ B.",
+        "options": [
+          "Coach",
+          "Platform",
+          "Ticket",
+          "Track"
+        ],
+        "correctAnswer": "Coach",
+        "explanation": "A 'Coach' (or carriage) is a passenger car."
+      },
+      {
+        "id": "tfib6",
+        "sentenceWithBlank": "Severe weather caused a 30-minute ___ on the rail line.",
+        "options": [
+          "delay",
+          "ticket",
+          "seat",
+          "train"
+        ],
+        "correctAnswer": "delay",
+        "explanation": "A 'delay' is a late arrival or departure."
+      },
+      {
+        "id": "tfib7",
+        "sentenceWithBlank": "The train ___ checked our tickets shortly after departure.",
+        "options": [
+          "conductor",
+          "driver",
+          "pilot",
+          "clerk"
+        ],
+        "correctAnswer": "conductor",
+        "explanation": "The 'conductor' inspects onboard tickets."
+      },
+      {
+        "id": "tfib8",
+        "sentenceWithBlank": "Place heavy suitcases in the end-of-car luggage ___.",
+        "options": [
+          "rack",
+          "table",
+          "chair",
+          "gate"
+        ],
+        "correctAnswer": "rack",
+        "explanation": "A 'luggage rack' stores passenger bags."
+      },
+      {
+        "id": "tfib9",
+        "sentenceWithBlank": "Request a full ___ at the counter if your train is cancelled.",
+        "options": [
+          "refund",
+          "ticket",
+          "card",
+          "tax"
+        ],
+        "correctAnswer": "refund",
+        "explanation": "A 'refund' returns ticket payment money."
+      },
+      {
+        "id": "tfib10",
+        "sentenceWithBlank": "Allow 15 minutes for your ___ at Central Station.",
+        "options": [
+          "transfer",
+          "ticket",
+          "sleep",
+          "seat"
+        ],
+        "correctAnswer": "transfer",
+        "explanation": "A 'transfer' is changing between connecting trains."
+      },
+      {
+        "id": "tfib11",
+        "sentenceWithBlank": "Travel ___ to save up to 30 percent on rail fares.",
+        "options": [
+          "off-peak",
+          "first class",
+          "fast",
+          "late"
+        ],
+        "correctAnswer": "off-peak",
+        "explanation": "'Off-peak' travel offers discounted ticket prices."
+      },
+      {
+        "id": "tfib12",
+        "sentenceWithBlank": "Use the ticket vending ___ to bypass long counter queues.",
+        "options": [
+          "machine",
+          "desk",
+          "seat",
+          "window"
+        ],
+        "correctAnswer": "machine",
+        "explanation": "A 'ticket vending machine' offers automated ticketing."
+      },
+      {
+        "id": "tfib13",
+        "sentenceWithBlank": "I left my backpack on Platform 4. Is it at Lost and ___?",
+        "options": [
+          "Found",
+          "Seek",
+          "Search",
+          "Gone"
+        ],
+        "correctAnswer": "Found",
+        "explanation": "'Lost and Found' holds misplaced station items."
+      },
+      {
+        "id": "tfib14",
+        "sentenceWithBlank": "I would like a window seat in a ___ coach.",
+        "options": [
+          "quiet",
+          "loud",
+          "dark",
+          "fast"
+        ],
+        "correctAnswer": "quiet",
+        "explanation": "A 'quiet' coach restricts phone calls and loud noise."
+      },
+      {
+        "id": "tfib15",
+        "sentenceWithBlank": "Scan your ticket barcode at the gate ___ to enter.",
+        "options": [
+          "barrier",
+          "desk",
+          "rack",
+          "roof"
+        ],
+        "correctAnswer": "barrier",
+        "explanation": "Automated 'gate barriers' control platform entry."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "tas1",
+        "prompt": "Arrange the tokens to request a return ticket to Manchester:",
+        "scrambledTokens": [
+          "ticket",
+          "like",
+          "a",
+          "Manchester.",
+          "return",
+          "I'd",
+          "to",
+          "please"
+        ],
+        "correctSentence": "I'd like a return ticket to Manchester, please.",
+        "explanation": "Subject + verb + object noun phrase + polite ending."
+      },
+      {
+        "id": "tas2",
+        "prompt": "Arrange the tokens to ask if train is direct to Edinburgh:",
+        "scrambledTokens": [
+          "train",
+          "direct",
+          "Edinburgh?",
+          "Is",
+          "to",
+          "a",
+          "this"
+        ],
+        "correctSentence": "Is this a direct train to Edinburgh?",
+        "explanation": "Auxiliary verb + subject + noun phrase + destination."
+      },
+      {
+        "id": "tas3",
+        "prompt": "Arrange the tokens to ask platform departure number:",
+        "scrambledTokens": [
+          "platform",
+          "leave",
+          "Which",
+          "does",
+          "train",
+          "the",
+          "from?"
+        ],
+        "correctSentence": "Which platform does the train leave from?",
+        "explanation": "Question phrase + auxiliary + subject + verb + preposition."
+      },
+      {
+        "id": "tas4",
+        "prompt": "Arrange the tokens to ask coach location on platform:",
+        "scrambledTokens": [
+          "can",
+          "find",
+          "Coach B?",
+          "I",
+          "Where",
+          "the",
+          "on",
+          "platform"
+        ],
+        "correctSentence": "Where can I find Coach B on the platform?",
+        "explanation": "Question word + modal + subject + verb + object + location."
+      },
+      {
+        "id": "tas5",
+        "prompt": "Arrange the tokens to ask train arrival time:",
+        "scrambledTokens": [
+          "the",
+          "What",
+          "does",
+          "train",
+          "time",
+          "arrive?"
+        ],
+        "correctSentence": "What time does the train arrive?",
+        "explanation": "Question phrase + auxiliary + subject + verb."
+      },
+      {
+        "id": "tas6",
+        "prompt": "Arrange the tokens to ask train delay reason:",
+        "scrambledTokens": [
+          "been",
+          "delayed?",
+          "Why",
+          "train",
+          "has",
+          "the"
+        ],
+        "correctSentence": "Why has the train been delayed?",
+        "explanation": "Question word + auxiliary + subject + passive verb."
+      },
+      {
+        "id": "tas7",
+        "prompt": "Arrange the tokens to ask about missed connection alternative:",
+        "scrambledTokens": [
+          "board",
+          "next",
+          "Can",
+          "the",
+          "I",
+          "train?"
+        ],
+        "correctSentence": "Can I board the next train?",
+        "explanation": "Modal + subject + verb + object."
+      },
+      {
+        "id": "tas8",
+        "prompt": "Arrange the tokens to request window seat in quiet coach:",
+        "scrambledTokens": [
+          "seat",
+          "a",
+          "window",
+          "I'd",
+          "like",
+          "quiet",
+          "in",
+          "a",
+          "coach."
+        ],
+        "correctSentence": "I'd like a window seat in a quiet coach.",
+        "explanation": "Subject + verb + object + prepositional phrase."
+      },
+      {
+        "id": "tas9",
+        "prompt": "Arrange the tokens to ask about luggage rack space:",
+        "scrambledTokens": [
+          "luggage",
+          "Is",
+          "space",
+          "there",
+          "rack",
+          "available?"
+        ],
+        "correctSentence": "Is there luggage rack space available?",
+        "explanation": "Auxiliary + existential + subject phrase + adjective."
+      },
+      {
+        "id": "tas10",
+        "prompt": "Arrange the tokens to report lost item on platform:",
+        "scrambledTokens": [
+          "left",
+          "my",
+          "on",
+          "Platform 4.",
+          "I",
+          "backpack"
+        ],
+        "correctSentence": "I left my backpack on Platform 4.",
+        "explanation": "Subject + verb + object + location phrase."
+      },
+      {
+        "id": "tas11",
+        "prompt": "Arrange the tokens to ask ticket refund:",
+        "scrambledTokens": [
+          "get",
+          "Can",
+          "a",
+          "refund?",
+          "ticket",
+          "I"
+        ],
+        "correctSentence": "Can I get a ticket refund?",
+        "explanation": "Modal + subject + verb + object."
+      },
+      {
+        "id": "tas12",
+        "prompt": "Arrange the tokens to ask if train stops at station:",
+        "scrambledTokens": [
+          "stop",
+          "train",
+          "at",
+          "Cambridge?",
+          "Does",
+          "this"
+        ],
+        "correctSentence": "Does this train stop at Cambridge?",
+        "explanation": "Auxiliary + subject + verb + location."
+      },
+      {
+        "id": "tas13",
+        "prompt": "Arrange the tokens to ask ticket machine location:",
+        "scrambledTokens": [
+          "is",
+          "the",
+          "Where",
+          "machine?",
+          "vending",
+          "ticket"
+        ],
+        "correctSentence": "Where is the ticket vending machine?",
+        "explanation": "Question word + verb + subject phrase."
+      },
+      {
+        "id": "tas14",
+        "prompt": "Arrange the tokens to ask for gate barrier scanning help:",
+        "scrambledTokens": [
+          "scan",
+          "help",
+          "me",
+          "my",
+          "ticket?",
+          "Could",
+          "you"
+        ],
+        "correctSentence": "Could you help me scan my ticket?",
+        "explanation": "Modal + subject + verb + object + bare infinitive."
+      },
+      {
+        "id": "tas15",
+        "prompt": "Arrange the tokens to request printed delay certificate:",
+        "scrambledTokens": [
+          "print",
+          "you",
+          "a",
+          "delay",
+          "certificate?",
+          "Could"
+        ],
+        "correctSentence": "Could you print a delay certificate?",
+        "explanation": "Modal + subject + verb + object."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "trlr1",
+        "situationPrompt": "The ticket clerk asks: 'Where are you traveling today and do you want a single or return ticket?'",
+        "partnerStatement": "Where are you traveling today and do you want a single or return ticket?",
+        "responseOptions": [
+          "Good morning. I'd like a return ticket to Manchester, please.",
+          "I travel no ticket.",
+          "Give me bus seat.",
+          "No train today."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State destination and ticket type ('return ticket to [Destination]')."
+      },
+      {
+        "id": "trlr2",
+        "situationPrompt": "You want to confirm if the train goes straight to Edinburgh without changing.",
+        "partnerStatement": "Here is your ticket for the 10:15 departure.",
+        "responseOptions": [
+          "Is this a direct train to Edinburgh, or do I need to change trains?",
+          "Train goes straight fast?",
+          "I don't change bus.",
+          "Is train flying?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Is this a direct train to [Destination], or do I need to change trains?'."
+      },
+      {
+        "id": "trlr3",
+        "situationPrompt": "You need to know which platform your train leaves from.",
+        "partnerStatement": "Your express train to London departs in ten minutes.",
+        "responseOptions": [
+          "Which platform does the 10:30 express train to London leave from?",
+          "Where is track road?",
+          "Platform is zero?",
+          "I run to train."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Which platform does the [Time] train leave from?'."
+      },
+      {
+        "id": "trlr4",
+        "situationPrompt": "Your ticket shows reserved seating in Coach B.",
+        "partnerStatement": "Boarding for the express train begins shortly.",
+        "responseOptions": [
+          "Where can I find Coach B for standard reserved seating on the platform?",
+          "Coach B is where car?",
+          "I sit on floor.",
+          "Where is bus?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about reserved coach section placement."
+      },
+      {
+        "id": "trlr5",
+        "situationPrompt": "You want to check what time your train will arrive in Oxford.",
+        "partnerStatement": "The Oxford train departs on time at 2:00 PM.",
+        "responseOptions": [
+          "What time does the next train to Oxford arrive at the destination?",
+          "When train finish?",
+          "Arrival is zero?",
+          "Oxford is far?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'What time does the train arrive at the destination?'."
+      },
+      {
+        "id": "trlr6",
+        "situationPrompt": "The departure board shows a forty-minute delay for your train.",
+        "partnerStatement": "Attention passengers: The York train is delayed.",
+        "responseOptions": [
+          "Why has the 11:15 train to York been delayed by forty minutes?",
+          "Delay is bad!",
+          "Train move now!",
+          "Why late machine?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask staff politely about delay reasons and timeframe."
+      },
+      {
+        "id": "trlr7",
+        "situationPrompt": "Your connecting train was cancelled due to track maintenance.",
+        "partnerStatement": "The 1:00 PM connecting service to Newcastle is cancelled.",
+        "responseOptions": [
+          "Since my connecting train was cancelled, can I board the next service with this ticket?",
+          "I stay here forever.",
+          "Ticket is dead.",
+          "Give me taxi money."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask if your ticket is revalidated for the next service."
+      },
+      {
+        "id": "trlr8",
+        "situationPrompt": "You are buying a ticket and prefer quiet window seating.",
+        "partnerStatement": "Which seat preference would you like on your booking?",
+        "responseOptions": [
+          "I would like a window seat in a quiet coach, please.",
+          "Seat on roof.",
+          "Any loud seat.",
+          "No seat needed."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State seat preference clearly ('window seat in a quiet coach')."
+      },
+      {
+        "id": "trlr9",
+        "situationPrompt": "You are carrying two large suitcases onto the train.",
+        "partnerStatement": "Mind the gap while boarding with your heavy baggage.",
+        "responseOptions": [
+          "Is there enough luggage rack space onboard for two large suitcases?",
+          "Suitcase heavy help!",
+          "Rack is full?",
+          "I drop bag."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about onboard luggage rack storage."
+      },
+      {
+        "id": "trlr10",
+        "situationPrompt": "You forgot your backpack on the platform bench earlier.",
+        "partnerStatement": "Welcome to Lost and Found. How can I help?",
+        "responseOptions": [
+          "Hello. I left my backpack on Platform 4 about twenty minutes ago.",
+          "My bag gone bad.",
+          "Give me back bag.",
+          "I lost money."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Report misplaced item details and platform location clearly."
+      },
+      {
+        "id": "trlr11",
+        "situationPrompt": "Your train was completely cancelled and you want your money back.",
+        "partnerStatement": "We apologize, but all trains on this route are cancelled today.",
+        "responseOptions": [
+          "Can I get a full ticket refund due to the major train cancellation?",
+          "Money back now!",
+          "I keep ticket.",
+          "No refund."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely request a full ticket refund at the ticket window."
+      },
+      {
+        "id": "trlr12",
+        "situationPrompt": "You want to know if the train stops at Cambridge station.",
+        "partnerStatement": "This train operates on the East Coast line.",
+        "responseOptions": [
+          "Does this train stop at Cambridge or is it non-stop?",
+          "Stop Cambridge yes?",
+          "Train no stop?",
+          "Is Cambridge station?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Does this train stop at [Station] or is it non-stop?'."
+      },
+      {
+        "id": "trlr13",
+        "situationPrompt": "You prefer using an automated self-service ticket kiosk.",
+        "partnerStatement": "The ticket counter queue is currently thirty minutes long.",
+        "responseOptions": [
+          "Excuse me, where is the ticket vending machine located in the concourse?",
+          "Machine where ticket?",
+          "I buy no machine.",
+          "Queue too long."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask for directions to the automated ticket vending machine."
+      },
+      {
+        "id": "trlr14",
+        "situationPrompt": "Your mobile phone ticket QR code won't scan at the barrier.",
+        "partnerStatement": "Please step up to the ticket gate barrier.",
+        "responseOptions": [
+          "Could you help me scan my digital ticket at the gate barrier?",
+          "Gate broken no open!",
+          "I break barrier.",
+          "Phone dead."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask station staff for help scanning digital tickets."
+      },
+      {
+        "id": "trlr15",
+        "situationPrompt": "You need official proof of a major train delay for your work manager.",
+        "partnerStatement": "The train was delayed by forty-five minutes.",
+        "responseOptions": [
+          "Could you please print a written delay certificate for my employer?",
+          "Give me work paper.",
+          "Delay paper please.",
+          "Boss angry delay."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request an official written delay certificate for employment proof."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "tmc1",
+        "incorrectPhrase": "❌ I want go-back ticket Manchester.",
+        "naturalPhrase": "✅ I would like a return ticket to Manchester, please.",
+        "explanation": "The proper term for a two-way trip is a 'return ticket'."
+      },
+      {
+        "id": "tmc2",
+        "incorrectPhrase": "❌ Is train straight no change?",
+        "naturalPhrase": "✅ Is this a direct train, or do I need to change trains?",
+        "explanation": "Use 'direct train' to describe non-stop travel without transfers."
+      },
+      {
+        "id": "tmc3",
+        "incorrectPhrase": "❌ What track number train leave?",
+        "naturalPhrase": "✅ Which platform does the train leave from?",
+        "explanation": "In train stations, passenger boarding areas are called 'platforms'."
+      },
+      {
+        "id": "tmc4",
+        "incorrectPhrase": "❌ Where is train car B standing?",
+        "naturalPhrase": "✅ Where can I find Coach B on the platform?",
+        "explanation": "Individual train vehicles are referred to as 'coaches' or 'carriages'."
+      },
+      {
+        "id": "tmc5",
+        "incorrectPhrase": "❌ Train late how many clock?",
+        "naturalPhrase": "✅ How long is the train delay?",
+        "explanation": "Ask 'How long is the delay?'."
+      },
+      {
+        "id": "tmc6",
+        "incorrectPhrase": "❌ I lose train because bus late.",
+        "naturalPhrase": "✅ I missed my connecting train because the bus was delayed.",
+        "explanation": "Use 'missed my train' when arriving after departure."
+      },
+      {
+        "id": "tmc7",
+        "incorrectPhrase": "❌ Want sit near window silent car.",
+        "naturalPhrase": "✅ I would like a window seat in a quiet coach, please.",
+        "explanation": "Use 'window seat in a quiet coach'."
+      },
+      {
+        "id": "tmc8",
+        "incorrectPhrase": "❌ Have place for big bag inside?",
+        "naturalPhrase": "✅ Is there space on the luggage rack for large bags?",
+        "explanation": "Refer to the 'luggage rack' for baggage storage."
+      },
+      {
+        "id": "tmc9",
+        "incorrectPhrase": "❌ Give money back paper cancelled.",
+        "naturalPhrase": "✅ Can I get a ticket refund for this cancelled service?",
+        "explanation": "Use 'ticket refund' for cancelled train compensation."
+      },
+      {
+        "id": "tmc10",
+        "incorrectPhrase": "❌ Where automated paper ticket box?",
+        "naturalPhrase": "✅ Where is the ticket vending machine located?",
+        "explanation": "The proper term is 'ticket vending machine'."
+      },
+      {
+        "id": "tmc11",
+        "incorrectPhrase": "❌ How long time between change train?",
+        "naturalPhrase": "✅ How long is the connection time between trains?",
+        "explanation": "Use 'connection time' for transfer windows."
+      },
+      {
+        "id": "tmc12",
+        "incorrectPhrase": "❌ Where place to leave heavy bags 2 hours?",
+        "naturalPhrase": "✅ Where is the left luggage office located?",
+        "explanation": "Use 'left luggage office' for temporary baggage storage."
+      },
+      {
+        "id": "tmc13",
+        "incorrectPhrase": "❌ Train non-stop or stop middle stations?",
+        "naturalPhrase": "✅ Is this an express train or a local train?",
+        "explanation": "Use 'express train' (few stops) vs 'local train' (all stops)."
+      },
+      {
+        "id": "tmc14",
+        "incorrectPhrase": "❌ Gate no open phone picture.",
+        "naturalPhrase": "✅ Could you help me scan my digital ticket at the gate barrier?",
+        "explanation": "Use 'digital ticket at the gate barrier'."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Buying tickets: 'I would like a return ticket to Manchester, please'",
+        "Direct vs connecting: 'Is this a direct train, or do I need to change trains?'",
+        "Platform location: 'Which platform does the 10:30 express train leave from?'",
+        "Coach & seating: 'Where can I find Coach B for reserved seating on the platform?'",
+        "Handling delays: 'Why has the train been delayed and can I board the next service?'",
+        "Lost & Found: 'I left my backpack on Platform 4 about twenty minutes ago'"
+      ],
+      "essentialVocabularyRecap": [
+        "Platform",
+        "Ticket Office",
+        "Departure Board",
+        "One-way Ticket",
+        "Return Ticket",
+        "Direct Train",
+        "Connecting Train",
+        "Carriage / Coach",
+        "Seat Reservation",
+        "Timetable",
+        "Delay",
+        "Cancellation",
+        "Conductor",
+        "Track",
+        "Luggage Rack",
+        "Express Train",
+        "Local Train",
+        "Fare",
+        "Refund",
+        "Transfer",
+        "Ticket Vending Machine"
+      ],
+      "topExpressionsRecap": [
+        "Good morning. I'd like a return ticket to Manchester, please.",
+        "Is this a direct train to Edinburgh, or do I need to change trains?",
+        "Which platform does the 10:30 express train to London leave from?",
+        "Why has the train been delayed, and how long is the delay?",
+        "My connecting train was cancelled. What should I do now?",
+        "I would like a window seat in a quiet coach, please."
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Train Station Communication Final Mastery Test",
+      "description": "Demonstrate complete English fluency in purchasing train tickets, finding platforms and coaches, handling train delays or cancellations, and managing luggage or reservations.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_t1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are at the train station ticket window.",
+          "partnerStatement": "Ticket Clerk: 'Good morning. Where are you traveling today?'",
+          "prompt": "Politely ask to buy a return ticket to Manchester.",
+          "expectedAnswer": "Good morning. I would like a return ticket to Manchester, please.",
+          "acceptedVariants": [
+            "Good morning. I would like a return ticket to Manchester, please",
+            "I would like a return ticket to Manchester, please",
+            "I'd like a return ticket to Manchester, please"
+          ],
+          "requiredKeywords": [
+            "return ticket",
+            "Manchester"
+          ],
+          "explanation": "Say 'Good morning. I would like a return ticket to Manchester, please'.",
+          "nativeHint": {
+            "bn": "ম্যানচেস্টারের একটি রিটার্ন টিকিট কিনতে চান বলে জানান।",
+            "hi": "मैनचेस्टर का एक रिटर्न टिकट खरीदने के लिए विनम्रता से कहें।",
+            "es": "Diga educadamente que le gustaría comprar un billete de ida y vuelta a Mánchester.",
+            "ar": "قل بلطف أنك ترغب في شراء تذكرة عودة إلى مانشستر.",
+            "fr": "Dites poliment que vous aimeriez acheter un billet aller-retour pour Manchester.",
+            "de": "Sagen Sie höflich, dass Sie eine Hin- und Rückfahrkarte nach Manchester kaufen möchten."
+          }
+        },
+        {
+          "id": "fmt_t2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You want to know if you need to transfer trains.",
+          "partnerStatement": "Ticket Clerk: 'Here is your ticket to Edinburgh.'",
+          "prompt": "Ask if it is a direct train to Edinburgh or if you need to change trains.",
+          "expectedAnswer": "Is this a direct train to Edinburgh, or do I need to change trains?",
+          "acceptedVariants": [
+            "Is this a direct train to Edinburgh, or do I need to change trains",
+            "Is this a direct train to Edinburgh",
+            "Is it a direct train to Edinburgh, or do I need to change trains"
+          ],
+          "requiredKeywords": [
+            "direct train",
+            "Edinburgh",
+            "change trains"
+          ],
+          "explanation": "Ask 'Is this a direct train to Edinburgh, or do I need to change trains?'.",
+          "nativeHint": {
+            "bn": "এটি সরাসরি এডিনবার্গের ট্রেন নাকি ট্রেন পরিবর্তন করতে হবে তা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि क्या यह एडिनबर्ग के लिए सीधी ट्रेन है या आपको ट्रेन बदलनी होगी।",
+            "es": "Pregunte si es un tren directo a Edimburgo o si necesita cambiar de tren.",
+            "ar": "اسأل عما إذا كان قطاراً مباشراً إلى أدنبرة أم أنك بحاجة إلى تغيير القطارات.",
+            "fr": "Demandez s'il s'agit d'un train direct pour Édimbourg ou si vous devez changer de train.",
+            "de": "Fragen Sie, ob es ein direkter Zug nach Edinburgh ist oder ob Sie umsteigen müssen."
+          }
+        },
+        {
+          "id": "fmt_t3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are looking for your departure platform.",
+          "partnerStatement": "Station Staff: 'Can I help you find your platform?'",
+          "prompt": "Ask which platform the 10:30 express train to London leaves from.",
+          "expectedAnswer": "Which platform does the 10:30 express train to London leave from?",
+          "acceptedVariants": [
+            "Which platform does the 10:30 express train to London leave from",
+            "Which platform does the 10:30 train to London leave from",
+            "What platform does the 10:30 express train to London leave from"
+          ],
+          "requiredKeywords": [
+            "platform",
+            "10:30",
+            "London"
+          ],
+          "explanation": "Ask 'Which platform does the 10:30 express train to London leave from?'.",
+          "nativeHint": {
+            "bn": "লন্ডনের ১০:৩০ টার এক্সপ্রেস ট্রেনটি কোন প্ল্যাটফর্ম থেকে ছাড়বে জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि लंदन के लिए 10:30 बजे की एक्सप्रेस ट्रेन किस प्लेटफॉर्म से छूटती है।",
+            "es": "Pregunte de qué plataforma sale el tren exprés de las 10:30 a Londres.",
+            "ar": "اسأل من أي رصيف يغادر القطار السريع المتجه إلى لندن في الساعة 10:30.",
+            "fr": "Demandez de quel quai part le train express de 10h30 pour Londres.",
+            "de": "Fragen Sie, von welchem Bahnsteig der Expresszug um 10:30 Uhr nach London abfährt."
+          }
+        },
+        {
+          "id": "fmt_t4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "Your connecting train was cancelled.",
+          "partnerStatement": "Station Announcement: 'The 1:00 PM connecting train is cancelled.'",
+          "prompt": "Ask staff if you can board the next service with your current ticket.",
+          "expectedAnswer": "Since my connecting train was cancelled, can I board the next service with this ticket?",
+          "acceptedVariants": [
+            "Since my connecting train was cancelled, can I board the next service with this ticket",
+            "Since my connecting train was cancelled, can I board the next service",
+            "My connecting train was cancelled. Can I board the next service"
+          ],
+          "requiredKeywords": [
+            "connecting train",
+            "cancelled",
+            "board"
+          ],
+          "explanation": "Say 'Since my connecting train was cancelled, can I board the next service with this ticket?'.",
+          "nativeHint": {
+            "bn": "কানেক্টিং ট্রেনটি বাতিল হওয়ায় এই টিকিট দিয়ে পরবর্তী ট্রেনে উঠতে পারবেন কিনা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि क्या आप कनेक्टिंग ट्रेन रद्द होने के बाद इस टिकट से अगली सेवा में सवार हो सकते हैं।",
+            "es": "Pregunte si puede subir al siguiente servicio con su billete tras la cancelación.",
+            "ar": "اسأل عما إذا كان بإمكانك ركوب الخدمة التالية بهذه التذكرة بعد إلغاء قطار المواصلة.",
+            "fr": "Demandez si vous pouvez monter dans le service suivant avec ce billet suite à l'annulation.",
+            "de": "Fragen Sie, ob Sie nach dem Zugausfall mit dieser Fahrkarte den nächsten Zug nehmen können."
+          }
+        },
+        {
+          "id": "fmt_t5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is the raised structure beside tracks where passengers board trains?",
+          "options": [
+            "Platform",
+            "Ticket booth",
+            "Left luggage",
+            "Concourse desk"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Passengers board trains from designated platforms.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'direct train'?",
+          "options": [
+            "A train journey requiring no changes of train to destination",
+            "A train that goes backwards",
+            "A bus replacement service",
+            "A freight train"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Direct trains require zero passenger train transfers.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'return ticket' cover?",
+          "options": [
+            "Both outward journey to destination and return journey back",
+            "Only one-way travel",
+            "Free coffee onboard",
+            "Luggage fees only"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Return tickets cover two-way travel.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The train to London departs from ___ 3 in five minutes.",
+          "options": [
+            "platform",
+            "ticket",
+            "seat",
+            "flight"
+          ],
+          "correctAnswer": "platform",
+          "explanation": "Trains depart from platforms.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I'd like to buy a ___ ticket to Manchester and back.",
+          "options": [
+            "return",
+            "bus",
+            "flight",
+            "blank"
+          ],
+          "correctAnswer": "return",
+          "explanation": "A return ticket covers both outward and return trips.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Is this a ___ train to Edinburgh, or do I change?",
+          "options": [
+            "direct",
+            "slow",
+            "broken",
+            "late"
+          ],
+          "correctAnswer": "direct",
+          "explanation": "Direct trains require no transfers.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request a return ticket to Manchester:",
+          "scrambledTokens": [
+            "ticket",
+            "like",
+            "a",
+            "Manchester.",
+            "return",
+            "I'd",
+            "to",
+            "please"
+          ],
+          "correctSentence": "I'd like a return ticket to Manchester, please.",
+          "explanation": "Subject + verb + object noun phrase + polite ending.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask platform departure number:",
+          "scrambledTokens": [
+            "platform",
+            "leave",
+            "Which",
+            "does",
+            "train",
+            "the",
+            "from?"
+          ],
+          "correctSentence": "Which platform does the train leave from?",
+          "explanation": "Question phrase + auxiliary + subject + verb + preposition.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask coach location on platform:",
+          "scrambledTokens": [
+            "can",
+            "find",
+            "Coach B?",
+            "I",
+            "Where",
+            "the",
+            "on",
+            "platform"
+          ],
+          "correctSentence": "Where can I find Coach B on the platform?",
+          "explanation": "Question word + modal + subject + verb + object + location.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What employee checks tickets onboard the train?",
+          "options": [
+            "Conductor",
+            "Pilot",
+            "Driver",
+            "Hotel clerk"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "The train conductor inspects tickets during transit.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'off-peak' rail ticket?",
+          "options": [
+            "A discounted ticket valid during non-busy rush hour times",
+            "A ticket only for weekend night trains",
+            "A first-class seat ticket",
+            "A ticket for mountain trains"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Off-peak tickets are valid outside busy morning and evening peak hours.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Check the departure ___ to confirm your track number.",
+          "options": [
+            "board",
+            "desk",
+            "seat",
+            "car"
+          ],
+          "correctAnswer": "board",
+          "explanation": "Departure boards list train schedules.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Our reserved seats are located in ___ B.",
+          "options": [
+            "Coach",
+            "Platform",
+            "Ticket",
+            "Track"
+          ],
+          "correctAnswer": "Coach",
+          "explanation": "A Coach is a passenger train car.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask train delay reason:",
+          "scrambledTokens": [
+            "been",
+            "delayed?",
+            "Why",
+            "train",
+            "has",
+            "the"
+          ],
+          "correctSentence": "Why has the train been delayed?",
+          "explanation": "Question word + auxiliary + subject + passive verb.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request window seat in quiet coach:",
+          "scrambledTokens": [
+            "seat",
+            "a",
+            "window",
+            "I'd",
+            "like",
+            "quiet",
+            "in",
+            "a",
+            "coach."
+          ],
+          "correctSentence": "I'd like a window seat in a quiet coach.",
+          "explanation": "Subject + verb + object + prepositional phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Where can you leave luggage temporarily for a fee at a station?",
+          "options": [
+            "Left luggage office",
+            "On the train track",
+            "At ticket barriers",
+            "In conductor room"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Left luggage offices store bags temporarily.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'connecting train'?",
+          "options": [
+            "A secondary train taken after transferring at an interchange station",
+            "A direct express train",
+            "A train with no stops",
+            "A metro subway car"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Connecting trains are taken after transferring at a junction.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Severe weather caused a 30-minute ___ on the rail line.",
+          "options": [
+            "delay",
+            "ticket",
+            "seat",
+            "train"
+          ],
+          "correctAnswer": "delay",
+          "explanation": "A delay indicates late service.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Request a full ___ at the counter if your train is cancelled.",
+          "options": [
+            "refund",
+            "ticket",
+            "card",
+            "tax"
+          ],
+          "correctAnswer": "refund",
+          "explanation": "Refunds return ticket costs.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to report lost item on platform:",
+          "scrambledTokens": [
+            "left",
+            "my",
+            "on",
+            "Platform 4.",
+            "I",
+            "backpack"
+          ],
+          "correctSentence": "I left my backpack on Platform 4.",
+          "explanation": "Subject + verb + object + location phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask ticket machine location:",
+          "scrambledTokens": [
+            "is",
+            "the",
+            "Where",
+            "machine?",
+            "vending",
+            "ticket"
+          ],
+          "correctSentence": "Where is the ticket vending machine?",
+          "explanation": "Question word + verb + subject phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'express train'?",
+          "options": [
+            "A fast train making few stops between major stations",
+            "A train that stops at every small village",
+            "A freight cargo train",
+            "A slow tourist steam train"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Express trains run fast with minimal intermediate stops.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What document proves train delay for work or school excuses?",
+          "options": [
+            "Delay certificate",
+            "Luggage receipt",
+            "Platform pass",
+            "Seat reservation card"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Written delay certificates provide official proof of late arrival.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_t28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Scan your ticket barcode at the gate ___ to enter.",
+          "options": [
+            "barrier",
+            "desk",
+            "rack",
+            "roof"
+          ],
+          "correctAnswer": "barrier",
+          "explanation": "Gate barriers control platform access.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

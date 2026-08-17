@@ -1,0 +1,180 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Regular Plural Noun Rules (সাধারণ বহুবচনের নিয়মাবলী)",
+        "explanation": "অধিকাংশ Noun এর শেষে 's' যোগ করে বহুবচন করা হয় (cat -> cats, dog -> dogs)। Noun এর শেষে -s, -ss, -sh, -ch, -x থাকলে 'es' যোগ হয় (bus -> buses, watch -> watches)। Consonant + y থাকলে y উঠে 'ies' হয় (city -> cities)।",
+        "formula": "Rule 1: Noun + s  |  Rule 2: -s/-sh/-ch/-x + es  |  Rule 3: Consonant + y -> ies",
+        "examples": [
+          {
+            "textEn": "Cat -> Cats / Dog -> Dogs",
+            "translations": {
+              "bn": "বিড়াল -> বিড়ালগুলো / কুকুর -> কুকুরগুলো",
+              "hi": "बिल्ली -> बिल्लियाँ / कुत्ता -> कुत्ते",
+              "es": "Gato -> Gatos / Perro -> Perros"
+            },
+            "audioPhrase": "Cat Cats, Dog Dogs"
+          },
+          {
+            "textEn": "Bus -> Buses / Watch -> Watches",
+            "translations": {
+              "bn": "বাস -> বাসগুলো / ঘড়ি -> ঘড়িগুলো (-es যোগ)",
+              "hi": "बस -> बसें / घड़ी -> घड़ियाँ",
+              "es": "Autobús -> Autobuses / Reloj -> Relojes"
+            },
+            "audioPhrase": "Bus Buses, Watch Watches"
+          },
+          {
+            "textEn": "Baby -> Babies / City -> Cities",
+            "translations": {
+              "bn": "শিশু -> শিশুরা / শহর -> শহরগুলো (-ies যোগ)",
+              "hi": "बच्चा -> बच्चे / शहर -> अनेक शहर",
+              "es": "Bebé -> Bebés / Ciudad -> Ciudades"
+            },
+            "audioPhrase": "Baby Babies, City Cities"
+          }
+        ]
+      },
+      {
+        "title": "2. Irregular Plural Nouns (ব্যতিক্রমী বহুবচন)",
+        "explanation": "কিছু Noun বহুবচন হওয়ার সময় সাধারণ 's' বা 'es' এর নিয়ম মানে না। স্বরবর্ণের পরিবর্তন বা সম্পূর্ণ নতুন রূপ নেয়।",
+        "formula": "Irregular Plurals: Man->Men, Woman->Women, Foot->Feet, Tooth->Teeth, Child->Children, Mouse->Mice",
+        "examples": [
+          {
+            "textEn": "Man -> Men / Woman -> Women",
+            "translations": {
+              "bn": "পুরুষ -> পুরুষগণ / নারী -> নারীগণ",
+              "hi": "पुरुष -> पुरुष / महिला -> महिलाएं",
+              "es": "Hombre -> Hombres / Mujer -> Mujeres"
+            },
+            "audioPhrase": "Man Men, Woman Women"
+          },
+          {
+            "textEn": "Foot -> Feet / Tooth -> Teeth",
+            "translations": {
+              "bn": "পা -> দুপা / দাঁত -> দাঁতগুলো",
+              "hi": "पैर -> पैर / दाँत -> दाँत",
+              "es": "Pie -> Pies / Diente -> Dientes"
+            },
+            "audioPhrase": "Foot Feet, Tooth Teeth"
+          },
+          {
+            "textEn": "Child -> Children / Mouse -> Mice",
+            "translations": {
+              "bn": "শিশু -> শিশুরা / ইঁদুর -> ইঁদুরগুলো",
+              "hi": "बच्चा -> बच्चे / चूहा -> चूहे",
+              "es": "Niño -> Niños / Ratón -> Ratones"
+            },
+            "audioPhrase": "Child Children, Mouse Mice"
+          }
+        ]
+      },
+      {
+        "title": "3. Demonstratives: This, That, These, Those (নির্দেশক সর্বনাম)",
+        "explanation": "Demonstrative Pronoun কাছে বা দূরে থাকা বস্তু নির্দেশ করে: 'This' (কাছের ১টি), 'That' (দূরের ১টি), 'These' (কাছের একাধিক), 'Those' (দূরের একাধিক)।",
+        "formula": "Near: Singular = THIS, Plural = THESE  |  Far: Singular = THAT, Plural = THOSE",
+        "examples": [
+          {
+            "textEn": "This is a book (near, singular).",
+            "translations": {
+              "bn": "এটি একটি বই (কাছে, একবচন)।",
+              "hi": "यह एक किताब है (पास, एकवचन)।",
+              "es": "Este es un libro."
+            },
+            "audioPhrase": "This is a book."
+          },
+          {
+            "textEn": "That is a car (far, singular).",
+            "translations": {
+              "bn": "ওটি একটি গাড়ি (দূরে, একবচন)।",
+              "hi": "वह एक कार है (दूर, एकवचन)।",
+              "es": "Ese es un coche."
+            },
+            "audioPhrase": "That is a car."
+          },
+          {
+            "textEn": "These are my apples (near, plural).",
+            "translations": {
+              "bn": "এগুলো আমার আপেল (কাছে, বহুবচন)।",
+              "hi": "ये मेरे सेब हैं (पास, बहुवचन)।",
+              "es": "Estas son mis manzanas."
+            },
+            "audioPhrase": "These are my apples."
+          },
+          {
+            "textEn": "Those are stars in the sky (far, plural).",
+            "translations": {
+              "bn": "ওগুলো আকাশের তারা (দূরে, বহুবচন)।",
+              "hi": "वे आकाश में तारे हैं (दूर, बहुवचन)।",
+              "es": "Esas son estrellas en el cielo."
+            },
+            "audioPhrase": "Those are stars in the sky."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Cat Cats, Bus Buses, Baby Babies",
+      "Man Men, Woman Women, Foot Feet, Child Children",
+      "This is a book, That is a car, These are my apples, Those are stars"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct plural form of 'box':",
+      "options": ["boxs", "boxies", "boxes", "boxen"],
+      "correctOptionIndex": 2,
+      "explanation": "Nouns ending in -x add -es to form plural (boxes)."
+    },
+    {
+      "id": "q2",
+      "prompt": "What is the irregular plural form of 'man'?",
+      "options": ["men", "mans", "mens", "mannes"],
+      "correctOptionIndex": 0,
+      "explanation": "'Man' becomes 'men' in plural form."
+    },
+    {
+      "id": "q3",
+      "prompt": "Which demonstrative should be used for multiple objects close to you?",
+      "options": ["this", "that", "those", "these"],
+      "correctOptionIndex": 3,
+      "explanation": "'These' is used for plural objects that are nearby."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct demonstrative for a single object far away: '______ is a plane in the sky.'",
+      "options": ["This", "That", "These", "Those"],
+      "correctOptionIndex": 1,
+      "explanation": "'That' is used for a single singular object at a distance."
+    },
+    {
+      "id": "q5",
+      "prompt": "Choose the correct irregular plural for 'tooth':",
+      "options": ["tooths", "toothes", "teeth", "teeths"],
+      "correctOptionIndex": 2,
+      "explanation": "'Tooth' changes to 'teeth' in plural."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete the sentence: '______ are my friends standing over there across the road.'",
+      "options": ["Those", "These", "This", "That"],
+      "correctOptionIndex": 0,
+      "explanation": "'Those' is used for plural subjects far away (over there across the road)."
+    },
+    {
+      "id": "q7",
+      "prompt": "Select the correct plural form of 'city':",
+      "options": ["citys", "cityes", "cites", "cities"],
+      "correctOptionIndex": 3,
+      "explanation": "Consonant + y changes to -ies in plural form (cities)."
+    },
+    {
+      "id": "q8",
+      "prompt": "What is the irregular plural of 'foot'?",
+      "options": ["foots", "feet", "feets", "footen"],
+      "correctOptionIndex": 1,
+      "explanation": "'Foot' changes to 'feet' in plural."
+    }
+  ]
+}

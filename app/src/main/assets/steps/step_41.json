@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Negative Inversion with Auxiliary Verbs (না-বোধক শব্দে Verb-এর উল্টো অবস্থান)",
+        "explanation": "বাক্যের শুরুতে Hardly, Scarcely, Barely, Never, No sooner-এর মতো না-বোধক Adverb বসালে জোর দেওয়ার জন্য Auxiliary Verb (had/did/have) টি Subject-এর পূর্বে চলে আসে।",
+        "formula": "Never / Hardly / Scarcely + Auxiliary Verb (had/did/have) + Subject + Main Verb",
+        "examples": [
+          {
+            "textEn": "Hardly had I arrived at the station when the train departed.",
+            "translations": {
+              "bn": "আমি স্টেশনে পৌঁছাতে না পৌঁছাতেই ট্রেনটি ছেড়ে চলে গেল।",
+              "hi": "मैं स्टेशन पहुँचा ही था कि ट्रेन रवाना हो गई।",
+              "es": "Apenas hube llegado a la estación cuando el tren partió.",
+              "ar": "بمجرد وصولي إلى المحطة، غادر القطار.",
+              "fr": "À peine étais-je arrivé à la gare que le train est parti.",
+              "de": "Kaum war ich am Bahnhof angekommen, fuhr der Zug ab."
+            },
+            "audioPhrase": "Hardly had I arrived at the station when the train departed."
+          },
+          {
+            "textEn": "Never have I witnessed such an extraordinary performance.",
+            "translations": {
+              "bn": "আমি জীবনে কখনো এমন অসাধারণ পরিবেশনা দেখিনি।",
+              "hi": "मैंने कभी ऐसा असाधारण प्रदर्शन नहीं देखा है।",
+              "es": "Nunca he presenciado una actuación tan extraordinaria.",
+              "ar": "لم أشهد من قبل مثل هذا الأداء الاستثنائي.",
+              "fr": "Jamais je n'ai été témoin d'une prestation aussi extraordinaire.",
+              "de": "Niemals habe ich eine so außergewöhnliche Vorstellung gesehen."
+            },
+            "audioPhrase": "Never have I witnessed such an extraordinary performance."
+          },
+          {
+            "textEn": "No sooner had he opened the door than the lights went out.",
+            "translations": {
+              "bn": "সে দরজা খুলতে না খুলতেই বাতিগুলো নিভে গেল।",
+              "hi": "उसने दरवाजा खोला ही था कि बत्तियाँ बुझ गईं।",
+              "es": "No bien hubo abierto la puerta, las luces se apagaron.",
+              "ar": "ما إن فتح الباب حتى انطفأت الأنوار.",
+              "fr": "À peine avait-il ouvert la porte que les lumières s'éteignirent.",
+              "de": "Kaum hatte er die Tür geöffnet, gingen die Lichter aus."
+            },
+            "audioPhrase": "No sooner had he opened the door than the lights went out."
+          }
+        ]
+      },
+      {
+        "title": "2. Inversion with 'Not only... but also' (শুধু এটিই নয়... ওটিও)",
+        "explanation": "বাক্যের শুরুতে 'Not only' বসালে প্রথম ক্লজে Inversion হয় (Auxiliary Verb + Subject), কিন্তু দ্বিতীয় ক্লজে স্বাভাবিক বাক্য গঠন বজায় থাকে।",
+        "formula": "Not only + Auxiliary Verb + Subject + Verb, but (also) + Subject + Verb",
+        "examples": [
+          {
+            "textEn": "Not only did he pass the exam, but he also secured the top score.",
+            "translations": {
+              "bn": "সে কেবল পরীক্ষায় পাসই করেনি, বরং সর্বোচ্চ নম্বরও অর্জন করেছে।",
+              "hi": "उसने न केवल परीक्षा उत्तीर्ण की, बल्कि सर्वोच्च अंक भी प्राप्त किए।",
+              "es": "No solo aprobó el examen, sino que también obtuvo la puntuación más alta.",
+              "ar": "لم ينجح في الامتحان فحسب، بل حصل أيضًا على أعلى درجة.",
+              "fr": "Non seulement il a réussi l'examen, mais il a aussi obtenu la meilleure note.",
+              "de": "Er hat nicht nur die Prüfung bestanden, sondern auch die Höchstnote erzielt."
+            },
+            "audioPhrase": "Not only did he pass the exam, but he also secured the top score."
+          },
+          {
+            "textEn": "Not only is she a talented singer, but she also plays the violin beautifully.",
+            "translations": {
+              "bn": "সে কেবল একজন প্রতিভাবান গায়িকাই নয়, সে দারুণ বেহালাও বাজায়।",
+              "hi": "वह न केवल एक प्रतिभाशाली गायिका हैं, बल्कि सुंदर वायलिन भी बजाती हैं।",
+              "es": "No solo es una cantante talentosa, sino que también toca el violín hermosamente.",
+              "ar": "ليست مغنية موهوبة فحسب، بل تعزف على الكمان بشكل جميل أيضًا.",
+              "fr": "Non seulement elle est une chanteuse talentueuse, mais elle joue aussi du violon avec beauté.",
+              "de": "Sie ist nicht nur eine talentierte Sängerin, sondern spielt auch wunderschön Violine."
+            },
+            "audioPhrase": "Not only is she a talented singer, but she also plays the violin beautifully."
+          },
+          {
+            "textEn": "Not only have they built a new library, but they have also renovated the hall.",
+            "translations": {
+              "bn": "তারা কেবল নতুন লাইব্রেরিই তৈরি করেনি, বরং হলঘরটিও সংস্কার করেছে।",
+              "hi": "उन्होंने न केवल एक नया पुस्तकालय बनाया है, बल्कि हॉल का नवीनीकरण भी किया है।",
+              "es": "No solo han construido una nueva biblioteca, sino que también han renovado el salón.",
+              "ar": "لم يبنوا مكتبة جديدة فحسب، بل قاموا أيضًا بتجديد القاعة.",
+              "fr": "Non seulement ils ont construit une nouvelle bibliothèque, mais ils ont aussi rénové la salle.",
+              "de": "Sie haben nicht nur eine neue Bibliothek gebaut, sondern auch den Saal renoviert."
+            },
+            "audioPhrase": "Not only have they built a new library, but they have also renovated the hall."
+          }
+        ]
+      },
+      {
+        "title": "3. Inversion with 'Little' & 'Seldom' (গভীর অনুধাবন ও বিরল ঘটনা)",
+        "explanation": "'Little' (একদমই না/অজ্ঞাত) বা 'Seldom' (কদাচিৎ/কখনো সখনো) বাক্যের শুরুতে বসলে জোর প্রকাশ করার জন্য Simple Past বা Present-এ do/did দিয়ে Inversion গঠন করা হয়।",
+        "formula": "Little / Seldom + did/do/does + Subject + Base Verb",
+        "examples": [
+          {
+            "textEn": "Little did he know that his life was about to change forever.",
+            "translations": {
+              "bn": "সে ঘুণাক্ষরেও জানত না যে তার জীবন চিরতরে বদলে যেতে চলেছে।",
+              "hi": "उसे ज़रा भी अंदाज़ा नहीं था कि उसकी ज़िंदगी हमेशा के लिए बदलने वाली है।",
+              "es": "Poco sabía él que su vida estaba a punto de cambiar para siempre.",
+              "ar": "لم يكن يعلم أن حياته كانت على وشك التغير إلى الأبد.",
+              "fr": "Il ne se doutait pas que sa vie était sur le point de changer pour toujours.",
+              "de": "Wenig wusste er, dass sich sein Leben für immer verändern sollte."
+            },
+            "audioPhrase": "Little did he know that his life was about to change forever."
+          },
+          {
+            "textEn": "Seldom do we encounter such profound dedication in young athletes.",
+            "translations": {
+              "bn": "তরুণ অ্যাথলেটদের মাঝে এমন গভীর উৎসর্গ খুব কমই দেখা যায়।",
+              "hi": "हम युवा एथलीटों में ऐसा गहरा समर्पण कम ही देखते हैं।",
+              "es": "Rara vez encontramos una dedicación tan profunda en los atletas jóvenes.",
+              "ar": "نادراً ما نجد مثل هذا التفاني العميق لدى الرياضيين الشباب.",
+              "fr": "Rarement nous rencontrons un dévouement aussi profond chez les jeunes athlètes.",
+              "de": "Selten erleben wir eine so tiefe Hingabe bei jungen Athleten."
+            },
+            "audioPhrase": "Seldom do we encounter such profound dedication in young athletes."
+          },
+          {
+            "textEn": "Little did she suspect that her secret had been disclosed.",
+            "translations": {
+              "bn": "সে একেবারেই সন্দেহ করেনি যে তার গোপন তথ্যটি ফাঁস হয়ে গেছে।",
+              "hi": "उसे जरा भी संदेह नहीं था कि उसका रहस्य उजागर हो गया है।",
+              "es": "Poco sospechaba ella que su secreto había sido revelado.",
+              "ar": "لم تكن تشك في أن سرها قد تم الكشف عنه.",
+              "fr": "Elle ne se doutait pas que son secret avait été révélé.",
+              "de": "Sie ahnte nicht, dass ihr Geheimnis enthüllt worden war."
+            },
+            "audioPhrase": "Little did she suspect that her secret had been disclosed."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Hardly had I arrived station departed, Never have I witnessed performance",
+      "Not only did he pass exam score, Not only is she talented singer",
+      "Little did he know life change, Seldom do we encounter dedication"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What happens to sentence structure when a negative adverb (Never, Hardly) starts a sentence?",
+      "options": [
+        "The auxiliary verb is inverted before the subject",
+        "The subject comes first",
+        "The main verb turns into a gerund",
+        "The object is omitted"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Negative adverbs at the start of a sentence cause subject-auxiliary inversion."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'Hardly ______ arrived when the rain began.'",
+      "options": [
+        "we had",
+        "had we",
+        "were we",
+        "did we"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'Hardly had + Subject + V3... when' is the correct inverted pattern."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct inverted sentence using 'Not only':",
+      "options": [
+        "Not only she passed, but she won.",
+        "Not only she did pass, but won.",
+        "Not only did she pass, but she also won first prize.",
+        "Not only passed she, but won."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'Not only did she pass...' correctly inverts the auxiliary 'did' before subject 'she'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete: 'Little ______ that the news would surprise everyone.'",
+      "options": [
+        "he knew",
+        "knew he",
+        "he did know",
+        "did he know"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'Little did he know' is the correct inverted structure."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'Seldom ______ such a remarkable discovery.'",
+      "options": [
+        "do scientists make",
+        "scientists make",
+        "scientists do make",
+        "make scientists"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'Seldom do scientists make...' follows present simple inversion."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence using 'No sooner... than':",
+      "options": [
+        "No sooner I left than it rained.",
+        "No sooner had I left than it began to pour.",
+        "No sooner had left I than it rained.",
+        "No sooner did I left than it rained."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'No sooner had I left... than' is grammatically correct."
+    },
+    {
+      "id": "q7",
+      "prompt": "Why is inversion used in formal English speech and writing?",
+      "options": [
+        "To make sentences shorter",
+        "To convert sentences into questions",
+        "To add emphasis and dramatic effect",
+        "To avoid using tenses"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Inversion is primarily used to add dramatic emphasis and sophisticated tone."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correctly inverted sentence:",
+      "options": [
+        "Never I have seen such beauty.",
+        "Never I saw such beauty.",
+        "Never seen I such beauty.",
+        "Never have I seen such beauty in my life."
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'Never have I seen...' correctly positions 'have' before 'I'."
+    }
+  ]
+}

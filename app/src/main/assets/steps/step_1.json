@@ -1,0 +1,99 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. The 26 Alphabet Phonic Sounds (Phonics & Pronunciation)",
+        "explanation": "Mastering the phonic sounds of all 26 English letters is essential for correct pronunciation and natural speaking.",
+        "formula": "Letter -> Sound -> Word Example",
+        "examples": [
+          { "textEn": "A /æ/ - Apple", "textBn": "অ্যা - আপেল", "translations": { "bn": "অ্যা - আপেল", "hi": "ए - सेब", "es": "A /æ/ - Manzana", "ar": "أ - تفاحة", "fr": "A /æ/ - Pomme", "de": "A /æ/ - Apfel" }, "audioUrl": "Apple" },
+          { "textEn": "B /b/ - Ball", "textBn": "ব - বল", "translations": { "bn": "ব - বল", "hi": "ब - गेंद", "es": "B /b/ - Pelota", "ar": "ب - كرة", "fr": "B /b/ - Balle", "de": "B /b/ - Ball" }, "audioUrl": "Ball" },
+          { "textEn": "C /k/ - Cat", "textBn": "ক - ক্যাট", "translations": { "bn": "ক - ক্যাট", "hi": "क - बिल्ली", "es": "C /k/ - Gato", "ar": "ك - قطة", "fr": "C /k/ - Chat", "de": "C /k/ - Katze" }, "audioUrl": "Cat" },
+          { "textEn": "D /d/ - Dog", "textBn": "ড - ডগ", "translations": { "bn": "ড - ডগ", "hi": "ड - कुत्ता", "es": "D /d/ - Perro", "ar": "د - كلب", "fr": "D /d/ - Chien", "de": "D /d/ - Hund" }, "audioUrl": "Dog" },
+          { "textEn": "E /e/ - Elephant", "textBn": "এ - এলিফ্যান্ট", "translations": { "bn": "এ - এলিফ্যান্ট", "hi": "ए - हाथी", "es": "E /e/ - Elefante", "ar": "إ - فيل", "fr": "E /e/ - Éléphant", "de": "E /e/ - Elefant" }, "audioUrl": "Elephant" },
+          { "textEn": "F /f/ - Fish", "textBn": "ফ - ফিশ", "translations": { "bn": "ফ - ফিশ", "hi": "फ - मछली", "es": "F /f/ - Pez", "ar": "ف - سمكة", "fr": "F /f/ - Poisson", "de": "F /f/ - Fisch" }, "audioUrl": "Fish" },
+          { "textEn": "G /ɡ/ - Goat", "textBn": "গ - গোট", "translations": { "bn": "গ - গোট", "hi": "ग - बकरी", "es": "G /ɡ/ - Cabra", "ar": "غ - ماعز", "fr": "G /ɡ/ - Chèvre", "de": "G /ɡ/ - Ziege" }, "audioUrl": "Goat" },
+          { "textEn": "H /h/ - Hat", "textBn": "হ - হ্যাট", "translations": { "bn": "হ - হ্যাট", "hi": "ह - टोपी", "es": "H /h/ - Sombrero", "ar": "هـ - قبعة", "fr": "H /h/ - Chapeau", "de": "H /h/ - Hut" }, "audioUrl": "Hat" },
+          { "textEn": "I /ɪ/ - Igloo", "textBn": "ই - ইগলু", "translations": { "bn": "ই - ইগলু", "hi": "इ - इग्लू", "es": "I /ɪ/ - Iglú", "ar": "إ - كوخ جليدي", "fr": "I /ɪ/ - Igloo", "de": "I /ɪ/ - Iglu" }, "audioUrl": "Igloo" },
+          { "textEn": "J /dʒ/ - Jug", "textBn": "জ - জাগ", "translations": { "bn": "জ - জাগ", "hi": "ज - जग", "es": "J /dʒ/ - Jarra", "ar": "ج - إبريق", "fr": "J /dʒ/ - Cruche", "de": "J /dʒ/ - Krug" }, "audioUrl": "Jug" },
+          { "textEn": "K /k/ - Kite", "textBn": "ক - কাইট", "translations": { "bn": "ক - কাইট", "hi": "क - पतंग", "es": "K /k/ - Cometa", "ar": "ك - طائرة ورقية", "fr": "K /k/ - Cerf-volant", "de": "K /k/ - Drachen" }, "audioUrl": "Kite" },
+          { "textEn": "L /l/ - Lion", "textBn": "ল - লায়ন", "translations": { "bn": "ল - লায়ন", "hi": "ल - शेर", "es": "L /l/ - León", "ar": "ل - أسد", "fr": "L /l/ - Lion", "de": "L /l/ - Löwe" }, "audioUrl": "Lion" },
+          { "textEn": "M /m/ - Monkey", "textBn": "ম - মাংকি", "translations": { "bn": "ম - মাংকি", "hi": "म - बंदर", "es": "M /m/ - Mono", "ar": "م - قرد", "fr": "M /m/ - Singe", "de": "M /m/ - Affe" }, "audioUrl": "Monkey" },
+          { "textEn": "N /n/ - Nest", "textBn": "ন - নেস্ট", "translations": { "bn": "ন - নেস্ট", "hi": "न - घोंसला", "es": "N /n/ - Nido", "ar": "ن - عش", "fr": "N /n/ - Nid", "de": "N /n/ - Nest" }, "audioUrl": "Nest" },
+          { "textEn": "O /ɒ/ - Orange", "textBn": "অ - অরেঞ্জ", "translations": { "bn": "অ - অরেঞ্জ", "hi": "ओ - संतरा", "es": "O /ɒ/ - Naranja", "ar": "أ - برتقال", "fr": "O /ɒ/ - Orange", "de": "O /ɒ/ - Orange" }, "audioUrl": "Orange" },
+          { "textEn": "P /p/ - Pen", "textBn": "প - পেন", "translations": { "bn": "প - পেন", "hi": "प - कलम", "es": "P /p/ - Pluma", "ar": "ب - قلم", "fr": "P /p/ - Stylo", "de": "P /p/ - Stift" }, "audioUrl": "Pen" },
+          { "textEn": "Q /kw/ - Queen", "textBn": "কোয়া - কুইন", "translations": { "bn": "কোয়া - কুইন", "hi": "क - रानी", "es": "Q /kw/ - Reina", "ar": "ق - ملكة", "fr": "Q /kw/ - Reine", "de": "Q /kw/ - Königin" }, "audioUrl": "Queen" },
+          { "textEn": "R /r/ - Rabbit", "textBn": "র - র‍্যাবিট", "translations": { "bn": "র - র‍্যাবিট", "hi": "र - खरगोश", "es": "R /r/ - Conejo", "ar": "ر - أرنب", "fr": "R /r/ - Lapin", "de": "R /r/ - Hase" }, "audioUrl": "Rabbit" },
+          { "textEn": "S /s/ - Sun", "textBn": "স - সান", "translations": { "bn": "স - সান", "hi": "स - सूरज", "es": "S /s/ - Sol", "ar": "س - شمس", "fr": "S /s/ - Soleil", "de": "S /s/ - Sonne" }, "audioUrl": "Sun" },
+          { "textEn": "T /t/ - Tiger", "textBn": "ট - টাইগার", "translations": { "bn": "ট - টাইগার", "hi": "ट - बाघ", "es": "T /t/ - Tigre", "ar": "ت - نمر", "fr": "T /t/ - Tigre", "de": "T /t/ - Tiger" }, "audioUrl": "Tiger" },
+          { "textEn": "U /ʌ/ - Umbrella", "textBn": "আ - আমব্রেলা", "translations": { "bn": "আ - আমব্রেলা", "hi": "अ - छतरी", "es": "U /ʌ/ - Paraguas", "ar": "أ - مظلة", "fr": "U /ʌ/ - Parapluie", "de": "U /ʌ/ - Regenschirm" }, "audioUrl": "Umbrella" },
+          { "textEn": "V /v/ - Van", "textBn": "ভ - ভ্যান", "translations": { "bn": "ভ - ভ্যান", "hi": "व - वैन", "es": "V /v/ - Furgoneta", "ar": "ف - شاحنة", "fr": "V /v/ - Camionnette", "de": "V /v/ - Lieferwagen" }, "audioUrl": "Van" },
+          { "textEn": "W /w/ - Water", "textBn": "ওয়া - ওয়াটার", "translations": { "bn": "ওয়া - ওয়াটার", "hi": "व - पानी", "es": "W /w/ - Agua", "ar": "و - ماء", "fr": "W /w/ - Eau", "de": "W /w/ - Wasser" }, "audioUrl": "Water" },
+          { "textEn": "X /ks/ - Xylophone", "textBn": "ক্স - জাইলোফোন", "translations": { "bn": "ক্স - জাইলোফোন", "hi": "क्स - जाइलोफोन", "es": "X /ks/ - Xilófono", "ar": "كس - زيلوفون", "fr": "X /ks/ - Xylophone", "de": "X /ks/ - Xylophon" }, "audioUrl": "Xylophone" },
+          { "textEn": "Y /j/ - Yak", "textBn": "ইয় - ইয়াক", "translations": { "bn": "ইয় - ইয়াক", "hi": "य - याक", "es": "Y /j/ - Yac", "ar": "ي - ياك", "fr": "Y /j/ - Yack", "de": "Y /j/ - Yak" }, "audioUrl": "Yak" },
+          { "textEn": "Z /z/ - Zebra", "textBn": "জ - জেব্রা", "translations": { "bn": "জ - জেব্রা", "hi": "ज़ - ज़ेबरा", "es": "Z /z/ - Cebra", "ar": "ز - حمار وحشي", "fr": "Z /z/ - Zèbre", "de": "Z /z/ - Zebra" }, "audioUrl": "Zebra" }
+        ]
+      },
+      {
+        "title": "2. Vowels vs Consonants",
+        "explanation": "The English alphabet consists of 5 Vowels (A, E, I, O, U) and 21 Consonants. Vowels are mandatory for forming words.",
+        "formula": "Alphabet = 5 Vowels + 21 Consonants",
+        "examples": [
+          { "textEn": "Vowels: A, E, I, O, U", "textBn": "পাঁচটি স্বরবর্ণ", "translations": { "bn": "পাঁচটি স্বরবর্ণ", "hi": "पांच स्वर", "es": "Cinco vocales", "ar": "خمسة أحرف متحركة", "fr": "Cinq voyelles", "de": "Fünf Vokale" }, "audioUrl": "Vowels A E I O U" },
+          { "textEn": "Consonants: B, C, D, F, G, H, J, K, L, M, N, P, Q, R, S, T, V, W, X, Y, Z", "textBn": "একুশটি ব্যঞ্জনবর্ণ", "translations": { "bn": "একুশটি ব্যঞ্জনবর্ণ", "hi": "इक्कीस व्यंजन", "es": "Veintiún consonantes", "ar": "إحدى وعشرون حرفاً ساكناً", "fr": "Vingt et un consonnes", "de": "Einundzwanzig Konsonanten" }, "audioUrl": "Consonants" }
+        ]
+      },
+      {
+        "title": "3. Short Vowels vs Long Vowels",
+        "explanation": "Vowel sounds produce either short or long pronunciations based on word structure.",
+        "formula": "Short Vowels (Cat, Pen, Dog) vs Long Vowels (Cake, Feet, Home)",
+        "examples": [
+          { "textEn": "Short Vowel: Cat /æ/, Pen /e/, Dog /ɒ/", "textBn": "সংক্ষিপ্ত উচ্চারণ", "translations": { "bn": "সংক্ষিপ্ত উচ্চারণ", "hi": "संक्षिप्त उच्चारण", "es": "Pronunciación corta", "ar": "نطق قصير", "fr": "Prononciation courte", "de": "Kurze Aussprache" }, "audioUrl": "Cat, Pen, Dog" },
+          { "textEn": "Long Vowel: Cake /eɪ/, Feet /iː/, Home /oʊ/", "textBn": "দীর্ঘ উচ্চারণ", "translations": { "bn": "দীর্ঘ উচ্চারণ", "hi": "दीर्घ उच्चारण", "es": "Pronunciación larga", "ar": "نطق طويل", "fr": "Prononciation longue", "de": "Lange Aussprache" }, "audioUrl": "Cake, Feet, Home" }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "A B C D E F G",
+      "Vowels are A E I O U",
+      "Cat Pen Dog Cake Feet Home"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which letter sound does 'Apple' start with?",
+      "options": ["/b/", "/d/", "/æ/", "/k/"],
+      "correctOptionIndex": 2,
+      "explanation": "'Apple' starts with the letter A, which produces the phonic sound /æ/."
+    },
+    {
+      "id": "q2",
+      "prompt": "How many Vowel letters are in the English Alphabet?",
+      "options": ["5", "3", "7", "21"],
+      "correctOptionIndex": 0,
+      "explanation": "There are 5 vowel letters in English: A, E, I, O, and U."
+    },
+    {
+      "id": "q3",
+      "prompt": "Identify the Consonant letter among the following:",
+      "options": ["A", "E", "O", "B"],
+      "correctOptionIndex": 3,
+      "explanation": "'B' is a consonant letter, while A, E, O are vowels."
+    },
+    {
+      "id": "q4",
+      "prompt": "What is the short vowel sound in 'Cat'?",
+      "options": ["/eɪ/", "/æ/", "/iː/", "/uː/"],
+      "correctOptionIndex": 1,
+      "explanation": "The word 'Cat' contains the short vowel sound /æ/."
+    },
+    {
+      "id": "q5",
+      "prompt": "Select the word with a Long Vowel sound:",
+      "options": ["Cat", "Dog", "Cake", "Pen"],
+      "correctOptionIndex": 2,
+      "explanation": "'Cake' has the long vowel sound /eɪ/, whereas Cat, Dog, Pen use short vowels."
+    }
+  ]
+}

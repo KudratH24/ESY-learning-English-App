@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Verbs Followed by Gerunds (Verb + -ing)",
+        "explanation": "কিছু Verb-এর পর সবসময় Gerund (Verb-ing) বসে। যেমন: enjoy, avoid, mind, finish, practice, suggest, postpone, consider ইত্যাদি।",
+        "formula": "Verb + Gerund (-ing)  (enjoy reading, avoid making mistakes)",
+        "examples": [
+          {
+            "textEn": "She enjoys listening to classical music while studying.",
+            "translations": {
+              "bn": "পড়াশোনার সময় সে ক্ল্যাসিক্যাল গান শুনতে পছন্দ করে।",
+              "hi": "पढ़ते समय उन्हें शास्त्रीय संगीत सुनना पसंद है।",
+              "es": "A ella le gusta escuchar música clásica mientras estudia.",
+              "ar": "هي تستمتع بالاستماع إلى الموسيقى الكلاسيكية أثناء الدراسة.",
+              "fr": "Elle aime écouter de la musique classique en étudiant.",
+              "de": "Sie genießt es, während des Lernens klassische Musik zu hören."
+            },
+            "audioPhrase": "She enjoys listening to classical music while studying."
+          },
+          {
+            "textEn": "You should avoid making silly mistakes in the exam.",
+            "translations": {
+              "bn": "পরীক্ষায় বোকা বোকা ভুল করা তোমার এড়িয়ে চলা উচিত।",
+              "hi": "आपको परीक्षा में नादानी भरी गलतियाँ करने से बचना चाहिए।",
+              "es": "Debes evitar cometer tontos errores en el examen.",
+              "ar": "ينبغي عليك تجنب ارتكاب الأخطاء السخيفة في الامتحان.",
+              "fr": "Tu devrais éviter de faire des erreurs bêtes à l'examen.",
+              "de": "Du solltest vermeiden, in der Prüfung dumme Fehler zu machen."
+            },
+            "audioPhrase": "You should avoid making silly mistakes in the exam."
+          },
+          {
+            "textEn": "Would you mind closing the window, please?",
+            "translations": {
+              "bn": "দয়া করে জানালাটি বন্ধ করলে কি কিছু মনে করবেন?",
+              "hi": "क्या आप कृपया खिड़की बंद करने का कष्ट करेंगे?",
+              "es": "¿Te importaría cerrar la ventana, por favor?",
+              "ar": "هل تطلع إلى إغلاق النافذة، من فضلك؟",
+              "fr": "Cela vous dérangerait-il de fermer la fenêtre, s'il vous plaît?",
+              "de": "Würde es Ihnen etwas ausmachen, das Fenster zu schließen?"
+            },
+            "audioPhrase": "Would you mind closing the window, please?"
+          }
+        ]
+      },
+      {
+        "title": "2. Verbs Followed by Infinitives (Verb + to + V1)",
+        "explanation": "কিছু Verb-এর পর সবসময় Infinitive (to + Base Verb) বসে। যেমন: decide, hope, promise, plan, refuse, offer, agree ইত্যাদি।",
+        "formula": "Verb + Infinitive (to + V1)  (decide to go, promise to help)",
+        "examples": [
+          {
+            "textEn": "I decided to accept the job offer at the new firm.",
+            "translations": {
+              "bn": "আমি নতুন ফার্মের চাকরির অফারটি গ্রহণ করার সিদ্ধান্ত নিয়েছিলাম।",
+              "hi": "मैंने नई फर्म में नौकरी की पेशकश स्वीकार करने का फैसला किया।",
+              "es": "Decidí aceptar la oferta de trabajo en la nueva empresa.",
+              "ar": "قررت قبول عرض العمل في الشركة الجديدة.",
+              "fr": "J'ai décidé d'accepter l'offre d'emploi dans la nouvelle entreprise.",
+              "de": "Ich habe mich entschieden, das Stellenangebot in der neuen Firma anzunehmen."
+            },
+            "audioPhrase": "I decided to accept the job offer at the new firm."
+          },
+          {
+            "textEn": "We hope to visit Paris next summer.",
+            "translations": {
+              "bn": "আমরা আগামী গ্রীষ্মে প্যারিস ঘুরে দেখার আশা করি।",
+              "hi": "हम अगली गर्मियों में पेरिस जाने की उम्मीद करते हैं।",
+              "es": "Esperamos visitar París el próximo verano.",
+              "ar": "نأمل أن نذور باريس في الصيف المقبل.",
+              "fr": "Nous espérons visiter Paris l'été prochain.",
+              "de": "Wir hoffen, nächsten Sommer Paris zu besuchen."
+            },
+            "audioPhrase": "We hope to visit Paris next summer."
+          },
+          {
+            "textEn": "He promised to call me as soon as he landed.",
+            "translations": {
+              "bn": "পৌঁছানোর সাথে সাথে সে আমাকে কল করার প্রতিশ্রুতি দিয়েছিল।",
+              "hi": "उसने उतरते ही मुझे फोन करने का वादा किया।",
+              "es": "Prometió llamarme tan pronto como aterrizara.",
+              "ar": "وعد بالاتصال بي بمجرد هبوطه.",
+              "fr": "Il a promis de m'appeler dès qu'il atterrirait.",
+              "de": "Er versprach, mich anzurufen, sobald er gelandet war."
+            },
+            "audioPhrase": "He promised to call me as soon as he landed."
+          }
+        ]
+      },
+      {
+        "title": "3. Verbs with Meaning Changes (অর্থ পরিবর্তনকারী Verbs)",
+        "explanation": "কিছু Verb (যেমন stop, remember, forget, try) Gerund এবং Infinitive উভয়ের সাথেই বসতে পারে, তবে অর্থ সম্পূর্ণ বদলে যায়।",
+        "formula": "stop doing (কাজ পুরোপুরি বন্ধ করা) vs stop to do (অন্য কাজ করার জন্য থামা)",
+        "examples": [
+          {
+            "textEn": "He stopped smoking two years ago. (He quit smoking completely)",
+            "translations": {
+              "bn": "সে দুই বছর আগে ধুমপান ত্যাগ করেছে। (ধুমপান বন্ধ)",
+              "hi": "उसने दो साल पहले धूम्रपान छोड़ दिया।",
+              "es": "Él dejó de fumar hace dos años.",
+              "ar": "توقف عن التدخين منذ عامين.",
+              "fr": "Il a arrêté de fumer il y a deux ans.",
+              "de": "Er hat vor zwei Jahren mit dem Rauchen aufgehört."
+            },
+            "audioPhrase": "He stopped smoking two years ago."
+          },
+          {
+            "textEn": "He stopped to smoke a cigarette on his way home.",
+            "translations": {
+              "bn": "বাড়ি ফেরার পথে সে একটি সিগারেট খাওয়ার জন্য দাঁড়িয়েছিল। (সিগারেটের জন্য থামা)",
+              "hi": "वह घर जाते समय सिगरेट पीने के लिए रुका।",
+              "es": "Se detuvo a fumar un cigarrillo de camino a casa.",
+              "ar": "توقف ليدخن سيجارة في طريقه إلى المنزل.",
+              "fr": "Il s'est arrêté pour fumer une cigarette sur le chemin du retour.",
+              "de": "Er hielt an, um auf dem Heimweg eine Zigarette zu rauchen."
+            },
+            "audioPhrase": "He stopped to smoke a cigarette on his way home."
+          },
+          {
+            "textEn": "Please remember to lock the front door before leaving.",
+            "translations": {
+              "bn": "প্রস্থান করার আগে দয়া করে সামনের দরজা লক করার কথা মনে রাখবেন।",
+              "hi": "कृपया जाने से पहले मुख्य द्वार को लॉक करना याद रखें।",
+              "es": "Por favor recuerda cerrar la puerta principal antes de salir.",
+              "ar": "يرجى التذكر بقفل الباب الأمامي قبل المغادرة.",
+              "fr": "N'oubliez pas de verrouiller la porte d'entrée avant de partir.",
+              "de": "Bitte denken Sie daran, die Haustür vor dem Verlassen abzuschließen."
+            },
+            "audioPhrase": "Please remember to lock the front door before leaving."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Enjoys listening music, Avoid making silly mistakes",
+      "Decided to accept job, Hope to visit Paris",
+      "Stopped smoking two years ago, Remember to lock front door"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the key difference between a Gerund and an Infinitive?",
+      "options": ["Gerund uses 'will'; Infinitive uses 'did'", "Gerund is Verb-ing used as a noun; Infinitive is to + V1", "Gerund is Past Tense; Infinitive is Present Tense", "There is no difference"],
+      "correctOptionIndex": 1,
+      "explanation": "A Gerund is a verb ending in -ing acting as a noun; an Infinitive is 'to + base verb'."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'She enjoys ______ foreign languages.'",
+      "options": ["learning", "to learn", "learn", "learned"],
+      "correctOptionIndex": 0,
+      "explanation": "'enjoy' is followed by a Gerund ('learning')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct form after 'decide': 'We decided ______ our relatives in London.'",
+      "options": ["visiting", "visit", "to visit", "visited"],
+      "correctOptionIndex": 2,
+      "explanation": "'decide' is followed by an Infinitive ('to visit')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the sentence that means 'quitting the habit completely':",
+      "options": ["He stopped to smoke.", "He stop to smoking.", "He stopped for smoke.", "He stopped smoking two years ago."],
+      "correctOptionIndex": 3,
+      "explanation": "'stop + V-ing' means to permanently quit or cease an action."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'Would you mind ______ the guitar quietly?'",
+      "options": ["to play", "playing", "play", "played"],
+      "correctOptionIndex": 1,
+      "explanation": "'would you mind' takes a Gerund ('playing')."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence using an Infinitive:",
+      "options": ["I decided accepting job offer.", "I decided accept job offer.", "I decided to accept the job offer.", "I decided to accepting job offer."],
+      "correctOptionIndex": 2,
+      "explanation": "'decided to accept' is the correct infinitive construction."
+    },
+    {
+      "id": "q7",
+      "prompt": "Fill in the blank after preposition: 'He is interested in ______ a new house.'",
+      "options": ["buying", "to buy", "buy", "bought"],
+      "correctOptionIndex": 0,
+      "explanation": "Prepositions ('in') are always followed by a Gerund ('buying')."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence using 'enjoy':",
+      "options": ["She enjoys to listen to music.", "She enjoys listen to music.", "She enjoys listened to music.", "She enjoys listening to music in the evening."],
+      "correctOptionIndex": 3,
+      "explanation": "'enjoys listening' correctly uses a Gerund."
+    }
+  ]
+}

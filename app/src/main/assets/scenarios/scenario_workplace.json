@@ -1,0 +1,3633 @@
+{
+  "id": "scenario_workplace",
+  "title": "How to Speak English in the Workplace",
+  "subtitle": "Master professional workplace communication, participating in team meetings, presenting project updates, requesting deadlines, negotiating task workloads, and writing professional emails.",
+  "category": "Career & Professional",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 35,
+  "iconName": "work",
+  "imageResName": "img_workplace_scenario",
+  "sortOrder": 9,
+  "prerequisiteScenarioId": "scenario_postoffice",
+  "content": {
+    "situationIntro": {
+      "title": "Workplace Communication & Team Collaboration",
+      "location": "Corporate Office / Virtual Meeting Room",
+      "description": "Communicating effectively in an English-speaking workplace requires mastered skills in expressing opinions professionally during meetings, proposing project timelines, asking for constructive feedback, negotiating workload priorities with colleagues, reporting project statuses, and drafting polite email communications.",
+      "communicationGoals": [
+        "Participate actively in team meetings and share ideas constructively",
+        "Deliver clear project status updates and progress reports to managers",
+        "Negotiate realistic project deadlines and workload priorities with supervisors",
+        "Ask for clarification or guidance on complex workplace assignments",
+        "Propose collaborative solutions during workplace strategy discussions",
+        "Politely express agreement, disagreement, or alternative viewpoints with team members",
+        "Write concise, polite workplace emails and professional follow-up messages"
+      ],
+      "culturalTips": [
+        "In professional meetings, start with brief positive remarks before offering constructive criticism or alternative suggestions.",
+        "When requesting deadline extensions, always explain the reasoning clearly and provide a revised achievable target date.",
+        "Use polite hedging phrases like 'I suggest', 'What if we', or 'From my perspective' to keep team discussions collaborative.",
+        "Always confirm agreed action items and responsibilities in writing after verbal workplace meetings."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Participating in Meetings & Sharing Ideas",
+        "exampleSentences": [
+          {
+            "textEn": "I would like to share a brief suggestion regarding our Q3 marketing strategy.",
+            "textBn": "আমি আমাদের তৃতীয় প্রান্তিকের বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+            "translations": {
+              "bn": "আমি আমাদের তৃতীয় প্রান্তিকের বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+              "hi": "मैं हमारी Q3 विपणन रणनीति के संबंध में एक संक्षिप्त सुझाव साझा करना चाहूंगा।",
+              "es": "Me gustaría compartir una breve sugerencia con respecto a nuestra estrategia de marketing del tercer trimestre.",
+              "ar": "أود مشاركة اقتراح قصير بشأن استراتيجيتنا التسويقية للربع الثالث.",
+              "fr": "Je voudrais partager une brève suggestion concernant notre stratégie marketing du 3e trimestre.",
+              "de": "Ich möchte eine kurze Anregung zu unserer Marketingstrategie für das 3. Quartal geben."
+            }
+          },
+          {
+            "textEn": "From my perspective, focusing on customer retention will yield better results.",
+            "textBn": "আমার দৃষ্টিভঙ্গি থেকে, গ্রাহক ধরে রাখার ওপর মনোযোগ দিলে আরও ভালো ফল পাওয়া যাবে।",
+            "translations": {
+              "bn": "আমার দৃষ্টিভঙ্গি থেকে, গ্রাহক ধরে রাখার ওপর মনোযোগ দিলে আরও ভালো ফল পাওয়া যাবে।",
+              "hi": "मेरे दृष्टिकोण से, ग्राहक प्रतिधारण पर ध्यान केंद्रित करने से बेहतर परिणाम मिलेंगे।",
+              "es": "Desde mi perspectiva, centrarse en la retención de clientes dará mejores resultados.",
+              "ar": "من وجهة نظري، فإن التركيز على الاحتفاظ بالعملاء سيحقق نتائج أفضل.",
+              "fr": "De mon point de vue, se concentrer sur la fidélisation de la clientèle donnera de meilleurs résultats.",
+              "de": "Aus meiner Sicht wird die Konzentration auf die Kundenbindung bessere Ergebnisse bringen."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Delivering Project Updates & Reporting Status",
+        "exampleSentences": [
+          {
+            "textEn": "I am pleased to report that the software feature design is currently on schedule.",
+            "textBn": "আমি আনন্দের সাথে জানাচ্ছি যে সফটওয়্যার ফিচারের ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+            "translations": {
+              "bn": "আমি আনন্দের সাথে জানাচ্ছি যে সফটওয়্যার ফিচারের ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+              "hi": "मुझे यह बताते हुए खुशी हो रही है कि सॉफ्टवेयर फीचर डिजाइन वर्तमान में समय पर है।",
+              "es": "Me complace informar que el diseño de la función de software está actualmente según lo programado.",
+              "ar": "يسعدني أن أبلغ أن تصميم ميزة البرنامج يسير حالياً وفقاً للجدول الزمني.",
+              "fr": "J'ai le plaisir de signaler que la conception de la fonctionnalité logicielle est dans les temps.",
+              "de": "Ich freue mich zu berichten, dass das Design der Softwarefunktion derzeit im Zeitplan liegt."
+            }
+          },
+          {
+            "textEn": "We have completed 80% of the deliverables and expect final testing by Friday.",
+            "textBn": "আমরা ৮০% কাজ সম্পন্ন করেছি এবং শুক্রবারের মধ্যে চূড়ান্ত পরীক্ষার আশা করছি।",
+            "translations": {
+              "bn": "আমরা ৮০% কাজ সম্পন্ন করেছি এবং শুক্রবারের মধ্যে চূড়ান্ত পরীক্ষার আশা করছি।",
+              "hi": "हमने 80% परिणाम पूरे कर लिए हैं और शुक्रवार तक अंतिम परीक्षण की उम्मीद है।",
+              "es": "Hemos completado el 80% de los entregables y esperamos las pruebas finales para el viernes.",
+              "ar": "لقد أكملنا 80% من تسليمات المشروع ونتوقع الاختبار النهائي بحلول يوم الجمعة.",
+              "fr": "Nous avons terminé 80 % des livrables et prévoyons les tests finaux d'ici vendredi.",
+              "de": "Wir haben 80 % der Ergebnisse fertiggestellt und erwarten die Abschlussprüfungen bis Freitag."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Requesting Deadlines & Negotiating Workload",
+        "exampleSentences": [
+          {
+            "textEn": "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+            "textBn": "প্রস্তাবের শেষ সময়সীমা কি আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব হবে?",
+            "translations": {
+              "bn": "প্রস্তাবের শেষ সময়সীমা কি আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব হবে?",
+              "hi": "क्या प्रस्ताव की समय सीमा अगले मंगलवार दोपहर तक बढ़ाना संभव होगा?",
+              "es": "¿Sería posible extender la fecha límite de la propuesta hasta el próximo martes por la tarde?",
+              "ar": "هل سيكون من الممكن تمديد الموعد النهائي للمقترح حتى بعد ظهر يوم الثلاثاء القادم؟",
+              "fr": "Serait-il possible de prolonger la date limite de la proposition jusqu'à mardi après-midi prochain?",
+              "de": "Wäre es möglich, die Frist für den Vorschlag bis nächsten Dienstag-Nachmittag zu verlängern?"
+            }
+          },
+          {
+            "textEn": "Due to overlapping client priorities, I need to re-evaluate my current project tasks.",
+            "textBn": "গ্রাহকের অগ্রাধিকারের ওপর চাপ থাকায়, আমার বর্তমান প্রকল্পের কাজগুলো পুনরায় মূল্যায়ন করা দরকার।",
+            "translations": {
+              "bn": "গ্রাহকের অগ্রাধিকারের ওপর চাপ থাকায়, আমার বর্তমান প্রকল্পের কাজগুলো পুনরায় মূল্যায়ন করা দরকার।",
+              "hi": "ओवरलैपिंग ग्राहक प्राथमिकताओं के कारण, मुझे अपने वर्तमान प्रोजेक्ट कार्यों का पुनर्मूल्यांकन करने की आवश्यकता है।",
+              "es": "Debido a prioridades superpuestas con clientes, necesito reevaluar mis tareas actuales del proyecto.",
+              "ar": "بسبب تداخل أولويات العملاء، أحتاج إلى إعادة تقييم مهام مشروعي الحالي.",
+              "fr": "En raison de priorités clients chevauchantes, je dois réévaluer mes tâches actuelles.",
+              "de": "Aufgrund von überschneidenden Kundenprioritäten muss ich meine aktuellen Projektaufgaben neu bewerten."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Asking for Clarification & Seeking Feedback",
+        "exampleSentences": [
+          {
+            "textEn": "Could you please clarify the specific criteria for the new analytics dashboard?",
+            "textBn": "আপনি কি নতুন অ্যানালিটিক্স ড্যাশবোর্ডের সুনির্দিষ্ট শর্তাবলীগুলো একটু স্পষ্ট করবেন?",
+            "translations": {
+              "bn": "আপনি কি নতুন অ্যানালিটিক্স ড্যাশবোর্ডের সুনির্দিষ্ট শর্তাবলীগুলো একটু স্পষ্ট করবেন?",
+              "hi": "क्या आप कृपया नए एनालिटिक्स डैशबोर्ड के विशिष्ट मानदंडों को स्पष्ट कर सकते हैं?",
+              "es": "¿Podría aclarar los criterios específicos para el nuevo panel de control de analíticas, por favor?",
+              "ar": "هل يمكنك توضيح المعايير المحددة للوحة تحكم التحليلات الجديدة من فضلك؟",
+              "fr": "Pourriez-vous préciser les critères spécifiques pour le nouveau tableau de bord d'analyse, s'il vous plaît?",
+              "de": "Könnten Sie bitte die spezifischen Kriterien für das neue Analyse-Dashboard klären?"
+            }
+          },
+          {
+            "textEn": "I would appreciate your constructive feedback on my presentation draft.",
+            "textBn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার গঠনমূলক মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+            "translations": {
+              "bn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার গঠনমূলক মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+              "hi": "मैं अपने प्रस्तुति के प्रारूप पर आपकी रचनात्मक प्रतिक्रिया की सराहना करूंगा।",
+              "es": "Agradecería sus comentarios constructivos sobre mi borrador de presentación.",
+              "ar": "سأكون مقدراً لملاحظاتك البناءة حول مسودة العرض التقديمي الخاص بي.",
+              "fr": "J'apprécierais vos commentaires constructifs sur mon projet de présentation.",
+              "de": "Ich würde Ihr konstruktives Feedback zu meinem Präsentationsentwurf sehr schätzen."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Disagreeing Politely & Offering Alternatives",
+        "exampleSentences": [
+          {
+            "textEn": "I see your point, but we might encounter budget constraints with that solution.",
+            "textBn": "আমি আপনার পয়েন্টটি বুঝতে পেরেছি, তবে সেই সমাধানের ক্ষেত্রে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+            "translations": {
+              "bn": "আমি আপনার পয়েন্টটি বুঝতে পেরেছি, তবে সেই সমাধানের ক্ষেত্রে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+              "hi": "मैं आपकी बात समझता हूँ, लेकिन उस समाधान के साथ हमें बजट की कमी का सामना करना पड़ सकता है।",
+              "es": "Entiendo su punto, pero podríamos encontrar restricciones presupuestarias con esa solución.",
+              "ar": "أفهم وجهة نظرك، لكننا قد نواجه قيوداً في الميزانية مع هذا الحل.",
+              "fr": "Je vois votre point de vue, mais nous pourrions rencontrer des contraintes budgétaires avec cette solution.",
+              "de": "Ich verstehe Ihren Punkt, aber bei dieser Lösung könnten wir auf Budgetbeschränkungen stoßen."
+            }
+          },
+          {
+            "textEn": "Alternatively, what if we automate the weekly data collection process instead?",
+            "textBn": "বিকল্প হিসেবে, আমরা যদি সাপ্তাহিক ডাটা সংগ্রহের প্রক্রিয়াটি স্বয়ংক্রিয় (অটোমেট) করি তবে কেমন হয়?",
+            "translations": {
+              "bn": "বিকল্প হিসেবে, আমরা যদি সাপ্তাহিক ডাটা সংগ্রহের প্রক্রিয়াটি স্বয়ংক্রিয় (অটোমেট) করি তবে কেমন হয়?",
+              "hi": "वैकल्पिक रूप से, क्या होगा यदि हम इसके बजाय साप्ताहिक डेटा संग्रह प्रक्रिया को स्वचालित कर दें?",
+              "es": "Alternativamente, ¿qué pasaría si automatizamos el proceso de recolección semanal de datos en su lugar?",
+              "ar": "بدلاً من ذلك، ماذا لو قمنا بأتمتة عملية جمع البيانات الأسبوعية بدلاً من ذلك؟",
+              "fr": "Sinon, et si nous automatisions plutôt le processus de collecte hebdomadaire des données?",
+              "de": "Alternativ, wie wäre es, wenn wir stattdessen den wöchentlichen Datenerfassungsprozess automatisieren?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Writing Professional Emails & Action Summaries",
+        "exampleSentences": [
+          {
+            "textEn": "Please find attached the updated project roadmap for your review.",
+            "textBn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা প্রজেক্ট রোডম্যাপটি সংযোজন করা হলো।",
+            "translations": {
+              "bn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা প্রজেক্ট রোডম্যাপটি সংযোজন করা হলো।",
+              "hi": "कृपया आपकी समीक्षा के लिए अद्यतन प्रोजेक्ट रोडमैप संलग्न पाएं।",
+              "es": "Adjunto encontrará la hoja de ruta actualizada del proyecto para su revisión.",
+              "ar": "تجدون مرفقاً خارطة طريق المشروع المحدثة لمراجعتكم.",
+              "fr": "Veuillez trouver ci-joint la feuille de route mise à jour du projet pour examen.",
+              "de": "Anbei finden Sie die aktualisierte Projekt-Roadmap zu Ihrer Einsichtnahme."
+            }
+          },
+          {
+            "textEn": "Thank you for your time today. I will follow up with the summary notes shortly.",
+            "textBn": "আজ আপনার সময় দেওয়ার জন্য ধন্যবাদ। আমি শীঘ্রই সারসংক্ষেপ নোটসহ বাকি বিষয়গুলো নিয়ে যোগাযোগ করব।",
+            "translations": {
+              "bn": "আজ আপনার সময় দেওয়ার জন্য ধন্যবাদ। আমি শীঘ্রই সারসংক্ষেপ নোটসহ বাকি বিষয়গুলো নিয়ে যোগাযোগ করব।",
+              "hi": "आज अपने समय के लिए धन्यवाद। मैं शीघ्र ही सारांश नोट्स के साथ फॉलो-अप करूंगा।",
+              "es": "Gracias por su tiempo hoy. Haré un seguimiento con las notas de resumen en breve.",
+              "ar": "شكراً لك على وقتك اليوم. سأتابع معك بملاحظات الملخص قريباً.",
+              "fr": "Merci pour votre temps aujourd'hui. Je ferai un suivi avec les notes de synthèse sous peu.",
+              "de": "Vielen Dank für Ihre Zeit heute. Ich werde in Kürze mit den Zusammenfassungsnotizen nachfassen."
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "wv1",
+        "word": "Deadline",
+        "ipa": "/ˈded.laɪn/",
+        "meaning": "The latest time or date by which a workplace task must be completed.",
+        "exampleSentence": "We must submit the financial report before Friday's strict deadline.",
+        "translations": {
+          "bn": "ডেডলাইন (শেষ সময়সীমা)",
+          "hi": "समय सीमा (डेडलाइन)",
+          "es": "Fecha límite / Plazo",
+          "ar": "الموعد النهائي",
+          "fr": "Date limite / Échéance",
+          "de": "Frist / Abgabetermin"
+        }
+      },
+      {
+        "id": "wv2",
+        "word": "Deliverable",
+        "ipa": "/dɪˈlɪv.ɚ.ə.bəl/",
+        "meaning": "A completed product, report, or service provided to a client or team.",
+        "exampleSentence": "The software update is our primary client deliverable for this month.",
+        "translations": {
+          "bn": "ডেলিভারেবল (সম্পাদিত কাজ বা পণ্য)",
+          "hi": "डिलिवरेबल (काम का परिणाम)",
+          "es": "Entregable del proyecto",
+          "ar": "المخرجات / تسليمات المشروع",
+          "fr": "Livrable du projet",
+          "de": "Ergebnis / Arbeitsergebnis"
+        }
+      },
+      {
+        "id": "wv3",
+        "word": "Agenda",
+        "ipa": "/əˈdʒen.də/",
+        "meaning": "A list of topics to be discussed in a business meeting.",
+        "exampleSentence": "The meeting agenda includes quarterly budget review and strategy.",
+        "translations": {
+          "bn": "অ্যাজেন্ডা (আলোচ্যসূচি)",
+          "hi": "कार्यसूची (एजेंडा)",
+          "es": "Agenda de la reunión",
+          "ar": "جدول الأعمال",
+          "fr": "Ordre du jour",
+          "de": "Tagesordnung"
+        }
+      },
+      {
+        "id": "wv4",
+        "word": "Action Item",
+        "ipa": "/ˈæk.ʃən ˌaɪ.t̬əm/",
+        "meaning": "A specific task identified during a meeting that requires completion.",
+        "exampleSentence": "Each team member was assigned two clear action items during standup.",
+        "translations": {
+          "bn": "অ্যাকশন আইটেম (নির্দিষ্ট করণীয় কাজ)",
+          "hi": "कार्रवाई योग्य कार्य (ऐक्शन आइटम)",
+          "es": "Tarea pendiente / Punto de acción",
+          "ar": "بند العمل / مهمة التنفيذ",
+          "fr": "Action à réaliser",
+          "de": "Aufgabe / Handlungsbedarf"
+        }
+      },
+      {
+        "id": "wv5",
+        "word": "Feedback",
+        "ipa": "/ˈfiːd.bæk/",
+        "meaning": "Constructive advice or evaluative comments about work performance.",
+        "exampleSentence": "She welcomed manager feedback to improve her presentation skills.",
+        "translations": {
+          "bn": "ফীডব্যাক (মতামত বা প্রতিক্রিয়া)",
+          "hi": "प्रतिक्रिया (फीडबैक)",
+          "es": "Comentarios / Retroalimentación",
+          "ar": "الملاحظات والآراء البناءة",
+          "fr": "Retours d'information / Feedback",
+          "de": "Feedback / Rückmeldung"
+        }
+      },
+      {
+        "id": "wv6",
+        "word": "Priority",
+        "ipa": "/praɪˈɔːr.ə.t̬i/",
+        "meaning": "A thing that is regarded as more important than others in workload.",
+        "exampleSentence": "Fixing the system bug is our highest priority today.",
+        "translations": {
+          "bn": "অগ্রাধিকার (প্রায়োরিটি)",
+          "hi": "प्राथमिकता (प्रायोरिटी)",
+          "es": "Prioridad laboral",
+          "ar": "الأولوية",
+          "fr": "Priorité",
+          "de": "Priorität"
+        }
+      },
+      {
+        "id": "wv7",
+        "word": "Milestone",
+        "ipa": "/ˈmaɪl.stoʊn/",
+        "meaning": "A significant stage or event in the development of a project.",
+        "exampleSentence": "Reaching one million active users was a massive company milestone.",
+        "translations": {
+          "bn": "মাইলস্টোন (গুরুত্বপূর্ণ অর্জন বা ধাপ)",
+          "hi": "महत्वपूर्ण पड़ाव (माइलस्टोन)",
+          "es": "Hito del proyecto",
+          "ar": "مرحلة رئيسية / إنجاز بارز",
+          "fr": "Jalon du projet",
+          "de": "Meilenstein"
+        }
+      },
+      {
+        "id": "wv8",
+        "word": "Stakeholder",
+        "ipa": "/ˈsteɪkˌhoʊl.dɚ/",
+        "meaning": "A person with an interest or concern in a business project.",
+        "exampleSentence": "We presented the quarterly results to key company stakeholders.",
+        "translations": {
+          "bn": "স্টেকহোল্ডার (স্বার্থসংশ্লিষ্ট ব্যক্তি/পক্ষ)",
+          "hi": "हितधारक (स्टेकहोल्डर)",
+          "es": "Partes interesadas / Stakeholder",
+          "ar": "أصحاب المصلحة / الشركاء",
+          "fr": "Parties prenantes",
+          "de": "Stakeholder / Interessengruppe"
+        }
+      },
+      {
+        "id": "wv9",
+        "word": "Proposal",
+        "ipa": "/prəˈpoʊ.zəl/",
+        "meaning": "A formal plan or suggestion submitted for business consideration.",
+        "exampleSentence": "The team drafted a project proposal for executive review.",
+        "translations": {
+          "bn": "প্রস্তাব (প্রপোজাল)",
+          "hi": "प्रस्ताव (प्रपोजल)",
+          "es": "Propuesta de negocio",
+          "ar": "مقترح / اقتراح مشروع",
+          "fr": "Proposition commerciale",
+          "de": "Vorschlag / Angebot"
+        }
+      },
+      {
+        "id": "wv10",
+        "word": "Workload",
+        "ipa": "/ˈwɝːk.loʊd/",
+        "meaning": "The amount of work to be done by a person or organization.",
+        "exampleSentence": "Her workload increased significantly during peak tax season.",
+        "translations": {
+          "bn": "ওয়ার্কলোড (কাজের পরিমাণ/চাপ)",
+          "hi": "कार्यभार (वर्कलोड)",
+          "es": "Carga de trabajo",
+          "ar": "عبء العمل",
+          "fr": "Charge de travail",
+          "de": "Arbeitsbelastung / Workload"
+        }
+      },
+      {
+        "id": "wv11",
+        "word": "Collaborate",
+        "ipa": "/kəˈlæb.ə.reɪt/",
+        "meaning": "Work jointly on an activity or project to produce results.",
+        "exampleSentence": "Engineers and designers collaborate daily to build new products.",
+        "translations": {
+          "bn": "একত্রে কাজ করা (কোলাবোরেট)",
+          "hi": "सहयोग करना (कोलाबरेट)",
+          "es": "Colaborar / Trabajar en equipo",
+          "ar": "التعاون مع الآخرين",
+          "fr": "Collaborer",
+          "de": "Zusammenarbeiten / Kooperieren"
+        }
+      },
+      {
+        "id": "wv12",
+        "word": "Strategy",
+        "ipa": "/ˈstræt.ə.dʒi/",
+        "meaning": "A plan of action designed to achieve a long-term goal.",
+        "exampleSentence": "Our sales strategy focuses on expanding into European markets.",
+        "translations": {
+          "bn": "কৌশল (স্ট্র্যাটেজি)",
+          "hi": "रणनीति (स्ट्रेटेजी)",
+          "es": "Estrategia de negocio",
+          "ar": "استراتيجية العمل",
+          "fr": "Stratégie",
+          "de": "Strategie"
+        }
+      },
+      {
+        "id": "wv13",
+        "word": "Constraint",
+        "ipa": "/kənˈstreɪnt/",
+        "meaning": "A limitation or restriction impacting project execution.",
+        "exampleSentence": "Budget constraints forced us to reduce advertising spend.",
+        "translations": {
+          "bn": "সীমাবদ্ধতা (কনস্ট্রেইন্ট)",
+          "hi": "बाध्यता / सीमा (कांस्ट्रेंट)",
+          "es": "Restricción / Limitación",
+          "ar": "قيد / تحديد",
+          "fr": "Contrainte",
+          "de": "Einschränkung / Rahmenbedingung"
+        }
+      },
+      {
+        "id": "wv14",
+        "word": "Implement",
+        "ipa": "/ˈɪm.plə.ment/",
+        "meaning": "Put a decision, plan, or agreement into effect.",
+        "exampleSentence": "We will implement the new remote work policy starting next month.",
+        "translations": {
+          "bn": "বাস্তবায়ন করা (ইমপ্লিমেন্ট)",
+          "hi": "लागू करना (इम्प्लीमेंट)",
+          "es": "Implementar / Poner en práctica",
+          "ar": "تطبيق / تنفيذ",
+          "fr": "Mettre en œuvre / Implémenter",
+          "de": "Umsetzen / Implementieren"
+        }
+      },
+      {
+        "id": "wv15",
+        "word": "Briefing",
+        "ipa": "/ˈbriː.fɪŋ/",
+        "meaning": "A meeting for giving information or instructions.",
+        "exampleSentence": "The team attended a morning security briefing before launching.",
+        "translations": {
+          "bn": "ব্রিফিং (সংক্ষিপ্ত নির্দেশনা সভা)",
+          "hi": "संक्षिप्त विवरण (ब्रीफिंग)",
+          "es": "Sesión informativa / Briefing",
+          "ar": "إحاطة إعلامية / اجتماع توجيهي",
+          "fr": "Briefing / Réunion d'information",
+          "de": "Besprechung / Einweisung"
+        }
+      },
+      {
+        "id": "wv16",
+        "word": "KPI (Key Performance Indicator)",
+        "ipa": "/keɪ piː aɪ/",
+        "meaning": "A quantifiable measure used to evaluate performance against targets.",
+        "exampleSentence": "Customer satisfaction rating is a major team KPI.",
+        "translations": {
+          "bn": "কেপিআই (পারফরম্যান্স পরিমাপক)",
+          "hi": "केपीआई (मुख्य प्रदर्शन संकेतक)",
+          "es": "KPI (Indicador clave de rendimiento)",
+          "ar": "مؤشر الأداء الرئيسي (KPI)",
+          "fr": "Indicateur clé de performance (KPI)",
+          "de": "KPI (Leistungskennzahl)"
+        }
+      },
+      {
+        "id": "wv17",
+        "word": "Objective",
+        "ipa": "/əbˈdʒek.tɪv/",
+        "meaning": "A specific goal or target to be achieved.",
+        "exampleSentence": "Our primary objective is increasing annual online revenue by 15%.",
+        "translations": {
+          "bn": "উদ্দেশ্য / লক্ষ্য (অবজেক্টিভ)",
+          "hi": "उद्देश्य (ऑब्जेक्टिव)",
+          "es": "Objetivo comercial",
+          "ar": "الهدف المنشود",
+          "fr": "Objectif commercial",
+          "de": "Zielsetzung / Objektiv"
+        }
+      },
+      {
+        "id": "wv18",
+        "word": "Benchmark",
+        "ipa": "/ˈbentʃ.mɑːrk/",
+        "meaning": "A standard or point of reference against which things may be compared.",
+        "exampleSentence": "We set industry customer service speed as our performance benchmark.",
+        "translations": {
+          "bn": "বেঞ্চমার্ক (মানদণ্ড)",
+          "hi": "मानदंड (बेंचमार्क)",
+          "es": "Punto de referencia / Benchmark",
+          "ar": "معيار القياس / المرجعية",
+          "fr": "Référant / Benchmark",
+          "de": "Benchmark / Vergleichsmaßstab"
+        }
+      },
+      {
+        "id": "wv19",
+        "word": "Bottleneck",
+        "ipa": "/ˈbɑː.t̬əl.nek/",
+        "meaning": "A point of congestion that slows down process execution.",
+        "exampleSentence": "Delayed approvals created a bottleneck in software testing.",
+        "translations": {
+          "bn": "বটলনেক (কাজের গতি কমানোর প্রতিবন্ধকতা)",
+          "hi": "अवरोध (बॉटलनेक)",
+          "es": "Cuello de botella",
+          "ar": "عنق الزجاجة / المانع التراكمي",
+          "fr": "Goulot d'étranglement",
+          "de": "Engpass / Bottleneck"
+        }
+      },
+      {
+        "id": "wv20",
+        "word": "Optimization",
+        "ipa": "/ˌɑːp.tə.məˈzeɪ.ʃən/",
+        "meaning": "The action of making a process or system as effective as possible.",
+        "exampleSentence": "Process optimization reduced task completion time by half.",
+        "translations": {
+          "bn": "অপটিমাইজেশন (সর্বোচ্চ দক্ষতার ব্যবস্থা)",
+          "hi": "इष्टतमीकरण (ऑप्टिमाइज़ेशन)",
+          "es": "Optimización de procesos",
+          "ar": "التحسين الأمثل",
+          "fr": "Optimisation des processus",
+          "de": "Optimierung"
+        }
+      },
+      {
+        "id": "wv21",
+        "word": "Outsource",
+        "ipa": "/ˈaʊt.sɔːrs/",
+        "meaning": "Obtain goods or services from an outside or foreign supplier.",
+        "exampleSentence": "We outsource graphic design work to specialized agencies.",
+        "translations": {
+          "bn": "আউটসোর্স (বাইরের প্রতিষ্ঠান দিয়ে করানো)",
+          "hi": "बाहरी स्रोत से कराना (आउटसोर्स)",
+          "es": "Subcontratar / Outsource",
+          "ar": "الاستعانة بمصادر خارجية",
+          "fr": "Sous-traiter / Externaliser",
+          "de": "Auslagern / Outsourcen"
+        }
+      },
+      {
+        "id": "wv22",
+        "word": "Quarterly",
+        "ipa": "/ˈkwɔːr.t̬ɚ.li/",
+        "meaning": "Occurring or done once every three months.",
+        "exampleSentence": "Our team reviews financial performance in quarterly strategy meetings.",
+        "translations": {
+          "bn": "ত্রৈমাসিক (প্রতি তিন মাস পর পর)",
+          "hi": "त्रैमासिक (क्वार्टरली)",
+          "es": "Trimestral",
+          "ar": "ربع سنوي",
+          "fr": "Trimestriel",
+          "de": "Vierteljährlich / Quartalsweise"
+        }
+      },
+      {
+        "id": "wv23",
+        "word": "Consensus",
+        "ipa": "/kənˈsen.səs/",
+        "meaning": "General agreement reached by members of a team.",
+        "exampleSentence": "The team reached consensus after discussing all design options.",
+        "translations": {
+          "bn": "সর্বসম্মত সিদ্ধান্ত (কনসেনসাস)",
+          "hi": "आम सहमति (कॉन्सेन्सस)",
+          "es": "Consenso general",
+          "ar": "إجماع الآراء",
+          "fr": "Consensus",
+          "de": "Konsens / Allgemeine Übereinstimmung"
+        }
+      },
+      {
+        "id": "wv24",
+        "word": "Roadmap",
+        "ipa": "/ˈroʊd.mæp/",
+        "meaning": "A strategic plan defining a long-term goal and key milestones.",
+        "exampleSentence": "The product roadmap highlights features scheduled for next year.",
+        "translations": {
+          "bn": "রোডম্যাপ (পরিকল্পনার রূপরেখা)",
+          "hi": "प्रगति की रूपरेखा (रोडमैप)",
+          "es": "Hoja de ruta del proyecto",
+          "ar": "خارطة الطريق",
+          "fr": "Feuille de route",
+          "de": "Roadmap / Entwicklungsplan"
+        }
+      },
+      {
+        "id": "wv25",
+        "word": "Escalate",
+        "ipa": "/ˈes.kə.leɪt/",
+        "meaning": "Increase rapidly or refer an issue to higher authority levels.",
+        "exampleSentence": "We must escalate unresolved technical issues to senior management.",
+        "translations": {
+          "bn": "উপরিস্তরে জানানো (এস্কেলেট করা)",
+          "hi": "उच्च अधिकारी को भेजना (एस्केलेट)",
+          "es": "Escalar a instancias superiores",
+          "ar": "تصعيد المشكلة لمستوى أعلى",
+          "fr": "Escalader à la hiérarchie",
+          "de": "Eskalieren / Weiterleiten"
+        }
+      },
+      {
+        "id": "wv26",
+        "word": "Standup Meeting",
+        "ipa": "/ˈstænd.ʌp ˈmiː.t̬ɪŋ/",
+        "meaning": "A brief daily team meeting to review progress and obstacles.",
+        "exampleSentence": "Our morning standup meeting takes only fifteen minutes.",
+        "translations": {
+          "bn": "স্ট্যান্ডআপ মিটিং (সংক্ষিপ্ত দৈনিক পর্যালোচনা)",
+          "hi": "दैनिक बैठक (स्टैंडअप मीटिंग)",
+          "es": "Reunión breve diaria / Standup",
+          "ar": "اجتماع سريع يومي (Standup)",
+          "fr": "Réunion quotidienne rapide",
+          "de": "Daily Stand-up / Kurze Tagesbesprechung"
+        }
+      },
+      {
+        "id": "wv27",
+        "word": "Contingency Plan",
+        "ipa": "/kənˈtɪn.dʒən.si plæn/",
+        "meaning": "A backup plan designed to take account of possible future events.",
+        "exampleSentence": "We created a contingency plan in case of server downtime.",
+        "translations": {
+          "bn": "জরুরি বিকল্প পরিকল্পনা (কন্টিনজেন্সি প্ল্যান)",
+          "hi": "आकस्मिक योजना (कंटिंजेंसी प्लान)",
+          "es": "Plan de contingencia / Plan B",
+          "ar": "خطة الطوارئ / خطة بديلة",
+          "fr": "Plan de contingence / Plan de secours",
+          "de": "Notfallplan / Ausweichplan"
+        }
+      },
+      {
+        "id": "wv28",
+        "word": "Sign-off",
+        "ipa": "/ˈsaɪn.ɑːf/",
+        "meaning": "Official approval or agreement on a completed project phase.",
+        "exampleSentence": "We got client sign-off on the final website mockups.",
+        "translations": {
+          "bn": "চূড়ান্ত অনুমোদন (সাইন-অফ)",
+          "hi": "अंतिम स्वीकृति (साइन-ऑफ)",
+          "es": "Aprobación final / Sign-off",
+          "ar": "الموافقة النهائية والتوقيع",
+          "fr": "Validation finale",
+          "de": "Freigabe / Abnahme"
+        }
+      },
+      {
+        "id": "wv29",
+        "word": "Bandwidth",
+        "ipa": "/ˈbænd.wɪdtθ/",
+        "meaning": "The capacity or available time to handle additional workplace tasks.",
+        "exampleSentence": "I don't have the bandwidth to take on a new project this week.",
+        "translations": {
+          "bn": "ব্যান্ডউইথ (কাজ করার সময় বা সক্ষমতা)",
+          "hi": "कार्य क्षमता / समय (बैंडविड्थ)",
+          "es": "Capacidad de trabajo / Disponibilidad",
+          "ar": "القدرة الاستيعابية للعمل / الوقت المتاح",
+          "fr": "Disponibilité / Capacité de travail",
+          "de": "Kapazität / Verfügbare Zeit"
+        }
+      },
+      {
+        "id": "wv30",
+        "word": "Follow-up",
+        "ipa": "/ˈfɑː.loʊ.ʌp/",
+        "meaning": "A continuation or review of a previous action or meeting.",
+        "exampleSentence": "Send a follow-up email summarizing the meeting decisions.",
+        "translations": {
+          "bn": "ফলো-আপ (পরবর্তী পদক্ষেপ বা রিভিউ)",
+          "hi": "अनुवर्ती कार्यवाही (फॉलो-अप)",
+          "es": "Seguimiento / Follow-up",
+          "ar": "المتابعة والتقصي",
+          "fr": "Suivi / Relance",
+          "de": "Nachverfolgung / Follow-up"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "we1",
+        "expression": "I would like to share a brief suggestion regarding our marketing strategy.",
+        "contextNote": "Polite introduction when sharing ideas in a meeting.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি আমাদের বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+          "hi": "मैं हमारी विपणन रणनीति के संबंध में एक संक्षिप्त सुझाव साझा करना चाहूंगा।",
+          "es": "Me gustaría compartir una breve sugerencia con respecto a nuestra estrategia de marketing.",
+          "ar": "أود مشاركة اقتراح قصير بشأن استراتيجيتنا التسويقية.",
+          "fr": "Je voudrais partager une brève suggestion concernant notre stratégie marketing.",
+          "de": "Ich möchte eine kurze Anregung zu unserer Marketingstrategie geben."
+        }
+      },
+      {
+        "id": "we2",
+        "expression": "From my perspective, focusing on customer retention will yield better results.",
+        "contextNote": "Expressing professional opinion constructively.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার দৃষ্টিভঙ্গি থেকে, গ্রাহক ধরে রাখার ওপর মনোযোগ দিলে আরও ভালো ফল পাওয়া যাবে।",
+          "hi": "मेरे दृष्टिकोण से, ग्राहक प्रतिधारण पर ध्यान केंद्रित करने से बेहतर परिणाम मिलेंगे।",
+          "es": "Desde mi perspectiva, centrarse en la retención de clientes dará mejores resultados.",
+          "ar": "من وجهة نظري، فإن التركيز على الاحتفاظ بالعملاء سيحقق نتائج أفضل.",
+          "fr": "De mon point de vue, se concentrer sur la fidélisation de la clientèle donnera de meilleurs résultats.",
+          "de": "Aus meiner Sicht wird die Konzentration auf die Kundenbindung bessere Ergebnisse bringen."
+        }
+      },
+      {
+        "id": "we3",
+        "expression": "I am pleased to report that the software feature design is currently on schedule.",
+        "contextNote": "Reporting positive project progress to managers.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি আনন্দের সাথে জানাচ্ছি যে সফটওয়্যার ফিচারের ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+          "hi": "मुझे यह बताते हुए खुशी हो रही है कि सॉफ्टवेयर फीचर डिजाइन वर्तमान में समय पर है।",
+          "es": "Me complace informar que el diseño de la función de software está actualmente según lo programado.",
+          "ar": "يسعدني أن أبلغ أن تصميم ميزة البرنامج يسير حالياً وفقاً للجدول الزمني.",
+          "fr": "J'ai le plaisir de signaler que la conception de la fonctionnalité logicielle est dans les temps.",
+          "de": "Ich freue mich zu berichten, dass das Design der Softwarefunktion derzeit im Zeitplan liegt."
+        }
+      },
+      {
+        "id": "we4",
+        "expression": "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+        "contextNote": "Politely requesting deadline extension.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "প্রস্তাবের শেষ সময়সীমা কি আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব হবে?",
+          "hi": "क्या प्रस्ताव की समय सीमा अगले मंगलवार दोपहर तक बढ़ाना संभव होगा?",
+          "es": "¿Sería posible extender la fecha límite de la propuesta hasta el próximo martes por la tarde?",
+          "ar": "هل سيكون من الممكن تمديد الموعد النهائي للمقترح حتى بعد ظهر يوم الثلاثاء القادم؟",
+          "fr": "Serait-il possible de prolonger la date limite de la proposition jusqu'à mardi après-midi prochain?",
+          "de": "Wäre es möglich, die Frist für den Vorschlag bis nächsten Dienstag-Nachmittag zu verlängern?"
+        }
+      },
+      {
+        "id": "we5",
+        "expression": "Could you please clarify the specific criteria for the new analytics dashboard?",
+        "contextNote": "Asking for clear assignment instructions.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আপনি কি নতুন অ্যানালিটিক্স ড্যাশবোর্ডের সুনির্দিষ্ট শর্তাবলীগুলো একটু স্পষ্ট করবেন?",
+          "hi": "क्या आप कृपया नए एनालिटिक्स डैशबोर्ड के विशिष्ट मानदंडों को स्पष्ट कर सकते हैं?",
+          "es": "¿Podría aclarar los criterios específicos para el nuevo panel de control de analíticas, por favor?",
+          "ar": "هل يمكنك توضيح المعايير المحددة للوحة تحكم التحليلات الجديدة من فضلك؟",
+          "fr": "Pourriez-vous préciser les critères spécifiques pour le nouveau tableau de bord d'analyse, s'il vous plaît?",
+          "de": "Könnten Sie bitte die spezifischen Kriterien für das neue Analyse-Dashboard klären?"
+        }
+      },
+      {
+        "id": "we6",
+        "expression": "I see your point, but we might encounter budget constraints with that solution.",
+        "contextNote": "Politely disagreeing in team discussion.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি আপনার পয়েন্টটি বুঝতে পেরেছি, তবে সেই সমাধানের ক্ষেত্রে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+          "hi": "मैं आपकी बात समझता हूँ, लेकिन उस समाधान के साथ हमें बजट की कमी का सामना करना पड़ सकता है।",
+          "es": "Entiendo su punto, pero podríamos encontrar restricciones presupuestarias con esa solución.",
+          "ar": "أفهم وجهة نظرك، لكننا قد نواجه قيوداً في الميزانية مع هذا الحل.",
+          "fr": "Je vois votre point de vue, mais nous pourrions rencontrer des contraintes budgétaires avec cette solution.",
+          "de": "Ich verstehe Ihren Punkt, aber bei dieser Lösung könnten wir auf Budgetbeschränkungen stoßen."
+        }
+      },
+      {
+        "id": "we7",
+        "expression": "Alternatively, what if we automate the weekly data collection process instead?",
+        "contextNote": "Proposing constructive alternative idea.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "বিকল্প হিসেবে, আমরা যদি সাপ্তাহিক ডাটা সংগ্রহের প্রক্রিয়াটি স্বয়ংক্রিয় করি তবে কেমন হয়?",
+          "hi": "वैकल्पिक रूप से, क्या होगा यदि हम इसके बजाय साप्ताहिक डेटा संग्रह प्रक्रिया को स्वचालित कर दें?",
+          "es": "Alternativamente, ¿qué pasaría si automatizamos el proceso de recolección semanal de datos en su lugar?",
+          "ar": "بدلاً من ذلك، ماذا لو قمنا بأتمتة عملية جمع البيانات الأسبوعية بدلاً من ذلك؟",
+          "fr": "Sinon, et si nous automatisions plutôt le processus de collecte hebdomadaire des données?",
+          "de": "Alternativ, wie wäre es, wenn wir stattdessen den wöchentlichen Datenerfassungsprozess automatisieren?"
+        }
+      },
+      {
+        "id": "we8",
+        "expression": "Please find attached the updated project roadmap for your review.",
+        "contextNote": "Standard professional email attachment statement.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা প্রজেক্ট রোডম্যাপটি সংযোজন করা হলো।",
+          "hi": "कृपया आपकी समीक्षा के लिए अद्यतन प्रोजेक्ट रोडमैप संलग्न पाएं।",
+          "es": "Adjunto encontrará la hoja de ruta actualizada del proyecto para su revisión.",
+          "ar": "تجدون مرفقاً خارطة طريق المشروع المحدثة لمراجعتكم.",
+          "fr": "Veuillez trouver ci-joint la feuille de route mise à jour du projet pour examen.",
+          "de": "Anbei finden Sie die aktualisierte Projekt-Roadmap zu Ihrer Einsichtnahme."
+        }
+      },
+      {
+        "id": "we9",
+        "expression": "Thank you for your time today. I will follow up with summary notes shortly.",
+        "contextNote": "Polite meeting wrap-up and commitment.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আজ আপনার সময় দেওয়ার জন্য ধন্যবাদ। আমি শীঘ্রই সারসংক্ষেপ নোটসহ যোগাযোগ করব।",
+          "hi": "आज अपने समय के लिए धन्यवाद। मैं शीघ्र ही सारांश नोट्स के साथ फॉलो-अप करूंगा।",
+          "es": "Gracias por su tiempo hoy. Haré un seguimiento con las notas de resumen en breve.",
+          "ar": "شكراً لك على وقتك اليوم. سأتابع معك بملاحظات الملخص قريباً.",
+          "fr": "Merci pour votre temps aujourd'hui. Je ferai un suivi avec les notes de synthèse sous peu.",
+          "de": "Vielen Dank für Ihre Zeit heute. Ich werde in Kürze mit den Zusammenfassungsnotizen nachfassen."
+        }
+      },
+      {
+        "id": "we10",
+        "expression": "I would appreciate your constructive feedback on my presentation draft.",
+        "contextNote": "Requesting manager feedback on draft work.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার গঠনমূলক মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+          "hi": "मैं अपने प्रस्तुति के प्रारूप पर आपकी रचनात्मक प्रतिक्रिया की सराहना करूंगा।",
+          "es": "Agradecería sus comentarios constructivos sobre mi borrador de presentación.",
+          "ar": "سأكون مقدراً لملاحظاتك البناءة حول مسودة العرض التقديمي الخاص بي.",
+          "fr": "J'apprécierais vos commentaires constructifs sur mon projet de présentation.",
+          "de": "Ich würde Ihr konstruktives Feedback zu meinem Präsentationsentwurf sehr schätzen."
+        }
+      },
+      {
+        "id": "we11",
+        "expression": "Due to overlapping client priorities, I need to re-evaluate my task workload.",
+        "contextNote": "Explaining workload overload to manager.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "গ্রাহকের অতিরিক্ত কাজের চাপের কারণে, আমার কাজের ওভারলোড পুনরায় মূল্যায়ন করা দরকার।",
+          "hi": "ओवरलैपिंग ग्राहक प्राथमिकताओं के कारण, मुझे अपने कार्यभार का पुनर्मूल्यांकन करने की आवश्यकता है।",
+          "es": "Debido a prioridades superpuestas con clientes, necesito reevaluar mi carga de trabajo.",
+          "ar": "بسبب تداخل أولويات العملاء، أحتاج إلى إعادة تقييم عبء العمل الخاص بي.",
+          "fr": "En raison de priorités clients chevauchantes, je dois réévaluer ma charge de travail.",
+          "de": "Aufgrund von überschneidenden Kundenprioritäten muss ich meine Arbeitsbelastung neu bewerten."
+        }
+      },
+      {
+        "id": "we12",
+        "expression": "Let's align on the action items before concluding the meeting.",
+        "contextNote": "Proposing meeting action item recap.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "মিটিং শেষ করার আগে চলুন করণীয় কাজগুলোর বিষয়ে সবাই একমত হই।",
+          "hi": "बैठक समाप्त करने से पहले आइए कार्रवाई योग्य कार्यों पर संरेखित हों।",
+          "es": "Alineémonos en los puntos de acción antes de concluir la reunión.",
+          "ar": "دعنا نتفق على بنود العمل قبل اختتام الاجتماع.",
+          "fr": "Alignons-nous sur les actions à réaliser avant de conclure la réunion.",
+          "de": "Lassen Sie uns vor dem Ende der Besprechung die Aufgaben abstimmen."
+        }
+      },
+      {
+        "id": "we13",
+        "expression": "Could we schedule a brief fifteen-minute sync tomorrow morning?",
+        "contextNote": "Requesting quick follow-up meeting.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমরা কি আগামীকাল সকালে একটি সংক্ষিপ্ত ১৫ মিনিটের মিটিংয়ের সময়সূচি ঠিক করতে পারি?",
+          "hi": "क्या हम कल सुबह पंद्रह मिनट की एक छोटी बैठक निर्धारित कर सकते हैं?",
+          "es": "¿Podríamos programar una breve sincronización de quince minutos mañana por la mañana?",
+          "ar": "هل يمكننا جدولة اجتماع زمني سريع لمدة 15 دقيقة صباح الغد؟",
+          "fr": "Pourrions-nous planifier un court point de 15 minutes demain matin?",
+          "de": "Könnten wir für morgen Früh eine kurze 15-minütige Abstimmung ansetzen?"
+        }
+      },
+      {
+        "id": "we14",
+        "expression": "I fully agree with that proposal and am happy to support its execution.",
+        "contextNote": "Expressing enthusiastic agreement in team.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি সেই প্রস্তাবের সাথে পুরোপুরি একমত এবং এর বাস্তবায়নে সহযোগিতা করতে পেরে আনন্দিত।",
+          "hi": "मैं उस प्रस्ताव से पूरी तरह सहमत हूँ और इसके निष्पादन का समर्थन करने में प्रसन्न हूँ।",
+          "es": "Estoy totalmente de acuerdo con esa propuesta y me alegra apoyar su ejecución.",
+          "ar": "أنا أتفق تماماً مع هذا المقترح ويسعدني دعم تنفيذه.",
+          "fr": "Je suis tout à fait d'accord avec cette proposition et heureux d'en soutenir l'exécution.",
+          "de": "Ich stimme diesem Vorschlag vollkommen zu und unterstütze gerne dessen Umsetzung."
+        }
+      },
+      {
+        "id": "we15",
+        "expression": "What are the main takeaways from today's strategy briefing?",
+        "contextNote": "Asking key takeaways of meeting.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আজকের কৌশল ব্রিফিংয়ের প্রধান মূল শিক্ষণীয় দিকগুলো কী কী?",
+          "hi": "आज की रणनीति ब्रीफिंग के मुख्य निष्कर्ष क्या हैं?",
+          "es": "¿Cuáles son las conclusiones principales de la sesión informativa de hoy?",
+          "ar": "ما هي النقاط الرئيسية المستفادة من الإحاطة الاستراتيجية اليوم؟",
+          "fr": "Quelles sont les principales conclusions du briefing stratégique d'aujourd'hui?",
+          "de": "Was sind die wichtigsten Erkenntnisse der heutigen Strategiebesprechung?"
+        }
+      },
+      {
+        "id": "we16",
+        "expression": "I will take responsibility for compiling the quarterly performance report.",
+        "contextNote": "Volunteering for workplace action item.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি ত্রৈমাসিক পারফরম্যান্স রিপোর্ট সংকলন করার দায়িত্ব নেব।",
+          "hi": "मैं त्रैमासिक प्रदर्शन रिपोर्ट संकलित करने की जिम्मेदारी लूंगा।",
+          "es": "Me haceré cargo de compilar el informe de rendimiento trimestral.",
+          "ar": "سأتولى مسؤولية تجميع تقرير الأداء الربع سنوي.",
+          "fr": "Je prendrai la responsabilité de compiler le rapport de performance trimestriel.",
+          "de": "Ich übernehme die Verantwortung für die Erstellung des Quartalsberichts."
+        }
+      },
+      {
+        "id": "we17",
+        "expression": "Could you provide more context on the client's specific requirements?",
+        "contextNote": "Asking for additional background details.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আপনি কি গ্রাহকের সুনির্দিষ্ট প্রয়োজনীয়তাগুলো সম্পর্কে আরও কিছু তথ্য দেবেন?",
+          "hi": "क्या आप क्लाइंट की विशिष्ट आवश्यकताओं के बारे में अधिक संदर्भ प्रदान कर सकते हैं?",
+          "es": "¿Podría proporcionar más contexto sobre los requisitos específicos del cliente?",
+          "ar": "هل يمكنك تقديم المزيد من السياق حول متطلبات العميل المحددة؟",
+          "fr": "Pourriez-vous donner plus de contexte sur les exigences spécifiques du client?",
+          "de": "Könnten Sie mehr Kontext zu den spezifischen Kundenanforderungen liefern?"
+        }
+      },
+      {
+        "id": "we18",
+        "expression": "We need to identify potential bottlenecks in our supply chain workflow.",
+        "contextNote": "Identifying operational obstacles in team.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমাদের সরবরাহ শৃঙ্খলের কাজের গতি কমানোর সম্ভাবনাগুলো চিহ্নিত করা দরকার।",
+          "hi": "हमें अपने आपूर्ति श्रृंखला कार्यप्रवाह में संभावित बाधाओं की पहचान करने की आवश्यकता है।",
+          "es": "Necesitamos identificar posibles cuellos de botella en nuestro flujo de trabajo de cadena de suministro.",
+          "ar": "نحتاج إلى تحديد اختناقات التراكم المحتملة في سير عمل سلسلة التوريد الخاصة بنا.",
+          "fr": "Nous devons identifier les goulots d'étranglement potentiels dans notre chaîne d'approvisionnement.",
+          "de": "Wir müssen potenzielle Engpässe in unserem Lieferketten-Workflow identifizieren."
+        }
+      },
+      {
+        "id": "we19",
+        "expression": "I will escalate this technical issue to the engineering leads immediately.",
+        "contextNote": "Informing team of issue escalation.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি অবিলম্বে এই কারিগরি সমস্যাটি ইঞ্জিনিয়ারিং প্রধানদের অবহিত করব।",
+          "hi": "मैं इस तकनीकी समस्या को तुरंत इंजीनियरिंग लीड्स को भेजूंगा।",
+          "es": "Escalaré este problema técnico a los líderes de ingeniería de inmediato.",
+          "ar": "سأقوم بتصعيد هذه المشكلة الفنية إلى قادة الهندسة فوراً.",
+          "fr": "J'escaladerai ce problème technique aux responsables ingénierie immédiatement.",
+          "de": "Ich werde dieses technische Problem sofort an die Entwicklungsleitung eskalieren."
+        }
+      },
+      {
+        "id": "we20",
+        "expression": "What is our contingency plan if the vendor misses the launch date?",
+        "contextNote": "Asking backup plan for project risk.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "সরবরাহকারী উদ্বোধনের তারিখ মিস করলে আমাদের বিকল্প জরুরি পরিকল্পনা কী?",
+          "hi": "यदि विक्रेता लॉन्च तिथि चूक जाता है तो हमारी आकस्मिक योजना क्या है?",
+          "es": "¿Cuál es nuestro plan de contingencia si el proveedor pierde la fecha de lanzamiento?",
+          "ar": "ما هي خطة الطوارئ الخاصة بنا إذا تخلف المورد عن تاريخ الإطلاق؟",
+          "fr": "Quel est notre plan de secours si le fournisseur manque la date de lancement?",
+          "de": "Was ist unser Notfallplan, falls der Lieferant den Starttermin verpasst?"
+        }
+      },
+      {
+        "id": "we21",
+        "expression": "Thank you all for your active participation in today's discussion.",
+        "contextNote": "Closing remarks when chairing a meeting.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আজকের আলোচনায় সক্রিয় অংশগ্রহণের জন্য আপনাদের সকলকে ধন্যবাদ।",
+          "hi": "आज की चर्चा में सक्रिय भागीदारी के लिए आप सभी को धन्यवाद।",
+          "es": "Gracias a todos por su participación activa en la discusión de hoy.",
+          "ar": "شكراً لكم جميعاً على مشاركتكم الفعالة في مناقشة اليوم.",
+          "fr": "Merci à tous pour votre participation active à la discussion d'aujourd'hui.",
+          "de": "Vielen Dank an alle für die aktive Teilnahme an der heutigen Diskussion."
+        }
+      },
+      {
+        "id": "we22",
+        "expression": "I will send a follow-up email with meeting minutes by end of day.",
+        "contextNote": "Committing to send post-meeting recap.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি আজকের মধ্যে মিটিংয়ের সারসংক্ষেপসহ একটি ফলো-আপ ইমেইল পাঠাব।",
+          "hi": "मैं दिन के अंत तक बैठक के विवरण के साथ एक अनुवर्ती ईमेल भेजूंगा।",
+          "es": "Enviaré un correo electrónico de seguimiento con las actas de la reunión al final del día.",
+          "ar": "سأرسل إيميل متابعة يتضمن محاضر الاجتماع بحلول نهاية اليوم.",
+          "fr": "J'enverrai un e-mail de suivi avec le compte rendu de la réunion d'ici la fin de la journée.",
+          "de": "Ich werde bis Ende des Tages eine Follow-up-E-Mail mit dem Protokoll senden."
+        }
+      },
+      {
+        "id": "we23",
+        "expression": "Does anyone have any further questions or concerns before we wrap up?",
+        "contextNote": "Inviting final questions in a meeting.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "শেষ করার আগে কারো কি আর কোনো প্রশ্ন বা উদ্বেগ আছে?",
+          "hi": "समाप्त करने से पहले क्या किसी के पास कोई और प्रश्न या चिंताएँ हैं?",
+          "es": "¿Alguien tiene alguna pregunta o inquietud adicional antes de concluir?",
+          "ar": "هل لدى أي شخص أي أسئلة أو مخاوف أخرى قبل أن نختتم؟",
+          "fr": "Quelqu'un a-t-il d'autres questions ou préoccupations avant de terminer?",
+          "de": "Hat noch jemand Fragen oder Bedenken, bevor wir zum Ende kommen?"
+        }
+      },
+      {
+        "id": "we24",
+        "expression": "We need to prioritize customer inquiries to improve satisfaction ratings.",
+        "contextNote": "Setting team performance priorities.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "সন্তুষ্টির হার বাড়াতে আমাদের গ্রাহকদের অনুসন্ধানের অগ্রাধিকার দেওয়া প্রয়োজন।",
+          "hi": "संतुष्टि रेटिंग में सुधार के लिए हमें ग्राहक पूछताछ को प्राथमिकता देने की आवश्यकता है।",
+          "es": "Necesitamos priorizar las consultas de los clientes para mejorar la satisfacción.",
+          "ar": "نحتاج إلى إعطاء الأولوية لاستفسارات العملاء لتحسين تقييمات الرضا.",
+          "fr": "Nous devons prioriser les demandes des clients pour améliorer les taux de satisfaction.",
+          "de": "Wir müssen Kundenanfragen priorisieren, um die Zufriedenheit zu steigern."
+        }
+      },
+      {
+        "id": "we25",
+        "expression": "Looking forward to collaborating with your team on this launch.",
+        "contextNote": "Polite closing statement in email or meeting.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "এই উদ্বোধনে আপনার টিমের সাথে কাজ করার জন্য অপেক্ষায় রইলাম।",
+          "hi": "इस लॉन्च पर आपकी टीम के साथ सहयोग करने के लिए उत्सुक हूं।",
+          "es": "Espero con interés colaborar con su equipo en este lanzamiento.",
+          "ar": "أتطلع إلى التعاون مع فريقك في هذا الإطلاق.",
+          "fr": "Au plaisir de collaborer avec votre équipe sur ce lancement.",
+          "de": "Ich freue mich auf die Zusammenarbeit mit Ihrem Team bei diesem Projekt."
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "I would like to share + [Suggestion / Update] + regarding + [Topic]",
+        "usageExplanation": "Introducing ideas or suggestions politely in meetings.",
+        "examples": [
+          {
+            "textEn": "I would like to share a brief suggestion regarding our strategy.",
+            "textBn": "আমি আমাদের কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+            "translations": {
+              "bn": "আমি আমাদের কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+              "hi": "मैं हमारी रणनीति के संबंध में एक संक्षिप्त सुझाव साझा करना चाहूंगा।",
+              "es": "Me gustaría compartir una breve sugerencia con respecto a nuestra estrategia.",
+              "ar": "أود مشاركة اقتراح قصير بشأن استراتيجيتنا.",
+              "fr": "Je voudrais partager une brève suggestion concernant notre stratégie.",
+              "de": "Ich möchte eine kurze Anregung zu unserer Strategie geben."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "From my perspective, + [Opinion / Recommendation]",
+        "usageExplanation": "Expressing professional opinions diplomatically.",
+        "examples": [
+          {
+            "textEn": "From my perspective, focusing on retention will yield better results.",
+            "textBn": "আমার দৃষ্টিভঙ্গি থেকে, ধরে রাখার ওপর মনোযোগ দিলে ভালো ফল পাওয়া যাবে।",
+            "translations": {
+              "bn": "আমার দৃষ্টিভঙ্গি থেকে, ধরে রাখার ওপর মনোযোগ দিলে ভালো ফল পাওয়া যাবে।",
+              "hi": "मेरे दृष्टिकोण से, प्रतिधारण पर ध्यान केंद्रित करने से बेहतर परिणाम मिलेंगे।",
+              "es": "Desde mi perspectiva, centrarse en la retención dará mejores resultados.",
+              "ar": "من وجهة نظري، فإن التركيز على الاحتفاظ سيحقق نتائج أفضل.",
+              "fr": "De mon point de vue, se concentrer sur la fidélisation donnera de meilleurs résultats.",
+              "de": "Aus meiner Sicht wird die Konzentration auf die Kundenbindung bessere Ergebnisse bringen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I am pleased to report that + [Project Status]",
+        "usageExplanation": "Reporting positive project updates to managers or stakeholders.",
+        "examples": [
+          {
+            "textEn": "I am pleased to report that design is currently on schedule.",
+            "textBn": "আমি আনন্দের সাথে জানাচ্ছি যে ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+            "translations": {
+              "bn": "আমি আনন্দের সাথে জানাচ্ছি যে ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+              "hi": "मुझे यह बताते हुए खुशी हो रही है कि डिजाइन वर्तमान में समय पर है।",
+              "es": "Me complace informar que el diseño está actualmente según lo programado.",
+              "ar": "يسعدني أن أبلغ أن التصميم يسير حالياً وفقاً للجدول الزمني.",
+              "fr": "J'ai le plaisir de signaler que la conception est dans les temps.",
+              "de": "Ich freue mich zu berichten, dass das Design derzeit im Zeitplan liegt."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Would it be possible to extend + [Task / Deadline] + to + [Target Date]?",
+        "usageExplanation": "Politely requesting deadline adjustments.",
+        "examples": [
+          {
+            "textEn": "Would it be possible to extend the deadline to next Tuesday?",
+            "textBn": "শেষ সময়সীমা কি আগামী মঙ্গলবার পর্যন্ত বাড়ানো সম্ভব হবে?",
+            "translations": {
+              "bn": "শেষ সময়সীমা কি আগামী মঙ্গলবার পর্যন্ত বাড়ানো সম্ভব হবে?",
+              "hi": "क्या समय सीमा अगले मंगलवार तक बढ़ाना संभव होगा?",
+              "es": "¿Sería posible extender la fecha límite hasta el próximo martes?",
+              "ar": "هل سيكون من الممكن تمديد الموعد النهائي حتى الثلاثاء القادم؟",
+              "fr": "Serait-il possible de prolonger la date limite jusqu'à mardi prochain?",
+              "de": "Wäre es möglich, die Frist bis nächsten Dienstag zu verlängern?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please clarify + [Item / Instruction]?",
+        "usageExplanation": "Asking for clear assignment instructions or scope details.",
+        "examples": [
+          {
+            "textEn": "Could you please clarify the specific criteria for the project?",
+            "textBn": "আপনি কি প্রকল্পের সুনির্দিষ্ট শর্তাবলীগুলো একটু স্পষ্ট করবেন?",
+            "translations": {
+              "bn": "আপনি কি প্রকল্পের সুনির্দিষ্ট শর্তাবলীগুলো একটু স্পষ্ট করবেন?",
+              "hi": "क्या आप कृपया प्रोजेक्ट के विशिष्ट मानदंडों को स्पष्ट कर सकते हैं?",
+              "es": "¿Podría aclarar los criterios específicos para el proyecto, por favor?",
+              "ar": "هل يمكنك توضيح المعايير المحددة للمشروع من فضلك؟",
+              "fr": "Pourriez-vous préciser les critères spécifiques du projet, s'il vous plaît?",
+              "de": "Könnten Sie bitte die spezifischen Kriterien für das Projekt klären?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I see your point, but + [Counter-argument / Concern]",
+        "usageExplanation": "Disagreeing politely without creating conflict.",
+        "examples": [
+          {
+            "textEn": "I see your point, but we might encounter budget constraints.",
+            "textBn": "আমি আপনার কথা বুঝতে পেরেছি, তবে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+            "translations": {
+              "bn": "আমি আপনার কথা বুঝতে পেরেছি, তবে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+              "hi": "मैं आपकी बात समझता हूँ, लेकिन हमें बजट की कमी का सामना करना पड़ सकता है।",
+              "es": "Entiendo su punto, pero podríamos encontrar restricciones presupuestarias.",
+              "ar": "أفهم وجهة نظرك، لكننا قد نواجه قيوداً في الميزانية.",
+              "fr": "Je vois votre point de vue, mais nous pourrions rencontrer des contraintes budgétaires.",
+              "de": "Ich verstehe Ihren Punkt, aber wir könnten auf Budgetbeschränkungen stoßen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Alternatively, what if we + [Proposed Action] + instead?",
+        "usageExplanation": "Proposing constructive alternative solutions.",
+        "examples": [
+          {
+            "textEn": "Alternatively, what if we automate the process instead?",
+            "textBn": "বিকল্প হিসেবে, আমরা যদি প্রক্রিয়াটি স্বয়ংক্রিয় করি তবে কেমন হয়?",
+            "translations": {
+              "bn": "বিকল্প হিসেবে, আমরা যদি প্রক্রিয়াটি স্বয়ংক্রিয় করি তবে কেমন হয়?",
+              "hi": "वैकल्पिक रूप से, क्या होगा यदि हम इसके बजाय प्रक्रिया को स्वचालित कर दें?",
+              "es": "Alternativamente, ¿qué pasaría si automatizamos el proceso en su lugar?",
+              "ar": "بدلاً من ذلك، ماذا لو قمنا بأتمتة العملية بدلاً من ذلك؟",
+              "fr": "Sinon, et si nous automatisions plutôt le processus?",
+              "de": "Alternativ, wie wäre es, wenn wir stattdessen den Prozess automatisieren?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Please find attached + [Document / Item] + for your review.",
+        "usageExplanation": "Standard professional email attachment notation.",
+        "examples": [
+          {
+            "textEn": "Please find attached the updated roadmap for your review.",
+            "textBn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা রোডম্যাপটি সংযোজন করা হলো।",
+            "translations": {
+              "bn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা রোডম্যাপটি সংযোজন করা হলো।",
+              "hi": "कृपया आपकी समीक्षा के लिए अद्यतन रोडमैप संलग्न पाएं।",
+              "es": "Adjunto encontrará la hoja de ruta actualizada para su revisión.",
+              "ar": "تجدون مرفقاً خارطة الطريق المحدثة لمراجعتكم.",
+              "fr": "Veuillez trouver ci-joint la feuille de route mise à jour pour examen.",
+              "de": "Anbei finden Sie die aktualisierte Roadmap zu Ihrer Einsichtnahme."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Due to + [Reason], I need to + [Action / Adjustment]",
+        "usageExplanation": "Explaining workplace changes or workload constraints.",
+        "examples": [
+          {
+            "textEn": "Due to overlapping priorities, I need to re-evaluate my tasks.",
+            "textBn": "কাজের চাপের কারণে, আমার কাজগুলো পুনরায় মূল্যায়ন করা দরকার।",
+            "translations": {
+              "bn": "কাজের চাপের কারণে, আমার কাজগুলো পুনরায় মূল্যায়ন করা দরকার।",
+              "hi": "ओवरलैपिंग प्राथमिकताओं के कारण, मुझे अपने कार्यों का पुनर्मूल्यांकन करने की आवश्यकता है।",
+              "es": "Debido a prioridades superpuestas, necesito reevaluar mis tareas.",
+              "ar": "بسبب تداخل الأولويات، أحتاج إلى إعادة تقييم مهامي.",
+              "fr": "En raison de priorités chevauchantes, je dois réévaluer mes tâches.",
+              "de": "Aufgrund von überschneidenden Prioritäten muss ich meine Aufgaben neu bewerten."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I would appreciate your + [Feedback / Input] + on + [Work Item]",
+        "usageExplanation": "Asking manager or peers for constructive review.",
+        "examples": [
+          {
+            "textEn": "I would appreciate your feedback on my presentation draft.",
+            "textBn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+            "translations": {
+              "bn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+              "hi": "मैं अपने प्रस्तुति प्रारूप पर आपकी प्रतिक्रिया की सराहना करूंगा।",
+              "es": "Agradecería sus comentarios sobre mi borrador de presentación.",
+              "ar": "سأكون مقدراً لملاحظاتك حول مسودة العرض التقديمي الخاص بي.",
+              "fr": "J'apprécierais vos commentaires sur mon projet de présentation.",
+              "de": "Ich würde Ihr Feedback zu meinem Präsentationsentwurf sehr schätzen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Let's align on + [Topic / Action Items] + before + [Event]",
+        "usageExplanation": "Proposing agreement before wrapping up meetings.",
+        "examples": [
+          {
+            "textEn": "Let's align on action items before concluding.",
+            "textBn": "মিটিং শেষ করার আগে চলুন করণীয় কাজগুলোর বিষয়ে একমত হই।",
+            "translations": {
+              "bn": "মিটিং শেষ করার আগে চলুন করণীয় কাজগুলোর বিষয়ে একমত হই।",
+              "hi": "समाप्त करने से पहले आइए कार्रवाई योग्य कार्यों पर संरेखित हों।",
+              "es": "Alineémonos en los puntos de acción antes de concluir.",
+              "ar": "دعنا نتفق على بنود العمل قبل الاختتام.",
+              "fr": "Alignons-nous sur les actions à réaliser avant de conclure.",
+              "de": "Lassen Sie uns vor dem Ende die Aufgaben abstimmen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I will take responsibility for + [Task / Milestone]",
+        "usageExplanation": "Volunteering or accepting project accountability.",
+        "examples": [
+          {
+            "textEn": "I will take responsibility for compiling the report.",
+            "textBn": "আমি রিপোর্ট সংকলন করার দায়িত্ব নেব।",
+            "translations": {
+              "bn": "আমি রিপোর্ট সংকলন করার দায়িত্ব নেব।",
+              "hi": "मैं रिपोर्ट संकलित करने की जिम्मेदारी लूंगा।",
+              "es": "Me haré cargo de compilar el informe.",
+              "ar": "سأتولى مسؤولية تجميع التقرير.",
+              "fr": "Je prendrai la responsabilité de compiler le rapport.",
+              "de": "Ich übernehme die Verantwortung für die Erstellung des Berichts."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What is our contingency plan if + [Risk / Event]?",
+        "usageExplanation": "Inquiring about risk mitigation and backup strategies.",
+        "examples": [
+          {
+            "textEn": "What is our contingency plan if the vendor misses the date?",
+            "textBn": "সরবরাহকারী তারিখ মিস করলে আমাদের বিকল্প জরুরি পরিকল্পনা কী?",
+            "translations": {
+              "bn": "সরবরাহকারী তারিখ মিস করলে আমাদের বিকল্প জরুরি পরিকল্পনা কী?",
+              "hi": "यदि विक्रेता तारीख चूक जाता है तो हमारी आकस्मिक योजना क्या है?",
+              "es": "¿Cuál es nuestro plan de contingencia si el proveedor pierde la fecha?",
+              "ar": "ما هي خطة الطوارئ الخاصة بنا إذا تخلف المورد عن التاريخ؟",
+              "fr": "Quel est notre plan de secours si le fournisseur manque la date?",
+              "de": "Was ist unser Notfallplan, falls der Lieferant den Termin verpasst?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I will follow up with + [Deliverable / Summary] + by + [Time]",
+        "usageExplanation": "Setting post-meeting action item timelines.",
+        "examples": [
+          {
+            "textEn": "I will follow up with summary notes by end of day.",
+            "textBn": "আমি দিনের শেষ নাগাদ সারসংক্ষেপ নোট নিয়ে যোগাযোগ করব।",
+            "translations": {
+              "bn": "আমি দিনের শেষ নাগাদ সারসংক্ষেপ নোট নিয়ে যোগাযোগ করব।",
+              "hi": "मैं दिन के अंत तक सारांश नोट्स के साथ फॉलो-अप करूंगा।",
+              "es": "Haré un seguimiento con las notas de resumen al final del día.",
+              "ar": "سأتابع بملاحظات الملخص بحلول نهاية اليوم.",
+              "fr": "Je ferai un suivi avec les notes de synthèse d'ici la fin de la journée.",
+              "de": "Ich werde bis Ende des Tages mit den Zusammenfassungsnotizen nachfassen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Looking forward to + [Action / Collaboration]",
+        "usageExplanation": "Closing professional correspondence enthusiastically.",
+        "examples": [
+          {
+            "textEn": "Looking forward to collaborating on this launch.",
+            "textBn": "এই উদ্বোধনে একসাথে কাজ করার জন্য অপেক্ষায় রইলাম।",
+            "translations": {
+              "bn": "এই উদ্বোধনে একসাথে কাজ করার জন্য অপেক্ষায় রইলাম।",
+              "hi": "इस लॉन्च पर सहयोग करने के लिए उत्सुक हूं।",
+              "es": "Espero con interés colaborar en este lanzamiento.",
+              "ar": "أتطلع إلى التعاون في هذا الإطلاق.",
+              "fr": "Au plaisir de collaborer sur ce lancement.",
+              "de": "Ich freue mich auf die Zusammenarbeit bei diesem Projekt."
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "wsb1",
+        "prompt": "Construct a sentence sharing a suggestion regarding strategy in a meeting.",
+        "scrambledChunks": [
+          "I would like to share",
+          "a brief suggestion",
+          "regarding our marketing strategy."
+        ],
+        "correctSentence": "I would like to share a brief suggestion regarding our marketing strategy.",
+        "nativeHint": {
+          "bn": "আমাদের বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+          "hi": "हमारी विपणन रणनीति के संबंध में एक संक्षिप्त सुझाव साझा करना चाहूंगा।",
+          "es": "Me gustaría compartir una breve sugerencia con respecto a nuestra estrategia de marketing.",
+          "ar": "أود مشاركة اقتراح قصير بشأن استراتيجيتنا التسويقية.",
+          "fr": "Je voudrais partager une brève suggestion concernant notre stratégie marketing.",
+          "de": "Ich möchte eine kurze Anregung zu unserer Marketingstrategie geben."
+        }
+      },
+      {
+        "id": "wsb2",
+        "prompt": "Express opinion on customer retention focus.",
+        "scrambledChunks": [
+          "From my perspective,",
+          "focusing on customer retention",
+          "will yield better results."
+        ],
+        "correctSentence": "From my perspective, focusing on customer retention will yield better results.",
+        "nativeHint": {
+          "bn": "আমার দৃষ্টিভঙ্গি থেকে, গ্রাহক ধরে রাখার ওপর মনোযোগ দিলে ভালো ফল পাওয়া যাবে।",
+          "hi": "मेरे दृष्टिकोण से, ग्राहक प्रतिधारण पर ध्यान केंद्रित करने से बेहतर परिणाम मिलेंगे।",
+          "es": "Desde mi perspectiva, centrarse en la retención de clientes dará mejores resultados.",
+          "ar": "من وجهة نظري، فإن التركيز على الاحتفاظ بالعملاء سيحقق نتائج أفضل.",
+          "fr": "De mon point de vue, se concentrer sur la fidélisation de la clientèle donnera de meilleurs résultats.",
+          "de": "Aus meiner Sicht wird die Konzentration auf die Kundenbindung bessere Ergebnisse bringen."
+        }
+      },
+      {
+        "id": "wsb3",
+        "prompt": "Report software design status to manager.",
+        "scrambledChunks": [
+          "I am pleased to report that",
+          "the software feature design",
+          "is currently on schedule."
+        ],
+        "correctSentence": "I am pleased to report that the software feature design is currently on schedule.",
+        "nativeHint": {
+          "bn": "আমি আনন্দের সাথে জানাচ্ছি যে সফটওয়্যার ফিচারের ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+          "hi": "मुझे यह बताते हुए खुशी हो रही है कि सॉफ्टवेयर फीचर डिजाइन वर्तमान में समय पर है।",
+          "es": "Me complace informar que el diseño de la función de software está actualmente según lo programado.",
+          "ar": "يسعدني أن أبلغ أن تصميم ميزة البرنامج يسير حالياً وفقاً للجدول الزمني.",
+          "fr": "J'ai le plaisir de signaler que la conception de la fonctionnalité logicielle est dans les temps.",
+          "de": "Ich freue mich zu berichten, dass das Design der Softwarefunktion derzeit im Zeitplan liegt."
+        }
+      },
+      {
+        "id": "wsb4",
+        "prompt": "Request deadline extension to next Tuesday afternoon.",
+        "scrambledChunks": [
+          "Would it be possible to extend",
+          "the proposal deadline",
+          "to next Tuesday afternoon?"
+        ],
+        "correctSentence": "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+        "nativeHint": {
+          "bn": "প্রস্তাবের শেষ সময়সীমা কি আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব হবে?",
+          "hi": "क्या प्रस्ताव की समय सीमा अगले मंगलवार दोपहर तक बढ़ाना संभव होगा?",
+          "es": "¿Sería posible extender la fecha límite de la propuesta hasta el próximo martes por la tarde?",
+          "ar": "هل سيكون من الممكن تمديد الموعد النهائي للمقترح حتى بعد ظهر يوم الثلاثاء القادم؟",
+          "fr": "Serait-il possible de prolonger la date limite de la proposition jusqu'à mardi après-midi prochain?",
+          "de": "Wäre es possible, die Frist für den Vorschlag bis nächsten Dienstag-Nachmittag zu verlängern?"
+        }
+      },
+      {
+        "id": "wsb5",
+        "prompt": "Ask manager to clarify criteria for analytics dashboard.",
+        "scrambledChunks": [
+          "Could you please clarify",
+          "the specific criteria",
+          "for the new analytics dashboard?"
+        ],
+        "correctSentence": "Could you please clarify the specific criteria for the new analytics dashboard?",
+        "nativeHint": {
+          "bn": "আপনি কি নতুন অ্যানালিটিক্স ড্যাশবোর্ডের সুনির্দিষ্ট শর্তাবলীগুলো স্পষ্ট করবেন?",
+          "hi": "क्या आप कृपया नए एनालिटिक्स डैशबोर्ड के विशिष्ट मानदंडों को स्पष्ट कर सकते हैं?",
+          "es": "¿Podría aclarar los criterios específicos para el nuevo panel de control de analíticas, por favor?",
+          "ar": "هل يمكنك توضيح المعايير المحددة للوحة تحكم التحليلات الجديدة من فضلك؟",
+          "fr": "Pourriez-vous préciser les critères spécifiques pour le nouveau tableau de bord d'analyse, s'il vous plaît?",
+          "de": "Könnten Sie bitte die spezifischen Kriterien für das neue Analyse-Dashboard klären?"
+        }
+      },
+      {
+        "id": "wsb6",
+        "prompt": "Disagree politely regarding budget constraints.",
+        "scrambledChunks": [
+          "I see your point,",
+          "but we might encounter",
+          "budget constraints with that solution."
+        ],
+        "correctSentence": "I see your point, but we might encounter budget constraints with that solution.",
+        "nativeHint": {
+          "bn": "আমি আপনার কথা বুঝতে পেরেছি, তবে সেই সমাধানের ক্ষেত্রে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+          "hi": "मैं आपकी बात समझता हूँ, लेकिन उस समाधान के साथ हमें बजट की कमी का सामना करना पड़ सकता है।",
+          "es": "Entiendo su punto, pero podríamos encontrar restricciones presupuestarias con esa solución.",
+          "ar": "أفهم وجهة نظرك، لكننا قد نواجه قيوداً في الميزانية مع هذا الحل.",
+          "fr": "Je vois votre point de vue, mais nous pourrions rencontrer des contraintes budgétaires avec cette solution.",
+          "de": "Ich verstehe Ihren Punkt, aber bei dieser Lösung könnten wir auf Budgetbeschränkungen stoßen."
+        }
+      },
+      {
+        "id": "wsb7",
+        "prompt": "Propose automating data collection process as an alternative.",
+        "scrambledChunks": [
+          "Alternatively, what if we automate",
+          "the weekly data collection process",
+          "instead?"
+        ],
+        "correctSentence": "Alternatively, what if we automate the weekly data collection process instead?",
+        "nativeHint": {
+          "bn": "বিকল্প হিসেবে, আমরা যদি সাপ্তাহিক ডাটা সংগ্রহের প্রক্রিয়াটি স্বয়ংক্রিয় করি তবে কেমন হয়?",
+          "hi": "वैकल्पिक रूप से, क्या होगा यदि हम इसके बजाय साप्ताहिक डेटा संग्रह प्रक्रिया को स्वचालित कर दें?",
+          "es": "Alternativamente, ¿qué pasaría si automatizamos el proceso de recolección semanal de datos en su lugar?",
+          "ar": "بدلاً من ذلك، ماذا لو قمنا بأتمتة عملية جمع البيانات الأسبوعية بدلاً من ذلك؟",
+          "fr": "Sinon, et si nous automatisions plutôt le processus de collecte hebdomadaire des données?",
+          "de": "Alternativ, wie wäre es, wenn wir stattdessen den wöchentlichen Datenerfassungsprozess automatisieren?"
+        }
+      },
+      {
+        "id": "wsb8",
+        "prompt": "State email attachment for updated project roadmap.",
+        "scrambledChunks": [
+          "Please find attached",
+          "the updated project roadmap",
+          "for your review."
+        ],
+        "correctSentence": "Please find attached the updated project roadmap for your review.",
+        "nativeHint": {
+          "bn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা প্রজেক্ট রোডম্যাপটি সংযোজন করা হলো।",
+          "hi": "कृपया आपकी समीक्षा के लिए अद्यतन प्रोजेक्ट रोडमैप संलग्न पाएं।",
+          "es": "Adjunto encontrará la hoja de ruta actualizada del proyecto para su revisión.",
+          "ar": "تجدون مرفقاً خارطة طريق المشروع المحدثة لمراجعتكم.",
+          "fr": "Veuillez trouver ci-joint la feuille de route mise à jour du projet pour examen.",
+          "de": "Anbei finden Sie die aktualisierte Projekt-Roadmap zu Ihrer Einsichtnahme."
+        }
+      },
+      {
+        "id": "wsb9",
+        "prompt": "State post-meeting follow-up commitment.",
+        "scrambledChunks": [
+          "Thank you for your time today.",
+          "I will follow up with summary notes",
+          "shortly."
+        ],
+        "correctSentence": "Thank you for your time today. I will follow up with summary notes shortly.",
+        "nativeHint": {
+          "bn": "আজ আপনার সময় দেওয়ার জন্য ধন্যবাদ। আমি শীঘ্রই সারসংক্ষেপ নোটসহ যোগাযোগ করব।",
+          "hi": "आज अपने समय के लिए धन्यवाद। मैं शीघ्र ही सारांश नोट्स के साथ फॉलो-अप करूंगा।",
+          "es": "Gracias por su tiempo hoy. Haré un seguimiento con las notas de resumen en breve.",
+          "ar": "شكراً لك على وقتك اليوم. سأتابع معك بملاحظات الملخص قريباً.",
+          "fr": "Merci pour votre temps aujourd'hui. Je ferai un suivi avec les notes de synthèse sous peu.",
+          "de": "Vielen Dank für Ihre Zeit heute. Ich werde in Kürze mit den Zusammenfassungsnotizen nachfassen."
+        }
+      },
+      {
+        "id": "wsb10",
+        "prompt": "Request manager feedback on presentation draft.",
+        "scrambledChunks": [
+          "I would appreciate your constructive feedback",
+          "on my presentation draft."
+        ],
+        "correctSentence": "I would appreciate your constructive feedback on my presentation draft.",
+        "nativeHint": {
+          "bn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার গঠনমূলক মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+          "hi": "मैं अपने प्रस्तुति के प्रारूप पर आपकी रचनात्मक प्रतिक्रिया की सराहना करूंगा।",
+          "es": "Agradecería sus comentarios constructivos sobre mi borrador de presentación.",
+          "ar": "سأكون مقدراً لملاحظاتك البناءة حول مسودة العرض التقديمي الخاص بي.",
+          "fr": "J'apprécierais vos commentaires constructifs sur mon projet de présentation.",
+          "de": "Ich würde Ihr konstruktives Feedback zu meinem Präsentationsentwurf sehr schätzen."
+        }
+      },
+      {
+        "id": "wsb11",
+        "prompt": "Explain task workload re-evaluation due to priorities.",
+        "scrambledChunks": [
+          "Due to overlapping client priorities,",
+          "I need to re-evaluate",
+          "my current project tasks."
+        ],
+        "correctSentence": "Due to overlapping client priorities, I need to re-evaluate my current project tasks.",
+        "nativeHint": {
+          "bn": "কাজের চাপের কারণে, আমার বর্তমান কাজগুলো পুনরায় মূল্যায়ন করা দরকার।",
+          "hi": "ओवरलैपिंग ग्राहक प्राथमिकताओं के कारण, मुझे अपने वर्तमान कार्यों का पुनर्मूल्यांकन करने की आवश्यकता है।",
+          "es": "Debido a prioridades superpuestas con clientes, necesito reevaluar mis tareas actuales del proyecto.",
+          "ar": "بسبب تداخل أولويات العملاء، أحتاج إلى إعادة تقييم مهام مشروعي الحالي.",
+          "fr": "En raison de priorités clients chevauchantes, je dois réévaluer mes tâches actuelles.",
+          "de": "Aufgrund von überschneidenden Kundenprioritäten muss ich meine aktuellen Projektaufgaben neu bewerten."
+        }
+      },
+      {
+        "id": "wsb12",
+        "prompt": "Propose aligning on action items before meeting end.",
+        "scrambledChunks": [
+          "Let's align on the action items",
+          "before concluding the meeting."
+        ],
+        "correctSentence": "Let's align on the action items before concluding the meeting.",
+        "nativeHint": {
+          "bn": "মিটিং শেষ করার আগে চলুন করণীয় কাজগুলোর বিষয়ে একমত হই।",
+          "hi": "बैठक समाप्त करने से पहले आइए कार्रवाई योग्य कार्यों पर संरेखित हों।",
+          "es": "Alineémonos en los puntos de acción antes de concluir la reunión.",
+          "ar": "دعنا نتفق على بنود العمل قبل اختتام الاجتماع.",
+          "fr": "Alignons-nous sur les actions à réaliser avant de conclure la réunion.",
+          "de": "Lassen Sie uns vor dem Ende der Besprechung die Aufgaben abstimmen."
+        }
+      },
+      {
+        "id": "wsb13",
+        "prompt": "Request scheduling a brief 15-minute sync meeting tomorrow.",
+        "scrambledChunks": [
+          "Could we schedule a brief fifteen-minute sync",
+          "tomorrow morning?"
+        ],
+        "correctSentence": "Could we schedule a brief fifteen-minute sync tomorrow morning?",
+        "nativeHint": {
+          "bn": "আমরা কি আগামীকাল সকালে একটি সংক্ষিপ্ত ১৫ মিনিটের মিটিংয়ের সময়সূচি ঠিক করতে পারি?",
+          "hi": "क्या हम कल सुबह पंद्रह मिनट की एक छोटी बैठक निर्धारित कर सकते हैं?",
+          "es": "¿Podríamos programar una breve sincronización de quince minutos mañana por la mañana?",
+          "ar": "هل يمكننا جدولة اجتماع زمني سريع لمدة 15 دقيقة صباح الغد؟",
+          "fr": "Pourrions-nous planifier un court point de 15 minutes demain matin?",
+          "de": "Könnten wir für morgen Früh eine kurze 15-minütige Abstimmung ansetzen?"
+        }
+      },
+      {
+        "id": "wsb14",
+        "prompt": "Express full agreement with team proposal.",
+        "scrambledChunks": [
+          "I fully agree with that proposal",
+          "and am happy to support its execution."
+        ],
+        "correctSentence": "I fully agree with that proposal and am happy to support its execution.",
+        "nativeHint": {
+          "bn": "আমি সেই প্রস্তাবের সাথে পুরোপুরি একমত এবং এর বাস্তবায়নে সহযোগিতা করতে পেরে আনন্দিত।",
+          "hi": "मैं उस प्रस्ताव से पूरी तरह सहमत हूँ और इसके निष्पादन का समर्थन करने में प्रसन्न हूँ।",
+          "es": "Estoy totalmente de acuerdo con esa propuesta y me alegra apoyar su ejecución.",
+          "ar": "أنا أتفق تماماً مع هذا المقترح ويسعدني دعم تنفيذه.",
+          "fr": "Je suis tout à fait d'accord avec cette proposition et heureux d'en soutenir l'exécution.",
+          "de": "Ich stimme diesem Vorschlag vollkommen zu und unterstütze gerne dessen Umsetzung."
+        }
+      },
+      {
+        "id": "wsb15",
+        "prompt": "Ask key takeaways from strategy briefing.",
+        "scrambledChunks": [
+          "What are the main takeaways",
+          "from today's strategy briefing?"
+        ],
+        "correctSentence": "What are the main takeaways from today's strategy briefing?",
+        "nativeHint": {
+          "bn": "আজকের কৌশল ব্রিফিংয়ের প্রধান মূল শিক্ষণীয় দিকগুলো কী কী?",
+          "hi": "आज की रणनीति ब्रीफिंग के मुख्य निष्कर्ष क्या हैं?",
+          "es": "¿Cuáles son las conclusiones principales de la sesión informativa de hoy?",
+          "ar": "ما هي النقاط الرئيسية المستفادة من الإحاطة الاستراتيجية اليوم؟",
+          "fr": "Quelles sont les principales conclusions du briefing stratégique d'aujourd'hui?",
+          "de": "Was sind die wichtigsten Erkenntnisse der heutigen Strategiebesprechung?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["notes", "meeting", "ideas"],
+        "patternReference": "What are the main + [Noun] + from + [Event]?"
+      },
+      {
+        "id": "wsb16",
+        "prompt": "Propose scheduling a team sprint retrospective.",
+        "scrambledChunks": [
+          "Could we schedule a retrospective meeting",
+          "to review what went well",
+          "during this sprint?"
+        ],
+        "correctSentence": "Could we schedule a retrospective meeting to review what went well during this sprint?",
+        "nativeHint": {
+          "bn": "এই স্প্রিন্টে কী কী ভালো হয়েছে তা পর্যালোচনার জন্য একটি রেট্রোস্পেক্টিভ মিটিং রাখা যায় কি?",
+          "hi": "क्या हम इस स्प्रिंट के दौरान क्या अच्छा रहा इसकी समीक्षा के लिए एक पूर्वव्यापी बैठक निर्धारित कर सकते हैं?",
+          "es": "¿Podríamos programar una reunión retrospectiva para revisar qué salió bien durante este sprint?",
+          "ar": "هل يمكننا جدولة اجتماع استرجاعي لمراجعة ما سار بشكل جيد خلال هذه المرحلة؟",
+          "fr": "Pourrions-nous planifier une réunion rétrospective pour examiner ce qui s'est bien passé pendant ce sprint ?",
+          "de": "Könnten wir ein Retrospektive-Meeting ansetzen, um zu überprüfen, was in diesem Sprint gut gelaufen ist?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["project", "time", "plan"],
+        "patternReference": "Could we schedule a + [MeetingType] + to review + [Topic]?"
+      },
+      {
+        "id": "wsb17",
+        "prompt": "Report task blocker while awaiting external feedback.",
+        "scrambledChunks": [
+          "I am currently blocked on this task",
+          "while waiting for feedback",
+          "from the security team."
+        ],
+        "correctSentence": "I am currently blocked on this task while waiting for feedback from the security team.",
+        "nativeHint": {
+          "bn": "সিকিউরিটি টিমের মতামতের জন্য অপেক্ষায় থাকায় এই কাজটি বর্তমানে আটকে আছে।",
+          "hi": "सुरक्षा टीम से फीडबैक की प्रतीक्षा करते समय मैं वर्तमान में इस कार्य पर रुका हुआ हूं।",
+          "es": "Actualmente estoy bloqueado en esta tarea mientras espero los comentarios del equipo de seguridad.",
+          "ar": "أنا متوقف حالياً في هذه المهمة بانتظار ملاحظات فريق الأمان.",
+          "fr": "Je suis actuellement bloqué sur cette tâche en attendant le retour de l'équipe de sécurité.",
+          "de": "Ich bin bei dieser Aufgabe derzeit blockiert, während ich auf Feedback vom Sicherheitsteam warte."
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["done", "manager", "help"],
+        "patternReference": "I am currently blocked on + [Task] + while waiting for + [Dependency]"
+      },
+      {
+        "id": "wsb18",
+        "prompt": "Ask for high-level summary of financial report.",
+        "scrambledChunks": [
+          "Could you please provide",
+          "a high level summary of the",
+          "quarterly financial report?"
+        ],
+        "correctSentence": "Could you please provide a high level summary of the quarterly financial report?",
+        "nativeHint": {
+          "bn": "ত্রৈমাসিক আর্থিক প্রতিবেদনের একটি সংক্ষিপ্ত সারসংক্ষেপ কি দিতে পারবেন?",
+          "hi": "क्या आप कृपया त्रैमासिक वित्तीय रिपोर्ट का एक उच्च स्तरीय सारांश प्रदान कर सकते हैं?",
+          "es": "¿Podría proporcionar un resumen de alto nivel del informe financiero trimestral?",
+          "ar": "هل يمكنك تقديم ملخص رفيع المستوى للتقرير المالي الفصلي؟",
+          "fr": "Pourriez-vous fournir un résumé de haut niveau du rapport financier trimestriel ?",
+          "de": "Könnten Sie bitte eine übergeordnete Zusammenfassung des Quartalsfinanzberichts bereitstellen?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["notes", "data", "send"],
+        "patternReference": "Could you please provide a + [Type] + summary of + [Document]?"
+      },
+      {
+        "id": "wsb19",
+        "prompt": "Emphasize clear delegation of team action items.",
+        "scrambledChunks": [
+          "We need to delegate these action items",
+          "clearly so every team member",
+          "knows their ownership."
+        ],
+        "correctSentence": "We need to delegate these action items clearly so every team member knows their ownership.",
+        "nativeHint": {
+          "bn": "আমাদের কাজের দায়িত্বগুলো সুস্পষ্টভাবে ভাগ করে দেওয়া উচিত যাতে সবাই নিজেদের দায়িত্ব জানে।",
+          "hi": "हमें इन कार्रवाई योग्य मदों को स्पष्ट रूप से सौंपने की आवश्यकता है ताकि टीम के प्रत्येक सदस्य को अपना स्वामित्व पता हो।",
+          "es": "Necesitamos delegar estos puntos de acción claramente para que cada miembro del equipo conozca su responsabilidad.",
+          "ar": "نحن بحاجة إلى تفويض بنود العمل هذه بوضوح حتى يعرف كل عضو مسؤوليته.",
+          "fr": "Nous devons déléguer ces actions clairement afin que chaque membre connaisse ses responsabilités.",
+          "de": "Wir müssen diese Aufgaben klar delegieren, damit jedes Teammitglied seine Zuständigkeit kennt."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["work", "meeting", "assign"],
+        "patternReference": "We need to delegate + [Tasks] + so + [Outcome]"
+      },
+      {
+        "id": "wsb20",
+        "prompt": "Ask confirmation of official stakeholder approvals.",
+        "scrambledChunks": [
+          "Could you please confirm if all",
+          "stakeholder approvals have been",
+          "officially obtained?"
+        ],
+        "correctSentence": "Could you please confirm if all stakeholder approvals have been officially obtained?",
+        "nativeHint": {
+          "bn": "সকল অংশীদারের আনুষ্ঠানিক অনুমোদন নেওয়া হয়েছে কিনা একটু নিশ্চিত করবেন কি?",
+          "hi": "क्या आप कृपया पुष्टि कर सकते हैं कि क्या सभी हितधारकों की मंजूरी आधिकारिक रूप से प्राप्त कर ली गई है?",
+          "es": "¿Podría confirmar si se han obtenido oficialmente todas las aprobaciones de las partes interesadas?",
+          "ar": "هل يمكنك التأكيد إذا تم الحصول على جميع موافقات أصحاب المصلحة رسمياً؟",
+          "fr": "Pourriez-vous confirmer si toutes les approbations des parties prenantes ont été officiellement obtenues ?",
+          "de": "Könnten Sie bitte bestätigen, ob alle Genehmigungen der Stakeholder offiziell eingeholt wurden?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["signed", "agreed", "check"],
+        "patternReference": "Could you please confirm if + [Condition]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "wd1",
+        "contextTitle": "Sharing Marketing Strategy Ideas in Team Meeting",
+        "lines": [
+          {
+            "speaker": "Team Lead",
+            "textEn": "Welcome everyone to our Q3 planning meeting. Does anyone have ideas for improving client engagement?",
+            "translations": {
+              "bn": "আমাদের তৃতীয় প্রান্তিকের পরিকল্পনা সভায় সকলকে স্বাগতম। গ্রাহকদের সাথে যুক্ততা বাড়ানোর বিষয়ে কারও কি কোনো পরামর্শ আছে?",
+              "hi": "हमारी Q3 योजना बैठक में आप सभी का स्वागत है। क्या किसी के पास ग्राहक जुड़ाव में सुधार के लिए विचार हैं?",
+              "es": "Bienvenidos a nuestra reunión de planificación del tercer trimestre. ¿Alguien tiene ideas para mejorar la interacción con los clientes?",
+              "ar": "أهلاً بالجميع في اجتماع التخطيط للربع الثالث. هل لدى أي شخص أفكار لتحسين مشاركة العملاء؟",
+              "fr": "Bienvenue à tous à notre réunion de planification du 3e trimestre. Quelqu'un a-t-il des idées pour améliorer l'engagement des clients?",
+              "de": "Willkommen zur Planungssitzung für das 3. Quartal. Hat jemand Ideen zur Verbesserung der Kundenbindung?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "I would like to share a brief suggestion regarding our marketing strategy.",
+            "translations": {
+              "bn": "আমি আমাদের বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+              "hi": "मैं हमारी विपणन रणनीति के संबंध में एक संक्षिप्त सुझाव साझा करना चाहूंगा।",
+              "es": "Me gustaría compartir una breve sugerencia con respecto a nuestra estrategia de marketing.",
+              "ar": "أود مشاركة اقتراح قصير بشأن استراتيجيتنا التسويقية.",
+              "fr": "Je voudrais partager une brève suggestion concernant notre stratégie marketing.",
+              "de": "Ich möchte eine kurze Anregung zu unserer Marketingstrategie geben."
+            }
+          },
+          {
+            "speaker": "Team Lead",
+            "textEn": "Go ahead, please! We're eager to hear your perspective.",
+            "translations": {
+              "bn": "দয়া করে বলুন! আমরা আপনার দৃষ্টিভঙ্গি শুনতে আগ্রহী।",
+              "hi": "कृपया आगे बढ़ें! हम आपका दृष्टिकोण सुनने के लिए उत्सुक हैं।",
+              "es": "¡Adelante, por favor! Estamos ansiosos por escuchar su perspectiva.",
+              "ar": "تفضل من فضلك! نحن حريصون على سماع وجهة نظرك.",
+              "fr": "Allez-y, s'il vous plaît! Nous sommes impatients d'entendre votre point de vue.",
+              "de": "Bitte schießen Sie los! Wir sind gespannt auf Ihre Perspektive."
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "From my perspective, focusing on existing customer retention rather than cold outreach will yield higher conversion rates.",
+            "translations": {
+              "bn": "আমার দৃষ্টিভঙ্গি থেকে, নতুন গ্রাহক খোঁজার চেয়ে বিদ্যমান গ্রাহকদের ধরে রাখার ওপর মনোযোগ দিলে রূপান্তরের হার বেশি হবে।",
+              "hi": "मेरे दृष्टिकोण से, नए ग्राहकों तक पहुँचने के बजाय मौजूदा ग्राहक प्रतिधारण पर ध्यान केंद्रित करने से उच्च रूपांतरण दर मिलेगी।",
+              "es": "Desde mi perspectiva, centrarse en la retención de clientes existentes en lugar de clientes fríos dará mayores tasas de conversión.",
+              "ar": "من وجهة نظري، فإن التركيز على الاحتفاظ بالعملاء الحاليين بدلاً من الترويج للعملاء الجدد سيحقق معدلات تحويل أعلى.",
+              "fr": "De mon point de vue, se concentrer sur la fidélisation des clients existants plutôt que sur le démarchage à froid donnera de meilleurs taux de conversion.",
+              "de": "Aus meiner Sicht wird die Konzentration auf bestehende Kundenbindung statt Kaltakquise zu höheren Konversionsraten führen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "wd2",
+        "contextTitle": "Reporting Project Status to Manager",
+        "lines": [
+          {
+            "speaker": "Manager",
+            "textEn": "Could you update the team on the current status of the new app feature deliverable?",
+            "translations": {
+              "bn": "নতুন অ্যাপ ফিচার তৈরির বর্তমান অবস্থা নিয়ে আপনি কি টিমকে আপডেট দিতে পারবেন?",
+              "hi": "क्या आप नई ऐप सुविधा के वितरण की वर्तमान स्थिति पर टीम को अपडेट कर सकते हैं?",
+              "es": "¿Podría actualizar al equipo sobre el estado actual del entregable de la nueva función de la aplicación?",
+              "ar": "هل يمكنك إطلاعي والفريق على الوضع الحالي لمخرجات ميزة التطبيق الجديدة؟",
+              "fr": "Pourriez-vous informer l'équipe de l'état actuel du livrable de la nouvelle fonctionnalité de l'application?",
+              "de": "Könnten Sie das Team über den aktuellen Stand des Arbeitsergebnisses für die neue App-Funktion informieren?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "I am pleased to report that the software feature design is currently on schedule.",
+            "translations": {
+              "bn": "আমি আনন্দের সাথে জানাচ্ছি যে সফটওয়্যার ফিচারের ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+              "hi": "मुझे यह बताते हुए खुशी हो रही है कि सॉफ्टवेयर फीचर डिजाइन वर्तमान में समय पर है।",
+              "es": "Me complace informar que el diseño de la función de software está actualmente según lo programado.",
+              "ar": "يسعدني أن أبلغ أن تصميم ميزة البرنامج يسير حالياً وفقاً للجدول الزمني.",
+              "fr": "J'ai le plaisir de signaler que la conception de la fonctionnalité logicielle est dans les temps.",
+              "de": "Ich freue mich zu berichten, dass das Design der Softwarefunktion derzeit im Zeitplan liegt."
+            }
+          },
+          {
+            "speaker": "Manager",
+            "textEn": "That is great news! What percentage of testing is completed so far?",
+            "translations": {
+              "bn": "খুবই ভালো খবর! এ পর্যন্ত কত শতাংশ পরীক্ষা সম্পন্ন হয়েছে?",
+              "hi": "यह तो बहुत अच्छी खबर है! अब तक कितने प्रतिशत परीक्षण पूरा हो चुका है?",
+              "es": "¡Esas son excelentes noticias! ¿Qué porcentaje de pruebas se ha completado hasta ahora?",
+              "ar": "أخبار رائعة! ما هي النسبة المئوية للاختبار التي تم إنجازها حتى الآن؟",
+              "fr": "C'est une excellente nouvelle! Quel pourcentage de tests a été effectué jusqu'à présent?",
+              "de": "Das sind tolle Neuigkeiten! Wie viel Prozent der Tests sind bisher abgeschlossen?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "We have completed 80% of the deliverables and expect final quality sign-off by Friday afternoon.",
+            "translations": {
+              "bn": "আমরা ৮০% কাজ সম্পন্ন করেছি এবং শুক্রবার বিকালের মধ্যে চূড়ান্ত মানসম্পন্ন অনুমোদনের আশা করছি।",
+              "hi": "हमने 80% परिणाम पूरे कर लिए हैं और शुक्रवार दोपहर तक अंतिम गुणवत्ता स्वीकृति की उम्मीद है।",
+              "es": "Hemos completado el 80% de los entregables y esperamos la aprobación final de calidad para el viernes por la tarde.",
+              "ar": "لقد أكملنا 80% من التسليمات ونتوقع التوقيع النهائي على الجودة بحلول بعد ظهر الجمعة.",
+              "fr": "Nous avons terminé 80 % des livrables et prévoyons la validation finale d'ici vendredi après-midi.",
+              "de": "Wir haben 80 % der Ergebnisse fertiggestellt und erwarten die finale Qualitätsfreigabe bis Freitag-Nachmittag."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "wd3",
+        "contextTitle": "Requesting Deadline Extension & Negotiating Workload",
+        "lines": [
+          {
+            "speaker": "Employee",
+            "textEn": "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+            "translations": {
+              "bn": "প্রস্তাবের শেষ সময়সীমা কি আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব হবে?",
+              "hi": "क्या प्रस्ताव की समय सीमा अगले मंगलवार दोपहर तक बढ़ाना संभव होगा?",
+              "es": "¿Sería posible extender la fecha límite de la propuesta hasta el próximo martes por la tarde?",
+              "ar": "هل سيكون من الممكن تمديد الموعد النهائي للمقترح حتى بعد ظهر يوم الثلاثاء القادم؟",
+              "fr": "Serait-il possible de prolonger la date limite de la proposition jusqu'à mardi après-midi prochain?",
+              "de": "Wäre es möglich, die Frist für den Vorschlag bis nächsten Dienstag-Nachmittag zu verlängern?"
+            }
+          },
+          {
+            "speaker": "Manager",
+            "textEn": "What is the main reason for requesting an extension on this client proposal?",
+            "translations": {
+              "bn": "এই ক্লায়েন্ট প্রস্তাবে সময় বাড়ানোর অনুরোধের প্রধান কারণ কী?",
+              "hi": "इस क्लाइंट प्रस्ताव पर विस्तार का अनुरोध करने का मुख्य कारण क्या है?",
+              "es": "¿Cuál es el motivo principal para solicitar una extensión en esta propuesta para el cliente?",
+              "ar": "ما هو السبب الرئيسي لطلب تمديد الوقت لهذا المقترح الموجه للعميل؟",
+              "fr": "Quelle est la raison principale de demander une prolongation pour cette proposition client?",
+              "de": "Was ist der Hauptgrund für die Bitte um eine Verlängerung dieses Kundenangebots?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "Due to overlapping client priorities, I need to re-evaluate my task workload to ensure complete accuracy.",
+            "translations": {
+              "bn": "গ্রাহকের জরুরি কাজের চাপের কারণে, সঠিকতা নিশ্চিত করতে আমার বর্তমান কাজের ওভারলোড পুনরায় মূল্যায়ন করা দরকার।",
+              "hi": "ओवरलैपिंग ग्राहक प्राथमिकताओं के कारण, पूर्ण सटीकता सुनिश्चित करने के लिए मुझे अपने कार्यभार का पुनर्मूल्यांकन करने की आवश्यकता है।",
+              "es": "Debido a prioridades superpuestas con clientes, necesito reevaluar mi carga de trabajo para garantizar total precisión.",
+              "ar": "بسبب تداخل أولويات العملاء، أحتاج إلى إعادة تقييم عبء العمل الخاص بي لضمان الدقة التامة.",
+              "fr": "En raison de priorités clients chevauchantes, je dois réévaluer ma charge pour garantir une précision totale.",
+              "de": "Aufgrund von sich überschneidenden Kundenprioritäten muss ich meine Aufgaben neu bewerten, um Genauigkeit zu garantieren."
+            }
+          },
+          {
+            "speaker": "Manager",
+            "textEn": "That is understandable. Tuesday afternoon works fine, as long as we maintain high quality standards.",
+            "translations": {
+              "bn": "তা বোধগম্য। উচ্চমানের মান ধরে রাখা গেলে মঙ্গলবার বিকেল নিয়ে কোনো সমস্যা নেই।",
+              "hi": "यह समझ में आता है। मंगलवार दोपहर ठीक रहेगा, जब तक हम उच्च गुणवत्ता मानकों को बनाए रखते हैं।",
+              "es": "Es comprensible. El martes por la tarde está bien, siempre que mantengamos altos estándares de calidad.",
+              "ar": "هذا أمر مفهوم. بعد ظهر الثلاثاء مناسب جداً، طالما حافظنا على معايير الجودة العالية.",
+              "fr": "C'est compréhensible. Mardi après-midi convient parfaitement, tant que nous maintenons des normes de qualité élevées.",
+              "de": "Das ist verständlich. Dienstag-Nachmittag geht in Ordnung, solange wir den hohen Qualitätsstandard beibehalten."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "wd4",
+        "contextTitle": "Clarifying Task Requirements & Manager Feedback",
+        "lines": [
+          {
+            "speaker": "Employee",
+            "textEn": "Could you please clarify the specific criteria for the new analytics dashboard?",
+            "translations": {
+              "bn": "আপনি কি নতুন অ্যানালিটিক্স ড্যাশবোর্ডের সুনির্দিষ্ট শর্তাবলীগুলো একটু স্পষ্ট করবেন?",
+              "hi": "क्या आप कृपया नए एनालिटिक्स डैशबोर्ड के विशिष्ट मानदंडों को स्पष्ट कर सकते हैं?",
+              "es": "¿Podría aclarar los criterios específicos para el nuevo panel de control de analíticas, por favor?",
+              "ar": "هل يمكنك توضيح المعايير المحددة للوحة تحكم التحليلات الجديدة من فضلك؟",
+              "fr": "Pourriez-vous préciser les critères spécifiques pour le nouveau tableau de bord d'analyse, s'il vous plaît?",
+              "de": "Könnten Sie bitte die spezifischen Kriterien für das neue Analyse-Dashboard klären?"
+            }
+          },
+          {
+            "speaker": "Manager",
+            "textEn": "Certainly! We require automated weekly charts for executive KPI tracking.",
+            "translations": {
+              "bn": "অবশ্যই! এক্সিকিউটিভদের কেপিআই ট্র্যাকিংয়ের জন্য আমাদের স্বয়ংক্রিয় সাপ্তাহিক চার্ট প্রয়োজন।",
+              "hi": "निश्चित रूप से! हमें कार्यकारी केपीआई ट्रैकिंग के लिए स्वचालित साप्ताहिक चार्ट की आवश्यकता है।",
+              "es": "¡Ciertamente! Requerimos gráficos semanales automatizados para el seguimiento de KPI ejecutivos.",
+              "ar": "بالتأكيد! نحتاج إلى رسوم بيانية أسبوعية مؤتمتة لتتبع مؤشرات الأداء الرئيسية للتنفيذيين.",
+              "fr": "Certainement! Nous avons besoin de graphiques hebdomadaires automatisés pour le suivi des KPI.",
+              "de": "Sicher! Wir benötigen automatisierte wöchentliche Diagramme zur Verfolgung der Vorstands-KPIs."
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "Understood. I would appreciate your constructive feedback on my presentation draft before tomorrow's meeting.",
+            "translations": {
+              "bn": "বুঝতে পেরেছি। আগামীকালের সভার আগে আমার প্রেজেন্টেশন খসড়ার ওপর আপনার গঠনমূলক মতামত পেলে কৃতজ্ঞ থাকব।",
+              "hi": "समझ गया। कल की बैठक से पहले अपनी प्रस्तुति के प्रारूप पर आपकी रचनात्मक प्रतिक्रिया की सराहना करूंगा।",
+              "es": "Entendido. Agradecería sus comentarios constructivos sobre mi borrador de presentación antes de la reunión de mañana.",
+              "ar": "مفهوم. سأكون مقدراً لملاحظاتك البناءة حول مسودة العرض التقديمي الخاص بي قبل اجتماع الغد.",
+              "fr": "Compris. J'apprécierais vos commentaires constructifs sur mon projet de présentation avant la réunion de demain.",
+              "de": "Verstanden. Ich würde Ihr konstruktives Feedback zu meinem Präsentationsentwurf vor der morgigen Sitzung sehr schätzen."
+            }
+          },
+          {
+            "speaker": "Manager",
+            "textEn": "Send over the draft file today, and I will review it by 4 PM.",
+            "translations": {
+              "bn": "আজই খসড়া ফাইলটি পাঠিয়ে দিন, এবং আমি বিকেল ৪টার মধ্যে তা দেখে দেব।",
+              "hi": "आज ही ड्राफ्ट फाइल भेजें, और मैं शाम 4 बजे तक इसकी समीक्षा कर लूंगा।",
+              "es": "Envíe el archivo borrador hoy y lo revisaré antes de las 4 PM.",
+              "ar": "أرسل ملف المسودة اليوم، وسأقوم بمراجعته بحلول الساعة 4 مساءً.",
+              "fr": "Envoyez le fichier projet aujourd'hui et je le réviserai avant 16 heures.",
+              "de": "Senden Sie die Entwurfsdatei heute rüber, und ich werde sie bis 16 Uhr überprüfen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "wd5",
+        "contextTitle": "Polite Disagreement & Offering Alternative Solutions",
+        "lines": [
+          {
+            "speaker": "Colleague",
+            "textEn": "I propose we hire an external agency to rebuild the entire client database.",
+            "translations": {
+              "bn": "আমি প্রস্তাব করছি যে পুরো ক্লায়েন্ট ডাটাবেস নতুন করে তৈরির জন্য একটি বাইরের এজেন্সি নিয়োগ দেওয়া হোক।",
+              "hi": "मैं प्रस्ताव करता हूँ कि हम संपूर्ण क्लाइंट डेटाबेस को फिर से बनाने के लिए एक बाहरी एजेंसी को किराए पर लें।",
+              "es": "Propongo que contratemos una agencia externa para reconstruir toda la base de datos de clientes.",
+              "ar": "أقترح أن نتعاقد مع وكالة خارجية لإعادة بناء قاعدة بيانات العملاء بأكملها.",
+              "fr": "Je propose de louer une agence externe pour reconstruire toute la base de données clients.",
+              "de": "Ich schlage vor, dass wir eine externe Agentur beauftragen, um die gesamte Kundendatenbank neu aufzubauen."
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "I see your point, but we might encounter budget constraints with that agency solution.",
+            "translations": {
+              "bn": "আমি আপনার পয়েন্টটি বুঝতে পেরেছি, তবে সেই এজেন্সির সমাধানের ক্ষেত্রে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+              "hi": "मैं आपकी बात समझता हूँ, लेकिन उस एजेंसी समाधान के साथ हमें बजट की कमी का सामना करना पड़ सकता है।",
+              "es": "Entiendo su punto, pero podríamos encontrar restricciones presupuestarias con esa solución de agencia.",
+              "ar": "أفهم وجهة نظرك، لكننا قد نواجه قيوداً في الميزانية مع حل الوكالة الخارجية ذاك.",
+              "fr": "Je vois votre point de vue, mais nous pourrions rencontrer des contraintes budgétaires avec cette agence.",
+              "de": "Ich verstehe Ihren Punkt, aber bei dieser Agenturlösung könnten wir auf Budgetbeschränkungen stoßen."
+            }
+          },
+          {
+            "speaker": "Colleague",
+            "textEn": "What alternative approach would you suggest instead?",
+            "translations": {
+              "bn": "এর বদলে আপনি কী বিকল্প পদ্ধতির পরামর্শ দেবেন?",
+              "hi": "आप इसके बजाय क्या वैकल्पिक दृष्टिकोण सुझाएंगे?",
+              "es": "¿Qué enfoque alternativo sugeriría en su lugar?",
+              "ar": "ما هو النهج البديل الذي تقترحه بدلاً من ذلك؟",
+              "fr": "Quelle approche alternative suggériez-vous à la place?",
+              "de": "Welchen alternativen Ansatz würden Sie stattdessen vorschlagen?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "Alternatively, what if we automate the weekly data collection process internally instead?",
+            "translations": {
+              "bn": "বিকল্প হিসেবে, আমরা যদি ভেতরের টিম দিয়ে সাপ্তাহিক ডাটা সংগ্রহের প্রক্রিয়াটি স্বয়ংক্রিয় করি তবে কেমন হয়?",
+              "hi": "वैकल्पिक रूप से, क्या होगा यदि हम इसके बजाय आंतरिक रूप से साप्ताहिक डेटा संग्रह प्रक्रिया को स्वचालित कर दें?",
+              "es": "Alternativamente, ¿qué pasaría si automatizamos internamente el proceso de recolección semanal de datos en su lugar?",
+              "ar": "بدلاً من ذلك، ماذا لو قمنا بأتمتة عملية جمع البيانات الأسبوعية داخلياً بدلاً من ذلك؟",
+              "fr": "Sinon, et si nous automatisions en interne le processus de collecte hebdomadaire des données?",
+              "de": "Alternativ, wie wäre es, wenn wir stattdessen intern den wöchentlichen Datenerfassungsprozess automatisieren?"
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "wd6",
+        "contextTitle": "Writing Action Summaries & Professional Follow-Up",
+        "lines": [
+          {
+            "speaker": "Team Lead",
+            "textEn": "Let me wrap up the meeting. Who will take responsibility for sending action item notes?",
+            "translations": {
+              "bn": "আমি সভার সমাপ্তি টানছি। করণীয় কাজগুলোর নোট ইমেইলে পাঠানোর দায়িত্ব কে নেবেন?",
+              "hi": "मुझे बैठक समाप्त करने दें। कार्रवाई योग्य कार्यों के नोट भेजने की जिम्मेदारी कौन लेगा?",
+              "es": "Déjenme concluir la reunión. ¿Quién se hará cargo de enviar las notas de los puntos de acción?",
+              "ar": "دعوني أختتم الاجتماع. من سيتولى مسؤولية إرسال ملاحظات بنود العمل؟",
+              "fr": "Laissez-moi conclure la réunion. Qui prendra la responsabilité d'envoyer les notes d'actions?",
+              "de": "Lassen Sie mich die Sitzung beenden. Wer übernimmt die Verantwortung für die Versendung der Aufgabennotizen?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "I will take responsibility for compiling the notes and following up by email.",
+            "translations": {
+              "bn": "আমি নোটগুলো সংকলন করা এবং ইমেইলে অনুসরণ করার দায়িত্ব নেব।",
+              "hi": "मैं नोट्स संकलित करने और ईमेल द्वारा अनुवर्ती कार्यवाही करने की जिम्मेदारी लूंगा।",
+              "es": "Me haré cargo de compilar las notas y hacer el seguimiento por correo electrónico.",
+              "ar": "سأتولى مسؤولية تجميع الملاحظات والمتابعة عبر البريد الإلكتروني.",
+              "fr": "Je prendrai la responsabilité de compiler les notes et de faire le suivi par e-mail.",
+              "de": "Ich übernehme die Verantwortung für die Erstellung der Notizen und das Nachfassen per E-Mail."
+            }
+          },
+          {
+            "speaker": "Team Lead",
+            "textEn": "Excellent. Make sure to attach the updated product roadmap to your email.",
+            "translations": {
+              "bn": "চমৎকার। আপনার ইমেইলে হালনাগাদ করা প্রোডাক্ট রোডম্যাপটি সংযোজন নিশ্চিত করবেন।",
+              "hi": "उत्कृष्ट। अपने ईमेल में अद्यतन उत्पाद रोडमैप संलग्न करना सुनिश्चित करें।",
+              "es": "Excelente. Asegúrese de adjuntar la hoja de ruta del producto actualizada a su correo electrónico.",
+              "ar": "ممتاز. احرص على إرفاق خارطة طريق المنتج المحدثة بإيميلك.",
+              "fr": "Excellent. Assurez-vous d'attacher la feuille de route du produit mise à jour à votre e-mail.",
+              "de": "Ausgezeichnet. Stellen Sie sicher, dass Sie die aktualisierte Produkt-Roadmap an Ihre E-Mail anhängen."
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "Will do! Please find attached the updated roadmap for your review by 5 PM.",
+            "translations": {
+              "bn": "অবশ্যই করব! বিকেল ৫টার মধ্যে আপনার পর্যালোচনার জন্য হালনাগাদ করা রোডম্যাপটি ইমেইলে সংযুক্ত থাকবে।",
+              "hi": "बिल्कुल! शाम 5 बजे तक आपकी समीक्षा के लिए अद्यतन रोडमैप संलग्न पाया जाएगा।",
+              "es": "¡Así lo haré! Encontrará adjunta la hoja de ruta actualizada para su revisión antes de las 5 PM.",
+              "ar": "حاضر! ستجد مرفقاً خارطة الطريق المحدثة لمراجعتك بحلول الساعة 5 مساءً.",
+              "fr": "C'est comme si c'était fait! Vous trouverez ci-joint la feuille de route mise à jour d'ici 17 heures.",
+              "de": "Wird gemacht! Anbei finden Sie die aktualisierte Roadmap zu Ihrer Einsichtnahme bis 17 Uhr."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "wd7",
+        "contextTitle": "Establishing Risk Contingency Plans",
+        "lines": [
+          {
+            "speaker": "Project Manager",
+            "textEn": "What is our contingency plan if the external software vendor misses the launch date?",
+            "translations": {
+              "bn": "বাইরের সফটওয়্যার বিক্রেতা যদি উদ্বোধনের তারিখ মিস করে তবে আমাদের বিকল্প জরুরি পরিকল্পনা কী?",
+              "hi": "यदि बाहरी सॉफ्टवेयर विक्रेता लॉन्च की तारीख चूक जाता है तो हमारी आकस्मिक योजना क्या है?",
+              "es": "¿Cuál es nuestro plan de contingencia si el proveedor externo de software pierde la fecha de lanzamiento?",
+              "ar": "ما هي خطة الطوارئ الخاصة بنا إذا تخلف مورد البرمجيات الخارجي عن تاريخ الإطلاق؟",
+              "fr": "Quel est notre plan de secours si le fournisseur de logiciels externe manque la date de lancement?",
+              "de": "Was ist unser Notfallplan, falls der externe Softwarelieferant den Starttermin verpasst?"
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "We can deploy an internal backup system and escalate technical support to engineering leads.",
+            "translations": {
+              "bn": "আমরা একটি অভ্যন্তরীণ ব্যাকআপ সিস্টেম চালু করতে পারি এবং কারিগরি সহায়তা পেতে ইঞ্জিনিয়ারিং প্রধানদের অবহিত করতে পারি।",
+              "hi": "हम एक आंतरिक बैकअप सिस्टम तैनात कर सकते हैं और इंजीनियरिंग लीड्स को तकनीकी सहायता भेज सकते हैं।",
+              "es": "Podemos implementar un sistema de respaldo interno y escalar el soporte técnico a los líderes de ingeniería.",
+              "ar": "يمكننا نشر نظام نسخ احتياطي داخلي وتصعيد الدعم الفني إلى قادة الهندسة.",
+              "fr": "Nous pouvons déployer un système de sauvegarde interne et escalader le support technique aux responsables.",
+              "de": "Wir können ein internes Backup-System einrichten und den technischen Support an die Entwicklungsleitung eskalieren."
+            }
+          },
+          {
+            "speaker": "Project Manager",
+            "textEn": "That sounds like a solid risk management strategy.",
+            "translations": {
+              "bn": "এটি একটি বেশ ভালো ঝুঁকি ব্যবস্থাপনা কৌশল বলে মনে হচ্ছে।",
+              "hi": "यह एक ठोस जोखिम प्रबंधन रणनीति की तरह लगता है।",
+              "es": "Eso suena como una sólida estrategia de gestión de riesgos.",
+              "ar": "يبدو ذلك بمثابة استراتيجية قوية لإدارة المخاطر.",
+              "fr": "Cela ressemble à une solide stratégie de gestion des risques.",
+              "de": "Das klingt nach einer soliden Risikomanagement-Strategie."
+            }
+          },
+          {
+            "speaker": "Employee",
+            "textEn": "Thank you. I will document this backup workflow in our shared team folder.",
+            "translations": {
+              "bn": "ধন্যবাদ। আমি আমাদের শেয়ার করা টিম ফোল্ডারে এই ব্যাকআপ কাজের প্রবাহটি নথিভুক্ত করে দেব।",
+              "hi": "धन्यवाद। मैं अपने साझा टीम फ़ोल्डर में इस बैकअप वर्कफ़्लो को दस्तावेज़बद्ध करूँगा।",
+              "es": "Gracias. Documentaré este flujo de trabajo de respaldo en nuestra carpeta compartida del equipo.",
+              "ar": "شكراً لك. سأقوم بتوثيق سير عمل النسخ الاحتياطي هذا في مجلد الفريق المشترك.",
+              "fr": "Merci. Je documenterai ce flux de travail de secours dans notre dossier d'équipe partagé.",
+              "de": "Vielen Dank. Ich werde diesen Backup-Workflow in unserem gemeinsamen Teamordner dokumentieren."
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "wls1",
+        "instruction": "Practice introducing marketing strategy suggestions in a meeting.",
+        "targetPhraseEn": "I would like to share a brief suggestion regarding our marketing strategy.",
+        "phoneticHint": "aɪ wʊd laɪk tuː ʃer ə briːf səɡˈdʒes.tʃən rɪˈɡɑːr.dɪŋ aʊ.ɚ ˈmɑːr.kɪ.t̬ɪŋ ˈstræt.ə.dʒi",
+        "translations": {
+          "bn": "আমি আমাদের বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চাই।",
+          "hi": "मैं हमारी विपणन रणनीति के संबंध में एक संक्षिप्त सुझाव साझा करना चाहूंगा।",
+          "es": "Me gustaría compartir una breve sugerencia con respecto a nuestra estrategia de marketing.",
+          "ar": "أود مشاركة اقتراح قصير بشأن استراتيجيتنا التسويقية.",
+          "fr": "Je voudrais partager une brève suggestion concernant notre stratégie marketing.",
+          "de": "Ich möchte eine kurze Anregung zu unserer Marketingstrategie geben."
+        }
+      },
+      {
+        "id": "wls2",
+        "instruction": "Practice expressing opinion on customer retention focus.",
+        "targetPhraseEn": "From my perspective, focusing on customer retention will yield better results.",
+        "phoneticHint": "frʌm maɪ pɚˈspek.tɪv ˈfoʊ.kəs.ɪŋ ɑːn ˈkʌs.tə.mɚ rɪˈten.ʃən wɪl jiːld ˈbet̬.ɚ rɪˈzʌlts",
+        "translations": {
+          "bn": "আমার দৃষ্টিভঙ্গি থেকে, গ্রাহক ধরে রাখার ওপর মনোযোগ দিলে ভালো ফল পাওয়া যাবে।",
+          "hi": "मेरे दृष्टिकोण से, ग्राहक प्रतिधारण पर ध्यान केंद्रित करने से बेहतर परिणाम मिलेंगे।",
+          "es": "Desde mi perspectiva, centrarse en la retención de clientes dará mejores resultados.",
+          "ar": "من وجهة نظري، فإن التركيز على الاحتفاظ بالعملاء سيحقق نتائج أفضل.",
+          "fr": "De mon point de vue, se concentrer sur la fidélisation de la clientèle donnera de meilleurs résultats.",
+          "de": "Aus meiner Sicht wird die Konzentration auf die Kundenbindung bessere Ergebnisse bringen."
+        }
+      },
+      {
+        "id": "wls3",
+        "instruction": "Practice reporting software design progress.",
+        "targetPhraseEn": "I am pleased to report that the software feature design is currently on schedule.",
+        "phoneticHint": "aɪ æm pliːzd tuː rɪˈpɔːrt ðæt ðə ˈsɑːft.wer ˈfiː.tʃɚ dɪˈzaɪn ɪz ˈkɝː.ənt.li ɑːn ˈskedʒ.uːl",
+        "translations": {
+          "bn": "আমি আনন্দের সাথে জানাচ্ছি যে সফটওয়্যার ফিচারের ডিজাইনটি বর্তমানে সময়সূচি অনুযায়ী চলছে।",
+          "hi": "मुझे यह बताते हुए खुशी हो रही है कि सॉफ्टवेयर फीचर डिजाइन वर्तमान में समय पर है।",
+          "es": "Me complace informar que el diseño de la función de software está actualmente según lo programado.",
+          "ar": "يسعدني أن أبلغ أن تصميم ميزة البرنامج يسير حالياً وفقاً للجدول الزمني.",
+          "fr": "J'ai le plaisir de signaler que la conception de la fonctionnalité logicielle est dans les temps.",
+          "de": "Ich freue mich zu berichten, dass das Design der Softwarefunktion derzeit im Zeitplan liegt."
+        }
+      },
+      {
+        "id": "wls4",
+        "instruction": "Practice requesting deadline extension to next Tuesday.",
+        "targetPhraseEn": "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+        "phoneticHint": "wʊd ɪt biː ˈpɑː.sə.bəl tuː ɪkˈstend ðə prəˈpoʊ.zəl ˈded.laɪn tuː nekst ˈtuːz.deɪ ˌæf.tɚˈnuːn",
+        "translations": {
+          "bn": "প্রস্তাবের শেষ সময়সীমা কি আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব হবে?",
+          "hi": "क्या प्रस्ताव की समय सीमा अगले मंगलवार दोपहर तक बढ़ाना संभव होगा?",
+          "es": "¿Sería posible extender la fecha límite de la propuesta hasta el próximo martes por la tarde?",
+          "ar": "هل سيكون من الممكن تمديد الموعد النهائي للمقترح حتى بعد ظهر يوم الثلاثاء القادم؟",
+          "fr": "Serait-il possible de prolonger la date limite de la proposition jusqu'à mardi après-midi prochain?",
+          "de": "Wäre es möglich, die Frist für den Vorschlag bis nächsten Dienstag-Nachmittag zu verlängern?"
+        }
+      },
+      {
+        "id": "wls5",
+        "instruction": "Practice asking manager to clarify task criteria.",
+        "targetPhraseEn": "Could you please clarify the specific criteria for the new analytics dashboard?",
+        "phoneticHint": "kʊd juː pliːz ˈklær.ə.faɪ ðə spəˈsɪf.ɪk kraɪˈtɪr.i.ə fɔːr ðə nuː ˌæn.əˈlɪt.ɪks ˈdæʃ.bɔːrd",
+        "translations": {
+          "bn": "আপনি কি নতুন অ্যানালিটিক্স ড্যাশবোর্ডের সুনির্দিষ্ট শর্তাবলীগুলো স্পষ্ট করবেন?",
+          "hi": "क्या आप कृपया नए एनालिटिक्स डैशबोर्ड के विशिष्ट मानदंडों को स्पष्ट कर सकते हैं?",
+          "es": "¿Podría aclarar los criterios específicos para el nuevo panel de control de analíticas, por favor?",
+          "ar": "هل يمكنك توضيح المعايير المحددة للوحة تحكم التحليلات الجديدة من فضلك؟",
+          "fr": "Pourriez-vous préciser les critères spécifiques pour le nouveau tableau de bord d'analyse, s'il vous plaît?",
+          "de": "Könnten Sie bitte die spezifischen Kriterien für das neue Analyse-Dashboard klären?"
+        }
+      },
+      {
+        "id": "wls6",
+        "instruction": "Practice polite disagreement regarding budget constraints.",
+        "targetPhraseEn": "I see your point, but we might encounter budget constraints with that solution.",
+        "phoneticHint": "aɪ siː jʊr pɔɪnt bʌt wiː maɪt ɪnˈkaʊn.t̬ɚ ˈbʌdʒ.ɪt kənˈstreɪnts wɪð ðæt səˈluː.ʃən",
+        "translations": {
+          "bn": "আমি আপনার কথা বুঝতে পেরেছি, তবে সেই সমাধানের ক্ষেত্রে আমরা বাজেট সীমাবদ্ধতার সম্মুখীন হতে পারি।",
+          "hi": "मैं आपकी बात समझता हूँ, लेकिन उस समाधान के साथ हमें बजट की कमी का सामना करना पड़ सकता है।",
+          "es": "Entiendo su punto, pero podríamos encontrar restricciones presupuestarias con esa solución.",
+          "ar": "أفهم وجهة نظرك، لكننا قد نواجه قيوداً في الميزانية مع هذا الحل.",
+          "fr": "Je vois votre point de vue, mais nous pourrions rencontrer des contraintes budgétaires avec cette solution.",
+          "de": "Ich verstehe Ihren Punkt, aber bei dieser Lösung könnten wir auf Budgetbeschränkungen stoßen."
+        }
+      },
+      {
+        "id": "wls7",
+        "instruction": "Practice proposing data collection automation alternative.",
+        "targetPhraseEn": "Alternatively, what if we automate the weekly data collection process instead?",
+        "phoneticHint": "ɑːlˈtɝː.nə.t̬ɪv.li wɑːt ɪf wiː ˈɑː.t̬ə.meɪt ðə ˈwiːk.li ˈdeɪ.t̬ə kəˈlek.ʃən ˈprɑː.ses ɪnˈsted",
+        "translations": {
+          "bn": "বিকল্প হিসেবে, আমরা যদি সাপ্তাহিক ডাটা সংগ্রহের প্রক্রিয়াটি স্বয়ংক্রিয় করি তবে কেমন হয়?",
+          "hi": "वैकल्पिक रूप से, क्या होगा यदि हम इसके बजाय साप्ताहिक डेटा संग्रह प्रक्रिया को स्वचालित कर दें?",
+          "es": "Alternativamente, ¿qué pasaría si automatizamos el proceso de recolección semanal de datos en su lugar?",
+          "ar": "بدلاً من ذلك، ماذا لو قمنا بأتمتة عملية جمع البيانات الأسبوعية بدلاً من ذلك؟",
+          "fr": "Sinon, et si nous automatisions plutôt le processus de collecte hebdomadaire des données?",
+          "de": "Alternativ, wie wäre es, wenn wir stattdessen den wöchentlichen Datenerfassungsprozess automatisieren?"
+        }
+      },
+      {
+        "id": "wls8",
+        "instruction": "Practice email attachment statement for project roadmap.",
+        "targetPhraseEn": "Please find attached the updated project roadmap for your review.",
+        "phoneticHint": "pliːz faɪnd əˈtætʃt ðə ʌpˈdeɪ.t̬ɪd ˈprɑː.dʒekt ˈroʊd.mæp fɔːr jʊr rɪˈvjuː",
+        "translations": {
+          "bn": "আপনার পর্যালোচনার জন্য হালনাগাদ করা প্রজেক্ট রোডম্যাপটি সংযোজন করা হলো।",
+          "hi": "कृपया आपकी समीक्षा के लिए अद्यतन प्रोजेक्ट रोडमैप संलग्न पाएं।",
+          "es": "Adjunto encontrará la hoja de ruta actualizada del proyecto para su revisión.",
+          "ar": "تجدون مرفقاً خارطة طريق المشروع المحدثة لمراجعتكم.",
+          "fr": "Veuillez trouver ci-joint la feuille de route mise à jour du projet pour examen.",
+          "de": "Anbei finden Sie die aktualisierte Projekt-Roadmap zu Ihrer Einsichtnahme."
+        }
+      },
+      {
+        "id": "wls9",
+        "instruction": "Practice post-meeting follow-up commitment statement.",
+        "targetPhraseEn": "Thank you for your time today. I will follow up with summary notes shortly.",
+        "phoneticHint": "θæŋk juː fɔːr jʊr taɪm təˈdeɪ aɪ wɪl ˈfɑː.loʊ ʌp wɪð ˈsʌm.ɚ.i noʊts ˈʃɔːrt.li",
+        "translations": {
+          "bn": "আজ আপনার সময় দেওয়ার জন্য ধন্যবাদ। আমি শীঘ্রই সারসংক্ষেপ নোটসহ যোগাযোগ করব।",
+          "hi": "आज अपने समय के लिए धन्यवाद। मैं शीघ्र ही सारांश नोट्स के साथ फॉलो-अप करूंगा।",
+          "es": "Gracias por su tiempo hoy. Haré un seguimiento con las notas de resumen en breve.",
+          "ar": "شكراً لك على وقتك اليوم. سأتابع معك بملاحظات الملخص قريباً.",
+          "fr": "Merci pour votre temps aujourd'hui. Je ferai un suivi avec les notes de synthèse sous peu.",
+          "de": "Vielen Dank für Ihre Zeit heute. Ich werde in Kürze mit den Zusammenfassungsnotizen nachfassen."
+        }
+      },
+      {
+        "id": "wls10",
+        "instruction": "Practice requesting manager feedback on presentation draft.",
+        "targetPhraseEn": "I would appreciate your constructive feedback on my presentation draft.",
+        "phoneticHint": "aɪ wʊd əˈpriː.ʃi.eɪt jʊr kənˈstrʌk.tɪv ˈfiːd.bæk ɑːn maɪ ˌprez.ənˈteɪ.ʃən dræft",
+        "translations": {
+          "bn": "আমার প্রেজেন্টেশন খসড়ার ওপর আপনার গঠনমূলক মতামত পেলে আমি কৃতজ্ঞ থাকব।",
+          "hi": "मैं अपने प्रस्तुति के प्रारूप पर आपकी रचनात्मक प्रतिक्रिया की सराहना करूंगा।",
+          "es": "Agradecería sus comentarios constructivos sobre mi borrador de presentación.",
+          "ar": "سأكون مقدراً لملاحظاتك البناءة حول مسودة العرض التقديمي الخاص بي.",
+          "fr": "J'apprécierais vos commentaires constructifs sur mon projet de présentation.",
+          "de": "Ich würde Ihr konstruktives Feedback zu meinem Präsentationsentwurf sehr schätzen."
+        }
+      },
+      {
+        "id": "wls11",
+        "instruction": "Practice explaining workload re-evaluation due to priorities.",
+        "targetPhraseEn": "Due to overlapping client priorities, I need to re-evaluate my current project tasks.",
+        "phoneticHint": "duː tuː ˌoʊ.vɚˈlæp.ɪŋ ˈklaɪ.ənt praɪˈɔːr.ə.t̬iz aɪ niːd tuː ˌriː.ɪˈvæl.ju.eɪt maɪ ˈkɝː.ənt ˈprɑː.dʒekt tæsks",
+        "translations": {
+          "bn": "কাজের চাপের কারণে, আমার বর্তমান কাজগুলো পুনরায় মূল্যায়ন করা দরকার।",
+          "hi": "ओवरलैपिंग ग्राहक प्राथमिकताओं के कारण, मुझे अपने वर्तमान कार्यों का पुनर्मूल्यांकन करने की आवश्यकता है।",
+          "es": "Debido a prioridades superpuestas con clientes, necesito reevaluar mis tareas actuales del proyecto.",
+          "ar": "بسبب تداخل أولويات العملاء، أحتاج إلى إعادة تقييم مهام مشروعي الحالي.",
+          "fr": "En raison de priorités clients chevauchantes, je dois réévaluer mes tâches actuelles.",
+          "de": "Aufgrund von überschneidenden Kundenprioritäten muss ich meine aktuellen Projektaufgaben neu bewerten."
+        }
+      },
+      {
+        "id": "wls12",
+        "instruction": "Practice proposing alignment on action items before wrap-up.",
+        "targetPhraseEn": "Let's align on the action items before concluding the meeting.",
+        "phoneticHint": "lets əˈlaɪn ɑːn ðə ˈæk.ʃən ˌaɪ.t̬əmz bɪˈfɔːr kənˈkluː.dɪŋ ðə ˈmiː.t̬ɪŋ",
+        "translations": {
+          "bn": "মিটিং শেষ করার আগে চলুন করণীয় কাজগুলোর বিষয়ে একমত হই।",
+          "hi": "बैठक समाप्त करने से पहले आइए कार्रवाई योग्य कार्यों पर संरेखित हों।",
+          "es": "Alineémonos en los puntos de acción antes de concluir la reunión.",
+          "ar": "دعنا نتفق على بنود العمل قبل اختتام الاجتماع.",
+          "fr": "Alignons-nous sur les actions à réaliser avant de conclure la réunion.",
+          "de": "Lassen Sie uns vor dem Ende der Besprechung die Aufgaben abstimmen."
+        }
+      },
+      {
+        "id": "wls13",
+        "instruction": "Practice requesting 15-minute sync meeting schedule.",
+        "targetPhraseEn": "Could we schedule a brief fifteen-minute sync tomorrow morning?",
+        "phoneticHint": "kʊd wiː ˈskedʒ.uːl ə briːf ˌfɪfˈtiːn ˈmɪn.ɪt sɪŋk təˈmɑːr.oʊ ˈmɔːr.nɪŋ",
+        "translations": {
+          "bn": "আমরা কি আগামীকাল সকালে একটি সংক্ষিপ্ত ১৫ মিনিটের মিটিংয়ের সময়সূচি ঠিক করতে পারি?",
+          "hi": "क्या हम कल सुबह पंद्रह मिनट की एक छोटी बैठक निर्धारित कर सकते हैं?",
+          "es": "¿Podríamos programar una breve sincronización de quince minutos mañana por la mañana?",
+          "ar": "هل يمكننا جدولة اجتماع زمني سريع لمدة 15 دقيقة صباح الغد؟",
+          "fr": "Pourrions-nous planifier un court point de 15 minutes demain matin?",
+          "de": "Könnten wir für morgen Früh eine kurze 15-minütige Abstimmung ansetzen?"
+        }
+      },
+      {
+        "id": "wls14",
+        "instruction": "Practice expressing full agreement with proposal.",
+        "targetPhraseEn": "I fully agree with that proposal and am happy to support its execution.",
+        "phoneticHint": "aɪ ˈfʊl.i əˈɡriː wɪð ðæt prəˈpoʊ.zəl ænd æm ˈhæp.i tuː səˈpɔːrt ɪts ˌek.səˈkjuː.ʃən",
+        "translations": {
+          "bn": "আমি সেই প্রস্তাবের সাথে পুরোপুরি একমত এবং এর বাস্তবায়নে সহযোগিতা করতে পেরে আনন্দিত।",
+          "hi": "मैं उस प्रस्ताव से पूरी तरह सहमत हूँ और इसके निष्पादन का समर्थन करने में प्रसन्न हूँ।",
+          "es": "Estoy totalmente de acuerdo con esa propuesta y me alegra apoyar su ejecución.",
+          "ar": "أنا أتفق تماماً مع هذا المقترح ويسعدني دعم تنفيذه.",
+          "fr": "Je suis tout à fait d'accord avec cette proposition et heureux d'en soutenir l'exécution.",
+          "de": "Ich stimme diesem Vorschlag vollkommen zu und unterstütze gerne dessen Umsetzung."
+        }
+      },
+      {
+        "id": "wls15",
+        "instruction": "Practice asking main takeaways from strategy briefing.",
+        "targetPhraseEn": "What are the main takeaways from today's strategy briefing?",
+        "phoneticHint": "wɑːt ɑːr ðə meɪn ˈteɪk.ə.weɪz frʌm təˈdeɪz ˈstræt.ə.dʒi ˈbriː.fɪŋ",
+        "translations": {
+          "bn": "আজকের কৌশল ব্রিফিংয়ের প্রধান মূল শিক্ষণীয় দিকগুলো কী কী?",
+          "hi": "आज की रणनीति ब्रीफिंग के मुख्य निष्कर्ष क्या हैं?",
+          "es": "¿Cuáles son las conclusiones principales de la sesión informativa de hoy?",
+          "ar": "ما هي النقاط الرئيسية المستفادة من الإحاطة الاستراتيجية اليوم؟",
+          "fr": "Quelles sont les principales conclusions du briefing stratégique d'aujourd'hui?",
+          "de": "Was sind die wichtigsten Erkenntnisse der heutigen Strategiebesprechung?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "wmcq1",
+        "prompt": "What is a polite way to introduce a suggestion in a business meeting?",
+        "options": [
+          "I would like to share a brief suggestion regarding our strategy.",
+          "Listen to me right now!",
+          "My idea is the only correct one.",
+          "Stop talking everyone."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I would like to share a brief suggestion regarding...' is professional and collaborative."
+      },
+      {
+        "id": "wmcq2",
+        "prompt": "What is an 'action item' in workplace terminology?",
+        "options": [
+          "A specific assigned task resulting from a meeting",
+          "An office snack",
+          "A computer keyboard key",
+          "An email signature"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Action items are specific tasks assigned during workplace meetings."
+      },
+      {
+        "id": "wmcq3",
+        "prompt": "How should you politely request a deadline extension from your manager?",
+        "options": [
+          "Would it be possible to extend the deadline to next Tuesday?",
+          "I will not do this today.",
+          "Deadline is bad idea.",
+          "Give me more weeks now."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Would it be possible to extend...' is respectful and professional."
+      },
+      {
+        "id": "wmcq4",
+        "prompt": "What does 'deliverable' mean in project management?",
+        "options": [
+          "A completed item or service provided to a client or team",
+          "A mail truck",
+          "A pizza delivery box",
+          "A coffee order"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Deliverables are completed work outputs or features provided for review."
+      },
+      {
+        "id": "wmcq5",
+        "prompt": "How can you express disagreement constructively during a meeting?",
+        "options": [
+          "I see your point, but we might encounter budget constraints.",
+          "You are completely wrong.",
+          "That is a terrible plan.",
+          "I refuse to listen."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Acknowledging the counterpart's point before raising concerns keeps discussions professional."
+      },
+      {
+        "id": "wmcq6",
+        "prompt": "What phrase is commonly used when attaching a file in a professional email?",
+        "options": [
+          "Please find attached the updated roadmap for your review.",
+          "Look at picture below.",
+          "I put paper in computer.",
+          "Open box now."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Please find attached [File] for your review' is standard email etiquette."
+      },
+      {
+        "id": "wmcq7",
+        "prompt": "What does 'bandwidth' mean when used in a workplace conversation?",
+        "options": [
+          "Available capacity or time to handle additional tasks",
+          "Internet speed only",
+          "Radio frequency",
+          "Music volume level"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Workplace 'bandwidth' refers to employee work capacity or time availability."
+      },
+      {
+        "id": "wmcq8",
+        "prompt": "What is a 'contingency plan'?",
+        "options": [
+          "A backup plan designed for potential future risks or obstacles",
+          "A financial tax form",
+          "A vacation schedule",
+          "A lunch menu"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A contingency plan is a backup strategy for handling project risks."
+      },
+      {
+        "id": "wmcq9",
+        "prompt": "What is a 'standup meeting'?",
+        "options": [
+          "A brief daily team meeting to review progress and obstacles",
+          "A comedy show in office",
+          "Standing up during lunch",
+          "A 3-hour long lecture"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A standup meeting is a short daily check-in with team members."
+      },
+      {
+        "id": "wmcq10",
+        "prompt": "What is a 'roadmap' in business strategy?",
+        "options": [
+          "A strategic plan defining long-term goals and key milestones",
+          "A driving map for cars",
+          "A building blueprint",
+          "A street map"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A product or project roadmap outlines long-term milestones and strategy."
+      },
+      {
+        "id": "wmcq11",
+        "prompt": "How do you politely ask for manager feedback on a project draft?",
+        "options": [
+          "I would appreciate your constructive feedback on my presentation draft.",
+          "Grade my work now.",
+          "Tell me if good or bad.",
+          "Look at this file."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'I would appreciate your constructive feedback on...' is polite and professional."
+      },
+      {
+        "id": "wmcq12",
+        "prompt": "What is a 'bottleneck' in business processes?",
+        "options": [
+          "A point of congestion that slows down workflow execution",
+          "A glass drinking bottle",
+          "An office party drink",
+          "A fast elevator"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "A bottleneck is a point of delay or congestion in a workflow."
+      },
+      {
+        "id": "wmcq13",
+        "prompt": "What does 'escalate an issue' mean?",
+        "options": [
+          "Refer an unresolved issue to higher authority levels or leads",
+          "Ignore the problem",
+          "Walk up the office stairs",
+          "Delete the email"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Escalation involves escalating complex problems to senior management or leads."
+      },
+      {
+        "id": "wmcq14",
+        "prompt": "What phrase is used to wrap up a meeting action item agreement?",
+        "options": [
+          "Let's align on the action items before concluding the meeting.",
+          "Meeting over bye.",
+          "We talk no more.",
+          "Everyone go home."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Let's align on action items before concluding' ensures clarity."
+      },
+      {
+        "id": "wmcq15",
+        "prompt": "What does 'sign-off' mean at the end of a project phase?",
+        "options": [
+          "Official approval or agreement on completed deliverables",
+          "Signing out of email",
+          "Leaving office building",
+          "Turning off computer"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sign-off is formal approval of completed project phases or deliverables."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "wfib1",
+        "sentenceWithBlank": "We must submit the report before Friday's strict ___.",
+        "options": [
+          "deadline",
+          "ticket",
+          "seat",
+          "flight"
+        ],
+        "correctAnswer": "deadline",
+        "explanation": "A 'deadline' is the final due date."
+      },
+      {
+        "id": "wfib2",
+        "sentenceWithBlank": "The software feature update is our primary client ___.",
+        "options": [
+          "deliverable",
+          "ticket",
+          "bus",
+          "lunch"
+        ],
+        "correctAnswer": "deliverable",
+        "explanation": "'Deliverable' refers to completed work output."
+      },
+      {
+        "id": "wfib3",
+        "sentenceWithBlank": "The meeting ___ includes quarterly budget review and strategy.",
+        "options": [
+          "agenda",
+          "menu",
+          "receipt",
+          "ticket"
+        ],
+        "correctAnswer": "agenda",
+        "explanation": "An 'agenda' lists meeting topics."
+      },
+      {
+        "id": "wfib4",
+        "sentenceWithBlank": "Each team member was assigned two clear action ___.",
+        "options": [
+          "items",
+          "cards",
+          "tickets",
+          "boxes"
+        ],
+        "correctAnswer": "items",
+        "explanation": "'Action items' are assigned meeting tasks."
+      },
+      {
+        "id": "wfib5",
+        "sentenceWithBlank": "I would appreciate your constructive ___ on my draft.",
+        "options": [
+          "feedback",
+          "food",
+          "ticket",
+          "noise"
+        ],
+        "correctAnswer": "feedback",
+        "explanation": "'Feedback' provides evaluative comments."
+      },
+      {
+        "id": "wfib6",
+        "sentenceWithBlank": "Fixing the system bug is our highest ___ today.",
+        "options": [
+          "priority",
+          "number",
+          "seat",
+          "color"
+        ],
+        "correctAnswer": "priority",
+        "explanation": "'Priority' ranks item importance."
+      },
+      {
+        "id": "wfib7",
+        "sentenceWithBlank": "Reaching one million active users was a company ___.",
+        "options": [
+          "milestone",
+          "ticket",
+          "receipt",
+          "bus"
+        ],
+        "correctAnswer": "milestone",
+        "explanation": "A 'milestone' is a major achievement stage."
+      },
+      {
+        "id": "wfib8",
+        "sentenceWithBlank": "Please find attached the updated project ___ for review.",
+        "options": [
+          "roadmap",
+          "bus",
+          "ticket",
+          "hotel"
+        ],
+        "correctAnswer": "roadmap",
+        "explanation": "A 'roadmap' outlines strategic project plans."
+      },
+      {
+        "id": "wfib9",
+        "sentenceWithBlank": "Due to overlapping client priorities, I need to re-evaluate my ___.",
+        "options": [
+          "workload",
+          "ticket",
+          "seat",
+          "lunch"
+        ],
+        "correctAnswer": "workload",
+        "explanation": "'Workload' refers to assigned task volume."
+      },
+      {
+        "id": "wfib10",
+        "sentenceWithBlank": "Engineers and designers ___ daily to build new features.",
+        "options": [
+          "collaborate",
+          "fight",
+          "sleep",
+          "eat"
+        ],
+        "correctAnswer": "collaborate",
+        "explanation": "'Collaborate' means working together jointly."
+      },
+      {
+        "id": "wfib11",
+        "sentenceWithBlank": "Delayed approvals created a ___ in testing.",
+        "options": [
+          "bottleneck",
+          "bus",
+          "seat",
+          "ticket"
+        ],
+        "correctAnswer": "bottleneck",
+        "explanation": "A 'bottleneck' slows down workflow progress."
+      },
+      {
+        "id": "wfib12",
+        "sentenceWithBlank": "What is our ___ plan if the vendor misses the launch date?",
+        "options": [
+          "contingency",
+          "menu",
+          "hotel",
+          "ticket"
+        ],
+        "correctAnswer": "contingency",
+        "explanation": "A 'contingency plan' is a risk backup strategy."
+      },
+      {
+        "id": "wfib13",
+        "sentenceWithBlank": "We got client ___ on the final website mockups.",
+        "options": [
+          "sign-off",
+          "ticket",
+          "hotel",
+          "bus"
+        ],
+        "correctAnswer": "sign-off",
+        "explanation": "'Sign-off' indicates formal approval."
+      },
+      {
+        "id": "wfib14",
+        "sentenceWithBlank": "I will send a ___ email summarizing meeting decisions.",
+        "options": [
+          "follow-up",
+          "food",
+          "bus",
+          "ticket"
+        ],
+        "correctAnswer": "follow-up",
+        "explanation": "A 'follow-up' email reviews prior meeting outcomes."
+      },
+      {
+        "id": "wfib15",
+        "sentenceWithBlank": "Our morning ___ meeting takes only fifteen minutes.",
+        "options": [
+          "standup",
+          "lunch",
+          "dinner",
+          "sleep"
+        ],
+        "correctAnswer": "standup",
+        "explanation": "A 'standup meeting' is a quick daily team check-in."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "was1",
+        "prompt": "Arrange the tokens to share a marketing strategy suggestion:",
+        "scrambledTokens": [
+          "suggestion",
+          "like",
+          "share",
+          "a",
+          "I'd",
+          "strategy.",
+          "marketing",
+          "to",
+          "regarding"
+        ],
+        "correctSentence": "I'd like to share a suggestion regarding marketing strategy.",
+        "explanation": "Subject + verb + infinitive + object + prepositional phrase."
+      },
+      {
+        "id": "was2",
+        "prompt": "Arrange the tokens to express opinion on customer retention:",
+        "scrambledTokens": [
+          "retention",
+          "perspective,",
+          "focusing",
+          "From",
+          "my",
+          "results.",
+          "yields",
+          "better"
+        ],
+        "correctSentence": "From my perspective, focusing retention yields better results.",
+        "explanation": "Introductory phrase + subject clause + verb + object."
+      },
+      {
+        "id": "was3",
+        "prompt": "Arrange the tokens to report software design schedule status:",
+        "scrambledTokens": [
+          "design",
+          "to",
+          "report",
+          "am",
+          "schedule.",
+          "pleased",
+          "is",
+          "I",
+          "on"
+        ],
+        "correctSentence": "I am pleased to report design is on schedule.",
+        "explanation": "Subject + verb + adjective clause."
+      },
+      {
+        "id": "was4",
+        "prompt": "Arrange the tokens to request extending proposal deadline:",
+        "scrambledTokens": [
+          "extend",
+          "the",
+          "it",
+          "be",
+          "to",
+          "deadline?",
+          "Would",
+          "possible"
+        ],
+        "correctSentence": "Would it be possible to extend the deadline?",
+        "explanation": "Modal + subject + verb + adjective + infinitive."
+      },
+      {
+        "id": "was5",
+        "prompt": "Arrange the tokens to ask for criteria clarification:",
+        "scrambledTokens": [
+          "clarify",
+          "you",
+          "the",
+          "Could",
+          "criteria?",
+          "specific"
+        ],
+        "correctSentence": "Could you clarify the specific criteria?",
+        "explanation": "Modal + subject + verb + object noun phrase."
+      },
+      {
+        "id": "was6",
+        "prompt": "Arrange the tokens to disagree politely regarding budget constraints:",
+        "scrambledTokens": [
+          "constraints.",
+          "point,",
+          "see",
+          "we",
+          "your",
+          "might",
+          "face",
+          "I",
+          "budget"
+        ],
+        "correctSentence": "I see your point, but we might face budget constraints.",
+        "explanation": "Clause 1 + conjunction + clause 2."
+      },
+      {
+        "id": "was7",
+        "prompt": "Arrange the tokens to propose automating process alternative:",
+        "scrambledTokens": [
+          "process?",
+          "we",
+          "the",
+          "automate",
+          "if",
+          "what",
+          "Alternatively,"
+        ],
+        "correctSentence": "Alternatively, what if we automate the process?",
+        "explanation": "Adverb + question phrase + subject + verb + object."
+      },
+      {
+        "id": "was8",
+        "prompt": "Arrange the tokens to state email attachment for roadmap:",
+        "scrambledTokens": [
+          "roadmap.",
+          "find",
+          "attached",
+          "Please",
+          "the"
+        ],
+        "correctSentence": "Please find attached the roadmap.",
+        "explanation": "Polite imperative + verb + participle + object."
+      },
+      {
+        "id": "was9",
+        "prompt": "Arrange the tokens to state post-meeting follow-up commitment:",
+        "scrambledTokens": [
+          "follow",
+          "will",
+          "I",
+          "up",
+          "notes.",
+          "with"
+        ],
+        "correctSentence": "I will follow up with notes.",
+        "explanation": "Subject + auxiliary + phrasal verb + prepositional phrase."
+      },
+      {
+        "id": "was10",
+        "prompt": "Arrange the tokens to request manager feedback on presentation draft:",
+        "scrambledTokens": [
+          "feedback",
+          "appreciate",
+          "your",
+          "draft.",
+          "on",
+          "I'd",
+          "my"
+        ],
+        "correctSentence": "I'd appreciate your feedback on my draft.",
+        "explanation": "Subject + modal verb + object + prepositional phrase."
+      },
+      {
+        "id": "was11",
+        "prompt": "Arrange the tokens to explain workload re-evaluation:",
+        "scrambledTokens": [
+          "re-evaluate",
+          "need",
+          "to",
+          "I",
+          "workload.",
+          "my"
+        ],
+        "correctSentence": "I need to re-evaluate my workload.",
+        "explanation": "Subject + verb + infinitive + object."
+      },
+      {
+        "id": "was12",
+        "prompt": "Arrange the tokens to propose action items alignment:",
+        "scrambledTokens": [
+          "items.",
+          "align",
+          "action",
+          "on",
+          "Let's"
+        ],
+        "correctSentence": "Let's align on action items.",
+        "explanation": "Imperative suggestion + verb + prepositional phrase."
+      },
+      {
+        "id": "was13",
+        "prompt": "Arrange the tokens to request scheduling a 15-minute sync:",
+        "scrambledTokens": [
+          "sync?",
+          "schedule",
+          "we",
+          "Could",
+          "a"
+        ],
+        "correctSentence": "Could we schedule a sync?",
+        "explanation": "Modal + subject + verb + object."
+      },
+      {
+        "id": "was14",
+        "prompt": "Arrange the tokens to express full agreement with proposal:",
+        "scrambledTokens": [
+          "proposal.",
+          "that",
+          "with",
+          "agree",
+          "fully",
+          "I"
+        ],
+        "correctSentence": "I fully agree with that proposal.",
+        "explanation": "Subject + adverb + verb + prepositional phrase."
+      },
+      {
+        "id": "was15",
+        "prompt": "Arrange the tokens to ask key takeaways from strategy briefing:",
+        "scrambledTokens": [
+          "takeaways?",
+          "the",
+          "main",
+          "are",
+          "What"
+        ],
+        "correctSentence": "What are the main takeaways?",
+        "explanation": "Question word + verb + subject phrase."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "wrlr1",
+        "situationPrompt": "In a team strategy meeting, the lead asks for campaign suggestions.",
+        "partnerStatement": "Does anyone have ideas for improving client engagement?",
+        "responseOptions": [
+          "I would like to share a brief suggestion regarding our marketing strategy.",
+          "I don't care about marketing.",
+          "Your strategy is bad.",
+          "Silence everyone."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Introduce your suggestion politely."
+      },
+      {
+        "id": "wrlr2",
+        "situationPrompt": "You want to share your opinion on customer retention focus.",
+        "partnerStatement": "What should be our main strategic focus this quarter?",
+        "responseOptions": [
+          "From my perspective, focusing on customer retention will yield better results.",
+          "Do whatever you want.",
+          "Focus on nothing.",
+          "I have no opinion."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Use 'From my perspective, focusing on...'"
+      },
+      {
+        "id": "wrlr3",
+        "situationPrompt": "Your manager asks for an update on the software design deliverable.",
+        "partnerStatement": "Could you update the team on the current status of the design?",
+        "responseOptions": [
+          "I am pleased to report that the software feature design is currently on schedule.",
+          "I forgot to do it.",
+          "Design is zero.",
+          "Ask someone else."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Report project status professionally."
+      },
+      {
+        "id": "wrlr4",
+        "situationPrompt": "You need extra time to complete a complex client proposal.",
+        "partnerStatement": "The client proposal is due tomorrow morning.",
+        "responseOptions": [
+          "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+          "I won't finish it.",
+          "Deadline is wrong.",
+          "Give me months."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely request a deadline extension."
+      },
+      {
+        "id": "wrlr5",
+        "situationPrompt": "Your manager gives instructions for the new dashboard, but details are vague.",
+        "partnerStatement": "Please build the new analytics dashboard by next week.",
+        "responseOptions": [
+          "Could you please clarify the specific criteria for the new analytics dashboard?",
+          "I don't know what you want.",
+          "Vague instructions are bad.",
+          "I refuse."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Politely ask for clarification on specific criteria."
+      },
+      {
+        "id": "wrlr6",
+        "situationPrompt": "A colleague proposes hiring an expensive external agency.",
+        "partnerStatement": "I propose hiring an agency to rebuild our entire database.",
+        "responseOptions": [
+          "I see your point, but we might encounter budget constraints with that solution.",
+          "That is a stupid idea.",
+          "Agencies are terrible.",
+          "No agency ever."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Acknowledge their point before politely introducing budget concerns."
+      },
+      {
+        "id": "wrlr7",
+        "situationPrompt": "You want to suggest automating data collection as a cost-effective option.",
+        "partnerStatement": "What alternative approach would you suggest instead?",
+        "responseOptions": [
+          "Alternatively, what if we automate the weekly data collection process instead?",
+          "Do manual work forever.",
+          "Nothing works.",
+          "Hire more people."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Propose an alternative using 'Alternatively, what if we...'."
+      },
+      {
+        "id": "wrlr8",
+        "situationPrompt": "You are sending an email with the updated roadmap document.",
+        "partnerStatement": "Email subject: Project Roadmap Update.",
+        "responseOptions": [
+          "Please find attached the updated project roadmap for your review.",
+          "Look at file.",
+          "Paper inside computer.",
+          "Roadmap is done."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Use standard email attachment etiquette phrasing."
+      },
+      {
+        "id": "wrlr9",
+        "situationPrompt": "You finish presenting project results to management.",
+        "partnerStatement": "Thank you for the detailed presentation.",
+        "responseOptions": [
+          "Thank you for your time today. I will follow up with summary notes shortly.",
+          "I leave now.",
+          "Presentation over.",
+          "Bye manager."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Conclude politely and state follow-up summary commitment."
+      },
+      {
+        "id": "wrlr10",
+        "situationPrompt": "You want feedback from your lead on your presentation slides.",
+        "partnerStatement": "I have fifteen minutes before my next meeting.",
+        "responseOptions": [
+          "I would appreciate your constructive feedback on my presentation draft.",
+          "Tell me I am great.",
+          "Fix my slides.",
+          "Review this fast."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request constructive feedback politely."
+      },
+      {
+        "id": "wrlr11",
+        "situationPrompt": "You have too many overlapping tasks on your plate.",
+        "partnerStatement": "Can you take on another client account this week?",
+        "responseOptions": [
+          "Due to overlapping client priorities, I need to re-evaluate my current project tasks.",
+          "I refuse to work.",
+          "Too much work bye.",
+          "Give it to John."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Explain task workload re-evaluation professionally."
+      },
+      {
+        "id": "wrlr12",
+        "situationPrompt": "The meeting is nearing its scheduled end time.",
+        "partnerStatement": "We have five minutes remaining in our meeting.",
+        "responseOptions": [
+          "Let's align on the action items before concluding the meeting.",
+          "Meeting ends now.",
+          "I am leaving.",
+          "No more talking."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Propose aligning on action items before concluding."
+      },
+      {
+        "id": "wrlr13",
+        "situationPrompt": "You need a quick team alignment session tomorrow.",
+        "partnerStatement": "When should we discuss these remaining technical details?",
+        "responseOptions": [
+          "Could we schedule a brief fifteen-minute sync tomorrow morning?",
+          "Talk next year.",
+          "Never discuss.",
+          "Chat for 5 hours."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Propose a brief 15-minute sync session."
+      },
+      {
+        "id": "wrlr14",
+        "situationPrompt": "A coworker presents a great project proposal.",
+        "partnerStatement": "What do you think of this proposed implementation plan?",
+        "responseOptions": [
+          "I fully agree with that proposal and am happy to support its execution.",
+          "It's okay I guess.",
+          "Whatever you want.",
+          "Not interested."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Express full agreement and offer support."
+      },
+      {
+        "id": "wrlr15",
+        "situationPrompt": "You want to confirm key takeaways from a strategy session.",
+        "partnerStatement": "We covered a lot of strategic material today.",
+        "responseOptions": [
+          "What are the main takeaways from today's strategy briefing?",
+          "I forgot everything.",
+          "Briefing was long.",
+          "No takeaways."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'What are the main takeaways from today's strategy briefing?'."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "wmc1",
+        "incorrectPhrase": "❌ I want tell my idea strategy.",
+        "naturalPhrase": "✅ I would like to share a brief suggestion regarding our strategy.",
+        "explanation": "Use 'I would like to share a brief suggestion regarding...'."
+      },
+      {
+        "id": "wmc2",
+        "incorrectPhrase": "❌ My brain think retention is good.",
+        "naturalPhrase": "✅ From my perspective, focusing on retention will yield better results.",
+        "explanation": "Use 'From my perspective, focusing on...'."
+      },
+      {
+        "id": "wmc3",
+        "incorrectPhrase": "❌ Design is good time now.",
+        "naturalPhrase": "✅ I am pleased to report that software design is currently on schedule.",
+        "explanation": "Use 'currently on schedule'."
+      },
+      {
+        "id": "wmc4",
+        "incorrectPhrase": "❌ Give more days for proposal.",
+        "naturalPhrase": "✅ Would it be possible to extend the proposal deadline?",
+        "explanation": "Ask 'Would it be possible to extend the deadline?'."
+      },
+      {
+        "id": "wmc5",
+        "incorrectPhrase": "❌ Tell me what to do dashboard.",
+        "naturalPhrase": "✅ Could you please clarify the specific criteria for the dashboard?",
+        "explanation": "Use 'Could you please clarify the specific criteria...'."
+      },
+      {
+        "id": "wmc6",
+        "incorrectPhrase": "❌ No, your idea bad money cost.",
+        "naturalPhrase": "✅ I see your point, but we might encounter budget constraints.",
+        "explanation": "Acknowledge the point before raising budget constraints."
+      },
+      {
+        "id": "wmc7",
+        "incorrectPhrase": "❌ Do automatic data thing.",
+        "naturalPhrase": "✅ Alternatively, what if we automate the process instead?",
+        "explanation": "Use 'Alternatively, what if we automate...'."
+      },
+      {
+        "id": "wmc8",
+        "incorrectPhrase": "❌ See email paper inside.",
+        "naturalPhrase": "✅ Please find attached the updated roadmap for your review.",
+        "explanation": "Use 'Please find attached [File] for your review'."
+      },
+      {
+        "id": "wmc9",
+        "incorrectPhrase": "❌ Bye meeting done.",
+        "naturalPhrase": "✅ Thank you for your time today. I will follow up shortly.",
+        "explanation": "Use 'Thank you for your time today'."
+      },
+      {
+        "id": "wmc10",
+        "incorrectPhrase": "❌ Tell me if draft is good.",
+        "naturalPhrase": "✅ I would appreciate your constructive feedback on my draft.",
+        "explanation": "Use 'I would appreciate your constructive feedback on...'."
+      },
+      {
+        "id": "wmc11",
+        "incorrectPhrase": "❌ I have too much work today.",
+        "naturalPhrase": "✅ Due to overlapping priorities, I need to re-evaluate my workload.",
+        "explanation": "Explain workload re-evaluation professionally."
+      },
+      {
+        "id": "wmc12",
+        "incorrectPhrase": "❌ Finish meeting list tasks.",
+        "naturalPhrase": "✅ Let's align on action items before concluding.",
+        "explanation": "Use 'Let's align on action items before concluding'."
+      },
+      {
+        "id": "wmc13",
+        "incorrectPhrase": "❌ Talk 15 minute tomorrow.",
+        "naturalPhrase": "✅ Could we schedule a brief fifteen-minute sync tomorrow morning?",
+        "explanation": "Use 'Could we schedule a brief 15-minute sync...?'."
+      },
+      {
+        "id": "wmc14",
+        "incorrectPhrase": "❌ I like proposal yes.",
+        "naturalPhrase": "✅ I fully agree with that proposal.",
+        "explanation": "Use 'I fully agree with that proposal'."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Sharing ideas: 'I would like to share a brief suggestion regarding our strategy'",
+        "Reporting progress: 'I am pleased to report that the project is currently on schedule'",
+        "Requesting deadline: 'Would it be possible to extend the proposal deadline to next Tuesday?'",
+        "Disagreeing politely: 'I see your point, but we might encounter budget constraints'",
+        "Offering alternatives: 'Alternatively, what if we automate the process instead?'",
+        "Email attachments: 'Please find attached the updated project roadmap for your review'"
+      ],
+      "essentialVocabularyRecap": [
+        "Deadline",
+        "Deliverable",
+        "Agenda",
+        "Action Item",
+        "Feedback",
+        "Priority",
+        "Milestone",
+        "Stakeholder",
+        "Proposal",
+        "Workload",
+        "Collaborate",
+        "Strategy",
+        "Constraint",
+        "Implement",
+        "Briefing",
+        "Roadmap",
+        "Bandwidth",
+        "Follow-up"
+      ],
+      "topExpressionsRecap": [
+        "I would like to share a brief suggestion regarding our marketing strategy.",
+        "From my perspective, focusing on customer retention will yield better results.",
+        "I am pleased to report that the software feature design is currently on schedule.",
+        "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+        "Could you please clarify the specific criteria for the new analytics dashboard?",
+        "I see your point, but we might encounter budget constraints with that solution."
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Workplace Communication Final Mastery Test",
+      "description": "Demonstrate complete English fluency in professional workplace meetings, project reporting, deadline negotiations, constructive discussions, and email correspondence.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_w1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are in a team strategy meeting.",
+          "partnerStatement": "Team Lead: 'Does anyone have ideas for improving client engagement?'",
+          "prompt": "Politely introduce a suggestion regarding your marketing strategy.",
+          "expectedAnswer": "I would like to share a brief suggestion regarding our marketing strategy.",
+          "acceptedVariants": [
+            "I would like to share a brief suggestion regarding our marketing strategy",
+            "I would like to share a suggestion regarding our marketing strategy",
+            "I'd like to share a brief suggestion regarding our marketing strategy"
+          ],
+          "requiredKeywords": [
+            "share",
+            "suggestion",
+            "marketing strategy"
+          ],
+          "explanation": "Say 'I would like to share a brief suggestion regarding our marketing strategy'.",
+          "nativeHint": {
+            "bn": "বিপণন কৌশল সম্পর্কে একটি সংক্ষিপ্ত পরামর্শ শেয়ার করতে চান বলে জানান।",
+            "hi": "विपणन रणनीति के बारे में एक संक्षिप्त सुझाव साझा करने के लिए विनम्रता से कहें।",
+            "es": "Diga educadamente que le gustaría compartir una sugerencia sobre la estrategia de marketing.",
+            "ar": "قل بلطف أنك ترغب في مشاركة اقتراح بشأن استراتيجية التسويق.",
+            "fr": "Dites poliment que vous aimeriez partager une suggestion concernant la stratégie marketing.",
+            "de": "Sagen Sie höflich, dass Sie einen Vorschlag zur Marketingstrategie teilen möchten."
+          }
+        },
+        {
+          "id": "fmt_w2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are presenting a status update to your manager.",
+          "partnerStatement": "Manager: 'Could you update the team on the software feature status?'",
+          "prompt": "Report that the software feature design is currently on schedule.",
+          "expectedAnswer": "I am pleased to report that the software feature design is currently on schedule.",
+          "acceptedVariants": [
+            "I am pleased to report that the software feature design is currently on schedule",
+            "I'm pleased to report that the software feature design is currently on schedule",
+            "The software feature design is currently on schedule"
+          ],
+          "requiredKeywords": [
+            "pleased to report",
+            "design",
+            "on schedule"
+          ],
+          "explanation": "State 'I am pleased to report that the software feature design is currently on schedule'.",
+          "nativeHint": {
+            "bn": "সফটওয়্যার ডিজাইন সময়সূচি অনুযায়ী চলছে বলে রিপোর্ট করুন।",
+            "hi": "रिपोर्ट करें कि सॉफ्टवेयर डिज़ाइन वर्तमान में समय पर है।",
+            "es": "Informe que el diseño de la función de software está actualmente según lo programado.",
+            "ar": "أبلغ أن تصميم ميزة البرنامج يسير حالياً وفقاً للجدول الزمني.",
+            "fr": "Signalez que la conception de la fonctionnalité logicielle est actuellement dans les temps.",
+            "de": "Berichten Sie, dass das Design der Softwarefunktion derzeit im Zeitplan liegt."
+          }
+        },
+        {
+          "id": "fmt_w3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You need more time on a proposal.",
+          "partnerStatement": "Manager: 'The proposal is due tomorrow.'",
+          "prompt": "Politely ask if it would be possible to extend the proposal deadline to next Tuesday afternoon.",
+          "expectedAnswer": "Would it be possible to extend the proposal deadline to next Tuesday afternoon?",
+          "acceptedVariants": [
+            "Would it be possible to extend the proposal deadline to next Tuesday afternoon",
+            "Would it be possible to extend the deadline to next Tuesday afternoon",
+            "Could we extend the proposal deadline to next Tuesday afternoon"
+          ],
+          "requiredKeywords": [
+            "possible",
+            "extend",
+            "deadline"
+          ],
+          "explanation": "Ask 'Would it be possible to extend the proposal deadline to next Tuesday afternoon?'.",
+          "nativeHint": {
+            "bn": "প্রস্তাবের সময়সীমা আগামী মঙ্গলবার বিকেল পর্যন্ত বাড়ানো সম্ভব কিনা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि क्या प्रस्ताव की समय सीमा अगले मंगलवार दोपहर तक बढ़ाना संभव होगा।",
+            "es": "Pregunte educadamente si sería posible extender la fecha límite de la propuesta hasta el próximo martes por la tarde.",
+            "ar": "اسأل بلطف عما إذا كان من الممكن تمديد الموعد النهائي للمقترح حتى الثلاثاء القادم.",
+            "fr": "Demandez poliment s'il serait possible de prolonger la date limite de la proposition jusqu'à mardi après-midi prochain.",
+            "de": "Fragen Sie höflich, ob es möglich wäre, die Frist für den Vorschlag bis nächsten Dienstag-Nachmittag zu verlängern."
+          }
+        },
+        {
+          "id": "fmt_w4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are writing a professional email with an attachment.",
+          "partnerStatement": "Colleague: 'Did you attach the updated roadmap?'",
+          "prompt": "Write the standard statement indicating the updated project roadmap is attached for review.",
+          "expectedAnswer": "Please find attached the updated project roadmap for your review.",
+          "acceptedVariants": [
+            "Please find attached the updated project roadmap for your review",
+            "Please find attached the updated roadmap for your review",
+            "Attached is the updated project roadmap for your review"
+          ],
+          "requiredKeywords": [
+            "attached",
+            "project roadmap",
+            "review"
+          ],
+          "explanation": "Write 'Please find attached the updated project roadmap for your review'.",
+          "nativeHint": {
+            "bn": "পর্যালোচনার জন্য রোডম্যাপটি সংযুক্ত রয়েছে বলে ইমেইল বার্তা লিখুন।",
+            "hi": "लिखें कि समीक्षा के लिए अद्यतन प्रोजेक्ट रोडमैप संलग्न पाया जाए।",
+            "es": "Escriba la declaración estándar de que la hoja de ruta actualizada está adjunta para su revisión.",
+            "ar": "اكتب العبارة القياسية التي تشير إلى أن خارطة طريق المشروع المحدثة مرفقة للمراجعة.",
+            "fr": "Écrivez la déclaration standard indiquant que la feuille de route mise à jour est jointe pour examen.",
+            "de": "Schreiben Sie den Standardsatz, dass die aktualisierte Projekt-Roadmap zur Einsicht beigefügt ist."
+          }
+        },
+        {
+          "id": "fmt_w5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'action item' in workplace meetings?",
+          "options": [
+            "A specific assigned task requiring completion",
+            "An office computer desk",
+            "A breakroom snack",
+            "An email account"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Action items are specific tasks assigned during workplace meetings.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'deliverable' mean?",
+          "options": [
+            "A completed work output or product provided to a client or team",
+            "A postal delivery box",
+            "A food delivery driver",
+            "A taxi cab"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Deliverables are completed work outputs provided for project execution.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "How can you disagree politely during a team discussion?",
+          "options": [
+            "I see your point, but we might encounter budget constraints.",
+            "That is completely wrong.",
+            "I refuse to listen to you.",
+            "Your idea is stupid."
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Acknowledging the point before raising concerns maintains collaborative tone.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "We must submit the report before Friday's strict ___.",
+          "options": [
+            "deadline",
+            "ticket",
+            "seat",
+            "flight"
+          ],
+          "correctAnswer": "deadline",
+          "explanation": "A 'deadline' is the final target date.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Please find attached the updated project ___ for review.",
+          "options": [
+            "roadmap",
+            "bus",
+            "ticket",
+            "hotel"
+          ],
+          "correctAnswer": "roadmap",
+          "explanation": "A 'roadmap' outlines strategic project plans.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I would appreciate your constructive ___ on my draft.",
+          "options": [
+            "feedback",
+            "food",
+            "ticket",
+            "noise"
+          ],
+          "correctAnswer": "feedback",
+          "explanation": "'Feedback' provides evaluative guidance.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to share a marketing strategy suggestion:",
+          "scrambledTokens": [
+            "suggestion",
+            "like",
+            "share",
+            "a",
+            "I'd",
+            "strategy.",
+            "marketing",
+            "to",
+            "regarding"
+          ],
+          "correctSentence": "I'd like to share a suggestion regarding marketing strategy.",
+          "explanation": "Subject + verb + infinitive + object + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to report software design schedule status:",
+          "scrambledTokens": [
+            "design",
+            "to",
+            "report",
+            "am",
+            "schedule.",
+            "pleased",
+            "is",
+            "I",
+            "on"
+          ],
+          "correctSentence": "I am pleased to report design is on schedule.",
+          "explanation": "Subject + verb + adjective clause.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request extending proposal deadline:",
+          "scrambledTokens": [
+            "extend",
+            "the",
+            "it",
+            "be",
+            "to",
+            "deadline?",
+            "Would",
+            "possible"
+          ],
+          "correctSentence": "Would it be possible to extend the deadline?",
+          "explanation": "Modal + subject + verb + adjective + infinitive.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does workplace 'bandwidth' refer to?",
+          "options": [
+            "Available time or capacity to take on additional work",
+            "Wi-Fi signal strength",
+            "Radio channel width",
+            "Audio speaker power"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Bandwidth' refers to employee capacity or available time.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'contingency plan'?",
+          "options": [
+            "A backup plan for managing potential risks or obstacles",
+            "A company tax form",
+            "A lunch menu",
+            "A desk layout"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Contingency plans are backup risk mitigation plans.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The software feature update is our primary client ___.",
+          "options": [
+            "deliverable",
+            "ticket",
+            "bus",
+            "lunch"
+          ],
+          "correctAnswer": "deliverable",
+          "explanation": "'Deliverable' refers to completed work output.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Fixing the system bug is our highest ___ today.",
+          "options": [
+            "priority",
+            "number",
+            "seat",
+            "color"
+          ],
+          "correctAnswer": "priority",
+          "explanation": "'Priority' ranks item importance.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state email attachment for roadmap:",
+          "scrambledTokens": [
+            "roadmap.",
+            "find",
+            "attached",
+            "Please",
+            "the"
+          ],
+          "correctSentence": "Please find attached the roadmap.",
+          "explanation": "Polite imperative + verb + participle + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state post-meeting follow-up commitment:",
+          "scrambledTokens": [
+            "follow",
+            "will",
+            "I",
+            "up",
+            "notes.",
+            "with"
+          ],
+          "correctSentence": "I will follow up with notes.",
+          "explanation": "Subject + auxiliary + phrasal verb + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'standup meeting'?",
+          "options": [
+            "A short daily team check-in to review progress",
+            "A standing concert",
+            "A long lecture",
+            "A lunch break"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Standups are quick daily status meetings.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'sign-off' mean at the end of a project phase?",
+          "options": [
+            "Official approval or agreement on completed deliverables",
+            "Signing out of email",
+            "Leaving office",
+            "Turning off computer"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Sign-off represents formal stakeholder approval.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Engineers and designers ___ daily to build new features.",
+          "options": [
+            "collaborate",
+            "fight",
+            "sleep",
+            "eat"
+          ],
+          "correctAnswer": "collaborate",
+          "explanation": "'Collaborate' means working together.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Delayed approvals created a ___ in testing.",
+          "options": [
+            "bottleneck",
+            "bus",
+            "seat",
+            "ticket"
+          ],
+          "correctAnswer": "bottleneck",
+          "explanation": "A 'bottleneck' slows down workflow progress.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to explain workload re-evaluation:",
+          "scrambledTokens": [
+            "re-evaluate",
+            "need",
+            "to",
+            "I",
+            "workload.",
+            "my"
+          ],
+          "correctSentence": "I need to re-evaluate my workload.",
+          "explanation": "Subject + verb + infinitive + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to propose action items alignment:",
+          "scrambledTokens": [
+            "items.",
+            "align",
+            "action",
+            "on",
+            "Let's"
+          ],
+          "correctSentence": "Let's align on action items.",
+          "explanation": "Imperative suggestion + verb + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'escalating an issue' mean?",
+          "options": [
+            "Referring an unresolved issue to senior management or leads",
+            "Ignoring the issue",
+            "Deleting the email",
+            "Quitting the job"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Escalating passes critical unresolved issues to higher leads.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What phrase is used to wrap up a meeting action item agreement?",
+          "options": [
+            "Let's align on the action items before concluding the meeting.",
+            "Meeting over bye.",
+            "We talk no more.",
+            "Everyone go home."
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Let's align on action items before concluding' ensures clarity.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_w28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I will send a ___ email summarizing meeting decisions.",
+          "options": [
+            "follow-up",
+            "food",
+            "bus",
+            "ticket"
+          ],
+          "correctAnswer": "follow-up",
+          "explanation": "A 'follow-up' email reviews prior meeting decisions.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

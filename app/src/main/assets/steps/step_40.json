@@ -1,0 +1,247 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Tier 4 Review: Advanced Conditionals & Modals (Steps 31–33)",
+        "explanation": "Third Conditional (If + Past Perfect, Would have + V3), Mixed Conditionals (Wish / If only), এবং Modals of Deduction (must have, cant have, should have)-এর পুনরালোচনা।",
+        "formula": "Third Cond | Mixed Cond | Past Modals of Deduction",
+        "examples": [
+          {
+            "textEn": "Third Conditional: If I had studied harder, I would have passed.",
+            "translations": {
+              "bn": "আমি যদি আরও কঠোর পড়াশোনা করতাম, তবে আমি পাস করতাম।",
+              "hi": "अगर मैंने कड़ी पढ़ाई की होती तो पास हो जाता।",
+              "es": "Si hubiera estudiado más duro, habría aprobado.",
+              "ar": "لو درست بجدية أكبر لنجحت.",
+              "fr": "Si j'avais étudié plus dur, j'aurais réussi.",
+              "de": "Wenn ich fleißiger gelernt hätte, hätte ich bestanden."
+            },
+            "audioPhrase": "If I had studied harder, I would have passed."
+          },
+          {
+            "textEn": "Mixed Conditional: If I had studied medicine, I would be a doctor now.",
+            "translations": {
+              "bn": "আমি যদি চিকিৎসাশাস্ত্র পড়তাম, তবে আমি এখন ডাক্তার হতাম।",
+              "hi": "अगर मैंने मेडिकल की पढ़ाई की होती तो मैं अभी डॉक्टर होता।",
+              "es": "Si hubiera estudiado medicina, ahora sería médico.",
+              "ar": "لو درست الطب لكنت طبيباً الآن.",
+              "fr": "Si j'avais étudié la médecine, je serais médecin maintenant.",
+              "de": "Wenn ich Medizin studiert hätte, wäre ich jetzt Arzt."
+            },
+            "audioPhrase": "If I had studied medicine, I would be a doctor now."
+          },
+          {
+            "textEn": "Past Modal Deduction: The ground is wet; it must have rained last night.",
+            "translations": {
+              "bn": "মাটি ভেজা; নিশ্চিতভাবেই গত রাতে বৃষ্টি হয়েছিল।",
+              "hi": "जमीन गीली है; निश्चित रूप से कल रात बारिश हुई होगी।",
+              "es": "El suelo está mojado; debe haber llovido anoche.",
+              "ar": "الأرض مبتلة؛ لابد أنها أمطرت الليلة الماضية.",
+              "fr": "Le sol est mouillé; il a dû pleuvoir hier soir.",
+              "de": "Der Boden ist nass; es muss letzte Nacht geregnet haben."
+            },
+            "audioPhrase": "The ground is wet; it must have rained last night."
+          }
+        ]
+      },
+      {
+        "title": "2. Tier 4 Review: Causatives & Verb Patterns (Steps 34–36)",
+        "explanation": "Causatives (have something done / get someone to do), Gerunds vs Infinitives, এবং Used to / Be used to-এর সম্যক পর্যালোচনা।",
+        "formula": "Causatives (have/get) | Gerunds vs Infinitives | Used to vs Be used to",
+        "examples": [
+          {
+            "textEn": "Causative: I had my car repaired by a professional mechanic.",
+            "translations": {
+              "bn": "আমি পেশাদার মেকানিক দিয়ে আমার গাড়িটি মেরামত করিয়েছিলাম।",
+              "hi": "मैंने एक पेशेवर मैकेनिक से अपनी कार ठीक करवाई।",
+              "es": "Me arreglaron el coche con un mecánico profesional.",
+              "ar": "قمت بإصلاح سيارتي بواسطة ميكانيكي محترف.",
+              "fr": "J'ai fait réparer ma voiture par un mécanicien professionnel.",
+              "de": "Ich habe mein Auto von einem professionellen Mechaniker reparieren lassen."
+            },
+            "audioPhrase": "I had my car repaired by a professional mechanic."
+          },
+          {
+            "textEn": "Gerund vs Infinitive: She enjoys reading novels, but decided to study now.",
+            "translations": {
+              "bn": "সে উপন্যাস পড়া উপভোগ করে, কিন্তু এখন পড়াশোনা করার সিদ্ধান্ত নিয়েছে।",
+              "hi": "उसे उपन्यास पढ़ना पसंद है, लेकिन उसने अब पढ़ने का फैसला किया।",
+              "es": "Le gusta leer novelas, pero decidió estudiar ahora.",
+              "ar": "هي تستمتع بقراءة الروايات، لكنها قررت الدراسة الآن.",
+              "fr": "Elle aime lire des romans, mais a décidé d'étudier maintenant.",
+              "de": "Sie liest gerne Romane, hat sich aber entschieden, jetzt zu lernen."
+            },
+            "audioPhrase": "She enjoys reading novels, but decided to study now."
+          },
+          {
+            "textEn": "Be used to: I am used to waking up early at 6 AM every morning.",
+            "translations": {
+              "bn": "আমি প্রতিদিন সকাল ৬টায় ঘুম থেকে ওঠার অভ্যাসে অভ্যস্ত।",
+              "hi": "मुझे हर दिन सुबह 6 बजे जल्दी उठने की आदत है।",
+              "es": "Estoy acostumbrado a levantarme temprano a las 6 AM.",
+              "ar": "أنا معتاد على الاستيقاظ مبكراً في الساعة 6 صباحاً.",
+              "fr": "Je suis habitué à me lever tôt à 6h du matin.",
+              "de": "Ich bin es gewohnt, jeden Morgen um 6 Uhr aufzustehen."
+            },
+            "audioPhrase": "I am used to waking up early at 6 AM every morning."
+          }
+        ]
+      },
+      {
+        "title": "3. Tier 4 Review: Advanced Passives, Agreement & Phrasal Verbs (Steps 37–39)",
+        "explanation": "Advanced Passives (is being repaired), Subject-Verb Agreement (Everyone is / Neither...nor), এবং Phrasal Verbs (turn it off)-এর সারাংশ।",
+        "formula": "Advanced Passives | Subject-Verb Agreement | Phrasal Verbs",
+        "examples": [
+          {
+            "textEn": "Advanced Passive: The broken bridge is being repaired right now.",
+            "translations": {
+              "bn": "ভাঙা সেতুটি এই মুহূর্তে মেরামত করা হচ্ছে।",
+              "hi": "टूटे हुए पुल की मरम्मत अभी की जा रही है।",
+              "es": "El puente roto está siendo reparado ahora mismo.",
+              "ar": "يتم إصلاح الجسر المكسور الآن.",
+              "fr": "Le pont endommagé est en train d'être réparé en ce moment.",
+              "de": "Die beschädigte Brücke wird gerade repariert."
+            },
+            "audioPhrase": "The broken bridge is being repaired right now."
+          },
+          {
+            "textEn": "Subject-Verb Agreement: Everyone in the audience was clapping enthusiastically.",
+            "translations": {
+              "bn": "দর্শকদের প্রত্যেকেই উৎসাহের সাথে তালি দিচ্ছিল।",
+              "hi": "दर्शकों में हर कोई उत्साहपूर्वक तालियाँ बजा रहा था।",
+              "es": "Todos en el público estaban aplaudiendo con entusiasmo.",
+              "ar": "كان الجميع في الجمهور يصفق بحماس.",
+              "fr": "Tout le monde dans le public applaudissait avec enthousiasme.",
+              "de": "Jeder im Publikum klatschte begeistert."
+            },
+            "audioPhrase": "Everyone in the audience was clapping enthusiastically."
+          },
+          {
+            "textEn": "Phrasal Verb: Please turn off the lights. ➔ Please turn them off.",
+            "translations": {
+              "bn": "দয়া করে লাইটগুলো বন্ধ করুন। ➔ দয়া করে সেগুলো বন্ধ করুন।",
+              "hi": "कृपया बत्तियां बंद कर दें। ➔ उन्हें बंद कर दें।",
+              "es": "Por favor apaga las luces. ➔ Apágalas.",
+              "ar": "إطفاء الأنوار. ➔ إطفاءها.",
+              "fr": "Éteignez les lumières. ➔ Éteignez-les.",
+              "de": "Bitte schalten Sie das Licht aus. ➔ Schalten Sie es aus."
+            },
+            "audioPhrase": "Please turn off the lights. Please turn them off."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "If I had studied harder passed, Medicine doctor now",
+      "Had my car repaired, Enjoys reading novels",
+      "Bridge is being repaired, Everyone was clapping"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "[Step 31] What is the formula for Third Conditional Sentences?",
+      "options": ["If + Present, Will + V1", "If + Past, Would + V1", "If + Continuous, Was + V1", "If + Past Perfect, Would have + V3"],
+      "correctOptionIndex": 3,
+      "explanation": "Third Conditional formula: If + Past Perfect (had + V3), Subject + would have + Verb(V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "[Step 31] Fill in the blank: 'If I ______ harder, I would have passed the exam.'",
+      "options": ["had studied", "studied", "study", "will study"],
+      "correctOptionIndex": 0,
+      "explanation": "The If-clause in Third Conditional requires Past Perfect ('had studied')."
+    },
+    {
+      "id": "q3",
+      "prompt": "[Step 32] Choose the correct sentence expressing a past regret with 'wish':",
+      "options": ["I wish I accept job offer.", "I wish I had accepted that job offer last year.", "I wish I will accept job.", "I wish I am accept job."],
+      "correctOptionIndex": 1,
+      "explanation": "'I wish I had accepted' expresses past regret."
+    },
+    {
+      "id": "q4",
+      "prompt": "[Step 32] Complete the mixed conditional: 'If I had studied medicine, I ______ a doctor now.'",
+      "options": ["am", "will be", "would be", "had been"],
+      "correctOptionIndex": 2,
+      "explanation": "Mixed conditional past cause ➔ present result takes 'would be + now'."
+    },
+    {
+      "id": "q5",
+      "prompt": "[Step 33] Select the deduction of high certainty: 'The ground is wet; it ______ heavily last night.'",
+      "options": ["must have rained", "should have rain", "can't rain", "might rain"],
+      "correctOptionIndex": 0,
+      "explanation": "'must have rained' expresses strong logical certainty about a past event."
+    },
+    {
+      "id": "q6",
+      "prompt": "[Step 33] Complete the past regret: 'We failed the test; we ______ better.'",
+      "options": ["must prepare", "can have prepared", "might prepare", "should have prepared"],
+      "correctOptionIndex": 3,
+      "explanation": "'should have prepared' expresses past regret."
+    },
+    {
+      "id": "q7",
+      "prompt": "[Step 34] Select the correct formula for Passive Causatives (Have something done):",
+      "options": ["Subject + have + V1", "Subject + get + V-ing", "Subject + have/get + Object + Past Participle (V3)", "Subject + make + V1"],
+      "correctOptionIndex": 2,
+      "explanation": "Passive Causative uses Subject + have/get + Object + V3."
+    },
+    {
+      "id": "q8",
+      "prompt": "[Step 34] Fill in the active causative with 'get': 'I got my brother ______ me move the sofa.'",
+      "options": ["help", "to help", "helped", "helping"],
+      "correctOptionIndex": 1,
+      "explanation": "'get someone' requires 'to + base verb' ('to help')."
+    },
+    {
+      "id": "q9",
+      "prompt": "[Step 35] Fill in the blank: 'She enjoys ______ foreign languages.'",
+      "options": ["learning", "to learn", "learn", "learned"],
+      "correctOptionIndex": 0,
+      "explanation": "'enjoy' is followed by a Gerund ('learning')."
+    },
+    {
+      "id": "q10",
+      "prompt": "[Step 35] Fill in the blank after 'decide': 'We decided ______ our relatives in London.'",
+      "options": ["visiting", "visit", "to visit", "visited"],
+      "correctOptionIndex": 2,
+      "explanation": "'decide' is followed by an Infinitive ('to visit')."
+    },
+    {
+      "id": "q11",
+      "prompt": "[Step 36] Complete the past habit sentence: 'He ______ in London when he was a student.'",
+      "options": ["is used to living", "used to live", "would live", "gets used to live"],
+      "correctOptionIndex": 1,
+      "explanation": "'used to live' expresses a past state or discontinued habit."
+    },
+    {
+      "id": "q12",
+      "prompt": "[Step 36] Choose the correct form for current habituation: 'She is used to ______ in heavy traffic.'",
+      "options": ["drive", "drove", "driven", "driving"],
+      "correctOptionIndex": 3,
+      "explanation": "'be used to' requires a Gerund ('driving')."
+    },
+    {
+      "id": "q13",
+      "prompt": "[Step 37] Complete the Present Continuous Passive: 'The road ______ by workers right now.'",
+      "options": ["is being repaired", "was repair", "repaired", "is repair"],
+      "correctOptionIndex": 0,
+      "explanation": "'is being repaired' is the Present Continuous Passive."
+    },
+    {
+      "id": "q14",
+      "prompt": "[Step 38] Fill in the Subject-Verb Agreement blank: 'Everyone in the audience ______ present.'",
+      "options": ["are", "were", "is", "be"],
+      "correctOptionIndex": 2,
+      "explanation": "'Everyone' requires a singular verb ('is')."
+    },
+    {
+      "id": "q15",
+      "prompt": "[Step 39] Which sentence correctly places the pronoun object for a separable phrasal verb?",
+      "options": ["Please turn off it.", "Please turn it off.", "Please it turn off.", "Please off turn it."],
+      "correctOptionIndex": 1,
+      "explanation": "Pronoun objects ('it') must be placed between the verb and particle ('turn it off')."
+    }
+  ]
+}

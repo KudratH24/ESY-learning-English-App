@@ -1,0 +1,180 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Action Verbs & Base Form (ক্রিয়াপদ ও মূল রূপ)",
+        "explanation": "Verb (ক্রিয়াপদ) কোনো কাজ সম্পাদন নির্দেশ করে (eat, sleep, run, work, study, speak, read, write)। I, You, We, They এর সাথে Verb এর মূল রূপ (base form) বসে।",
+        "formula": "I / You / We / They + Base Verb (I work / They play)",
+        "examples": [
+          {
+            "textEn": "I eat breakfast every morning.",
+            "translations": {
+              "bn": "আমি প্রতিদিন সকালে নাস্তা খাই।",
+              "hi": "मैं हर सुबह नाश्ता करता हूँ।",
+              "es": "Desayuno todas las mañanas."
+            },
+            "audioPhrase": "I eat breakfast every morning."
+          },
+          {
+            "textEn": "They play football on weekends.",
+            "translations": {
+              "bn": "তারা সাপ্তাহিক ছুটিতে ফুটবল খেলে।",
+              "hi": "वे सप्ताहांत में फुटबॉल खेलते हैं।",
+              "es": "Ellos juegan al fútbol los fines de semana."
+            },
+            "audioPhrase": "They play football on weekends."
+          },
+          {
+            "textEn": "We study English together.",
+            "translations": {
+              "bn": "আমরা একসাথে ইংরেজি পড়ি।",
+              "hi": "हम एक साथ अंग्रेजी पढ़ते हैं।",
+              "es": "Estudiamos inglés juntos."
+            },
+            "audioPhrase": "We study English together."
+          }
+        ]
+      },
+      {
+        "title": "2. Simple Present: 3rd Person Singular s/es Rules (He/She/It এর সাথে s/es যুক্ত করার নিয়ম)",
+        "explanation": "Subject যদি 3rd Person Singular (He, She, It, বা যেকোনো একক নাম) হয়, তবে Verb এর শেষে 's' বা 'es' যুক্ত হয়। Verb -ch, -sh, -ss, -x, -o দিয়ে শেষ হলে 'es' যোগ হয় (watch -> watches, go -> goes)। -y দিয়ে শেষ হলে এবং তার আগে consonant থাকলে y উঠে 'ies' হয় (study -> studies)।",
+        "formula": "He / She / It + Verb-s/es/ies (He works / She watches / It flies)",
+        "examples": [
+          {
+            "textEn": "He works at a bank.",
+            "translations": {
+              "bn": "সে একটি ব্যাংকে কাজ করে। ('works')",
+              "hi": "वह एक बैंक में काम करता है।",
+              "es": "Él trabaja en un banco."
+            },
+            "audioPhrase": "He works at a bank."
+          },
+          {
+            "textEn": "She watches television in the evening.",
+            "translations": {
+              "bn": "সে সন্ধ্যায় টেলিভিশন দেখে। (-ch থাকায় 'watches')",
+              "hi": "वह शाम को टीवी देखती है।",
+              "es": "Ella ve la televisión por la tarde."
+            },
+            "audioPhrase": "She watches television in the evening."
+          },
+          {
+            "textEn": "Alex studies computer science.",
+            "translations": {
+              "bn": "অ্যালেক্স কম্পিউটার সায়েন্স পড়ে। (-y উঠে 'studies')",
+              "hi": "एलेक्स कंप्यूटर विज्ञान पढ़ता है।",
+              "es": "Alex estudia informática."
+            },
+            "audioPhrase": "Alex studies computer science."
+          }
+        ]
+      },
+      {
+        "title": "3. Negative & Interrogative Sentences with Do/Does (না-বোধক ও প্রশ্নবোধক বাক্য)",
+        "explanation": "Simple Present এ না-বোধক বাক্যে don't (do not) বা doesn't (does not) বসে। প্রশ্ন তৈরি করতে Do/Does বাক্যের শুরুতে আসে। মনে রাখবেন: doesn't বা does থাকলে main verb এর সাথে s/es যুক্ত হয় না!",
+        "formula": "Negative: Subj + don't / doesn't + Base Verb  |  Question: Do / Does + Subj + Base Verb?",
+        "examples": [
+          {
+            "textEn": "I do not (don't) smoke.",
+            "translations": {
+              "bn": "আমি ধূমপান করি না।",
+              "hi": "मैं धूम्रपान नहीं करता हूँ।",
+              "es": "No fumo."
+            },
+            "audioPhrase": "I do not smoke."
+          },
+          {
+            "textEn": "She doesn't like spicy food.",
+            "translations": {
+              "bn": "সে ঝাল খাবার পছন্দ করে না। ('doesn't like' - s থাকবে না)",
+              "hi": "उसे मसालेदार खाना पसंद नहीं है।",
+              "es": "A ella no le gusta la comida picante."
+            },
+            "audioPhrase": "She doesn't like spicy food."
+          },
+          {
+            "textEn": "Do you speak English? Yes, I do.",
+            "translations": {
+              "bn": "আপনি কি ইংরেজিতে কথা বলেন? হ্যাঁ, আমি বলি।",
+              "hi": "क्या आप अंग्रेजी बोलते हैं? हाँ, मैं बोलता हूँ।",
+              "es": "¿Hablas inglés? Sí, hablo."
+            },
+            "audioPhrase": "Do you speak English? Yes, I do."
+          },
+          {
+            "textEn": "Does he live here? No, he doesn't.",
+            "translations": {
+              "bn": "সে কি এখানে থাকে? না, সে থাকে না।",
+              "hi": "क्या वह यहाँ रहता है? नहीं, वह नहीं रहता।",
+              "es": "¿Él vive aquí? No, él no vive aquí."
+            },
+            "audioPhrase": "Does he live here? No, he doesn't."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I eat breakfast, They play football, We study English",
+      "He works at a bank, She watches TV, Alex studies computer science",
+      "She doesn't like spicy food, Do you speak English?, Does he live here?"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Choose the correct verb form: 'He ______ to school by bus every day.'",
+      "options": ["go", "going", "gone", "goes"],
+      "correctOptionIndex": 3,
+      "explanation": "'He' is 3rd person singular, so 'goes' is the correct simple present form."
+    },
+    {
+      "id": "q2",
+      "prompt": "Complete the negative sentence: 'She ______ coffee in the morning.'",
+      "options": ["doesn't drink", "don't drink", "doesn't drinks", "not drink"],
+      "correctOptionIndex": 0,
+      "explanation": "'Doesn't drink' is correct. Note that main verb remains in base form after doesn't."
+    },
+    {
+      "id": "q3",
+      "prompt": "Form the correct question: '______ you like ice cream?'",
+      "options": ["Does", "Are", "Do", "Is"],
+      "correctOptionIndex": 2,
+      "explanation": "'Do' is used with the subject pronoun 'you'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct spelling for 3rd person singular of 'carry':",
+      "options": ["carrys", "carries", "carrying", "carried"],
+      "correctOptionIndex": 1,
+      "explanation": "Consonant + y changes to -ies in simple present (carries)."
+    },
+    {
+      "id": "q5",
+      "prompt": "Complete the sentence: 'They ______ in London.'",
+      "options": ["lives", "living", "is live", "live"],
+      "correctOptionIndex": 3,
+      "explanation": "'They' takes the base form 'live' in simple present."
+    },
+    {
+      "id": "q6",
+      "prompt": "Form the question for 3rd person: '______ he work on Saturdays?'",
+      "options": ["Does", "Do", "Is", "Has"],
+      "correctOptionIndex": 0,
+      "explanation": "'Does' is used with the subject pronoun 'he'."
+    },
+    {
+      "id": "q7",
+      "prompt": "Choose the correct simple present sentence:",
+      "options": ["She watch TV every night.", "She watching TV every night.", "She watches TV every night.", "She watched TV every night."],
+      "correctOptionIndex": 2,
+      "explanation": "Verbs ending in -ch add -es for 3rd person singular (watches)."
+    },
+    {
+      "id": "q8",
+      "prompt": "What is the correct negative response to 'Does Alex play guitar?'",
+      "options": ["No, he don't.", "No, he doesn't.", "No, he not play.", "No, he isn't."],
+      "correctOptionIndex": 1,
+      "explanation": "'No, he doesn't' is the grammatically correct short negative answer."
+    }
+  ]
+}

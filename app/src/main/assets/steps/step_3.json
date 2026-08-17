@@ -1,0 +1,266 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Nouns Basics: Singular vs Plural & Common vs Proper (বিশেষ্য ও এর প্রকারভেদ)",
+        "explanation": "Noun (বিশেষ্য) কোনো ব্যক্তি, বস্তু, স্থান বা ধারণার নাম বোঝায়। Noun দুই প্রকার রূপ ধারণ করতে পারে: Singular (একবচন) ও Plural (বহুবচন)। এছাড়া সাধারণ নাম হলে Common Noun এবং নির্দিষ্ট নাম হলে Proper Noun বলা হয়।",
+        "formula": "Singular -> Plural  |  Common Noun (general) vs Proper Noun (specific capitalized)",
+        "examples": [
+          {
+            "textEn": "Book -> Books",
+            "translations": {
+              "bn": "একটি বই -> একাধিক বই",
+              "hi": "पुस्तक -> पुस्तकें",
+              "es": "Libro -> Libros"
+            },
+            "audioPhrase": "Book, Books"
+          },
+          {
+            "textEn": "City -> Cities",
+            "translations": {
+              "bn": "একটি শহর -> একাধিক শহর",
+              "hi": "शहर -> अनेक शहर",
+              "es": "Ciudad -> Ciudades"
+            },
+            "audioPhrase": "City, Cities"
+          },
+          {
+            "textEn": "Child -> Children",
+            "translations": {
+              "bn": "শিশু -> শিশুরা (ব্যতিক্রমী বহুবচন)",
+              "hi": "बच्चा -> बच्चे",
+              "es": "Niño -> Niños"
+            },
+            "audioPhrase": "Child, Children"
+          },
+          {
+            "textEn": "Common Nouns: boy, city, river, book",
+            "translations": {
+              "bn": "সাধারণ বিশেষ্য: ছেলে, শহর, নদী, বই",
+              "hi": "जातिवाचक संज्ञा: लड़का, शहर, नदी, किताब",
+              "es": "Sustantivos comunes: niño, ciudad, río, libro"
+            },
+            "audioPhrase": "boy, city, river, book"
+          },
+          {
+            "textEn": "Proper Nouns: Alex, Dhaka, Ganges, London",
+            "translations": {
+              "bn": "নামবাচক বিশেষ্য: অ্যালেক্স, ঢাকা, গঙ্গা, লন্ডন (বড় হাতের অক্ষরে শুরু হয়)",
+              "hi": "व्यक्तिवाचक संज्ञा: एलेक्स, ढाका, गंगा, लंदन",
+              "es": "Sustantivos propios: Alex, Daca, Ganges, Londres"
+            },
+            "audioPhrase": "Alex, Dhaka, Ganges, London"
+          }
+        ]
+      },
+      {
+        "title": "2. Indefinite Articles (a / an) & Vowel Sound Exceptions (অনির্দিষ্ট আর্টিকেল ও স্বরধ্বনির ব্যতিক্রম)",
+        "explanation": "অনির্দিষ্ট কোনো একক বস্তুর আগে 'a' বা 'an' বসে। নিয়ম হলো: Consonant Sound (ব্যঞ্জনধ্বনি) এর আগে 'A' বসে এবং Vowel Sound (স্বরধ্বনি - a, e, i, o, u) এর আগে 'An' বসে। মনে রাখবেন: অক্ষরের চেয়ে উচ্চারিত ধ্বনিটি (Sound) মূখ্য!",
+        "formula": "Consonant Sound -> A (a book, a university)  |  Vowel Sound -> AN (an apple, an hour)",
+        "examples": [
+          {
+            "textEn": "A book / A car",
+            "translations": {
+              "bn": "একটি বই / একটি গাড়ি (ব্যঞ্জনধ্বনি b, c এর আগে A বসে)",
+              "hi": "एक किताब / एक कार",
+              "es": "Un libro / Un coche"
+            },
+            "audioPhrase": "A book, A car"
+          },
+          {
+            "textEn": "An apple / An elephant",
+            "translations": {
+              "bn": "একটি আপেল / একটি হাতি (স্বরধ্বনি a, e এর আগে An বসে)",
+              "hi": "एक सेब / एक हाथी",
+              "es": "Una manzana / Un elefante"
+            },
+            "audioPhrase": "An apple, An elephant"
+          },
+          {
+            "textEn": "An hour (vowel sound /aʊər/)",
+            "translations": {
+              "bn": "এক ঘণ্টা (H অনুচ্চারিত থাকায় স্বরধ্বনি তৈরি হয়, তাই An বসে)",
+              "hi": "एक घंटा (H मूक है, स्वर ध्वनि के कारण An)",
+              "es": "Una hora (sonido vocálico)"
+            },
+            "audioPhrase": "An hour"
+          },
+          {
+            "textEn": "An honest man (vowel sound /ɒnɪst/)",
+            "translations": {
+              "bn": "একজন সৎ লোক (H অনুচ্চারিত থাকায় An বসে)",
+              "hi": "एक ईमानदार आदमी (An honest man)",
+              "es": "Un hombre honesto"
+            },
+            "audioPhrase": "An honest man"
+          },
+          {
+            "textEn": "A university (consonant sound /juː/)",
+            "translations": {
+              "bn": "একটি বিশ্ববিদ্যালয় (U অক্ষরের উচ্চারণ 'ইউ' বা consonant sound হওয়ায় A বসে)",
+              "hi": "एक विश्वविद्यालय (यू ध्वनि के कारण A)",
+              "es": "Una universidad"
+            },
+            "audioPhrase": "A university"
+          },
+          {
+            "textEn": "A European country (consonant sound /jʊərə/)",
+            "translations": {
+              "bn": "একটি ইউরোপীয় দেশ ('ইউ' বা consonant sound দিয়ে শুরু হওয়ায় A বসে)",
+              "hi": "एक यूरोपीय देश",
+              "es": "Un país europeo"
+            },
+            "audioPhrase": "A European country"
+          },
+          {
+            "textEn": "A one-way ticket (consonant sound /wʌn/)",
+            "translations": {
+              "bn": "একটি একমুখী টিকিট ('ওয়া' বা consonant sound উচ্চারিত হওয়ায় A বসে)",
+              "hi": "एक तरफा टिकट",
+              "es": "Un billete de ida"
+            },
+            "audioPhrase": "A one-way ticket"
+          }
+        ]
+      },
+      {
+        "title": "3. Definite Article (the) Rules (নির্দিষ্ট আর্টিকেল 'The' এর ব্যবহার)",
+        "explanation": "নির্দিষ্ট কোনো ব্যক্তি, বস্তু, নদী, মহাসাগর, পর্বতমালা বা বিশ্বে অনন্য কোনো প্রাকৃতিক বস্তুর (যেমন সূর্য, চাঁদ) পূর্বে 'The' বসে।",
+        "formula": "The + Specific Noun / River / Ocean / Mountain Range / Unique Natural Entity",
+        "examples": [
+          {
+            "textEn": "The sun rises in the east.",
+            "translations": {
+              "bn": "সূর্য পূর্ব দিকে ওঠে (সূর্য ও দিক নির্দিষ্ট ও অনন্য)",
+              "hi": "सूर्य पूर्व में उगता है।",
+              "es": "El sol sale por el este."
+            },
+            "audioPhrase": "The sun rises in the east."
+          },
+          {
+            "textEn": "The moon shines at night.",
+            "translations": {
+              "bn": "চাঁদ রাতে আলো দেয় (চাঁদ বিশ্বব্রহ্মাণ্ডে অনন্য)",
+              "hi": "चाँद रात में चमकता है।",
+              "es": "La luna brilla de noche."
+            },
+            "audioPhrase": "The moon shines at night."
+          },
+          {
+            "textEn": "The Ganges is a sacred river.",
+            "translations": {
+              "bn": "গঙ্গা একটি পবিত্র নদী (নদীর নামের পূর্বে The বসে)",
+              "hi": "गंगा एक पवित्र नदी है।",
+              "es": "El Ganges es un río sagrado."
+            },
+            "audioPhrase": "The Ganges is a sacred river."
+          },
+          {
+            "textEn": "The Himalayas are vast mountains.",
+            "translations": {
+              "bn": "হিমালয় বিশাল পর্বতমালা (পর্বতমালার নামের পূর্বে The বসে)",
+              "hi": "हिमालय विशाल पर्वतमाला हैं।",
+              "es": "Los Himalayas son montañas vastas."
+            },
+            "audioPhrase": "The Himalayas are vast mountains."
+          },
+          {
+            "textEn": "The Pacific Ocean is huge.",
+            "translations": {
+              "bn": "প্রশান্ত মহাসাগর বিশাল (মহাসাগরের নামের পূর্বে The বসে)",
+              "hi": "प्रशांत महासागर विशाल है।",
+              "es": "El Océano Pacífico es enorme."
+            },
+            "audioPhrase": "The Pacific Ocean is huge."
+          },
+          {
+            "textEn": "Look at the book on the table.",
+            "translations": {
+              "bn": "টেবিলের ওপরের বইটি দেখো (নির্দিষ্ট বইকে বোঝাতে The বসে)",
+              "hi": "मेज पर रखी किताब को देखो।",
+              "es": "Mira el libro en la mesa."
+            },
+            "audioPhrase": "Look at the book on the table."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Book Books City Cities Child Children boy city river Alex Dhaka Ganges",
+      "A book, A car, An apple, An elephant, An hour, An honest man, A university, A European country, A one-way ticket",
+      "The sun rises in the east, The moon shines at night, The Ganges is a sacred river, The Himalayas are vast mountains"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Choose the correct article for the word 'hour': ______ hour.",
+      "options": ["a", "the", "an", "no article"],
+      "correctOptionIndex": 2,
+      "explanation": "'Hour' begins with a silent 'H' and a vowel sound (/aʊər/), so 'an' is the correct article."
+    },
+    {
+      "id": "q2",
+      "prompt": "Which sentence correctly uses the indefinite article with a vowel sound exception?",
+      "options": ["He is an honest man.", "He is a honest man.", "He is the honest man.", "He is no honest man."],
+      "correctOptionIndex": 0,
+      "explanation": "'Honest' has a silent 'H' creating a vowel sound, requiring 'an' instead of 'a'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Select the correct article before 'university': ______ university.",
+      "options": ["an", "the", "no article", "a"],
+      "correctOptionIndex": 3,
+      "explanation": "'University' starts with a consonant sound (/juː/), so 'a' is used despite starting with the vowel letter U."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete the sentence: 'She bought ______ one-way ticket.'",
+      "options": ["an", "a", "the", "some"],
+      "correctOptionIndex": 1,
+      "explanation": "'One-way' starts with the consonant sound (/wʌn/), so 'a' is correct."
+    },
+    {
+      "id": "q5",
+      "prompt": "Which article is required before unique natural entities like sun and moon?",
+      "options": ["a", "an", "the", "any"],
+      "correctOptionIndex": 2,
+      "explanation": "Unique natural entities that are one-of-a-kind require the definite article 'the'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Fill in the blank: '______ Ganges is a famous river in South Asia.'",
+      "options": ["The", "A", "An", "One"],
+      "correctOptionIndex": 0,
+      "explanation": "Names of rivers always take the definite article 'The'."
+    },
+    {
+      "id": "q7",
+      "prompt": "Why do we say 'a European country' instead of 'an European country'?",
+      "options": ["European starts with a consonant letter", "European is plural", "European is a proper noun", "European starts with a consonant sound (/jʊərə/)"],
+      "correctOptionIndex": 3,
+      "explanation": "The pronunciation of 'European' begins with the consonant sound /j/, so 'a' is used."
+    },
+    {
+      "id": "q8",
+      "prompt": "Choose the correct sentence:",
+      "options": ["An sun shines brightly.", "A sun shines brightly.", "The sun shines brightly.", "Sun shines brightly."],
+      "correctOptionIndex": 2,
+      "explanation": "'The sun' is the correct form because there is only one sun in our solar system."
+    },
+    {
+      "id": "q9",
+      "prompt": "Select the plural form of the irregular noun 'child':",
+      "options": ["children", "childs", "childrens", "childes"],
+      "correctOptionIndex": 0,
+      "explanation": "'Child' is an irregular noun whose plural form is 'children'."
+    },
+    {
+      "id": "q10",
+      "prompt": "Complete the sentence: 'He has been waiting for ______ hour.'",
+      "options": ["a", "an", "the", "two"],
+      "correctOptionIndex": 1,
+      "explanation": "'An hour' is correct because 'hour' starts with a vowel sound."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. WH Question Words & Meanings (প্রশ্নবোধক শব্দসমূহ)",
+        "explanation": "তথ্য জানতে WH-words দিয়ে প্রশ্ন শুরু করা হয়। Who (কে), What (কী), Where (কোথায়), When (কখন), Why (কেন), How (কীভাবে)।",
+        "formula": "WH-Word + Auxiliary Verb (do/does/is/are/did) + Subject + Main Verb?",
+        "examples": [
+          {
+            "textEn": "What is your father's name?",
+            "translations": {
+              "bn": "তোমার বাবার নাম কী?",
+              "hi": "आपके पिता का नाम क्या है?",
+              "es": "¿Cuál es el nombre de tu padre?"
+            },
+            "audioPhrase": "What is your father's name?"
+          },
+          {
+            "textEn": "Where do you live?",
+            "translations": {
+              "bn": "তুমি কোথায় বাস করো?",
+              "hi": "आप कहाँ रहते हैं?",
+              "es": "¿Dónde vives?"
+            },
+            "audioPhrase": "Where do you live?"
+          },
+          {
+            "textEn": "Who is teaching English today?",
+            "translations": {
+              "bn": "আজ কে ইংরেজি শেখাচ্ছেন?",
+              "hi": "आज अंग्रेजी कौन पढ़ा रहा है?",
+              "es": "¿Quién enseña inglés hoy?"
+            },
+            "audioPhrase": "Who is teaching English today?"
+          }
+        ]
+      },
+      {
+        "title": "2. Time, Reason & Manner Questions (When, Why, How)",
+        "explanation": "সময় জানতে When, কারণ জানতে Why এবং উপায়/অবস্থা জানতে How ব্যবহার করা হয়।",
+        "formula": "When / Why / How + Auxiliary + Subject + Verb?",
+        "examples": [
+          {
+            "textEn": "When does the train arrive at the station?",
+            "translations": {
+              "bn": "ট্রেনটি কখন স্টেশনে পৌঁছাবে?",
+              "hi": "ट्रेन स्टेशन पर कब पहुंचती है?",
+              "es": "¿A qué hora llega el tren a la estación?"
+            },
+            "audioPhrase": "When does the train arrive at the station?"
+          },
+          {
+            "textEn": "Why are you late for the class?",
+            "translations": {
+              "bn": "তুমি ক্লাসে আসতে দেরি করলে কেন?",
+              "hi": "आपको कक्षा के लिए देर क्यों हुई?",
+              "es": "¿Por qué llegas tarde a la clase?"
+            },
+            "audioPhrase": "Why are you late for the class?"
+          },
+          {
+            "textEn": "How do you go to your office every day?",
+            "translations": {
+              "bn": "তুমি প্রতিদিন কীভাবে অফিসে যাও?",
+              "hi": "आप हर दिन अपने कार्यालय कैसे जाते हैं?",
+              "es": "¿Cómo vas a tu oficina todos los días?"
+            },
+            "audioPhrase": "How do you go to your office every day?"
+          }
+        ]
+      },
+      {
+        "title": "3. How Much, How Many & How Often (পরিমাণ, গণনা ও পুনরাবৃত্তি)",
+        "explanation": "গণনাযোগ্য বিশেষ্যের জন্য How Many, অগণনযোগ্য বিশেষ্যের জন্য How Much এবং কোনো কাজ কত ঘনঘন হয় তা জানতে How Often ব্যবহৃত হয়।",
+        "formula": "How Many + Plural Noun / How Much + Uncountable Noun / How Often + Aux + Sub + Verb?",
+        "examples": [
+          {
+            "textEn": "How many books did you buy from the fair?",
+            "translations": {
+              "bn": "মেলার থেকে তুমি কয়টি বই কিনেছিলে?",
+              "hi": "आपने मेले से कितनी किताबें खरीदीं?",
+              "es": "¿Cuántos libros compraste en la feria?"
+            },
+            "audioPhrase": "How many books did you buy from the fair?"
+          },
+          {
+            "textEn": "How much water should we drink daily?",
+            "translations": {
+              "bn": "আমাদের প্রতিদিন কতটা পানি পান করা উচিত?",
+              "hi": "हमें रोजाना कितना पानी पीना चाहिए?",
+              "es": "¿Cuánta agua debemos beber al día?"
+            },
+            "audioPhrase": "How much water should we drink daily?"
+          },
+          {
+            "textEn": "How often do you exercise in the morning?",
+            "translations": {
+              "bn": "তুমি সকালে কত ঘনঘন ব্যায়াম করো?",
+              "hi": "आप सुबह कितनी बार व्यायाम करते हैं?",
+              "es": "¿Con qué frecuencia haces ejercicio por la mañana?"
+            },
+            "audioPhrase": "How often do you exercise in the morning?"
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "What is your name, Where do you live",
+      "When does the train arrive, Why are you late",
+      "How many books, How often do you exercise"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which WH-word asks about a place?",
+      "options": ["When", "Why", "Where", "Who"],
+      "correctOptionIndex": 2,
+      "explanation": "'Where' is used to ask questions about location or place."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank to ask about countable quantity: '______ apples are on the table?'",
+      "options": ["How much", "How long", "How often", "How many"],
+      "correctOptionIndex": 3,
+      "explanation": "'How many' is used for countable nouns like 'apples'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct question word for reason:",
+      "options": ["Why are you crying?", "What are you crying?", "Where are you crying?", "When are you crying?"],
+      "correctOptionIndex": 0,
+      "explanation": "'Why' asks for reasons or causes."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct structure for a WH question in Simple Present:",
+      "options": ["Where you do live?", "Where do live you?", "Where live you?", "Where do you live?"],
+      "correctOptionIndex": 3,
+      "explanation": "Order: WH-word + Auxiliary (do) + Subject (you) + Verb (live)."
+    },
+    {
+      "id": "q5",
+      "prompt": "Which question asks about time?",
+      "options": ["When does the shop open?", "Who open the shop?", "Why open the shop?", "How open the shop?"],
+      "correctOptionIndex": 0,
+      "explanation": "'When' asks about time or schedule."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete: '______ money do you need for tickets?'",
+      "options": ["How many", "How often", "How much", "How long"],
+      "correctOptionIndex": 2,
+      "explanation": "'money' is an uncountable noun, so 'How much' is used."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does 'How often' inquire about?",
+      "options": ["Distance", "Frequency of an action", "Quantity", "Person's name"],
+      "correctOptionIndex": 1,
+      "explanation": "'How often' asks about frequency (e.g. daily, weekly, twice a month)."
+    },
+    {
+      "id": "q8",
+      "prompt": "Choose the correct question to ask someone's identity:",
+      "options": ["What is that person standing at the gate?", "Who is that person standing at the gate?", "When is that person standing?", "Where is that person standing?"],
+      "correctOptionIndex": 1,
+      "explanation": "'Who' is used to inquire about people."
+    }
+  ]
+}

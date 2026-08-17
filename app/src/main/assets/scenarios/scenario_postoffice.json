@@ -1,0 +1,3628 @@
+{
+  "id": "scenario_postoffice",
+  "title": "How to Speak English at the Post Office",
+  "subtitle": "Learn how to send domestic and international parcels, inquire about express delivery options, complete customs declaration forms, track shipments, and buy postage stamps.",
+  "category": "Services & Logistics",
+  "difficulty": "Intermediate",
+  "estimatedMinutes": 35,
+  "iconName": "markunread_mailbox",
+  "imageResName": "img_postoffice_scenario",
+  "sortOrder": 8,
+  "prerequisiteScenarioId": "scenario_transportation",
+  "content": {
+    "situationIntro": {
+      "title": "Post Office Services & Parcel Shipping",
+      "location": "Main Post Office Branch",
+      "description": "Handling mail and postal services in English requires knowing how to request parcel mailing services, choose between standard airmail and express courier options, fill out international customs declaration paperwork, purchase postage stamps and padded envelopes, track delayed packages, and insure valuable items.",
+      "communicationGoals": [
+        "Inquire about postage costs and delivery estimates for domestic and international packages",
+        "Choose appropriate shipping methods such as standard post, registered mail, or priority express courier",
+        "Fill out required international customs declaration forms declaring package contents and values",
+        "Purchase padded envelopes, shipping boxes, packing tape, and postage stamps at the postal counter",
+        "Obtain tracking numbers and ask postal staff how to monitor package delivery status online",
+        "Request parcel insurance and signature confirmation services for valuable or fragile items",
+        "Pick up held or registered packages requiring photo ID verification"
+      ],
+      "culturalTips": [
+        "Have the recipient's full name, street address, postal code, and phone number clearly printed on the center of the box.",
+        "Declare package contents honestly on customs forms to prevent postal delays or border impoundment.",
+        "Keep your printed postal receipt safely because it contains the tracking number for monitoring delivery.",
+        "Always inform postal clerks if your package contains fragile items, glass, or liquids so they can affix protective labels."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Mailing Domestic & International Parcels",
+        "exampleSentences": [
+          {
+            "textEn": "Good morning. I'd like to send this package to Canada, please.",
+            "textBn": "শুভ সকাল। আমি এই পার্সেলটি কানাডায় পাঠাতে চাই।",
+            "translations": {
+              "bn": "শুভ সকাল। আমি এই পার্সেলটি কানাডায় পাঠাতে চাই।",
+              "hi": "शुभ प्रभात। मैं इस पैकेज को कनाडा भेजना चाहता हूं।",
+              "es": "Buenos días. Me gustaría enviar este paquete a Canadá, por favor.",
+              "ar": "صباح الخير. أود إرسال هذه الطرد إلى كندا، من فضلك.",
+              "fr": "Bonjour. Je voudrais envoyer ce colis au Canada, s'il vous plaît.",
+              "de": "Guten Morgen. Ich möchte dieses Paket bitte nach Kanada schicken."
+            }
+          },
+          {
+            "textEn": "How much will it cost to mail this 2-kilogram box via airmail?",
+            "textBn": "এয়ারমেইলে এই ২ কেজি ওজনের বক্সটি পাঠাতে কত খরচ হবে?",
+            "translations": {
+              "bn": "এয়ারমেইলে এই ২ কেজি ওজনের বক্সটি পাঠাতে কত খরচ হবে?",
+              "hi": "एयरमेल के माध्यम से इस 2-किग्रा बॉक्स को भेजने में कितना खर्च आएगा?",
+              "es": "¿Cuánto costará enviar esta caja de 2 kilos por correo aéreo?",
+              "ar": "كم سيكلف إرسال هذا الصندوق البالغ وزنه 2 كيلوغرام عن طريق البريد الجوي؟",
+              "fr": "Combien coûtera l'envoi de cette boîte de 2 kilos par voie aérienne?",
+              "de": "Wie viel kostet es, diese 2-Kilo-Kiste per Luftpost zu verschicken?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Inquiring About Delivery Options & Estimates",
+        "exampleSentences": [
+          {
+            "textEn": "What is the difference in delivery time between standard mail and express courier?",
+            "textBn": "স্ট্যান্ডার্ড মেল এবং এক্সপ্রেস কুরিয়ারের মধ্যে পৌঁছানোর সময়ের পার্থক্য কী?",
+            "translations": {
+              "bn": "স্ট্যান্ডার্ড মেল এবং এক্সপ্রেস কুরিয়ারের মধ্যে পৌঁছানোর সময়ের পার্থক্য কী?",
+              "hi": "मानक मेल और एक्सप्रेस कूरियर के बीच डिलीवरी के समय में क्या अंतर है?",
+              "es": "¿Cuál es la diferencia en el tiempo de entrega entre el correo estándar y el mensajero expreso?",
+              "ar": "ما هو الفرق في وقت التسليم بين البريد العادي والتوصيل السريع؟",
+              "fr": "Quelle est la différence de délai de livraison entre le courrier standard et le courrier express?",
+              "de": "Was ist der Unterschied in der Lieferzeit zwischen Standardpost und Expresskurier?"
+            }
+          },
+          {
+            "textEn": "How many business days will it take for express delivery to arrive?",
+            "textBn": "এক্সপ্রেস ডেলিভারি পৌঁছাতে কত কার্যদিবস লাগবে?",
+            "translations": {
+              "bn": "এক্সপ্রেস ডেলিভারি পৌঁছাতে কত কার্যদিবস লাগবে?",
+              "hi": "एक्सप्रेस डिलीवरी आने में कितने कार्य दिवस लगेंगे?",
+              "es": "¿Cuántos días hábiles tardará en llegar la entrega expresa?",
+              "ar": "كم عدد أيام العمل التي يستغرقها التوصيل السريع للوصول؟",
+              "fr": "Combien de jours ouvrés faudra-t-il pour que la livraison express arrive?",
+              "de": "Wie viele Werktage dauert die Expresszustellung?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Customs Forms & Fragile Item Declarations",
+        "exampleSentences": [
+          {
+            "textEn": "Do I need to fill out an international customs declaration form for this gift?",
+            "textBn": "এই উপহারের জন্য আমাকে কি আন্তর্জাতিক কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+            "translations": {
+              "bn": "এই উপহারের জন্য আমাকে কি আন্তর্জাতিক কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+              "hi": "क्या मुझे इस उपहार के लिए एक अंतरराष्ट्रीय सीमा शुल्क घोषणा फॉर्म भरने की आवश्यकता है?",
+              "es": "¿Necesito llenar un formulario de declaración de aduana internacional para este regalo?",
+              "ar": "هل أحتاج إلى ملء نموذج إقرار جمركي دولي لهذه الهدية؟",
+              "fr": "Dois-je remplir un formulaire de déclaration en douane internationale pour ce cadeau?",
+              "de": "Muss ich für dieses Geschenk eine internationale Zollanmeldung ausfüllen?"
+            }
+          },
+          {
+            "textEn": "Please handle this package with care because it contains fragile glassware.",
+            "textBn": "দয়া করে এই পার্সেলটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর কাচের জিনিস রয়েছে।",
+            "translations": {
+              "bn": "দয়া করে এই পার্সেলটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর কাচের জিনিস রয়েছে।",
+              "hi": "कृपया इस पैकेज को ध्यान से संभालें क्योंकि इसमें नाजुक कांच का सामान है।",
+              "es": "Por favor maneje este paquete con cuidado porque contiene cristalería frágil.",
+              "ar": "يرجى التعامل مع هذه الطرد بحذر لأنها تحتوي على أواني زجاجية قابلة للكسر.",
+              "fr": "Veuillez manipuler ce colis avec soin car il contient des objets en verre fragiles.",
+              "de": "Bitte behandeln Sie dieses Paket mit Vorsicht, da es zerbrechliche Glaswaren enthält."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Tracking & Registered Mail",
+        "exampleSentences": [
+          {
+            "textEn": "Does this shipping option include a tracking number and delivery confirmation?",
+            "textBn": "এই শিপিং অপশনে কি ট্র্যাকিং নম্বর এবং ডেলিভারি কনফার্মেশন অন্তর্ভুক্ত আছে?",
+            "translations": {
+              "bn": "এই শিপিং অপশনে কি ট্র্যাকিং নম্বর এবং ডেলিভারি কনফার্মেশন অন্তর্ভুক্ত আছে?",
+              "hi": "क्या इस शिपिंग विकल्प में ट्रैकिंग नंबर और डिलीवरी पुष्टि शामिल है?",
+              "es": "¿Esta opción de envío incluye un número de seguimiento y confirmación de entrega?",
+              "ar": "هل يتضمن خيار الشحن هذا رقم تتبع وتأكيد التسليم؟",
+              "fr": "Cette option d'expédition inclut-elle un numéro de suivi et une confirmation de livraison?",
+              "de": "Enthält diese Versandoption eine Sendungsverfolgungsnummer und eine Zustellbestätigung?"
+            }
+          },
+          {
+            "textEn": "I would like to send these legal documents via registered mail with signature required.",
+            "textBn": "আমি স্বাক্ষরের বাধ্যবাধকতাসহ রেজিস্টার্ড মেইলে এই আইনি কাগজপত্র পাঠাতে চাই।",
+            "translations": {
+              "bn": "আমি স্বাক্ষরের বাধ্যবাধকতাসহ রেজিস্টার্ড মেইলে এই আইনি কাগজপত্র পাঠাতে চাই।",
+              "hi": "मैं इन कानूनी दस्तावेजों को हस्ताक्षर की आवश्यकता वाले पंजीकृत मेल के माध्यम से भेजना चाहता हूं।",
+              "es": "Me gustaría enviar estos documentos legales por correo certificado con firma requerida.",
+              "ar": "أود إرسال هذه الوثائق القانونية عبر البريد المسجل مع طلب التوقيع.",
+              "fr": "Je voudrais envoyer ces documents juridiques par courrier recommandé avec signature obligatoire.",
+              "de": "Ich möchte diese rechtlichen Dokumente per Einschreiben mit Rückschein versenden."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Buying Supplies & Stamps",
+        "exampleSentences": [
+          {
+            "textEn": "I need to buy a book of ten international postage stamps and two padded envelopes.",
+            "textBn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিটের একটি বই এবং দুটি প্যাডেড খাম কেনা প্রয়োজন।",
+            "translations": {
+              "bn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিটের একটি বই এবং দুটি প্যাডেড খাম কেনা প্রয়োজন।",
+              "hi": "मुझे दस अंतरराष्ट्रीय डाक टिकटों की एक पुस्तिका और दो गद्देदार लिफाफे खरीदने की आवश्यकता है।",
+              "es": "Necesito comprar un libro de diez sellos postales internacionales y dos sobres acolchados.",
+              "ar": "أحتاج إلى شراء دفتر يحتوي على عشرة طوابع بريدية دولية وظرفين مبطنين.",
+              "fr": "Je dois acheter un carnet de dix timbres postaux internationaux et deux enveloppes matelassées.",
+              "de": "Ich muss ein Heftchen mit zehn internationalen Briefmarken und zwei gepolsterte Umschläge kaufen."
+            }
+          },
+          {
+            "textEn": "Do you sell cardboard shipping boxes and heavy-duty packing tape here?",
+            "textBn": "আপনারা কি এখানে কার্ডবোর্ডের শিপিং বক্স এবং শক্ত প্যাকিং টেপ বিক্রি করেন?",
+            "translations": {
+              "bn": "আপনারা কি এখানে কার্ডবোর্ডের শিপিং বক্স এবং শক্ত প্যাকিং টেপ বিক্রি করেন?",
+              "hi": "क्या आप यहाँ गत्ते के शिपिंग बक्से और मजबूत पैकिंग टेप बेचते हैं?",
+              "es": "¿Venden cajas de cartón para envíos y cinta de embalar resistente aquí?",
+              "ar": "هل تبيعون صناديق شحن كرتونية وشريط تغليف شديد التحمل هنا؟",
+              "fr": "Vendez-vous des cartons d'expédition et du ruban adhésif résistant ici?",
+              "de": "Verkaufen Sie hier Kartons und starkes Klebeband?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Picking Up Held Packages",
+        "exampleSentences": [
+          {
+            "textEn": "Hello. I received a delivery notification slip to pick up a package under my name.",
+            "textBn": "হ্যালো। আমার নামে আসা একটি পার্সেল তোলার জন্য একটি ডেলিভারি নোটিফিকেশন স্লিপ পেয়েছি।",
+            "translations": {
+              "bn": "হ্যালো। আমার নামে আসা একটি পার্সেল তোলার জন্য একটি ডেলিভারি নোটিফিকেশন স্লিপ পেয়েছি।",
+              "hi": "नमस्ते। मुझे अपने नाम का पैकेज लेने के लिए एक डिलीवरी अधिसूचना पर्ची मिली है।",
+              "es": "Hola. Recibí un aviso de entrega para recoger un paquete a mi nombre.",
+              "ar": "مرحباً. لقد تلقيت قسيمة إشعار تسليم لاستلام طرد باسمي.",
+              "fr": "Bonjour. J'ai reçu un avis de passage pour chercher un colis à mon nom.",
+              "de": "Hallo. Ich habe benachrichtigt worden, ein Paket auf meinen Namen abzuholen."
+            }
+          },
+          {
+            "textEn": "Here is my government photo ID and the missed delivery slip.",
+            "textBn": "এই নিন আমার সরকারি ফটো আইডি এবং মিসড ডেলিভারি স্লিপ।",
+            "translations": {
+              "bn": "এই নিন আমার সরকারি ফটো আইডি এবং মিসড ডেলিভারি স্লিপ।",
+              "hi": "यह मेरी सरकारी फोटो आईडी और मिस्ड डिलीवरी पर्ची है।",
+              "es": "Aquí está mi identificación oficial y el aviso de entrega perdida.",
+              "ar": "إليك بطاقة هويتي الحكومية وقسيمة التسليم المفودة.",
+              "fr": "Voici ma pièce d'identité officielle et l'avis de passage.",
+              "de": "Hier sind mein Ausweis und der Benachrichtigungsschein."
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "pv1",
+        "word": "Parcel",
+        "ipa": "/ˈpɑːr.səl/",
+        "meaning": "A package wrapped for posting or courier delivery.",
+        "exampleSentence": "Place the parcel on the postal scale to measure its weight.",
+        "translations": {
+          "bn": "পার্সেল (ডাকের প্যাকেট)",
+          "hi": "पार्सल (डाक पैकेज)",
+          "es": "Paquete postal",
+          "ar": "طرد بريدي",
+          "fr": "Colis postal",
+          "de": "Paket / Postpaket"
+        }
+      },
+      {
+        "id": "pv2",
+        "word": "Postage",
+        "ipa": "/ˈpoʊ.stɪdʒ/",
+        "meaning": "The charge for sending a piece of mail by post.",
+        "exampleSentence": "The postage cost depends on package weight and destination.",
+        "translations": {
+          "bn": "ডাকমাশুল (পোস্টেজ)",
+          "hi": "डाक शुल्क (पोस्टेज)",
+          "es": "Franqueo / Tarifa postal",
+          "ar": "رسوم البريد",
+          "fr": "Affranchissement / Port",
+          "de": "Porto / Postgebühr"
+        }
+      },
+      {
+        "id": "pv3",
+        "word": "Stamp",
+        "ipa": "/stæmp/",
+        "meaning": "A small adhesive paper label stuck to mail to prove postage payment.",
+        "exampleSentence": "Stick a forever stamp on the upper right corner of the envelope.",
+        "translations": {
+          "bn": "ডাকটিকিট (স্ট্যাম্প)",
+          "hi": "डाक टिकट (स्टाम्प)",
+          "es": "Sello postal / Estampilla",
+          "ar": "طابع بريدي",
+          "fr": "Timbre postal",
+          "de": "Briefmarke"
+        }
+      },
+      {
+        "id": "pv4",
+        "word": "Envelope",
+        "ipa": "/ˈen.və-loʊp/",
+        "meaning": "A flat paper container used for enclosing letters.",
+        "exampleSentence": "Seal your written document inside a padded envelope.",
+        "translations": {
+          "bn": "খাম (এনভেলপ)",
+          "hi": "लिफाफा (एन्वेलप)",
+          "es": "Sobre de carta",
+          "ar": "ظرف بريدي",
+          "fr": "Enveloppe",
+          "de": "Briefumschlag"
+        }
+      },
+      {
+        "id": "pv5",
+        "word": "Tracking Number",
+        "ipa": "/ˈtræk.ɪŋ ˈnʌm.bɚ/",
+        "meaning": "A unique barcode number used to monitor package shipment online.",
+        "exampleSentence": "Use your 12-digit tracking number to check delivery online.",
+        "translations": {
+          "bn": "ট্র্যাকিং নম্বর (অনুসরণ নম্বর)",
+          "hi": "ट्रैकिंग नंबर",
+          "es": "Número de seguimiento / Guía",
+          "ar": "رقم التتبع",
+          "fr": "Numéro de suivi",
+          "de": "Sendungsnummer / Tracking-Nummer"
+        }
+      },
+      {
+        "id": "pv6",
+        "word": "Registered Mail",
+        "ipa": "/ˈredʒ.ə.stɚd meɪl/",
+        "meaning": "A secure mail service providing proof of dispatch and signature on delivery.",
+        "exampleSentence": "Send important legal contracts via registered mail.",
+        "translations": {
+          "bn": "রেজিস্টার্ড মেল (নিবন্ধিত ডাক)",
+          "hi": "पंजीकृत डाक (रजिस्टर्ड मेल)",
+          "es": "Correo certificado",
+          "ar": "بريد مسجل",
+          "fr": "Courrier recommandé",
+          "de": "Einschreiben"
+        }
+      },
+      {
+        "id": "pv7",
+        "word": "Express Delivery",
+        "ipa": "/ɪkˈspres dɪˈlɪv.ɚ.i/",
+        "meaning": "Accelerated priority courier shipping arriving within 1-2 business days.",
+        "exampleSentence": "Choose express delivery for urgent document shipments.",
+        "translations": {
+          "bn": "দ্রুতগতি ডাকসেবা (এক্সপ্রেস ডেলিভারি)",
+          "hi": "त्वरित डिलीवरी (एक्सप्रेस डिलीवरी)",
+          "es": "Entrega exprés / Correo urgente",
+          "ar": "توصيل سريع / بريد عاجل",
+          "fr": "Livraison express",
+          "de": "Expresszustellung / Eilzustellung"
+        }
+      },
+      {
+        "id": "pv8",
+        "word": "Customs Declaration",
+        "ipa": "/ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən/",
+        "meaning": "An official form declaring details of goods mailed across international borders.",
+        "exampleSentence": "Attach the completed customs declaration form to the international box.",
+        "translations": {
+          "bn": "কাস্টমস ঘোষণা (কাস্টমস ডিক্লারেশন)",
+          "hi": "सीमा शुल्क घोषणा",
+          "es": "Declaración de aduana",
+          "ar": "إقرار جمركي",
+          "fr": "Déclaration en douane",
+          "de": "Zollerklärung"
+        }
+      },
+      {
+        "id": "pv9",
+        "word": "Fragile",
+        "ipa": "/ˈfrædʒ.əl/",
+        "meaning": "Easily broken or damaged; requiring careful postal handling.",
+        "exampleSentence": "Affix a bright 'Fragile' red sticker on the glass ceramic box.",
+        "translations": {
+          "bn": "ভঙ্গুর (ফ্রাজাইল / সহজে ভাঙনশীল)",
+          "hi": "नाजुक / टूटने योग्य (फ्रैजाइल)",
+          "es": "Frágil / Quebradizo",
+          "ar": "قابل للكسر",
+          "fr": "Fragile",
+          "de": "Zerbrechlich"
+        }
+      },
+      {
+        "id": "pv10",
+        "word": "Recipient",
+        "ipa": "/rɪˈsɪp.i.ənt/",
+        "meaning": "The person or business receiving the mailed item.",
+        "exampleSentence": "Write the recipient's full name and address clearly in the center.",
+        "translations": {
+          "bn": "প্রাপক (রিসিভিয়েন্ট)",
+          "hi": "प्राप्तकर्ता (रिसीपिएंट)",
+          "es": "Destinatario",
+          "ar": "المستلم / المرسل إليه",
+          "fr": "Destinataire",
+          "de": "Empfänger"
+        }
+      },
+      {
+        "id": "pv11",
+        "word": "Sender",
+        "ipa": "/ˈsen.dɚ/",
+        "meaning": "The person posting the package or letter.",
+        "exampleSentence": "Put the sender's return address on the upper left corner.",
+        "translations": {
+          "bn": "প্রেরক (সেন্ডার)",
+          "hi": "प्रेषक (सेंडर)",
+          "es": "Remitente",
+          "ar": "المرسل",
+          "fr": "Expéditeur",
+          "de": "Absender"
+        }
+      },
+      {
+        "id": "pv12",
+        "word": "Address",
+        "ipa": "/ˈæd.res/",
+        "meaning": "The details of where a person lives or where mail should be delivered.",
+        "exampleSentence": "Double check the street address and postal code before mailing.",
+        "translations": {
+          "bn": "ঠিকানা (এড্রেস)",
+          "hi": "पता (एड्रेस)",
+          "es": "Dirección postal",
+          "ar": "عنوان البريد",
+          "fr": "Adresse postale",
+          "de": "Adresse / Anschrift"
+        }
+      },
+      {
+        "id": "pv13",
+        "word": "Delivery Estimate",
+        "ipa": "/dɪˈlɪv.ɚ.i ˈes.tə.mət/",
+        "meaning": "The predicted timeframe or date when mail will arrive.",
+        "exampleSentence": "The delivery estimate for standard mail is 3 to 5 business days.",
+        "translations": {
+          "bn": "পৌঁছানোর আনুমানিক সময় (ডেলিভারি এস্টিমেট)",
+          "hi": "अनुमानित वितरण समय",
+          "es": "Estimación de entrega",
+          "ar": "تقدير وقت التسليم",
+          "fr": "Délai de livraison estimé",
+          "de": "Voraussichtliche Lieferzeit"
+        }
+      },
+      {
+        "id": "pv14",
+        "word": "Scale",
+        "ipa": "/skeɪl/",
+        "meaning": "A weighing machine used by postal clerks to measure parcel weight.",
+        "exampleSentence": "The clerk placed my heavy box onto the digital scale.",
+        "translations": {
+          "bn": "ওজন মাপার স্কেল",
+          "hi": "वजन मापने की तराजू",
+          "es": "Báscula de pesaje",
+          "ar": "ميزان طرود",
+          "fr": "Balance postale",
+          "de": "Paketwaage / Waage"
+        }
+      },
+      {
+        "id": "pv15",
+        "word": "Insurance",
+        "ipa": "/ɪnˈʃʊr.əns/",
+        "meaning": "Financial compensation protection covering lost or damaged mail.",
+        "exampleSentence": "Purchase postal insurance for valuable electronics shipments.",
+        "translations": {
+          "bn": "ডাক বীমা (পোস্টাল ইন্স্যুরেন্স)",
+          "hi": "डाक बीमा (इंशोरेंस)",
+          "es": "Seguro de envío",
+          "ar": "تأمين الشحنة",
+          "fr": "Assurance de colis",
+          "de": "Transportversicherung"
+        }
+      },
+      {
+        "id": "pv16",
+        "word": "Signature Required",
+        "ipa": "/ˈsɪɡ.nə.tʃɚ rɪˈkwaɪərd/",
+        "meaning": "A delivery service condition ensuring the recipient signs upon receiving mail.",
+        "exampleSentence": "This important letter is sent with signature required on delivery.",
+        "translations": {
+          "bn": "স্বাক্ষর আবশ্যক (সিগনেচার রিকোয়ার্ড)",
+          "hi": "हस्ताक्षर आवश्यक",
+          "es": "Firma requerida",
+          "ar": "التوقيع مطلوب عند الاستلام",
+          "fr": "Signature obligatoire",
+          "de": "Unterschrift erforderlich"
+        }
+      },
+      {
+        "id": "pv17",
+        "word": "Mailbox",
+        "ipa": "/ˈmeɪl.bɑːks/",
+        "meaning": "A public collection box or private container where outgoing or incoming mail is placed.",
+        "exampleSentence": "Drop your stamped letter into the blue street mailbox.",
+        "translations": {
+          "bn": "ডাকবাক্স (মেইলবক্স)",
+          "hi": "डाकघर बाक्स (मेलबॉक्स)",
+          "es": "Buzón de correos",
+          "ar": "صندوق البريد",
+          "fr": "Boîte aux lettres",
+          "de": "Briefkasten"
+        }
+      },
+      {
+        "id": "pv18",
+        "word": "Postcode",
+        "ipa": "/ˈpoʊst.koʊd/",
+        "meaning": "A series of letters and numbers added to an address to assist mail sorting.",
+        "exampleSentence": "Always include the correct 5-digit postcode on the envelope.",
+        "translations": {
+          "bn": "পোস্টকোড / জিপ কোড",
+          "hi": "पिन कोड / पोस्टकोड",
+          "es": "Código postal",
+          "ar": "الرمز البريدي",
+          "fr": "Code postal",
+          "de": "Postleitzahl (PLZ)"
+        }
+      },
+      {
+        "id": "pv19",
+        "word": "Return to Sender",
+        "ipa": "/rɪˈtɝːn tuː ˈsen.dɚ/",
+        "meaning": "Mail returned to origin due to incorrect address or recipient refusal.",
+        "exampleSentence": "Undelivered mail was marked 'Return to Sender'.",
+        "translations": {
+          "bn": "প্রেরকের নিকট ফেরত (রিটার্ন টু সেন্ডার)",
+          "hi": "प्रेषक को वापसी",
+          "es": "Devolver al remitente",
+          "ar": "إعادة إلى المرسل",
+          "fr": "Retour à l'expéditeur",
+          "de": "Zurück an den Absender"
+        }
+      },
+      {
+        "id": "pv20",
+        "word": "P.O. Box",
+        "ipa": "/ˌpiːˈoʊ bɑːks/",
+        "meaning": "Post Office Box; a rented mailbox located inside a post office building.",
+        "exampleSentence": "Send payments to P.O. Box 4500 downtown.",
+        "translations": {
+          "bn": "পি.ও. বক্স (পোস্ট অফিস বক্স)",
+          "hi": "पी.ओ. बॉक्स (डाकघर बाक्स)",
+          "es": "Apartado de correos",
+          "ar": "صندوق بريد (P.O. Box)",
+          "fr": "Boîte postale (BP)",
+          "de": "Postfach"
+        }
+      },
+      {
+        "id": "pv21",
+        "word": "Airmail",
+        "ipa": "/ˈer.meɪl/",
+        "meaning": "A system of transporting mail by aircraft for faster international arrival.",
+        "exampleSentence": "Send overseas letters via airmail for prompt delivery.",
+        "translations": {
+          "bn": "এয়ারমেল (বিমান ডাক)",
+          "hi": "एयरमेल (हवाई डाक)",
+          "es": "Correo aéreo",
+          "ar": "البريد الجوي",
+          "fr": "Par avion / Courrier aérien",
+          "de": "Luftpost"
+        }
+      },
+      {
+        "id": "pv22",
+        "word": "Courier",
+        "ipa": "/ˈkʊr.i.ɚ/",
+        "meaning": "A company or employee transporting packages with speed and security.",
+        "exampleSentence": "The express courier delivered the document package in two days.",
+        "translations": {
+          "bn": "কুরিয়ার (দ্রুত বার্তা/পণ্য বহনকারী)",
+          "hi": "कूरियर",
+          "es": "Servicio de mensajería / Courier",
+          "ar": "خدمة التوصيل السريع / كوريير",
+          "fr": "Service de coursier",
+          "de": "Kurierdienst / Kurier"
+        }
+      },
+      {
+        "id": "pv23",
+        "word": "Oversized",
+        "ipa": "/ˈoʊ.vɚ.saɪzd/",
+        "meaning": "Larger than standard allowable dimensions, attracting higher postage rates.",
+        "exampleSentence": "Oversized boxes require extra surcharge fees.",
+        "translations": {
+          "bn": "অতিরিক্ত বড় আকারের (ওভারসাইজড)",
+          "hi": "अतिविशाल (ओवरसाइज़्ड)",
+          "es": "De tamaño superior al estándar / Sobredimensionado",
+          "ar": "حجم كبير جداً عن المعتاد",
+          "fr": "Hors format / Volumineux",
+          "de": "Übergröße / Sperrgut"
+        }
+      },
+      {
+        "id": "pv24",
+        "word": "Package",
+        "ipa": "/ˈpæk.ɪdʒ/",
+        "meaning": "An object or set of items packed inside a container for post.",
+        "exampleSentence": "Pack your clothing items inside a durable cardboard package.",
+        "translations": {
+          "bn": "প্যাকেজ (মোড়কবন্দী পণ্য)",
+          "hi": "पैकेज",
+          "es": "Paquete",
+          "ar": "طرد / حزمة",
+          "fr": "Colis / Paquet",
+          "de": "Paket"
+        }
+      },
+      {
+        "id": "pv25",
+        "word": "Seal",
+        "ipa": "/siːl/",
+        "meaning": "To close securely using adhesive tape or glue flap.",
+        "exampleSentence": "Seal the envelope flap firmly before dropping it into the postbox.",
+        "translations": {
+          "bn": "সিল করা / ভালো করে বন্ধ করা",
+          "hi": "सीलबंद करना",
+          "es": "Sellar / Cerrar firmemente",
+          "ar": "إغلاق محكم / خَتم",
+          "fr": "Sceller / Fermer hermétiquement",
+          "de": "Versiegeln / Verschließen"
+        }
+      },
+      {
+        "id": "pv26",
+        "word": "Contents",
+        "ipa": "/ˈkɑːn.tents/",
+        "meaning": "The items or objects held inside a parcel or box.",
+        "exampleSentence": "List the package contents clearly on the customs declared items list.",
+        "translations": {
+          "bn": "ভেতরের জিনিসপত্র (কন্টেন্টস)",
+          "hi": "सामग्री (कंटेंट्स)",
+          "es": "Contenido del paquete",
+          "ar": "محتويات الشحنة",
+          "fr": "Contenu du colis",
+          "de": "Inhalt des Pakets"
+        }
+      },
+      {
+        "id": "pv27",
+        "word": "Weight Limit",
+        "ipa": "/weɪt ˈmɪl.ɪt/",
+        "meaning": "The maximum permissible heavy mass allowed for a specific postage tier.",
+        "exampleSentence": "The weight limit for international airmail letters is two kilograms.",
+        "translations": {
+          "bn": "সর্বোচ্চ ওজন সীমা (ওয়েট লিমিট)",
+          "hi": "अधिकतम वजन सीमा",
+          "es": "Límite máximo de peso",
+          "ar": "الحد الأقصى للوزن",
+          "fr": "Limite de poids autorisée",
+          "de": "Gewichtsgrenze"
+        }
+      },
+      {
+        "id": "pv28",
+        "word": "Clerk",
+        "ipa": "/klɝːk/",
+        "meaning": "A postal officer working at the post office service counter.",
+        "exampleSentence": "The post office clerk weighed my package and calculated postage.",
+        "translations": {
+          "bn": "ডাক কর্মকর্তা / ক্লার্ক",
+          "hi": "डाकघर क्लर्क",
+          "es": "Empleado postal",
+          "ar": "موظف البريد",
+          "fr": "Guichetier postal",
+          "de": "Postangestellter"
+        }
+      },
+      {
+        "id": "pv29",
+        "word": "Padded Envelope",
+        "ipa": "/ˈpæd.ɪd ˈen.və-loʊp/",
+        "meaning": "An envelope lined with bubble wrap to cushion delicate contents.",
+        "exampleSentence": "Mail the smartphone inside a protective padded envelope.",
+        "translations": {
+          "bn": "প্যাডেড খাম (বাবল র‌্যাপ্র যুক্ত খাম)",
+          "hi": "गद्देदार लिफाफा",
+          "es": "Sobre acolchado",
+          "ar": "ظرف مبطن بقماش أو فقاعات",
+          "fr": "Enveloppe matelassée à bulles",
+          "de": "Luftpolsterumschlag"
+        }
+      },
+      {
+        "id": "pv30",
+        "word": "Dispatched",
+        "ipa": "/dɪˈspætʃt/",
+        "meaning": "Sent off to a destination with speed and official record.",
+        "exampleSentence": "Your package was dispatched from the sorting center this morning.",
+        "translations": {
+          "bn": "প্রেরিত হয়েছে (ডিসপ্যাচড)",
+          "hi": "रवाना किया गया (डिसपैच्ड)",
+          "es": "Despachado / Enviado",
+          "ar": "تم إرسالها / تم شحنها",
+          "fr": "Expédié / Dépeché",
+          "de": "Versandt / Abgeschickt"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "pe1",
+        "expression": "Good morning. I'd like to send this package to Canada, please.",
+        "contextNote": "Polite initial request at post office service counter.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "শুভ সকাল। আমি এই পার্সেলটি কানাডায় পাঠাতে চাই।",
+          "hi": "शुभ प्रभात। मैं इस पैकेज को कनाडा भेजना चाहता हूं।",
+          "es": "Buenos días. Me gustaría enviar este paquete a Canadá, por favor.",
+          "ar": "صباح الخير. أود إرسال هذه الطرد إلى كندا، من فضلك.",
+          "fr": "Bonjour. Je voudrais envoyer ce colis au Canada, s'il vous plaît.",
+          "de": "Guten Morgen. Ich möchte dieses Paket bitte nach Kanada schicken."
+        }
+      },
+      {
+        "id": "pe2",
+        "expression": "How much will it cost to send this via express courier?",
+        "contextNote": "Inquiring about fast priority shipping costs.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এক্সপ্রেস কুরিয়ারে এটি পাঠাতে কত খরচ হবে?",
+          "hi": "एक्सप्रेस कूरियर से इसे भेजने में कितना खर्च आएगा?",
+          "es": "¿Cuánto costará enviar esto por mensajería exprés?",
+          "ar": "كم سيكلف إرسال هذا عبر البريد السريع؟",
+          "fr": "Combien coûtera l'envoi de ce colis par courrier express?",
+          "de": "Wie viel kostet der Versand per Expresskurier?"
+        }
+      },
+      {
+        "id": "pe3",
+        "expression": "Does this delivery option include a tracking number?",
+        "contextNote": "Asking if shipment status can be monitored online.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই ডেলিভারি অপশনে কি কোনো ট্র্যাকিং নম্বর অন্তর্ভুক্ত আছে?",
+          "hi": "क्या इस डिलीवरी विकल्प में ट्रैकिंग नंबर शामिल है?",
+          "es": "¿Esta opción de envío incluye un número de seguimiento?",
+          "ar": "هل يتضمن خيار التوصيل هذا رقم تتبع؟",
+          "fr": "Cette option de livraison inclut-elle un numéro de suivi?",
+          "de": "Enthält diese Lieferoption eine Sendungsverfolgungsnummer?"
+        }
+      },
+      {
+        "id": "pe4",
+        "expression": "How many business days will it take for this parcel to arrive?",
+        "contextNote": "Asking delivery timeframe estimate.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই পার্সেলটি পৌঁছাতে কত কার্যদিবস লাগবে?",
+          "hi": "इस पार्सल को पहुंचने में कितने कार्य दिवस लगेंगे?",
+          "es": "¿Cuántos días hábiles tardará en llegar este paquete?",
+          "ar": "كم عدد أيام العمل التي سيستغرقها وصول هذا الطرد؟",
+          "fr": "Combien de jours ouvrés faudra-t-il pour que ce colis arrive?",
+          "de": "Wie viele Werktage dauert es, bis dieses Paket ankommt?"
+        }
+      },
+      {
+        "id": "pe5",
+        "expression": "Do I need to fill out an international customs declaration form?",
+        "contextNote": "Asking about customs paperwork rules for overseas mail.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমাকে কি একটি আন্তর্জাতিক কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+          "hi": "क्या मुझे एक अंतरराष्ट्रीय सीमा शुल्क घोषणा फॉर्म भरने की आवश्यकता है?",
+          "es": "¿Necesito llenar un formulario de declaración de aduana internacional?",
+          "ar": "هل أحتاج إلى ملء نموذج إقرار جمركي دولي؟",
+          "fr": "Dois-je remplir un formulaire de déclaration en douane internationale?",
+          "de": "Muss ich eine internationale Zollerklärung ausfüllen?"
+        }
+      },
+      {
+        "id": "pe6",
+        "expression": "Please handle this box with care because it contains fragile ceramics.",
+        "contextNote": "Informing clerk of fragile items inside box.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "দয়া করে এই বাক্সটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর সিরামিক রয়েছে।",
+          "hi": "कृपया इस बॉक्स को ध्यान से संभालें क्योंकि इसमें नाजुक सिरेमिक हैं।",
+          "es": "Por favor maneje esta caja con cuidado porque contiene cerámica frágil.",
+          "ar": "يرجى التعامل مع هذا الصندوق بحذر لأنه يحتوي على سيراميك قابل للكسر.",
+          "fr": "Veuillez manipuler cette boîte avec soin car elle contient de la céramique fragile.",
+          "de": "Bitte behandeln Sie diese Kiste mit Vorsicht, da sie zerbrechliche Keramik enthält."
+        }
+      },
+      {
+        "id": "pe7",
+        "expression": "I would like to send these documents by registered mail with signature required.",
+        "contextNote": "Requesting signature delivery confirmation for important papers.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি স্বাক্ষরের বাধ্যবাধকতাসহ রেজিস্টার্ড মেইলে এই কাগজপত্রগুলো পাঠাতে চাই।",
+          "hi": "मैं इन दस्तावेजों को हस्ताक्षर आवश्यक पंजीकृत मेल से भेजना चाहता हूं।",
+          "es": "Me gustaría enviar estos documentos por correo certificado con firma requerida.",
+          "ar": "أود إرسال هذه الوثائق عبر البريد المسجل مع طلب التوقيع.",
+          "fr": "Je voudrais envoyer ces documents par courrier recommandé avec signature obligatoire.",
+          "de": "Ich möchte diese Dokumente per Einschreiben mit Rückschein versenden."
+        }
+      },
+      {
+        "id": "pe8",
+        "expression": "I need to buy ten international postage stamps and two padded envelopes.",
+        "contextNote": "Requesting postal supplies at counter desk.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিট এবং দুটি প্যাডেড খাম কেনা প্রয়োজন।",
+          "hi": "मुझे दस अंतरराष्ट्रीय डाक टिकट और दो गद्देदार लिफाफे खरीदने की आवश्यकता है।",
+          "es": "Necesito comprar diez sellos postales internacionales y dos sobres acolchados.",
+          "ar": "أحتاج إلى شراء عشرة طوابع بريدية دولية وظرفين مبطنين.",
+          "fr": "Je dois acheter dix timbres postaux internationaux et deux enveloppes matelassées.",
+          "de": "Ich muss zehn internationale Briefmarken und zwei gepolsterte Umschläge kaufen."
+        }
+      },
+      {
+        "id": "pe9",
+        "expression": "Hello. I received a delivery notification slip to pick up a package.",
+        "contextNote": "Counter check-in for held parcel pickup.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "হ্যালো। একটি পার্সেল তোলার জন্য আমি একটি ডেলিভারি নোটিফিকেশন স্লিপ পেয়েছি।",
+          "hi": "नमस्ते। मुझे एक पैकेज लेने के लिए एक डिलीवरी अधिसूचना पर्ची मिली है।",
+          "es": "Hola. Recibí un aviso de entrega para recoger un paquete.",
+          "ar": "مرحباً. لقد تلقيت قسيمة إشعار تسليم لاستلام طرد.",
+          "fr": "Bonjour. J'ai reçu un avis de passage pour chercher un colis.",
+          "de": "Hallo. Ich habe eine Benachrichtigung erhalten, um ein Paket abzuholen."
+        }
+      },
+      {
+        "id": "pe10",
+        "expression": "Is it possible to purchase postal insurance for this valuable package?",
+        "contextNote": "Asking about coverage protection for high value mail.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই মূল্যবান পার্সেলের জন্য কি ডাক বীমা কেনা সম্ভব?",
+          "hi": "क्या इस मूल्यवान पैकेज के लिए डाक बीमा खरीदना संभव है?",
+          "es": "¿Es posible comprar un seguro postal para este paquete valioso?",
+          "ar": "هل من الممكن شراء تأمين بريدي لهذه الطرد الثمينة؟",
+          "fr": "Est-il possible d'acheter une assurance postale pour ce colis de valeur?",
+          "de": "Ist es möglich, eine Transportversicherung für dieses wertvolle Paket abzuschließen?"
+        }
+      },
+      {
+        "id": "pe11",
+        "expression": "What is the maximum weight limit for standard airmail parcels?",
+        "contextNote": "Asking postal weight limit regulations.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "স্ট্যান্ডার্ড এয়ারমেল পার্সেলের সর্বোচ্চ ওজন সীমা কত?",
+          "hi": "मानक एयरमेल पार्सल के लिए अधिकतम वजन सीमा क्या है?",
+          "es": "¿Cuál es el límite máximo de peso para paquetes de correo aéreo estándar?",
+          "ar": "ما هو الحد الأقصى للوزن لطرد البريد الجوي العادي؟",
+          "fr": "Quelle est la limite de poids maximale pour les colis aériens standard?",
+          "de": "Wie hoch ist die maximale Gewichtsgrenze für Standard-Luftpostpakete?"
+        }
+      },
+      {
+        "id": "pe12",
+        "expression": "Could you please check the tracking status of my delayed parcel?",
+        "contextNote": "Asking postal clerk to check missing package location.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমার বিলম্বিত পার্সেলের ট্র্যাকিং স্ট্যাটাস কি একটু চেক করে দেবেন?",
+          "hi": "क्या आप कृपया मेरे विलंबित पार्सल की ट्रैकिंग स्थिति की जांच कर सकते हैं?",
+          "es": "¿Podría revisar el estado de seguimiento de mi paquete retrasado, por favor?",
+          "ar": "هل يمكنك التحقق من حالة تتبع طردي المتأخر من فضلك؟",
+          "fr": "Pourriez-vous vérifier l'état du suivi de mon colis en retard, s'il vous plaît?",
+          "de": "Könnten Sie bitte den Sendungsstatus meines verspäteten Pakets überprüfen?"
+        }
+      },
+      {
+        "id": "pe13",
+        "expression": "Where should I write the recipient's phone number on the box?",
+        "contextNote": "Inquiring about address label placement on parcel.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "বাক্সের কোথায় আমার প্রাপকের ফোন নম্বর লেখা উচিত?",
+          "hi": "मुझे बॉक्स पर प्राप्तकर्ता का फोन नंबर कहाँ लिखना चाहिए?",
+          "es": "¿Dónde debo escribir el número de teléfono del destinatario en la caja?",
+          "ar": "أين يجب أن أكتب رقم هاتف المستلم على الصندوق؟",
+          "fr": "Où dois-je écrire le numéro de téléphone du destinataire sur la boîte?",
+          "de": "Wo soll ich die Telefonnummer des Empfängers auf den Karton schreiben?"
+        }
+      },
+      {
+        "id": "pe14",
+        "expression": "Do you have packing tape I can use to seal this cardboard box?",
+        "contextNote": "Asking clerk for box sealing supplies.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই কার্ডবোর্ডের বাক্সটি ভালোভাবে সিয়াল করার জন্য প্যাকিং টেপ আছে কি?",
+          "hi": "क्या आपके पास इस गत्ते के डिब्बे को सील करने के लिए पैकिंग टेप है?",
+          "es": "¿Tiene cinta de embalar que pueda usar para cerrar esta caja de cartón?",
+          "ar": "هل لديك شريط تغليف يمكنني استخدامه لإغلاق هذا الصندوق الكرتوني؟",
+          "fr": "Avez-vous du ruban d'emballage que je puisse utiliser pour fermer ce carton?",
+          "de": "Haben Sie Klebeband, das ich zum Verschließen dieses Kartons verwenden kann?"
+        }
+      },
+      {
+        "id": "pe15",
+        "expression": "What is the postage cost to mail a letter overseas?",
+        "contextNote": "Asking standard letter international pricing.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "বিদেশে চিঠি পাঠানোর ডাকমাশুল কত?",
+          "hi": "विदेश में पत्र भेजने का डाक शुल्क कितना है?",
+          "es": "¿Cuál es el costo de franqueo para enviar una carta al extranjero?",
+          "ar": "ما هي تكلفة البريد لإرسال رسالة إلى الخارج؟",
+          "fr": "Quel est le coût d'affranchissement pour envoyer une lettre à l'étranger?",
+          "de": "Wie hoch ist das Porto für einen Brief ins Ausland?"
+        }
+      },
+      {
+        "id": "pe16",
+        "expression": "Could you print a postage receipt for my accounting records?",
+        "contextNote": "Requesting official postal receipt.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমার হিসাবের জন্য কি একটি ডাকমাশুলের রসিদ প্রিন্ট করে দেবেন?",
+          "hi": "क्या आप मेरे लेखा रिकॉर्ड के लिए एक डाक रसीद प्रिंट कर सकते हैं?",
+          "es": "¿Podría imprimir un recibo de franqueo para mis registros contables, por favor?",
+          "ar": "هل يمكنك طباعة إيصال بريدي لسجلاتي المحاسبية؟",
+          "fr": "Pourriez-vous imprimer un reçu d'affranchissement pour mes dossiers comptables?",
+          "de": "Könnten Sie bitte eine Portoquittung für meine Buchhaltung ausdrucken?"
+        }
+      },
+      {
+        "id": "pe17",
+        "expression": "Does this mailbox collect mail on Sundays and public holidays?",
+        "contextNote": "Asking postbox collection schedule.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই ডাকবাক্সটি কি রবিবার এবং সরকারি ছুটির দিনে ডাক সংগ্রহ করে?",
+          "hi": "क्या यह मेलबॉक्स रविवार और सार्वजनिक छुट्टियों पर मेल एकत्र करता है?",
+          "es": "¿Este buzón recoge correo los domingos y días festivos?",
+          "ar": "هل يجمع صندوق البريد هذا البريد أيام الأحد والعطلات الرسمية؟",
+          "fr": "Est-ce que cette boîte aux lettres relève le courrier les dimanches et jours fériés?",
+          "de": "Wird dieser Briefkasten an Sonn- und Feiertagen geleert?"
+        }
+      },
+      {
+        "id": "pe18",
+        "expression": "I need to change the delivery address for a package in transit.",
+        "contextNote": "Inquiring about rerouting shipped package.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "যাত্রাপথে থাকা একটি পার্সেলের ডেলিভারি ঠিকানা পরিবর্তন করা প্রয়োজন।",
+          "hi": "मुझे रास्ते में मौजूद पैकेज के लिए डिलीवरी का पता बदलने की आवश्यकता है।",
+          "es": "Necesito cambiar la dirección de entrega de un paquete en tránsito.",
+          "ar": "أحتاج إلى تغيير عنوان التسليم لشحنة قيد التنقل.",
+          "fr": "Je dois changer l'adresse de livraison d'un colis en transit.",
+          "de": "Ich muss die Lieferadresse für ein Paket auf dem Transportweg ändern."
+        }
+      },
+      {
+        "id": "pe19",
+        "expression": "Is it required to write the postal code for small envelopes?",
+        "contextNote": "Asking postcode formatting rules.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ছোট খামের জন্য পোস্টকোড লেখা কি বাধ্যতামূলক?",
+          "hi": "क्या छोटे लिफाफों के लिए पिन कोड लिखना आवश्यक है?",
+          "es": "¿Es obligatorio escribir el código postal para sobres pequeños?",
+          "ar": "هل من الضروري كتابة الرمز البريدي للأظرف الصغيرة؟",
+          "fr": "Est-il obligatoire d'écrire le code postal pour les petites enveloppes?",
+          "de": "Ist es erforderlich, die Postleitzahl für kleine Umschläge anzugeben?"
+        }
+      },
+      {
+        "id": "pe20",
+        "expression": "How much extra is the fee for signature on delivery?",
+        "contextNote": "Asking extra charge for signature confirmation.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ডেলিভারিতে স্বাক্ষরের অতিরিক্ত ফি কত?",
+          "hi": "डिलिवरी पर हस्ताक्षर के लिए अतिरिक्त शुल्क कितना है?",
+          "es": "¿Cuánto cuesta la tarifa adicional por firma en la entrega?",
+          "ar": "كم تبلغ الرسوم الإضافية للتوقيع عند الاستلام؟",
+          "fr": "A combien s'élèvent les frais supplémentaires pour la signature à la livraison?",
+          "de": "Wie viel kostet die zusätzliche Gebühr für die Unterschrift bei Zustellung?"
+        }
+      },
+      {
+        "id": "pe21",
+        "expression": "Can I rent a P.O. Box at this post office location?",
+        "contextNote": "Inquiring about private mailbox rental.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি কি এই পোস্ট অফিসে একটি পি.ও. বক্স ভাড়া নিতে পারি?",
+          "hi": "क्या मैं इस डाकघर स्थान पर पी.ओ. बॉक्स किराए पर ले सकता हूँ?",
+          "es": "¿Puedo alquilar un apartado de correos en esta oficina?",
+          "ar": "هل يمكنني استئجار صندوق بريد في هذا المكتب؟",
+          "fr": "Puis-je louer une boîte postale dans cette agence?",
+          "de": "Kann ich in dieser Postfiliale ein Postfach mieten?"
+        }
+      },
+      {
+        "id": "pe22",
+        "expression": "What happens if the recipient is not home when the courier arrives?",
+        "contextNote": "Asking missed delivery policies.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "কুরিয়ার পৌঁছানোর সময় প্রাপক বাড়িতে না থাকলে কী হবে?",
+          "hi": "यदि कूरियर आने पर प्राप्तकर्ता घर पर न हो तो क्या होगा?",
+          "es": "¿Qué pasa si el destinatario no está en casa cuando llega el mensajero?",
+          "ar": "ماذا يحدث إذا لم يكن المستلم في المنزل عندما يصل موظف التوصيل؟",
+          "fr": "Que se passe-t-il si le destinataire n'est pas chez lui lorsque le livreur arrive?",
+          "de": "Was passiert, wenn der Empfänger nicht zu Hause ist, wenn der Kurier eintrifft?"
+        }
+      },
+      {
+        "id": "pe23",
+        "expression": "My parcel arrived damaged. How can I file a claim?",
+        "contextNote": "Reporting damaged delivery and filing claim.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমার পার্সেলটি ক্ষতিগ্রস্ত অবস্থায় পৌঁছেছে। আমি কীভাবে ক্লেইম ফাইল করতে পারি?",
+          "hi": "मेरा पार्सल क्षतिग्रस्त अवस्था में पहुंचा। मैं दावा कैसे दायर कर सकता हूं?",
+          "es": "Mi paquete llegó dañado. ¿Cómo puedo presentar una reclamación?",
+          "ar": "وصلت طردي تالفة. كيف يمكنني تقديم تقديم رغبة بالتعويض؟",
+          "fr": "Mon colis est arrivé endommagé. Comment puis-je déposer une réclamation?",
+          "de": "Mein Paket ist beschädigt angekommen. Wie kann ich einen Schadensfall melden?"
+        }
+      },
+      {
+        "id": "pe24",
+        "expression": "Are there restricted items I cannot send inside an airmail parcel?",
+        "contextNote": "Asking about prohibited shipping materials.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এমন কোনো নিষিদ্ধ জিনিস আছে কি যা আমি এয়ারমেল পার্সেলের ভেতরে পাঠাতে পারব না?",
+          "hi": "क्या ऐसी प्रतिबंधित वस्तुएं हैं जिन्हें मैं एयरमेल पार्सल के अंदर नहीं भेज सकता?",
+          "es": "¿Hay artículos restringidos que no pueda enviar en un paquete por correo aéreo?",
+          "ar": "هل هناك عناصر محظورة لا يمكنني إرسالها داخل طرد البريد الجوي؟",
+          "fr": "Y a-t-il des articles interdits que je ne peux pas envoyer dans un colis aérien?",
+          "de": "Gibt es verbotene Gegenstände, die ich nicht in einem Luftpostpaket versenden darf?"
+        }
+      },
+      {
+        "id": "pe25",
+        "expression": "Thank you for your assistance with my mailing today!",
+        "contextNote": "Polite closing remark at postal counter.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আজ আমার ডাকে সাহায্য করার জন্য আপনাকে ধন্যবাদ!",
+          "hi": "आज मेरी डाक सेवा में सहायता के लिए धन्यवाद!",
+          "es": "¡Gracias por su ayuda con mi envío hoy!",
+          "ar": "شكراً لك على مساعدتك في خدمات البريد اليوم!",
+          "fr": "Merci pour votre aide avec mes envois aujourd'hui!",
+          "de": "Vielen Dank für Ihre Hilfe bei meinen Postsendungen heute!"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "I'd like to send this + [Parcel / Letter] + to + [Destination]",
+        "usageExplanation": "Essential formula for initiating post office shipping services.",
+        "examples": [
+          {
+            "textEn": "I'd like to send this parcel to Germany.",
+            "textBn": "আমি এই পার্সেলটি জার্মানিতে পাঠাতে চাই।",
+            "translations": {
+              "bn": "আমি এই পার্সেলটি জার্মানিতে পাঠাতে চাই।",
+              "hi": "मैं इस पार्सल को जर्मनी भेजना चाहता हूं।",
+              "es": "Me gustaría enviar este paquete a Alemania.",
+              "ar": "أود إرسال هذه الطرد إلى ألمانيا.",
+              "fr": "Je voudrais envoyer ce colis en Allemagne.",
+              "de": "Ich möchte dieses Paket nach Deutschland schicken."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How much will it cost to send via + [Shipping Method]?",
+        "usageExplanation": "Asking shipping costs based on service tier.",
+        "examples": [
+          {
+            "textEn": "How much will it cost to send via express courier?",
+            "textBn": "এক্সপ্রেস কুরিয়ারে এটি পাঠাতে কত খরচ হবে?",
+            "translations": {
+              "bn": "এক্সপ্রেস কুরিয়ারে এটি পাঠাতে কত খরচ হবে?",
+              "hi": "एक्सप्रेस कूरियर से इसे भेजने में कितना खर्च आएगा?",
+              "es": "¿Cuánto costará enviar por mensajería exprés?",
+              "ar": "كم سيكلف الإرسال عبر البريد السريع؟",
+              "fr": "Combien coûtera l'envoi par courrier express?",
+              "de": "Wie viel kostet der Versand per Expresskurier?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Does this delivery option include + [Feature]?",
+        "usageExplanation": "Inquiring about included features (tracking, insurance, signature).",
+        "examples": [
+          {
+            "textEn": "Does this delivery option include a tracking number?",
+            "textBn": "এই ডেলিভারি অপশনে কি ট্র্যাকিং নম্বর অন্তর্ভুক্ত আছে?",
+            "translations": {
+              "bn": "এই ডেলিভারি অপশনে কি ট্র্যাকিং নম্বর অন্তর্ভুক্ত আছে?",
+              "hi": "क्या इस डिलीवरी विकल्प में ट्रैकिंग नंबर शामिल है?",
+              "es": "¿Esta opción de envío incluye un número de seguimiento?",
+              "ar": "هل يتضمن خيار التوصيل هذا رقم تتبع؟",
+              "fr": "Cette option de livraison inclut-elle un numéro de suivi?",
+              "de": "Enthält diese Lieferoption eine Sendungsverfolgungsnummer?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How many business days will it take for + [Parcel] + to arrive?",
+        "usageExplanation": "Asking delivery arrival timeframe estimates.",
+        "examples": [
+          {
+            "textEn": "How many business days will it take for this letter to arrive?",
+            "textBn": "এই চিঠিটি পৌঁছাতে কত কার্যদিবস লাগবে?",
+            "translations": {
+              "bn": "এই চিঠিটি পৌঁছাতে কত কার্যদিবস লাগবে?",
+              "hi": "इस पत्र को पहुंचने में कितने कार्य दिवस लगेंगे?",
+              "es": "¿Cuántos días hábiles tardará en llegar esta carta?",
+              "ar": "كم عدد أيام العمل التي سيستغرقها وصول هذه الرسالة؟",
+              "fr": "Combien de jours ouvrés faudra-t-il pour que cette lettre arrive?",
+              "de": "Wie viele Werktage dauert es, bis dieser Brief ankommt?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Do I need to fill out a + [Form Type] + for this parcel?",
+        "usageExplanation": "Asking about required customs or insurance paperwork.",
+        "examples": [
+          {
+            "textEn": "Do I need to fill out a customs declaration form for this gift?",
+            "textBn": "এই উপহারের জন্য আমাকে কি কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+            "translations": {
+              "bn": "এই উপহারের জন্য আমাকে কি কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+              "hi": "क्या मुझे इस उपहार के लिए सीमा शुल्क घोषणा फॉर्म भरने की आवश्यकता है?",
+              "es": "¿Necesito llenar un formulario de declaración de aduana para este regalo?",
+              "ar": "هل أحتاج إلى ملء نموذج إقرار جمركي لهذه الهدية؟",
+              "fr": "Dois-je remplir un formulaire de déclaration en douane pour ce cadeau?",
+              "de": "Muss ich für dieses Geschenk eine Zollerklärung ausfüllen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Please handle this with care because it contains + [Material / Item]",
+        "usageExplanation": "Informing postal clerk about delicate parcel contents.",
+        "examples": [
+          {
+            "textEn": "Please handle this with care because it contains fragile glass.",
+            "textBn": "দয়া করে এটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর কাচ রয়েছে।",
+            "translations": {
+              "bn": "দয়া করে এটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর কাচ রয়েছে।",
+              "hi": "कृपया इसे ध्यान से संभालें क्योंकि इसमें नाजुक कांच है।",
+              "es": "Por favor maneje esto con cuidado porque contiene vidrio frágil.",
+              "ar": "يرجى التعامل مع هذا بحذر لأنه يحتوي على زجاج قابل للكسر.",
+              "fr": "Veuillez manipuler ceci avec soin car il contient du verre fragile.",
+              "de": "Bitte behandeln Sie dies mit Vorsicht, da es zerbrechliches Glas enthält."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I need to buy + [Quantity] + of + [Supply Item]",
+        "usageExplanation": "Buying stamps, envelopes, or shipping boxes.",
+        "examples": [
+          {
+            "textEn": "I need to buy ten international postage stamps.",
+            "textBn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিট কেনা প্রয়োজন।",
+            "translations": {
+              "bn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিট কেনা প্রয়োজন।",
+              "hi": "मुझे दस अंतरराष्ट्रीय डाक टिकट खरीदने की आवश्यकता है।",
+              "es": "Necesito comprar diez sellos postales internacionales.",
+              "ar": "أحتاج إلى شراء عشرة طوابع بريدية دولية.",
+              "fr": "Je dois acheter dix timbres postaux internationaux.",
+              "de": "Ich muss zehn internationale Briefmarken kaufen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I received a delivery slip to pick up a package under + [Name]",
+        "usageExplanation": "Checking in at counter for held package retrieval.",
+        "examples": [
+          {
+            "textEn": "I received a delivery slip to pick up a package under the name Rahman.",
+            "textBn": "রহমান নামে একটি পার্সেল তোলার জন্য আমি একটি ডেলিভারি স্লিপ পেয়েছি।",
+            "translations": {
+              "bn": "রহমান নামে একটি পার্সেল তোলার জন্য আমি একটি ডেলিভারি স্লিপ পেয়েছি।",
+              "hi": "रहमान के नाम का पैकेज लेने के लिए मुझे एक डिलीवरी पर्ची मिली है।",
+              "es": "Recibí un aviso de entrega para recoger un paquete a nombre de Rahman.",
+              "ar": "لقد تلقيت قسيمة تسليم لاستلام طرد باسم رحمان.",
+              "fr": "J'ai reçu un avis de passage pour chercher un colis au nom de Rahman.",
+              "de": "Ich habe einen Benachrichtigungsschein erhalten, um ein Paket auf den Namen Rahman abzuholen."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you please check the tracking status of + [Parcel / Tracking Number]?",
+        "usageExplanation": "Asking clerk to trace delayed shipments.",
+        "examples": [
+          {
+            "textEn": "Could you please check the tracking status of my package?",
+            "textBn": "আমার প্যাকেজের ট্র্যাকিং স্ট্যাটাস কি একটু চেক করে দেবেন?",
+            "translations": {
+              "bn": "আমার প্যাকেজের ট্র্যাকিং স্ট্যাটাস কি একটু চেক করে দেবেন?",
+              "hi": "क्या आप मेरे पैकेज की ट्रैकिंग स्थिति की जांच कर सकते हैं?",
+              "es": "¿Podría revisar el estado de seguimiento de mi paquete, por favor?",
+              "ar": "هل يمكنك التحقق من حالة تتبع طردي من فضلك؟",
+              "fr": "Pourriez-vous vérifier l'état du suivi de mon colis, s'il vous plaît?",
+              "de": "Könnten Sie bitte den Sendungsstatus meines Pakets überprüfen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What is the postage cost for + [Item / Weight]?",
+        "usageExplanation": "Inquiring about mailing rates based on item weight.",
+        "examples": [
+          {
+            "textEn": "What is the postage cost for this 2-kilogram box?",
+            "textBn": "এই ২ কেজি ওজনের বক্সের জন্য ডাকমাশুল কত?",
+            "translations": {
+              "bn": "এই ২ কেজি ওজনের বক্সের জন্য ডাকমাশুল কত?",
+              "hi": "इस 2-किग्रा बॉक्स के लिए डाक शुल्क क्या है?",
+              "es": "¿Cuál es el costo de franqueo para esta caja de 2 kilos?",
+              "ar": "ما هي تكلفة البريد لهذا الصندوق البالغ وزنه 2 كيلوغرام؟",
+              "fr": "Quel est le coût d'affranchissement pour cette boîte de 2 kilos?",
+              "de": "Wie hoch ist das Porto für diesen 2-Kilo-Karton?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where should I write the + [Recipient / Sender] + address?",
+        "usageExplanation": "Asking label placement instructions.",
+        "examples": [
+          {
+            "textEn": "Where should I write the recipient address on the envelope?",
+            "textBn": "খামের কোথায় আমার প্রাপকের ঠিকানা লেখা উচিত?",
+            "translations": {
+              "bn": "খামের কোথায় আমার প্রাপকের ঠিকানা লেখা উচিত?",
+              "hi": "मुझे लिफाफे पर प्राप्तकर्ता का पता कहाँ लिखना चाहिए?",
+              "es": "¿Dónde debo escribir la dirección del destinatario en el sobre?",
+              "ar": "أين يجب أن أكتب عنوان المستلم على الظرف؟",
+              "fr": "Où dois-je écrire l'adresse du destinataire sur l'enveloppe?",
+              "de": "Wo soll ich die Empfängeradresse auf den Umschlag schreiben?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is it possible to purchase + [Insurance / Service] + for this parcel?",
+        "usageExplanation": "Asking about additional shipping protections.",
+        "examples": [
+          {
+            "textEn": "Is it possible to purchase postal insurance for this parcel?",
+            "textBn": "এই পার্সেলের জন্য কি ডাক বীমা কেনা সম্ভব?",
+            "translations": {
+              "bn": "এই পার্সেলের জন্য কি ডাক বীমা কেনা সম্ভব?",
+              "hi": "क्या इस पार्सल के लिए डाक बीमा खरीदना संभव है?",
+              "es": "¿Es posible comprar un seguro postal para este paquete?",
+              "ar": "هل من الممكن شراء تأمين بريدي لهذه الطرد؟",
+              "fr": "Est-il possible d'acheter une assurance postale pour ce colis?",
+              "de": "Ist es möglich, eine Transportversicherung für dieses Paket abzuschließen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What is the maximum weight limit for + [Mail Service]?",
+        "usageExplanation": "Asking tier limits for airmail or parcel post.",
+        "examples": [
+          {
+            "textEn": "What is the maximum weight limit for standard airmail?",
+            "textBn": "স্ট্যান্ডার্ড এয়ারমেলের সর্বোচ্চ ওজন সীমা কত?",
+            "translations": {
+              "bn": "স্ট্যান্ডার্ড এয়ারমেলের সর্বোচ্চ ওজন সীমা কত?",
+              "hi": "मानक एयरमेल के लिए अधिकतम वजन सीमा क्या है?",
+              "es": "¿Cuál es el límite máximo de peso para el correo aéreo estándar?",
+              "ar": "ما هو الحد الأقصى للوزن للبريد الجوي العادي؟",
+              "fr": "Quelle est la limite de poids maximale pour le courrier aérien standard?",
+              "de": "Wie hoch ist die maximale Gewichtsgrenze für Standard-Luftpost?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Do you have + [Packing Supply] + available here?",
+        "usageExplanation": "Inquiring about post office supplies.",
+        "examples": [
+          {
+            "textEn": "Do you have bubble wrap available here?",
+            "textBn": "আপনার কাছে কি এখানে বাবল র‌্যাপ্র পাওয়া যাবে?",
+            "translations": {
+              "bn": "আপনার কাছে কি এখানে বাবল র‌্যাপ্র পাওয়া যাবে?",
+              "hi": "क्या आपके पास यहाँ बबल रैप उपलब्ध है?",
+              "es": "¿Tienen plástico de burbujas disponible aquí?",
+              "ar": "هل لديكم غلاف فاعي متوفر هنا؟",
+              "fr": "Avez-vous du papier bulle disponible ici?",
+              "de": "Haben Sie hier Luftpolsterfolie verfügbar?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "My parcel arrived + [State / Damaged]",
+        "usageExplanation": "Reporting damaged or lost shipments.",
+        "examples": [
+          {
+            "textEn": "My parcel arrived damaged.",
+            "textBn": "আমার পার্সেলটি ক্ষতিগ্রস্ত অবস্থায় পৌঁছেছে।",
+            "translations": {
+              "bn": "আমার পার্সেলটি ক্ষতিগ্রস্ত অবস্থায় পৌঁছেছে।",
+              "hi": "मेरा पार्सल क्षतिग्रस्त अवस्था में पहुंचा।",
+              "es": "Mi paquete llegó dañado.",
+              "ar": "وصلت طردي تالفة.",
+              "fr": "Mon colis est arrivé endommagé.",
+              "de": "Mein Paket ist beschädigt angekommen."
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "psb1",
+        "prompt": "Construct a sentence requesting to send a package to Canada via airmail.",
+        "scrambledChunks": [
+          "Good morning! I would like to send",
+          "this package to Canada",
+          "via airmail,",
+          "please."
+        ],
+        "correctSentence": "Good morning! I would like to send this package to Canada via airmail, please.",
+        "nativeHint": {
+          "bn": "শুভ সকাল! আমি এয়ারমেইলে এই পার্সেলটি কানাডায় পাঠাতে চাই।",
+          "hi": "शुभ प्रभात! मैं एयरमेल से इस पैकेज को कनाडा भेजना चाहता हूं।",
+          "es": "¡Buenos días! Me gustaría enviar este paquete a Canadá por correo aéreo, por favor.",
+          "ar": "صباح الخير! أود إرسال هذه الطرد إلى كندا عبر البريد الجوي، من فضلك.",
+          "fr": "Bonjour! Je voudrais envoyer ce colis au Canada par voie aérienne, s'il vous plaît.",
+          "de": "Guten Morgen! Ich möchte dieses Paket bitte per Luftpost nach Kanada schicken."
+        }
+      },
+      {
+        "id": "psb2",
+        "prompt": "Ask clerk how much express courier shipping costs.",
+        "scrambledChunks": [
+          "How much will it cost",
+          "to send this parcel",
+          "via express courier?"
+        ],
+        "correctSentence": "How much will it cost to send this parcel via express courier?",
+        "nativeHint": {
+          "bn": "এক্সপ্রেস কুরিয়ারে এই পার্সেলটি পাঠাতে কত খরচ হবে?",
+          "hi": "एक्सप्रेस कूरियर से इस पार্সल को भेजने में कितना खर्च आएगा?",
+          "es": "¿Cuánto costará enviar este paquete por mensajería exprés?",
+          "ar": "كم سيكلف إرسال هذا الطرد عبر البريد السريع؟",
+          "fr": "Combien coûtera l'envoi de ce colis par courrier express?",
+          "de": "Wie viel kostet der Versand dieses Pakets per Expresskurier?"
+        }
+      },
+      {
+        "id": "psb3",
+        "prompt": "Ask if shipping option includes a tracking number.",
+        "scrambledChunks": [
+          "Does this delivery option include",
+          "a tracking number and delivery confirmation?"
+        ],
+        "correctSentence": "Does this delivery option include a tracking number and delivery confirmation?",
+        "nativeHint": {
+          "bn": "এই ডেলিভারি অপশনে কি ট্র্যাকিং নম্বর এবং ডেলিভারি কনফার্মেশন অন্তর্ভুক্ত আছে?",
+          "hi": "क्या इस डिलीवरी विकल्प में ट्रैकिंग नंबर और डिलीवरी पुष्टि शामिल है?",
+          "es": "¿Esta opción de envío incluye un número de seguimiento y confirmación de entrega?",
+          "ar": "هل يتضمن خيار التوصيل هذا رقم تتبع وتأكيد التسليم؟",
+          "fr": "Cette option de livraison inclut-elle un numéro de suivi et une confirmation de livraison?",
+          "de": "Enthält diese Lieferoption eine Sendungsverfolgungsnummer und eine Zustellbestätigung?"
+        }
+      },
+      {
+        "id": "psb4",
+        "prompt": "Ask how many business days express delivery takes.",
+        "scrambledChunks": [
+          "How many business days",
+          "will it take for express delivery",
+          "to arrive?"
+        ],
+        "correctSentence": "How many business days will it take for express delivery to arrive?",
+        "nativeHint": {
+          "bn": "এক্সপ্রেস ডেলিভারি পৌঁছাতে কত কার্যদিবস লাগবে?",
+          "hi": "एक्सप्रेस डिलीवरी आने में कितने कार्य दिवस लगेंगे?",
+          "es": "¿Cuántos días hábiles tardará en llegar la entrega expresa?",
+          "ar": "كم عدد أيام العمل التي يستغرقها التوصيل السريع للوصول؟",
+          "fr": "Combien de jours ouvrés faudra-t-il pour que la livraison express arrive?",
+          "de": "Wie viele Werktage dauert die Expresszustellung?"
+        }
+      },
+      {
+        "id": "psb5",
+        "prompt": "Ask if international customs declaration form is needed.",
+        "scrambledChunks": [
+          "Do I need to fill out",
+          "an international customs declaration form",
+          "for this gift?"
+        ],
+        "correctSentence": "Do I need to fill out an international customs declaration form for this gift?",
+        "nativeHint": {
+          "bn": "এই উপহারের জন্য আমাকে কি একটি আন্তর্জাতিক কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+          "hi": "क्या मुझे इस उपहार के लिए एक अंतरराष्ट्रीय सीमा शुल्क घोषणा फॉर्म भरने की आवश्यकता है?",
+          "es": "¿Necesito llenar un formulario de declaración de aduana internacional para este regalo?",
+          "ar": "هل أحتاج إلى ملء نموذج إقرار جمركي دولي لهذه الهدية؟",
+          "fr": "Dois-je remplir un formulaire de déclaration en douane internationale pour ce cadeau?",
+          "de": "Muss ich für dieses Geschenk eine internationale Zollerklärung ausfüllen?"
+        }
+      },
+      {
+        "id": "psb6",
+        "prompt": "Warn postal clerk about fragile glass item.",
+        "scrambledChunks": [
+          "Please handle this box with care",
+          "because it contains fragile glassware."
+        ],
+        "correctSentence": "Please handle this box with care because it contains fragile glassware.",
+        "nativeHint": {
+          "bn": "দয়া করে এই বাক্সটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর কাচের জিনিস রয়েছে।",
+          "hi": "कृपया इस बॉक्स को ध्यान से संभालें क्योंकि इसमें नाजुक कांच का सामान है।",
+          "es": "Por favor maneje esta caja con cuidado porque contiene cristalería frágil.",
+          "ar": "يرجى التعامل مع هذا الصندوق بحذر لأنه يحتوي على أواني زجاجية قابلة للكسر.",
+          "fr": "Veuillez manipuler cette boîte avec soin car elle contient de la céramique fragile.",
+          "de": "Bitte behandeln Sie diese Kiste mit Vorsicht, da sie zerbrechliche Glaswaren enthält."
+        }
+      },
+      {
+        "id": "psb7",
+        "prompt": "Request registered mail with signature delivery.",
+        "scrambledChunks": [
+          "I would like to send these documents",
+          "by registered mail with signature required."
+        ],
+        "correctSentence": "I would like to send these documents by registered mail with signature required.",
+        "nativeHint": {
+          "bn": "আমি স্বাক্ষরের বাধ্যবাধকতাসহ রেজিস্টার্ড মেইলে এই কাগজপত্রগুলো পাঠাতে চাই।",
+          "hi": "मैं इन दस्तावेजों को हस्ताक्षर आवश्यक पंजीकृत मेल से भेजना चाहता हूं।",
+          "es": "Me gustaría enviar estos documentos por correo certificado con firma requerida.",
+          "ar": "أود إرسال هذه الوثائق عبر البريد المسجل مع طلب التوقيع.",
+          "fr": "Je voudrais envoyer ces documents par courrier recommandé avec signature obligatoire.",
+          "de": "Ich möchte diese Dokumente per Einschreiben mit Rückschein versenden."
+        }
+      },
+      {
+        "id": "psb8",
+        "prompt": "Request ten international stamps and padded envelopes.",
+        "scrambledChunks": [
+          "I need to buy ten international",
+          "postage stamps and two padded envelopes."
+        ],
+        "correctSentence": "I need to buy ten international postage stamps and two padded envelopes.",
+        "nativeHint": {
+          "bn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিট এবং দুটি প্যাডেড খাম কেনা প্রয়োজন।",
+          "hi": "मुझे दस अंतरराष्ट्रीय डाक टिकट और दो गद्देदार लिफाफे खरीदने की आवश्यकता है।",
+          "es": "Necesito comprar diez sellos postales internacionales y dos sobres acolchados.",
+          "ar": "أحتاج إلى شراء عشرة طوابع بريدية دولية وظرفين مبطنين.",
+          "fr": "Je dois acheter dix timbres postaux internationaux et deux enveloppes matelassées.",
+          "de": "Ich muss zehn internationale Briefmarken und zwei gepolsterte Umschläge kaufen."
+        }
+      },
+      {
+        "id": "psb9",
+        "prompt": "State held parcel check-in at post office counter.",
+        "scrambledChunks": [
+          "Hello, I received a delivery notification slip",
+          "to pick up a package under my name."
+        ],
+        "correctSentence": "Hello, I received a delivery notification slip to pick up a package under my name.",
+        "nativeHint": {
+          "bn": "হ্যালো, আমার নামে আসা একটি পার্সেল তোলার জন্য একটি ডেলিভারি স্লিপ পেয়েছি।",
+          "hi": "नमस्ते, मुझे अपने नाम का पैकेज लेने के लिए एक डिलीवरी अधिसूचना पर्ची मिली है।",
+          "es": "Hola, recibí un aviso de entrega para recoger un paquete a mi nombre.",
+          "ar": "مرحباً، لقد تلقيت قسيمة إشعار تسليم لاستلام طرد باسمي.",
+          "fr": "Bonjour, j'ai reçu un avis de passage pour chercher un colis à mon nom.",
+          "de": "Hallo, ich habe einen Benachrichtigungsschein erhalten, um ein Paket auf meinen Namen abzuholen."
+        }
+      },
+      {
+        "id": "psb10",
+        "prompt": "Ask clerk about purchasing postal insurance.",
+        "scrambledChunks": [
+          "Is it possible to purchase",
+          "postal insurance for this valuable package?"
+        ],
+        "correctSentence": "Is it possible to purchase postal insurance for this valuable package?",
+        "nativeHint": {
+          "bn": "এই মূল্যবান পার্সেলের জন্য কি ডাক বীমা কেনা সম্ভব?",
+          "hi": "क्या इस मूल्यवान पैकेज के लिए डाक बीमा खरीदना संभव है?",
+          "es": "¿Es posible comprar un seguro postal para este paquete valioso?",
+          "ar": "هل من الممكن شراء تأمين بريدي لهذه الطرد الثمينة؟",
+          "fr": "Est-il possible d'acheter une assurance postale pour ce colis de valeur?",
+          "de": "Ist es möglich, eine Transportversicherung für dieses wertvolle Paket abzuschließen?"
+        }
+      },
+      {
+        "id": "psb11",
+        "prompt": "Inquire about maximum airmail parcel weight limit.",
+        "scrambledChunks": [
+          "What is the maximum weight limit",
+          "for standard airmail parcels?"
+        ],
+        "correctSentence": "What is the maximum weight limit for standard airmail parcels?",
+        "nativeHint": {
+          "bn": "স্ট্যান্ডার্ড এয়ারমেল পার্সেলের সর্বোচ্চ ওজন সীমা কত?",
+          "hi": "मानक एयरमेल पार्सल के लिए अधिकतम वजन सीमा क्या है?",
+          "es": "¿Cuál es el límite máximo de peso para paquetes de correo aéreo estándar?",
+          "ar": "ما هو الحد الأقصى للوزن لطرد البريد الجوي العادي؟",
+          "fr": "Quelle est la limite de poids maximale pour les colis aériens standard?",
+          "de": "Wie hoch ist die maximale Gewichtsgrenze für Standard-Luftpostpakete?"
+        }
+      },
+      {
+        "id": "psb12",
+        "prompt": "Ask clerk to trace status of delayed package.",
+        "scrambledChunks": [
+          "Could you please check the tracking status",
+          "of my delayed parcel?"
+        ],
+        "correctSentence": "Could you please check the tracking status of my delayed parcel?",
+        "nativeHint": {
+          "bn": "আমার বিলম্বিত পার্সেলের ট্র্যাকিং স্ট্যাটাস কি একটু চেক করে দেবেন?",
+          "hi": "क्या आप कृपया मेरे विलंबित पार्सल की ट्रैकिंग स्थिति की जांच कर सकते हैं?",
+          "es": "¿Podría revisar el estado de seguimiento de mi paquete retrasado, por favor?",
+          "ar": "هل يمكنك التحقق من حالة تتبع طردي المتأخر من فضلك؟",
+          "fr": "Pourriez-vous vérifier l'état du suivi de mon colis en retard, s'il vous plaît?",
+          "de": "Könnten Sie bitte den Sendungsstatus meines verspäteten Pakets überprüfen?"
+        }
+      },
+      {
+        "id": "psb13",
+        "prompt": "Ask where to write recipient phone number on parcel label.",
+        "scrambledChunks": [
+          "Where should I write",
+          "the recipient's phone number on the box?"
+        ],
+        "correctSentence": "Where should I write the recipient's phone number on the box?",
+        "nativeHint": {
+          "bn": "বাক্সের কোথায় আমার প্রাপকের ফোন নম্বর লেখা উচিত?",
+          "hi": "मुझे बॉक्स पर प्राप्तकर्ता का फोन नंबर कहाँ लिखना चाहिए?",
+          "es": "¿Dónde debo escribir el número de teléfono del destinatario en la caja?",
+          "ar": "أين يجب أن أكتب رقم هاتف المستلم على الصندوق؟",
+          "fr": "Où dois-je écrire le numéro de téléphone du destinataire sur la boîte?",
+          "de": "Wo soll ich die Telefonnummer des Empfängers auf den Karton schreiben?"
+        }
+      },
+      {
+        "id": "psb14",
+        "prompt": "Ask for packing tape to seal cardboard box.",
+        "scrambledChunks": [
+          "Do you have packing tape",
+          "I can use to seal this cardboard box?"
+        ],
+        "correctSentence": "Do you have packing tape I can use to seal this cardboard box?",
+        "nativeHint": {
+          "bn": "এই কার্ডবোর্ডের বাক্সটি সিয়াল করার জন্য প্যাকিং টেপ আছে কি?",
+          "hi": "क्या आपके पास इस गत्ते के डिब्बे को सील करने के लिए पैकिंग टेप है?",
+          "es": "¿Tiene cinta de embalar que pueda usar para cerrar esta caja de cartón?",
+          "ar": "هل لديك شريط تغليف يمكنني استخدامه لإغلاق هذا الصندوق الكرتوني؟",
+          "fr": "Avez-vous du ruban d'emballage que je puisse utiliser pour fermer ce carton?",
+          "de": "Haben Sie Klebeband, das ich zum Verschließen dieses Kartons verwenden kann?"
+        }
+      },
+      {
+        "id": "psb15",
+        "prompt": "Ask postage cost to mail letter overseas.",
+        "scrambledChunks": [
+          "What is the postage cost",
+          "to mail a letter overseas?"
+        ],
+        "correctSentence": "What is the postage cost to mail a letter overseas?",
+        "nativeHint": {
+          "bn": "বিদেশে চিঠি পাঠানোর ডাকমাশুল কত?",
+          "hi": "विदेश में पत्र भेजने का डाक शुल्क कितना है?",
+          "es": "¿Cuál es el costo de franqueo para enviar una carta al extranjero?",
+          "ar": "ما هي تكلفة البريد لإرسال رسالة إلى الخارج؟",
+          "fr": "Quel est le coût d'affranchissement pour envoyer une lettre à l'étranger?",
+          "de": "Wie hoch ist das Porto für einen Brief ins Ausland?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["stamp", "envelope", "price"],
+        "patternReference": "What is the postage cost to + [Action]?"
+      },
+      {
+        "id": "psb16",
+        "prompt": "Ask clerk to weigh box and list shipping methods.",
+        "scrambledChunks": [
+          "Could you weigh this heavy",
+          "cardboard box and tell me",
+          "the shipping options?"
+        ],
+        "correctSentence": "Could you weigh this heavy cardboard box and tell me the shipping options?",
+        "nativeHint": {
+          "bn": "ভারী কার্ডবোর্ডের বাক্সটি মেপে শিপিংয়ের বিভিন্ন অপশনগুলো কি বলবেন?",
+          "hi": "क्या आप इस भारी गत्ते के डिब्बे का वजन कर सकते हैं और मुझे शिपिंग विकल्प बता सकते हैं?",
+          "es": "¿Podría pesar esta caja pesada de cartón y decirme las opciones de envío?",
+          "ar": "هل يمكنك وزن هذا الصندوق الكرتوني الثقيل وإخباري بخيارات الشحن؟",
+          "fr": "Pourriez-vous peser ce carton lourd et me donner les options d'expédition ?",
+          "de": "Könnten Sie diesen schweren Karton wiegen und mir die Versandoptionen nennen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["price", "courier", "post"],
+        "patternReference": "Could you weigh + [Item] + and tell me + [Information]?"
+      },
+      {
+        "id": "psb17",
+        "prompt": "Ask if parcel can be redirected to another address.",
+        "scrambledChunks": [
+          "Is it possible to redirect",
+          "this parcel to a different",
+          "residential address?"
+        ],
+        "correctSentence": "Is it possible to redirect this parcel to a different residential address?",
+        "nativeHint": {
+          "bn": "এই পার্সেলটি কি অন্য কোনো আবাসিক ঠিকানায় রিডাইরেক্ট করা সম্ভব?",
+          "hi": "क्या इस पार्सल को किसी अन्य आवासीय पते पर पुनर्निर्देशित करना संभव है?",
+          "es": "¿Es posible redirigir este paquete a una dirección residencial diferente?",
+          "ar": "هل من الممكن إعادة توجيه هذا الطرد إلى عنوان سكني مختلف؟",
+          "fr": "Est-il possible de réexpédier ce colis à une autre adresse résidentielle ?",
+          "de": "Ist es möglich, dieses Paket an eine andere Wohnadresse umzuleiten?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["send", "box", "mail"],
+        "patternReference": "Is it possible to redirect + [Item] + to + [Destination]?"
+      },
+      {
+        "id": "psb18",
+        "prompt": "Ask help declaring commercial customs value of goods.",
+        "scrambledChunks": [
+          "Could you please help me",
+          "properly declare the commercial",
+          "value of these goods?"
+        ],
+        "correctSentence": "Could you please help me properly declare the commercial value of these goods?",
+        "nativeHint": {
+          "bn": "এই পণ্যগুলোর বাণিজ্যিক মূল্য সঠিকভাবে ঘোষণা করতে সাহায্য করবেন কি?",
+          "hi": "क्या आप इन वस्तुओं के व्यावसायिक मूल्य को ठीक से घोषित करने में मेरी मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a declarar correctamente el valor comercial de estos bienes?",
+          "ar": "هل يمكنك مساعدتي في التصريح الصحيح عن القيمة التجارية لهذه البضائع؟",
+          "fr": "Pourriez-vous m'aider à déclarer correctement la valeur commerciale de ces marchandises ?",
+          "de": "Könnten Sie mir bitte helfen, den Handelswert dieser Waren ordnungsgemäß zu deklarieren?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["form", "money", "items"],
+        "patternReference": "Could you please help me + [Action] + the value of + [Items]?"
+      },
+      {
+        "id": "psb19",
+        "prompt": "Request private PO box rental for one year.",
+        "scrambledChunks": [
+          "We would like to rent",
+          "a private postal box at this",
+          "branch for one full year."
+        ],
+        "correctSentence": "We would like to rent a private postal box at this branch for one full year.",
+        "nativeHint": {
+          "bn": "আমরা এই শাখায় এক পুরো বছরের জন্য একটি পোস্টাল বক্স ভাড়া নিতে চাই।",
+          "hi": "हम इस शाखा में एक पूरे वर्ष के लिए एक निजी डाक बॉक्स किराए पर लेना चाहते हैं।",
+          "es": "Nos gustaría alquilar un apartado de correos privado en esta sucursal por un año completo.",
+          "ar": "نود استئجار صندوق بريد خاص في هذا الفرع لمدة عام كامل.",
+          "fr": "Nous aimerions louer une boîte postale privée dans cette agence pour une année entière.",
+          "de": "Wir möchten in dieser Filiale ein privates Postfach für ein ganzes Jahr mieten."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["buy", "mail", "cost"],
+        "patternReference": "We would like to rent + [Facility] + for + [Duration]"
+      },
+      {
+        "id": "psb20",
+        "prompt": "File formal damage claim for broken postal contents.",
+        "scrambledChunks": [
+          "Could you please file a formal",
+          "damage claim because the contents",
+          "arrived broken?"
+        ],
+        "correctSentence": "Could you please file a formal damage claim because the contents arrived broken?",
+        "nativeHint": {
+          "bn": "ভেতরের জিনিসপত্র ভাঙা অবস্থায় পৌঁছানোয় একটি আনুষ্ঠানিক ক্ষতিপূরণ দাবি দাখিল করবেন কি?",
+          "hi": "क्या आप कृपया एक औपचारिक क्षति दावा दायर कर सकते हैं क्योंकि सामान टूटा हुआ आया था?",
+          "es": "¿Podría presentar una reclamación formal por daños porque el contenido llegó roto?",
+          "ar": "هل يمكنك تقديم مطالبة تعويض رسمية عن الأضرار لأن المحتويات وصلت مكسورة؟",
+          "fr": "Pourriez-vous déposer une réclamation officielle car le contenu est arrivé endommagé ?",
+          "de": "Könnten Sie bitte eine Schadensmeldung aufnehmen, da der Inhalt beschädigt angekommen ist?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["lost", "box", "refund"],
+        "patternReference": "Could you please file a + [Claim] + because + [Reason]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "pd1",
+        "contextTitle": "Mailing an International Parcel",
+        "lines": [
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Good morning! Next in line, please. How can I help you today?",
+            "translations": {
+              "bn": "শুভ সকাল! পরবর্তী গ্রাহক আসুন, দয়া করে। আজ কীভাবে আপনাকে সাহায্য করতে পারি?",
+              "hi": "शुभ प्रभात! अगले ग्राहक आएं, कृपया। आज मैं आपकी क्या मदद कर सकता हूं?",
+              "es": "¡Buenos días! Siguiente en la fila, por favor. ¿Cómo puedo ayudarle hoy?",
+              "ar": "صباح الخير! التالي في الصف، من فضلك. كيف يمكنني مساعدتك اليوم؟",
+              "fr": "Bonjour! Au suivant, s'il vous plaît. Comment puis-je vous aider aujourd'hui?",
+              "de": "Guten Morgen! Der Nächste bitte. Wie kann ich Ihnen heute helfen?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Hello! I'd like to send this package to my family in Toronto, Canada.",
+            "translations": {
+              "bn": "হ্যালো! আমি টরন্টো, কানাডায় আমার পরিবারের কাছে এই পার্সেলটি পাঠাতে চাই।",
+              "hi": "नमस्ते! मैं इस पैकेज को टोरंटो, कनाडा में अपने परिवार को भेजना चाहता हूं।",
+              "es": "¡Hola! Me gustaría enviar este paquete a mi familia en Toronto, Canadá.",
+              "ar": "مرحباً! أود إرسال هذه الطرد إلى عائلتي في تورونتو، كندا.",
+              "fr": "Bonjour! Je voudrais envoyer ce colis à ma famille à Toronto, au Canada.",
+              "de": "Hallo! Ich möchte dieses Paket an meine Familie in Toronto, Kanada, schicken."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Please place the box onto the digital scale. It weighs 1.8 kilograms.",
+            "translations": {
+              "bn": "দয়া করে বাক্সটি ডিজিটাল স্কেলে রাখুন। এটির ওজন ১.৮ কেজি।",
+              "hi": "कृपया बॉक्स को डिजिटल स्केल पर रखें। इसका वजन 1.8 किलोग्राम है।",
+              "es": "Por favor coloque la caja en la báscula digital. Pesa 1.8 kilogramos.",
+              "ar": "يرجى وضع الصندوق على الميزان الرقمي. وزنه 1.8 كيلوغرام.",
+              "fr": "Veuillez placer la boîte sur la balance électronique. Elle pèse 1,8 kilo.",
+              "de": "Bitte legen Sie den Karton auf die digitale Waage. Er wiegt 1,8 Kilogramm."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "How much will it cost, and how long will delivery take via airmail?",
+            "translations": {
+              "bn": "কত খরচ হবে, এবং এয়ারমেইলে পৌঁছাতে কত সময় লাগবে?",
+              "hi": "कितना खर्च आएगा, और एयरमेल से डिलीवरी में कितना समय लगेगा?",
+              "es": "¿Cuánto costará y cuánto tardará la entrega por correo aéreo?",
+              "ar": "كم سيكلف، وكم من الوقت سيستغرق التوصيل عبر البريد الجوي؟",
+              "fr": "Combien cela coûtera-t-il et combien de temps prendra la livraison par voie aérienne?",
+              "de": "Wie viel kostet es und wie lange dauert die Zustellung per Luftpost?"
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Standard airmail costs $22.50 and takes 6 to 8 business days. Express courier is $45.00 for 3 days.",
+            "translations": {
+              "bn": "স্ট্যান্ডার্ড এয়ারমেলের খরচ ২২.৫০ ডলার এবং ৬ থেকে ৮ কার্যদিবস সময় নেয়। এক্সপ্রেস কুরিয়ার ৪৫.০০ ডলারে ৩ দিন সময় নেয়।",
+              "hi": "मानक एयरमेल की लागत $22.50 है और 6 से 8 कार्य दिवस लगते हैं। एक्सप्रेस कूरियर 3 दिनों के लिए $45.00 है।",
+              "es": "El correo aéreo estándar cuesta $22.50 y tarda de 6 a 8 días hábiles. El mensajero exprés cuesta $45.00 por 3 días.",
+              "ar": "البريد الجوي العادي يكلف 22.50 دولاراً ويستغرق من 6 إلى 8 أيام عمل. البريد السريع يكلف 45.00 دولاراً لمدة 3 أيام.",
+              "fr": "Le courrier aérien standard coûte 22,50 $ et prend 6 à 8 jours ouvrés. Le courrier express coûte 45,00 $ pour 3 jours.",
+              "de": "Standard-Luftpost kostet 22,50 $ und dauert 6 bis 8 Werktage. Expresskurier kostet 45,00 $ für 3 Tage."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "pd2",
+        "contextTitle": "Customs Declaration & Fragile Warning",
+        "lines": [
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Since this package is going abroad, you must complete this customs declaration sticker.",
+            "translations": {
+              "bn": "যেহেতু এই পার্সেলটি বিদেশে যাচ্ছে, আপনাকে এই কাস্টমস ডিক্লারেশন স্টিকারটি পূরণ করতে হবে।",
+              "hi": "चूंकि यह पैकेज विदेश जा रहा है, इसलिए आपको यह सीमा शुल्क घोषणा स्टीकर पूरा करना होगा।",
+              "es": "Como este paquete va al extranjero, debe completar esta etiqueta de declaración de aduana.",
+              "ar": "بما أن هذه الطرد تذهب إلى الخارج، يجب عليك إكمال ملصق الإقرار الجمركي هذا.",
+              "fr": "Comme ce colis va à l'étranger, vous devez remplir cet autocollant de déclaration en douane.",
+              "de": "Da dieses Paket ins Ausland geht, müssen Sie diesen Zollerklärungsaufkleber ausfüllen."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "What information should I write under the contents section?",
+            "translations": {
+              "bn": "কন্টেন্টস সেকশনের অধীনে আমার কী কী তথ্য লেখা উচিত?",
+              "hi": "सामग्री अनुभाग के अंतर्गत मुझे क्या जानकारी लिखनी चाहिए?",
+              "es": "¿Qué información debo escribir en la sección de contenido?",
+              "ar": "ما هي المعلومات التي يجب أن أكتبها قسم المحتويات؟",
+              "fr": "Quelles informations dois-je écrire dans la section contenu?",
+              "de": "Welche Informationen soll ich im Abschnitt Inhalt eintragen?"
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "List the item description and declared monetary value. Is there anything fragile or breakable inside?",
+            "translations": {
+              "bn": "পণ্যের বিবরণ এবং ঘোষিত আর্থিক মূল্য তালিকাভুক্ত করুন। ভেতরে কি ভঙ্গুর কোনো কিছু আছে?",
+              "hi": "वस्तु का विवरण और घोषित मौद्रिक मूल्य सूचीबद्ध करें। क्या अंदर कोई नाजुक वस्तु है?",
+              "es": "Enumere la descripción del artículo y el valor monetario declarado. ¿Hay algo frágil dentro?",
+              "ar": "اكتب وصف العنصر والقيمة المالية المعلنة. هل هناك أي شيء قابل للكسر بالداخل؟",
+              "fr": "Indiquez la description de l'article et la valeur déclarée. Y a-t-il quelque chose de fragile à l'intérieur?",
+              "de": "Geben Sie die Artikelbeschreibung und den angegebenen Geldwert an. Ist etwas Zerbrechliches darin?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Yes, there is a handmade ceramic mug. Could you please place a 'Fragile' handle with care sticker on the box?",
+            "translations": {
+              "bn": "হ্যাঁ, ভেতরে একটি হাতে তৈরি সিরামিকের মগ রয়েছে। বাক্সে একটি 'ফ্রাজাইল' স্টিকার লাগিয়ে দেবেন?",
+              "hi": "हाँ, इसमें एक हस्तनिर्मित सिरेमिक मग है। क्या आप बॉक्स पर 'नाजुक' स्टीकर लगा सकते हैं?",
+              "es": "Sí, hay una taza de cerámica hecha a mano. ¿Podría colocar una pegatina de 'Frágil' en la caja?",
+              "ar": "نعم، هناك كوب سيراميك مصنوع يدوياً. هل يمكنك وضع ملصق 'قابل للكسر' على الصندوق؟",
+              "fr": "Oui, il y a une tasse en céramique artisanale. Pourriez-vous coller un autocollant 'Fragile' sur la boîte?",
+              "de": "Ja, da ist eine handgemachte Keramiktasse drin. Könnten Sie bitte einen 'Zerbrechlich'-Aufkleber anbringen?"
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "pd3",
+        "contextTitle": "Tracking & Registered Mail Setup",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "I would like to send these legal contract documents via registered mail with signature required.",
+            "translations": {
+              "bn": "আমি স্বাক্ষরের বাধ্যবাধকতাসহ রেজিস্টার্ড মেইলে এই আইনি চুক্তির কাগজপত্র পাঠাতে চাই।",
+              "hi": "मैं इन कानूनी अनुबंध दस्तावेजों को हस्ताक्षर आवश्यक पंजीकृत मेल से भेजना चाहता हूं।",
+              "es": "Me gustaría enviar estos documentos de contrato por correo certificado con firma requerida.",
+              "ar": "أود إرسال وثائق العقد القانونية هذه عبر البريد المسجل مع طلب التوقيع.",
+              "fr": "Je voudrais envoyer ces documents de contrat par courrier recommandé avec signature obligatoire.",
+              "de": "Ich möchte diese rechtlichen Vertragsdokumente per Einschreiben mit Rückschein versenden."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Excellent choice. Registered mail provides proof of mailing and requires photo ID signature upon delivery.",
+            "translations": {
+              "bn": "চমৎকার পছন্দ। রেজিস্টার্ড মেইল প্রেরণের প্রমাণ প্রদান করে এবং ডেলিভারির সময় ফটো আইডি স্বাক্ষরের প্রয়োজন হয়।",
+              "hi": "उत्कृष्ट विकल्प। पंजीकृत मेल डाक का प्रमाण प्रदान करता है और वितरण पर फोटो आईडी हस्ताक्षर की आवश्यकता होती है।",
+              "es": "Excelente elección. El correo certificado ofrece comprobante de envío y requiere firma con identificación.",
+              "ar": "خيار ممتاز. يوفر البريد المسجل إثباتاً للإرسال ويتطلب التوقيع ببطاقة الهوية عند التسليم.",
+              "fr": "Excellent choix. Le courrier recommandé fournit une preuve d'envoi et exige une signature.",
+              "de": "Ausgezeichnete Wahl. Einschreiben bieten einen Einlieferungsbeleg und erfordern eine Unterschrift."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Does this service include a tracking number so I can monitor delivery progress online?",
+            "translations": {
+              "bn": "এই সেবায় কি ট্র্যাকিং নম্বর অন্তর্ভুক্ত আছে যাতে আমি অনলাইনে ডেলিভারির অগ্রগতি দেখতে পারি?",
+              "hi": "क्या इस सेवा में ट्रैकिंग नंबर शामिल है ताकि मैं ऑनलाइन डिलीवरी की प्रगति की निगरानी कर सकूं?",
+              "es": "¿Este servicio incluye un número de seguimiento para que pueda monitorear el progreso en línea?",
+              "ar": "هل تتضمن هذه الخدمة رقم تتبع حتى أتمكن من مراقبة تقدم التسليم عبر الإنترنت؟",
+              "fr": "Ce service inclut-il un numéro de suivi pour que je puisse suivre la livraison en ligne?",
+              "de": "Enthält dieser Service eine Sendungsnummer, damit ich den Versand online verfolgen kann?"
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Yes! The tracking number is printed right here on your postal receipt.",
+            "translations": {
+              "bn": "হ্যাঁ! আপনার ডাক রসিদে ঠিক এখানেই ট্র্যাকিং নম্বরটি প্রিন্ট করা আছে।",
+              "hi": "हाँ! ट्रैकिंग नंबर ठीक यहाँ आपकी डाक रसीद पर मुद्रित है।",
+              "es": "¡Sí! El número de seguimiento está impreso justo aquí en su recibo postal.",
+              "ar": "نعم! رقم التتبع مطبوع هنا تماماً على إيصالك البريدي.",
+              "fr": "Oui! Le numéro de suivi est imprimé juste ici sur votre reçu postal.",
+              "de": "Ja! Die Sendungsnummer ist direkt hier auf Ihrer Portoquittung aufgedruckt."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "pd4",
+        "contextTitle": "Buying Envelopes & Postage Stamps",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Hello! I need to buy ten international postage stamps and two bubble padded envelopes.",
+            "translations": {
+              "bn": "হ্যালো! আমার ১০টি আন্তর্জাতিক ডাকটিকিট এবং দুটি বাবল প্যাডেড খাম কেনা প্রয়োজন।",
+              "hi": "नमस्ते! मुझे दस अंतरराष्ट्रीय डाक टिकट और दो बबल पैडेड लिफाफे खरीदने की आवश्यकता है।",
+              "es": "¡Hola! Necesito comprar diez sellos postales internacionales y dos sobres acolchados con burbujas.",
+              "ar": "مرحباً! أحتاج إلى شراء عشرة طوابع بريدية دولية وظرفين مبطنين بالفقاعات.",
+              "fr": "Bonjour! Je dois acheter dix timbres postaux internationaux et deux enveloppes matelassées à bulles.",
+              "de": "Hallo! Ich muss zehn internationale Briefmarken und zwei Luftpolsterumschläge kaufen."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Here is a book of ten international stamps for $15.00 and two large padded envelopes for $4.00.",
+            "translations": {
+              "bn": "এই যে ১৫.০০ ডলারে ১০টি আন্তর্জাতিক স্ট্যাম্পের বই এবং ৪.০০ ডলারে দুটি বড় প্যাডেড খাম।",
+              "hi": "$15.00 में दस अंतरराष्ट्रीय टिकटों की एक पुस्तिका और $4.00 में दो बड़े गद्देदार लिफाफे ये रहे।",
+              "es": "Aquí tiene un libro de diez sellos internacionales por $15.00 y dos sobres acolchados por $4.00.",
+              "ar": "إليك دفتر يحتوي على عشرة طوابع دولية بقيمة 15.00 دولاراً وظرفين مبطنين بقيمة 4.00 دولارات.",
+              "fr": "Voici un carnet de dix timbres internationaux pour 15,00 $ et deux grandes enveloppes pour 4,00 $.",
+              "de": "Hier ist ein Heftchen mit zehn internationalen Briefmarken für 15,00 $ und zwei Umschläge für 4,00 $."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Do you also sell packing tape to seal heavy shipping boxes?",
+            "translations": {
+              "bn": "আপনারা কি ভারী শিপিং বাক্স সিল করার প্যাকিং টেপও বিক্রি করেন?",
+              "hi": "क्या आप भारी शिपिंग बक्सों को सील करने के लिए पैकिंग टेप भी बेचते हैं?",
+              "es": "¿También venden cinta de embalar para cerrar cajas de envío pesadas?",
+              "ar": "هل تبيعون أيضاً شريط تغليف لإغلاق صناديق الشحن الثقيلة؟",
+              "fr": "Vendez-vous aussi du ruban d'emballage pour fermer des cartons d'expédition lourds?",
+              "de": "Verkaufen Sie auch Klebeband zum Verschließen schwerer Versandkartons?"
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Yes, heavy-duty packing rolls are $3.50 each on the side supply display rack.",
+            "translations": {
+              "bn": "হ্যাঁ, পাশের ডিসপ্লে র‍্যাকে হেভি-ডিউটি প্যাকিং রোল প্রতিটি ৩.৫০ ডলারে পাওয়া যাবে।",
+              "hi": "हाँ, साइड सप्लाई डिस्प्ले रैक पर हैवी-ड्यूटी पैकिंग रोल प्रत्येक $3.50 हैं।",
+              "es": "Sí, los rollos de cinta resistente cuestan $3.50 cada uno en el estante de suministros.",
+              "ar": "نعم، بكرات التغليف شديدة التحمل تباع بسعر 3.50 دولار لكل منها على رف العرض الجانبي.",
+              "fr": "Oui, les rouleaux d'emballage résistant sont à 3,50 $ chacun sur le présentoir à côté.",
+              "de": "Ja, die Vorratsrollen mit starkem Klebeband kosten jeweils 3,50 $ im Display-Regal."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "pd5",
+        "contextTitle": "Tracking a Delayed Package",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Excuse me, could you please check the tracking status of my delayed parcel?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আমার বিলম্বিত পার্সেলের ট্র্যাকিং স্ট্যাটাস কি একটু চেক করে দেবেন?",
+              "hi": "क्षमा करें, क्या आप कृपया मेरे विलंबित पार्सल की ट्रैकिंग स्थिति की जांच कर सकते हैं?",
+              "es": "Disculpe, ¿podría revisar el estado de seguimiento de mi paquete retrasado, por favor?",
+              "ar": "عذراً، هل يمكنك التحقق من حالة تتبع طردي المتأخر من فضلك؟",
+              "fr": "Excusez-moi, pourriez-vous vérifier l'état du suivi de mon colis en retard, s'il vous plaît?",
+              "de": "Entschuldigung, könnten Sie bitte den Sendungsstatus meines verspäteten Pakets überprüfen?"
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Certainly! What is your 12-digit tracking barcode number?",
+            "translations": {
+              "bn": "অবশ্যই! আপনার ১২ সংখ্যার ট্র্যাকিং বারকোড নম্বরটি কত?",
+              "hi": "निश्चित रूप से! आपका 12 अंकों का ट्रैकिंग बारकोड नंबर क्या है?",
+              "es": "¡Ciertamente! ¿Cuál es su número de código de barras de seguimiento de 12 dígitos?",
+              "ar": "بالتأكيد! ما هو رقم تتبع البار كود المكون من 12 رقماً؟",
+              "fr": "Certainement! Quel est votre numéro de code-barres de suivi à 12 chiffres?",
+              "de": "Sicher! Wie lautet Ihre 12-stellige Sendungsnummer?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "The tracking number is CZ-987-654-321.",
+            "translations": {
+              "bn": "ট্র্যাকিং নম্বরটি হলো CZ-987-654-321।",
+              "hi": "ट्रैकिंग नंबर CZ-987-654-321 है।",
+              "es": "El número de seguimiento es CZ-987-654-321.",
+              "ar": "رقم التتبع هو CZ-987-654-321.",
+              "fr": "Le numéro de suivi est CZ-987-654-321.",
+              "de": "Die Sendungsnummer lautet CZ-987-654-321."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "According to the system, your package was delayed by customs inspection and will be delivered tomorrow afternoon.",
+            "translations": {
+              "bn": "সিস্টেম অনুযায়ী, কাস্টমস পরিদর্শনের কারণে পার্সেলটি দেড়ি হয়েছে এবং আগামীকাল বিকেলে ডেলিভারি করা হবে।",
+              "hi": "सिस्टम के अनुसार, आपका पैकेज सीमा शुल्क निरीक्षण के कारण विलंबित हुआ था और कल दोपहर वितरित किया जाएगा।",
+              "es": "Según el sistema, su paquete se retrasó por la inspección de aduanas y se entregará mañana por la tarde.",
+              "ar": "وفقاً للنظام، تأخرت طردك بسبب التفتيش الجمركي وسيتم تسليمها غداً بعد الظهر.",
+              "fr": "D'après le système, votre colis a été retardé par le contrôle douanier et sera livré demain après-midi.",
+              "de": "Laut System wurde Ihr Paket durch die Zollkontrolle verzögert und wird morgen Nachmittag zugestellt."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "pd6",
+        "contextTitle": "Picking Up Held Parcel with Photo ID",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Hello. I received a missed delivery notification slip to pick up a held package.",
+            "translations": {
+              "bn": "হ্যালো। একটি আটকে রাখা পার্সেল তোলার জন্য আমি একটি মিসড ডেলিভারি স্লিপ পেয়েছি।",
+              "hi": "नमस्ते। मुझे एक रोके गए पैकेज को लेने के लिए एक मिस्ड डिलीवरी अधिसूचना पर्ची मिली है।",
+              "es": "Hola. Recibí un aviso de entrega perdida para recoger un paquete retenido.",
+              "ar": "مرحباً. لقد تلقيت قسيمة إشعار تسليم مفقودة لاستلام طرد محتجز.",
+              "fr": "Bonjour. J'ai reçu un avis de passage pour chercher un colis retenu.",
+              "de": "Hallo. Ich habe einen Benachrichtigungsschein erhalten, um ein hinterlegtes Paket abzuholen."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "May I please see your government photo ID and signature on the slip?",
+            "translations": {
+              "bn": "আমি কি আপনার সরকারি ফটো আইডি এবং স্লিপে থাকা স্বাক্ষরটি দেখতে পারি?",
+              "hi": "क्या मैं आपकी सरकारी फोटो आईडी और पर्ची पर हस्ताक्षर देख सकता हूं?",
+              "es": "¿Puedo ver su identificación oficial con foto y la firma en el aviso, por favor?",
+              "ar": "هل يمكنني رؤية بطاقة هويتك الحكومية ذات الصورة والتوقيع على القسيمة من فضلك؟",
+              "fr": "Puis-je voir votre pièce d'identité officielle et votre signature sur l'avis, s'il vous plaît?",
+              "de": "Kann ich bitte Ihren Ausweis und die Unterschrift auf dem Benachrichtigungsschein sehen?"
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "Here is my passport and signed delivery notice.",
+            "translations": {
+              "bn": "এই নিন আমার পাসপোর্ট এবং স্বাক্ষরিত ডেলিভারি নোটিশ।",
+              "hi": "यह मेरा पासपोर्ट और हस्ताक्षरित डिलीवरी नोटिस है।",
+              "es": "Aquí está mi pasaporte y el aviso de entrega firmado.",
+              "ar": "إليك جواز سفري وإشعار التسليم الموقَّع.",
+              "fr": "Voici mon passeport et l'avis de passage signé.",
+              "de": "Hier sind mein Reisepass und der unterschriebene Benachrichtigungsschein."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Everything matches! Here is your package. Please sign here to confirm receipt.",
+            "translations": {
+              "bn": "সব কিছু মিলে গেছে! এই নিন আপনার পার্সেল। প্রাপ্তি স্বীকার করতে দয়া করে এখানে স্বাক্ষর করুন।",
+              "hi": "सब कुछ मेल खाता है! यह रहा आपका पैकेज। प्राप्ति की पुष्टि करने के लिए कृपया यहाँ हस्ताक्षर करें।",
+              "es": "¡Todo coincide! Aquí está su paquete. Por favor firme aquí para confirmar la recepción.",
+              "ar": "كل شيء متطابق! إليك طردك. يرجى التوقيع هنا لتأكيد الاستلام.",
+              "fr": "Tout correspond! Voici votre colis. Veuillez signer ici pour confirmer la réception.",
+              "de": "Alles stimmt überein! Hier ist Ihr Paket. Bitte unterschreiben Sie hier zum Empfangsbestätigen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "pd7",
+        "contextTitle": "Purchasing Postal Insurance for Valuables",
+        "lines": [
+          {
+            "speaker": "Customer",
+            "textEn": "Is it possible to purchase postal insurance for this electronics package?",
+            "translations": {
+              "bn": "এই ইলেকট্রনিক্স পার্সেলের জন্য কি ডাক বীমা কেনা সম্ভব?",
+              "hi": "क्या इस इलेक्ट्रॉनिक्स पैकेज के लिए डाक बीमा खरीदना संभव है?",
+              "es": "¿Es posible comprar un seguro postal para este paquete de electrónica?",
+              "ar": "هل من الممكن شراء تأمين بريدي لطرد الإلكترونيات هذا؟",
+              "fr": "Est-il possible d'acheter une assurance postale pour ce colis d'électronique?",
+              "de": "Ist es möglich, eine Transportversicherung für dieses Elektronikpaket abzuschließen?"
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "Yes! Full coverage insurance costs $3.00 per $100 of declared item value.",
+            "translations": {
+              "bn": "হ্যাঁ! ঘোষিত পণ্যের মূল্যের প্রতি ১০০ ডলারে ফুল কভারেজ বীমার খরচ ৩.০০ ডলার।",
+              "hi": "हाँ! घोषित वस्तु मूल्य के प्रति $100 पर पूर्ण कवरेज बीमा की लागत $3.00 है।",
+              "es": "¡Sí! El seguro de cobertura total cuesta $3.00 por cada $100 de valor declarado.",
+              "ar": "نعم! التغطية التغطية الشاملة تكلف 3.00 دولار لكل 100 دولار من قيمة العنصر المعلنة.",
+              "fr": "Oui! L'assurance tous risques coûte 3,00 $ par tranche de 100 $ de valeur déclarée.",
+              "de": "Ja! Die Vollkaskoversicherung kostet 3,00 $ pro 100 $ angegebenem Warenwert."
+            }
+          },
+          {
+            "speaker": "Customer",
+            "textEn": "The declared value is $400. Please add full postal insurance to my receipt.",
+            "translations": {
+              "bn": "ঘোষিত মূল্য ৪০০ ডলার। দয়া করে আমার রসিদে ফুল পোস্টাল ইনস্যুরেন্স যোগ করুন।",
+              "hi": "घोषित मूल्य $400 है। कृपया मेरी रसीद में पूर्ण डाक बीमा जोड़ें।",
+              "es": "El valor declarado es de $400. Por favor añada seguro postal completo a mi recibo.",
+              "ar": "القيمة المعلنة هي 400 دولار. يرجى إضافة التأمين البريدي الكامل إلى إيصالي.",
+              "fr": "La valeur déclarée est de 400 $. Veuillez ajouter l'assurance postale complète à mon reçu.",
+              "de": "Der angegebene Wert beträgt 400 $. Bitte fügen Sie meiner Quittung die volle Transportversicherung hinzu."
+            }
+          },
+          {
+            "speaker": "Postal Clerk",
+            "textEn": "All done! Here is your insured parcel receipt with tracking details included.",
+            "translations": {
+              "bn": "সব সম্পন্ন! ট্র্যাকিং বিবরণসহ এই নিন আপনার বিমাকৃত পার্সেলের রসিদ।",
+              "hi": "सब हो गया! ट्रैकिंग विवरण के साथ यह आपकी बीमित पार्सल रसीद है।",
+              "es": "¡Todo listo! Aquí está el recibo de su paquete asegurado con detalles de seguimiento.",
+              "ar": "تم كل شيء! إليك إيصال الطرد المؤمَّن عليه مع تفاصيل التتبع المضمنة.",
+              "fr": "Tout est fait! Voici votre reçu de colis assuré incluant les détails de suivi.",
+              "de": "Alles erledigt! Hier ist Ihre versicherte Paketquittung inklusive Sendungsverfolgung."
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "pls1",
+        "instruction": "Practice asking to mail an international parcel.",
+        "targetPhraseEn": "Good morning. I would like to send this package to Canada, please.",
+        "phoneticHint": "ɡʊd ˈmɔːr.nɪŋ aɪ wʊd laɪk tuː send ðɪs ˈpæk.ɪdʒ tuː ˈkæn.ə.də pliːz",
+        "translations": {
+          "bn": "শুভ সকাল। আমি এই পার্সেলটি কানাডায় পাঠাতে চাই।",
+          "hi": "शुभ प्रभात। मैं इस पैकेज को कनाडा भेजना चाहता हूं।",
+          "es": "Buenos días. Me gustaría enviar este paquete a Canadá, por favor.",
+          "ar": "صباح الخير. أود إرسال هذه الطرد إلى كندا، من فضلك.",
+          "fr": "Bonjour. Je voudrais envoyer ce colis au Canada, s'il vous plaît.",
+          "de": "Guten Morgen. Ich möchte dieses Paket bitte nach Kanada schicken."
+        }
+      },
+      {
+        "id": "pls2",
+        "instruction": "Practice asking express courier shipping costs.",
+        "targetPhraseEn": "How much will it cost to send this parcel via express courier?",
+        "phoneticHint": "haʊ mʌtʃ wɪl ɪt kɑːst tuː send ðɪs ˈpɑːr.səl ˈvaɪ.ə ɪkˈspres ˈkʊr.i.ɚ",
+        "translations": {
+          "bn": "এক্সপ্রেস কুরিয়ারে এই পার্সেলটি পাঠাতে কত খরচ হবে?",
+          "hi": "एक्सप्रेस कूरियर से इस पार्सल को भेजने में कितना खर्च आएगा?",
+          "es": "¿Cuánto costará enviar este paquete por mensajería exprés?",
+          "ar": "كم سيكلف إرسال هذا الطرد عبر البريد السريع؟",
+          "fr": "Combien coûtera l'envoi de ce colis par courrier express?",
+          "de": "Wie viel kostet der Versand dieses Pakets per Expresskurier?"
+        }
+      },
+      {
+        "id": "pls3",
+        "instruction": "Practice asking about included tracking numbers.",
+        "targetPhraseEn": "Does this delivery option include a tracking number?",
+        "phoneticHint": "dʌz ðɪs dɪˈlɪv.ɚ.i ˈɑːp.ʃən ɪnˈkluːd ə ˈtræk.ɪŋ ˈnʌm.bɚ",
+        "translations": {
+          "bn": "এই ডেলিভারি অপশনে কি ট্র্যাকিং নম্বর অন্তর্ভুক্ত আছে?",
+          "hi": "क्या इस डिलीवरी विकल्प में ट्रैकिंग नंबर शामिल है?",
+          "es": "¿Esta opción de envío incluye un número de seguimiento?",
+          "ar": "هل يتضمن خيار التوصيل هذا رقم تتبع؟",
+          "fr": "Cette option de livraison inclut-elle un numéro de suivi?",
+          "de": "Enthält diese Lieferoption eine Sendungsverfolgungsnummer?"
+        }
+      },
+      {
+        "id": "pls4",
+        "instruction": "Practice asking express delivery business day timeline.",
+        "targetPhraseEn": "How many business days will it take for express delivery to arrive?",
+        "phoneticHint": "haʊ ˈmen.i ˈbɪz.nɪs deɪz wɪl ɪt teɪk fɔːr ɪkˈspres dɪˈlɪv.ɚ.i tuː əˈraɪv",
+        "translations": {
+          "bn": "এক্সপ্রেস ডেলিভারি পৌঁছাতে কত কার্যদিবস লাগবে?",
+          "hi": "एक्सप्रेस डिलीवरी आने में कितने कार्य दिवस लगेंगे?",
+          "es": "¿Cuántos días hábiles tardará en llegar la entrega expresa?",
+          "ar": "كم عدد أيام العمل التي يستغرقها التوصيل السريع للوصول؟",
+          "fr": "Combien de jours ouvrés faudra-t-il pour que la livraison express arrive?",
+          "de": "Wie viele Werktage dauert die Expresszustellung?"
+        }
+      },
+      {
+        "id": "pls5",
+        "instruction": "Practice asking about international customs declaration forms.",
+        "targetPhraseEn": "Do I need to fill out an international customs declaration form?",
+        "phoneticHint": "duː aɪ niːd tuː fɪl aʊt ən ˌɪn.t̬ɚˈnæʃ.ən.əl ˈkʌs.təmz ˌdek.ləˈreɪ.ʃən fɔːrm",
+        "translations": {
+          "bn": "আমাকে কি একটি আন্তর্জাতিক কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে?",
+          "hi": "क्या मुझे एक अंतरराष्ट्रीय सीमा शुल्क घोषणा फॉर्म भरने की आवश्यकता है?",
+          "es": "¿Necesito llenar un formulario de declaración de aduana internacional?",
+          "ar": "هل أحتاج إلى ملء نموذج إقرار جمركي دولي؟",
+          "fr": "Dois-je remplir un formulaire de déclaration en douane internationale?",
+          "de": "Muss ich eine internationale Zollerklärung ausfüllen?"
+        }
+      },
+      {
+        "id": "pls6",
+        "instruction": "Practice giving fragile warning instructions.",
+        "targetPhraseEn": "Please handle this box with care because it contains fragile glassware.",
+        "phoneticHint": "pliːz ˈhæn.dəl ðɪs bɑːks wɪð ker bɪˈkɑːz ɪt kənˈteɪnz ˈfrædʒ.əl ˈɡlæs.wer",
+        "translations": {
+          "bn": "দয়া করে এই বাক্সটি সাবধানে নাড়াচাড়া করবেন কারণ এতে ভঙ্গুর কাচের জিনিস রয়েছে।",
+          "hi": "कृपया इस बॉक्स को ध्यान से संभालें क्योंकि इसमें नाजुक कांच का सामान है।",
+          "es": "Por favor maneje esta caja con cuidado porque contiene cristalería frágil.",
+          "ar": "يرجى التعامل مع هذا الصندوق بحذر لأنه يحتوي على أواني زجاجية قابلة للكسر.",
+          "fr": "Veuillez manipuler cette boîte avec soin car elle contient de la céramique fragile.",
+          "de": "Bitte behandeln Sie diese Kiste mit Vorsicht, da sie zerbrechliche Glaswaren enthält."
+        }
+      },
+      {
+        "id": "pls7",
+        "instruction": "Practice requesting registered mail signature delivery.",
+        "targetPhraseEn": "I would like to send these documents by registered mail with signature required.",
+        "phoneticHint": "aɪ wʊd laɪk tuː send ðiːz ˈdɑː.kjə.ments baɪ ˈredʒ.ə.stɚd meɪl wɪð ˈsɪɡ.nə.tʃɚ rɪˈkwaɪərd",
+        "translations": {
+          "bn": "আমি স্বাক্ষরের বাধ্যবাধকতাসহ রেজিস্টার্ড মেইলে এই কাগজপত্রগুলো পাঠাতে চাই।",
+          "hi": "मैं इन दस्तावेजों को हस्ताक्षर आवश्यक पंजीकृत मेल से भेजना चाहता हूं।",
+          "es": "Me gustaría enviar estos documentos por correo certificado con firma requerida.",
+          "ar": "أود إرسال هذه الوثائق عبر البريد المسجل مع طلب التوقيع.",
+          "fr": "Je voudrais envoyer ces documents par courrier recommandé avec signature obligatoire.",
+          "de": "Ich möchte diese Dokumente per Einschreiben mit Rückschein versenden."
+        }
+      },
+      {
+        "id": "pls8",
+        "instruction": "Practice requesting international stamps and padded envelopes.",
+        "targetPhraseEn": "I need to buy ten international postage stamps and two padded envelopes.",
+        "phoneticHint": "aɪ niːd tuː baɪ ten ˌɪn.t̬ɚˈnæʃ.ən.əl ˈpoʊ.stɪdʒ stæmps ænd tuː ˈpæd.ɪd ˈen.və-loʊps",
+        "translations": {
+          "bn": "আমার ১০টি আন্তর্জাতিক ডাকটিকিট এবং দুটি প্যাডেড খাম কেনা প্রয়োজন।",
+          "hi": "मुझे दस अंतरराष्ट्रीय डाक टिकट और दो गद्देदार लिफाफे खरीदने की आवश्यकता है।",
+          "es": "Necesito comprar diez sellos postales internacionales y dos sobres acolchados.",
+          "ar": "أحتاج إلى شراء عشرة طوابع بريدية دولية وظرفين مبطنين.",
+          "fr": "Je dois acheter dix timbres postaux internationaux et deux enveloppes matelassées.",
+          "de": "Ich muss zehn internationale Briefmarken und zwei gepolsterte Umschläge kaufen."
+        }
+      },
+      {
+        "id": "pls9",
+        "instruction": "Practice held package pickup check-in statement.",
+        "targetPhraseEn": "Hello. I received a delivery notification slip to pick up a package.",
+        "phoneticHint": "həˈloʊ aɪ rɪˈsiːvd ə dɪˈlɪv.ɚ.i ˌnoʊ.t̬ə.fəˈkeɪ.ʃən slɪp tuː pɪk ʌp ə ˈpæk.ɪdʒ",
+        "translations": {
+          "bn": "হ্যালো। একটি পার্সেল তোলার জন্য আমি একটি ডেলিভারি নোটিফিকেশন স্লিপ পেয়েছি।",
+          "hi": "नमस्ते। मुझे एक पैकेज लेने के लिए एक डिलीवरी अधिसूचना पर्ची मिली है।",
+          "es": "Hola. Recibí un aviso de entrega para recoger un paquete.",
+          "ar": "مرحباً. لقد تلقيت قسيمة إشعار تسليم لاستلام طرد.",
+          "fr": "Bonjour. J'ai reçu un avis de passage pour chercher un colis.",
+          "de": "Hallo. Ich habe eine Benachrichtigung erhalten, um ein Paket abzuholen."
+        }
+      },
+      {
+        "id": "pls10",
+        "instruction": "Practice asking about purchasing postal insurance.",
+        "targetPhraseEn": "Is it possible to purchase postal insurance for this valuable package?",
+        "phoneticHint": "ɪz ɪt ˈpɑː.sə.bəl tuː ˈpɝː.tʃəs ˈpoʊ.stəl ɪnˈʃʊr.əns fɔːr ðɪs ˈvæl.ju.ə.bəl ˈpæk.ɪdʒ",
+        "translations": {
+          "bn": "এই মূল্যবান পার্সেলের জন্য কি ডাক বীমা কেনা সম্ভব?",
+          "hi": "क्या इस मूल्यवान पैकेज के लिए डाक बीमा खरीदना संभव है?",
+          "es": "¿Es posible comprar un seguro postal para este paquete valioso?",
+          "ar": "هل من الممكن شراء تأمين بريدي لهذه الطرد الثمينة؟",
+          "fr": "Est-il possible d'acheter une assurance postale pour ce colis de valeur?",
+          "de": "Ist es möglich, eine Transportversicherung für dieses wertvolle Paket abzuschließen?"
+        }
+      },
+      {
+        "id": "pls11",
+        "instruction": "Practice asking maximum airmail parcel weight limit.",
+        "targetPhraseEn": "What is the maximum weight limit for standard airmail parcels?",
+        "phoneticHint": "wɑːt ɪz ðə ˈmæk.sə.məm weɪt ˈlɪm.ɪt fɔːr ˈstæn.dɚd ˈer.meɪl ˈpɑːr.səlz",
+        "translations": {
+          "bn": "স্ট্যান্ডার্ড এয়ারমেল পার্সেলের সর্বোচ্চ ওজন সীমা কত?",
+          "hi": "मानक एयरमेल पार्सल के लिए अधिकतम वजन सीमा क्या है?",
+          "es": "¿Cuál es el límite máximo de peso para paquetes de correo aéreo estándar?",
+          "ar": "ما هو الحد الأقصى للوزن لطرد البريد الجوي العادي؟",
+          "fr": "Quelle est la limite de poids maximale pour les colis aériens standard?",
+          "de": "Wie hoch ist die maximale Gewichtsgrenze für Standard-Luftpostpakete?"
+        }
+      },
+      {
+        "id": "pls12",
+        "instruction": "Practice asking clerk to trace delayed parcel status.",
+        "targetPhraseEn": "Could you please check the tracking status of my delayed parcel?",
+        "phoneticHint": "kʊd juː pliːz tʃek ðə ˈtræk.ɪŋ ˈsteɪ.t̬əs ʌv maɪ dɪˈleɪd ˈpɑːr.səl",
+        "translations": {
+          "bn": "আমার বিলম্বিত পার্সেলের ট্র্যাকিং স্ট্যাটাস কি একটু চেক করে দেবেন?",
+          "hi": "क्या आप कृपया मेरे विलंबित पार्सल की ट्रैकिंग स्थिति की जांच कर सकते हैं?",
+          "es": "¿Podría revisar el estado de seguimiento de mi paquete retrasado, por favor?",
+          "ar": "هل يمكنك التحقق من حالة تتبع طردي المتأخر من فضلك؟",
+          "fr": "Pourriez-vous vérifier l'état du suivi de mon colis en retard, s'il vous plaît?",
+          "de": "Könnten Sie bitte den Sendungsstatus meines verspäteten Pakets überprüfen?"
+        }
+      },
+      {
+        "id": "pls13",
+        "instruction": "Practice asking about recipient phone number label placement.",
+        "targetPhraseEn": "Where should I write the recipient's phone number on the box?",
+        "phoneticHint": "wer ʃʊd aɪ raɪt ðə rɪˈsɪp.i.ənts foʊn ˈnʌm.bɚ ɑːn ðə bɑːks",
+        "translations": {
+          "bn": "বাক্সের কোথায় আমার প্রাপকের ফোন নম্বর লেখা উচিত?",
+          "hi": "मुझे बॉक्स पर प्राप्तकर्ता का फोन नंबर कहाँ लिखना चाहिए?",
+          "es": "¿Dónde debo escribir el número de teléfono del destinatario en la caja?",
+          "ar": "أين يجب أن أكتب رقم هاتف المستلم على الصندوق؟",
+          "fr": "Où dois-je écrire le numéro de téléphone du destinataire sur la boîte?",
+          "de": "Wo soll ich die Telefonnummer des Empfängers auf den Karton schreiben?"
+        }
+      },
+      {
+        "id": "pls14",
+        "instruction": "Practice asking for box sealing tape supplies.",
+        "targetPhraseEn": "Do you have packing tape I can use to seal this cardboard box?",
+        "phoneticHint": "duː juː hæv ˈpæk.ɪŋ teɪp aɪ kæn juːz tuː siːl ðɪs ˈkɑːrd.bɔːrd bɑːks",
+        "translations": {
+          "bn": "এই কার্ডবোর্ডের বাক্সটি সিয়াল করার জন্য প্যাকিং টেপ আছে কি?",
+          "hi": "क्या आपके पास इस गत्ते के डिब्बे को सील करने के लिए पैकिंग टेप है?",
+          "es": "¿Tiene cinta de embalar que pueda usar para cerrar esta caja de cartón?",
+          "ar": "هل لديك شريط تغليف يمكنني استخدامه لإغلاق هذا الصندوق الكرتوني؟",
+          "fr": "Avez-vous du ruban d'emballage que je puisse utiliser pour fermer ce carton?",
+          "de": "Haben Sie Klebeband, das ich zum Verschließen dieses Kartons verwenden kann?"
+        }
+      },
+      {
+        "id": "pls15",
+        "instruction": "Practice asking international letter postage rates.",
+        "targetPhraseEn": "What is the postage cost to mail a letter overseas?",
+        "phoneticHint": "wɑːt ɪz ðə ˈpoʊ.stɪdʒ kɑːst tuː meɪl ə ˈlet.tɚ ˌoʊ.vɚˈsiːz",
+        "translations": {
+          "bn": "বিদেশে চিঠি পাঠানোর ডাকমাশুল কত?",
+          "hi": "विदेश में पत्र भेजने का डाक शुल्क कितना है?",
+          "es": "¿Cuál es el costo de franqueo para enviar una carta al extranjero?",
+          "ar": "ما هي تكلفة البريد لإرسال رسالة إلى الخارج؟",
+          "fr": "Quel est le coût d'affranchissement pour envoyer une lettre à l'étranger?",
+          "de": "Wie hoch ist das Porto für einen Brief ins Ausland?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "pmcq1",
+        "prompt": "What is the polite way to ask to send an international parcel at a post office?",
+        "options": [
+          "Take my box now!",
+          "Good morning. I would like to send this package to Canada, please.",
+          "Where is mail vehicle?",
+          "I throw parcel in box."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'I would like to send this package to [Destination], please' is standard polite phrasing."
+      },
+      {
+        "id": "pmcq2",
+        "prompt": "What is a 'tracking number' used for?",
+        "options": [
+          "Monitoring the location and delivery progress of a package online",
+          "Paying for post office coffee",
+          "Counting the stamps on an envelope",
+          "Unlocking a P.O. Box door"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Tracking numbers allow online monitoring of parcel shipping progress."
+      },
+      {
+        "id": "pmcq3",
+        "prompt": "What document must be filled out when mailing a parcel internationally?",
+        "options": [
+          "International customs declaration form",
+          "Library card application",
+          "Hotel reservation slip",
+          "Restaurant food menu"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Customs forms declare parcel contents and value for international border inspection."
+      },
+      {
+        "id": "pmcq4",
+        "prompt": "What does 'registered mail' provide?",
+        "options": [
+          "Proof of mailing and recipient signature confirmation upon delivery",
+          "Free chocolate gift box",
+          "Discounted train tickets",
+          "Free stamps forever"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Registered mail offers secure proof of posting and signature delivery."
+      },
+      {
+        "id": "pmcq5",
+        "prompt": "What sticker should you place on a box containing delicate glass items?",
+        "options": [
+          "Fragile sticker",
+          "Heavy sticker",
+          "Discount sticker",
+          "Express sticker"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Fragile' stickers alert handlers to handle glass carefully."
+      },
+      {
+        "id": "pmcq6",
+        "prompt": "Who is the 'recipient' of a mailed package?",
+        "options": [
+          "The person or business receiving the mailed package",
+          "The postal clerk weighing the box",
+          "The truck driver transporting the mail",
+          "The person who sent the box"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "The recipient is the receiving party."
+      },
+      {
+        "id": "pmcq7",
+        "prompt": "What is a 'padded envelope'?",
+        "options": [
+          "An envelope lined with bubble wrap to cushion delicate contents",
+          "A wooden mailing crate",
+          "A plastic shopping bag",
+          "A thin paper receipt"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Padded envelopes protect delicate items during transit."
+      },
+      {
+        "id": "pmcq8",
+        "prompt": "What is 'postal insurance' used for?",
+        "options": [
+          "Financial protection covering lost or damaged mail contents",
+          "Paying for post office car insurance",
+          "Getting free stamps",
+          "Discounting letter postage"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Postal insurance provides monetary compensation if mail is lost or damaged."
+      },
+      {
+        "id": "pmcq9",
+        "prompt": "What is a 'P.O. Box'?",
+        "options": [
+          "A rented private mailbox located inside a post office building",
+          "A cardboard shipping container",
+          "A mail delivery truck",
+          "A street intersection mailbox"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "P.O. Box (Post Office Box) is a rented lockbox inside a post office."
+      },
+      {
+        "id": "pmcq10",
+        "prompt": "What does 'Return to Sender' mean?",
+        "options": [
+          "Mail sent back to original sender due to wrong address or rejection",
+          "Sending a gift box to a friend",
+          "Buying stamps at the counter",
+          "Paying postal fees"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Return to sender sends undeliverable mail back to the original poster."
+      },
+      {
+        "id": "pmcq11",
+        "prompt": "How do you state package weight measurement on a scale?",
+        "options": [
+          "The box weighs 1.8 kilograms on the scale.",
+          "Box is very heavy strong.",
+          "Scale makes noise.",
+          "Weight is zero."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "State exact numeric weight (e.g. '1.8 kilograms')."
+      },
+      {
+        "id": "pmcq12",
+        "prompt": "What is 'express courier' shipping?",
+        "options": [
+          "Priority fast shipping arriving in 1 to 3 business days",
+          "Slow sea freight shipping taking 3 months",
+          "Free delivery service",
+          "Hand carrying letters by foot"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Express courier provides accelerated priority delivery."
+      },
+      {
+        "id": "pmcq13",
+        "prompt": "What document must you present when picking up a held package at counter?",
+        "options": [
+          "Government photo ID and missed delivery notification slip",
+          "A restaurant receipt",
+          "A bus ticket",
+          "A library card"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Picking up held packages requires photo ID and the delivery notice slip."
+      },
+      {
+        "id": "pmcq14",
+        "prompt": "Where should the sender's return address be written on an envelope?",
+        "options": [
+          "On the upper left corner of the envelope front",
+          "In the exact middle of the back",
+          "On the postage stamp itself",
+          "Inside the letter text"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Return addresses go on the upper left corner."
+      },
+      {
+        "id": "pmcq15",
+        "prompt": "What is 'airmail'?",
+        "options": [
+          "Transporting mail by aircraft for faster international arrival",
+          "Sending email over the internet",
+          "Dropping letters from helicopters",
+          "Mailing letters by boat"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Airmail transports international mail via airplanes."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "pfib1",
+        "sentenceWithBlank": "I would like to send this ___ to Canada, please.",
+        "options": [
+          "package",
+          "ticket",
+          "seat",
+          "bus"
+        ],
+        "correctAnswer": "package",
+        "explanation": "'Package' or 'parcel' is mailed at the post office."
+      },
+      {
+        "id": "pfib2",
+        "sentenceWithBlank": "How much will it cost to send this via express ___?",
+        "options": [
+          "courier",
+          "bus",
+          "train",
+          "driver"
+        ],
+        "correctAnswer": "courier",
+        "explanation": "'Express courier' is fast shipping service."
+      },
+      {
+        "id": "pfib3",
+        "sentenceWithBlank": "Does this delivery option include a tracking ___?",
+        "options": [
+          "number",
+          "card",
+          "stamp",
+          "box"
+        ],
+        "correctAnswer": "number",
+        "explanation": "'Tracking number' monitors shipment status."
+      },
+      {
+        "id": "pfib4",
+        "sentenceWithBlank": "Do I need to fill out an international customs ___ form?",
+        "options": [
+          "declaration",
+          "ticket",
+          "bill",
+          "check"
+        ],
+        "correctAnswer": "declaration",
+        "explanation": "'Customs declaration' form is required for overseas mail."
+      },
+      {
+        "id": "pfib5",
+        "sentenceWithBlank": "Please handle this box with care because it contains ___ glass.",
+        "options": [
+          "fragile",
+          "heavy",
+          "hard",
+          "big"
+        ],
+        "correctAnswer": "fragile",
+        "explanation": "'Fragile' describes breakable glassware."
+      },
+      {
+        "id": "pfib6",
+        "sentenceWithBlank": "I would like to send these documents by ___ mail.",
+        "options": [
+          "registered",
+          "slow",
+          "free",
+          "blank"
+        ],
+        "correctAnswer": "registered",
+        "explanation": "'Registered mail' provides secure delivery proof."
+      },
+      {
+        "id": "pfib7",
+        "sentenceWithBlank": "I need to buy ten international postage ___.",
+        "options": [
+          "stamps",
+          "cards",
+          "tickets",
+          "boxes"
+        ],
+        "correctAnswer": "stamps",
+        "explanation": "'Postage stamps' pay for letter posting."
+      },
+      {
+        "id": "pfib8",
+        "sentenceWithBlank": "I received a delivery notification ___ to pick up a package.",
+        "options": [
+          "slip",
+          "ticket",
+          "card",
+          "page"
+        ],
+        "correctAnswer": "slip",
+        "explanation": "A 'delivery notification slip' alerts you of held mail."
+      },
+      {
+        "id": "pfib9",
+        "sentenceWithBlank": "Is it possible to purchase postal ___ for this package?",
+        "options": [
+          "insurance",
+          "ticket",
+          "card",
+          "tax"
+        ],
+        "correctAnswer": "insurance",
+        "explanation": "'Postal insurance' protects against loss or damage."
+      },
+      {
+        "id": "pfib10",
+        "sentenceWithBlank": "What is the maximum weight ___ for airmail?",
+        "options": [
+          "limit",
+          "number",
+          "price",
+          "box"
+        ],
+        "correctAnswer": "limit",
+        "explanation": "'Weight limit' is the allowable maximum mass."
+      },
+      {
+        "id": "pfib11",
+        "sentenceWithBlank": "Could you check the tracking ___ of my parcel?",
+        "options": [
+          "status",
+          "name",
+          "price",
+          "color"
+        ],
+        "correctAnswer": "status",
+        "explanation": "'Tracking status' shows delivery progress."
+      },
+      {
+        "id": "pfib12",
+        "sentenceWithBlank": "The clerk placed my box onto the digital ___.",
+        "options": [
+          "scale",
+          "table",
+          "chair",
+          "desk"
+        ],
+        "correctAnswer": "scale",
+        "explanation": "A postal 'scale' measures package mass."
+      },
+      {
+        "id": "pfib13",
+        "sentenceWithBlank": "Write the ___ name and address in the center.",
+        "options": [
+          "recipient's",
+          "clerk's",
+          "driver's",
+          "guard's"
+        ],
+        "correctAnswer": "recipient's",
+        "explanation": "The 'recipient' is the receiving party."
+      },
+      {
+        "id": "pfib14",
+        "sentenceWithBlank": "Pack your items inside a protective ___ envelope.",
+        "options": [
+          "padded",
+          "soft",
+          "open",
+          "paper"
+        ],
+        "correctAnswer": "padded",
+        "explanation": "A 'padded envelope' cushions delicate mail."
+      },
+      {
+        "id": "pfib15",
+        "sentenceWithBlank": "Drop your stamped letter into the street ___.",
+        "options": [
+          "mailbox",
+          "station",
+          "desk",
+          "window"
+        ],
+        "correctAnswer": "mailbox",
+        "explanation": "Stamped letters are posted in a 'mailbox'."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "pas1",
+        "prompt": "Arrange the tokens to request sending a parcel to Canada:",
+        "scrambledTokens": [
+          "package",
+          "send",
+          "like",
+          "this",
+          "to",
+          "Canada.",
+          "I'd",
+          "to"
+        ],
+        "correctSentence": "I'd like to send this package to Canada.",
+        "explanation": "Subject + verb + infinitive + object + destination."
+      },
+      {
+        "id": "pas2",
+        "prompt": "Arrange the tokens to ask express courier shipping costs:",
+        "scrambledTokens": [
+          "courier?",
+          "will",
+          "much",
+          "it",
+          "cost",
+          "via",
+          "express",
+          "How"
+        ],
+        "correctSentence": "How much will it cost via express courier?",
+        "explanation": "Question phrase + modal + subject + verb + phrase."
+      },
+      {
+        "id": "pas3",
+        "prompt": "Arrange the tokens to ask about tracking number inclusion:",
+        "scrambledTokens": [
+          "a",
+          "Does",
+          "tracking",
+          "include",
+          "number?",
+          "this"
+        ],
+        "correctSentence": "Does this include a tracking number?",
+        "explanation": "Auxiliary + subject + verb + object."
+      },
+      {
+        "id": "pas4",
+        "prompt": "Arrange the tokens to ask express delivery business day timeframe:",
+        "scrambledTokens": [
+          "take?",
+          "days",
+          "business",
+          "many",
+          "will",
+          "it",
+          "How"
+        ],
+        "correctSentence": "How many business days will it take?",
+        "explanation": "Question phrase + auxiliary + subject + verb."
+      },
+      {
+        "id": "pas5",
+        "prompt": "Arrange the tokens to ask about customs declaration form:",
+        "scrambledTokens": [
+          "fill",
+          "I",
+          "out",
+          "form?",
+          "customs",
+          "a",
+          "Do",
+          "need"
+        ],
+        "correctSentence": "Do I need fill out a customs form?",
+        "explanation": "Auxiliary + subject + verb + infinitive + object."
+      },
+      {
+        "id": "pas6",
+        "prompt": "Arrange the tokens to give fragile item warning:",
+        "scrambledTokens": [
+          "contains",
+          "because",
+          "care",
+          "with",
+          "it",
+          "Handle",
+          "glass."
+        ],
+        "correctSentence": "Handle with care because it contains glass.",
+        "explanation": "Imperative verb + phrase + clause."
+      },
+      {
+        "id": "pas7",
+        "prompt": "Arrange the tokens to request registered mail with signature:",
+        "scrambledTokens": [
+          "registered",
+          "send",
+          "by",
+          "I'd",
+          "like",
+          "mail.",
+          "to"
+        ],
+        "correctSentence": "I'd like to send by registered mail.",
+        "explanation": "Subject + verb + infinitive + preposition phrase."
+      },
+      {
+        "id": "pas8",
+        "prompt": "Arrange the tokens to request buying postage stamps:",
+        "scrambledTokens": [
+          "stamps.",
+          "buy",
+          "to",
+          "need",
+          "I",
+          "ten"
+        ],
+        "correctSentence": "I need to buy ten stamps.",
+        "explanation": "Subject + verb + infinitive + object."
+      },
+      {
+        "id": "pas9",
+        "prompt": "Arrange the tokens to state held parcel pickup slip check-in:",
+        "scrambledTokens": [
+          "slip.",
+          "a",
+          "received",
+          "delivery",
+          "I"
+        ],
+        "correctSentence": "I received a delivery slip.",
+        "explanation": "Subject + verb + object noun phrase."
+      },
+      {
+        "id": "pas10",
+        "prompt": "Arrange the tokens to ask about purchasing postal insurance:",
+        "scrambledTokens": [
+          "insurance?",
+          "purchase",
+          "I",
+          "Can",
+          "postal"
+        ],
+        "correctSentence": "Can I purchase postal insurance?",
+        "explanation": "Modal + subject + verb + object."
+      },
+      {
+        "id": "pas11",
+        "prompt": "Arrange the tokens to ask maximum weight limit:",
+        "scrambledTokens": [
+          "the",
+          "weight",
+          "is",
+          "limit?",
+          "What"
+        ],
+        "correctSentence": "What is the weight limit?",
+        "explanation": "Question word + verb + subject."
+      },
+      {
+        "id": "pas12",
+        "prompt": "Arrange the tokens to ask clerk to check tracking status:",
+        "scrambledTokens": [
+          "status?",
+          "the",
+          "check",
+          "you",
+          "tracking",
+          "Could"
+        ],
+        "correctSentence": "Could you check the tracking status?",
+        "explanation": "Modal + subject + verb + object."
+      },
+      {
+        "id": "pas13",
+        "prompt": "Arrange the tokens to ask where recipient address goes:",
+        "scrambledTokens": [
+          "write",
+          "Where",
+          "address?",
+          "I",
+          "the",
+          "should"
+        ],
+        "correctSentence": "Where should I write the address?",
+        "explanation": "Question word + modal + subject + verb + object."
+      },
+      {
+        "id": "pas14",
+        "prompt": "Arrange the tokens to ask for packing tape supplies:",
+        "scrambledTokens": [
+          "packing",
+          "you",
+          "Do",
+          "tape?",
+          "have"
+        ],
+        "correctSentence": "Do you have packing tape?",
+        "explanation": "Auxiliary + subject + verb + object."
+      },
+      {
+        "id": "pas15",
+        "prompt": "Arrange the tokens to ask letter postage cost overseas:",
+        "scrambledTokens": [
+          "is",
+          "the",
+          "postage?",
+          "What",
+          "letter"
+        ],
+        "correctSentence": "What is the letter postage?",
+        "explanation": "Question word + verb + subject phrase."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "prlr1",
+        "situationPrompt": "The postal clerk asks: 'Where are you mailing this package today?'",
+        "partnerStatement": "Where are you mailing this package today?",
+        "responseOptions": [
+          "Good morning. I would like to send this package to Canada, please.",
+          "I mail nowhere.",
+          "Give me box.",
+          "No post today."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State destination and request politely."
+      },
+      {
+        "id": "prlr2",
+        "situationPrompt": "You want to know how much express courier delivery costs.",
+        "partnerStatement": "We offer standard airmail and express courier shipping.",
+        "responseOptions": [
+          "How much will it cost to send this parcel via express courier?",
+          "Express is free?",
+          "I don't pay money.",
+          "What is courier?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'How much will it cost to send via express courier?'."
+      },
+      {
+        "id": "prlr3",
+        "situationPrompt": "You want to make sure your package status can be tracked online.",
+        "partnerStatement": "Here are the available shipping options for your parcel.",
+        "responseOptions": [
+          "Does this delivery option include a tracking number?",
+          "I lose tracking.",
+          "No number needed.",
+          "What is internet?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire if a tracking number is included."
+      },
+      {
+        "id": "prlr4",
+        "situationPrompt": "You are mailing an international gift box across borders.",
+        "partnerStatement": "This box is going overseas to Germany.",
+        "responseOptions": [
+          "Do I need to fill out an international customs declaration form?",
+          "Customs is fake.",
+          "I write no papers.",
+          "No forms here."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask about international customs declaration forms."
+      },
+      {
+        "id": "prlr5",
+        "situationPrompt": "Your box contains breakable ceramic plates.",
+        "partnerStatement": "I will scan your package onto the conveyor belt.",
+        "responseOptions": [
+          "Please handle this box with care because it contains fragile ceramics.",
+          "Throw box hard!",
+          "Plates are unbreakable.",
+          "Don't touch box."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inform the clerk that contents are fragile."
+      },
+      {
+        "id": "prlr6",
+        "situationPrompt": "You are mailing important legal contract papers.",
+        "partnerStatement": "How would you like to send these contract documents?",
+        "responseOptions": [
+          "I would like to send these documents by registered mail with signature required.",
+          "Send via regular paper.",
+          "Throw in trash.",
+          "No signature."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request registered mail with signature required."
+      },
+      {
+        "id": "prlr7",
+        "situationPrompt": "You need stamps and protective bubble envelopes.",
+        "partnerStatement": "What supplies do you need today?",
+        "responseOptions": [
+          "I need to buy ten international postage stamps and two padded envelopes.",
+          "Give me free paper.",
+          "I buy nothing.",
+          "Stamps taste bad."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Specify required postal supplies clearly."
+      },
+      {
+        "id": "prlr8",
+        "situationPrompt": "You have a yellow missed delivery notice slip from yesterday.",
+        "partnerStatement": "Welcome to the pickup counter. How can I help?",
+        "responseOptions": [
+          "Hello. I received a delivery notification slip to pick up a package.",
+          "I want free package.",
+          "Give me stranger box.",
+          "No slip here."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Present your delivery notice slip for package retrieval."
+      },
+      {
+        "id": "prlr9",
+        "situationPrompt": "You are mailing expensive electronic camera equipment.",
+        "partnerStatement": "This camera is valued at six hundred dollars.",
+        "responseOptions": [
+          "Is it possible to purchase postal insurance for this valuable package?",
+          "Insurance is scam.",
+          "Camera won't break.",
+          "I pay no insurance."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about purchasing postal insurance for valuables."
+      },
+      {
+        "id": "prlr10",
+        "situationPrompt": "Your package is taking longer than expected to arrive.",
+        "partnerStatement": "Do you have the 12-digit tracking receipt?",
+        "responseOptions": [
+          "Yes, could you please check the tracking status of my delayed parcel?",
+          "Package is lost forever.",
+          "Post office is bad.",
+          "No tracking."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask the clerk to check the tracking status of the delayed parcel."
+      },
+      {
+        "id": "prlr11",
+        "situationPrompt": "You are writing labels on a cardboard box.",
+        "partnerStatement": "Make sure all address labels are legible.",
+        "responseOptions": [
+          "Where should I write the recipient's phone number on the box?",
+          "I write nowhere.",
+          "No phone number.",
+          "Write everywhere."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask where to write recipient contact details."
+      },
+      {
+        "id": "prlr12",
+        "situationPrompt": "You need tape to seal your shipping box before posting.",
+        "partnerStatement": "Your box flap is open.",
+        "responseOptions": [
+          "Do you have packing tape I can use to seal this cardboard box?",
+          "Box stays open.",
+          "Give me glue stick.",
+          "Tape is unnecessary."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask for packing tape to seal your box."
+      },
+      {
+        "id": "prlr13",
+        "situationPrompt": "You want to know how many business days express delivery takes.",
+        "partnerStatement": "Express delivery is our fastest shipping method.",
+        "responseOptions": [
+          "How many business days will it take for express delivery to arrive?",
+          "Express comes in one minute?",
+          "Delivery takes years?",
+          "No business days."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about business day delivery timeframe."
+      },
+      {
+        "id": "prlr14",
+        "situationPrompt": "You want to know standard airmail letter postage cost.",
+        "partnerStatement": "I can weigh your letter on the scale.",
+        "responseOptions": [
+          "What is the postage cost to mail a letter overseas?",
+          "Postage is free?",
+          "I don't pay letters.",
+          "Letters are zero cost."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'What is the postage cost to mail a letter overseas?'."
+      },
+      {
+        "id": "prlr15",
+        "situationPrompt": "You complete your transaction at the post office counter.",
+        "partnerStatement": "Here is your receipt and tracking slip. Have a great day!",
+        "responseOptions": [
+          "Thank you for your assistance with my mailing today!",
+          "I leave now.",
+          "Bye postman.",
+          "Done."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Conclude interaction politely with 'Thank you for your assistance'."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "pmc1",
+        "incorrectPhrase": "❌ I want post box to Canada.",
+        "naturalPhrase": "✅ I would like to send this package to Canada, please.",
+        "explanation": "Use 'send this package to [Destination]'."
+      },
+      {
+        "id": "pmc2",
+        "incorrectPhrase": "❌ How much money fast courier fly?",
+        "naturalPhrase": "✅ How much will it cost to send this via express courier?",
+        "explanation": "Ask 'How much will it cost to send via express courier?'."
+      },
+      {
+        "id": "pmc3",
+        "incorrectPhrase": "❌ Have number for look box online?",
+        "naturalPhrase": "✅ Does this shipping option include a tracking number?",
+        "explanation": "The official term is a 'tracking number'."
+      },
+      {
+        "id": "pmc4",
+        "incorrectPhrase": "❌ Don't break box glass inside.",
+        "naturalPhrase": "✅ Please handle this box with care because it contains fragile items.",
+        "explanation": "Use 'handle with care because it contains fragile items'."
+      },
+      {
+        "id": "pmc5",
+        "incorrectPhrase": "❌ Paper list for foreign tax border?",
+        "naturalPhrase": "✅ Do I need to fill out a customs declaration form?",
+        "explanation": "Use 'customs declaration form' for international mail."
+      },
+      {
+        "id": "pmc6",
+        "incorrectPhrase": "❌ Send paper with sign when receive.",
+        "naturalPhrase": "✅ I'd like to send this by registered mail with signature required.",
+        "explanation": "Use 'registered mail with signature required'."
+      },
+      {
+        "id": "pmc7",
+        "incorrectPhrase": "❌ Give me 10 postal stickers.",
+        "naturalPhrase": "✅ I need to buy ten international postage stamps.",
+        "explanation": "The proper term is 'postage stamps' rather than 'stickers'."
+      },
+      {
+        "id": "pmc8",
+        "incorrectPhrase": "❌ I have yellow slip for take box.",
+        "naturalPhrase": "✅ I received a delivery notification slip to pick up a package.",
+        "explanation": "Use 'delivery notification slip' for held package pickup."
+      },
+      {
+        "id": "pmc9",
+        "incorrectPhrase": "❌ Pay money protection if box lost.",
+        "naturalPhrase": "✅ Is it possible to purchase postal insurance for this package?",
+        "explanation": "Use 'postal insurance' for coverage."
+      },
+      {
+        "id": "pmc10",
+        "incorrectPhrase": "❌ What max heavy box allowed?",
+        "naturalPhrase": "✅ What is the maximum weight limit for airmail parcels?",
+        "explanation": "Ask 'What is the maximum weight limit?'."
+      },
+      {
+        "id": "pmc11",
+        "incorrectPhrase": "❌ Where write receiving guy name?",
+        "naturalPhrase": "✅ Where should I write the recipient's address?",
+        "explanation": "Use 'recipient's address' for receiving party details."
+      },
+      {
+        "id": "pmc12",
+        "incorrectPhrase": "❌ Airmail envelope with soft bubbles inside.",
+        "naturalPhrase": "✅ I need a padded bubble envelope, please.",
+        "explanation": "The standard term is 'padded envelope' or 'bubble envelope'."
+      },
+      {
+        "id": "pmc13",
+        "incorrectPhrase": "❌ Where I rent small mail box building?",
+        "naturalPhrase": "✅ Can I rent a P.O. Box at this post office?",
+        "explanation": "Use 'P.O. Box' (Post Office Box)."
+      },
+      {
+        "id": "pmc14",
+        "incorrectPhrase": "❌ Package broke in post truck.",
+        "naturalPhrase": "✅ My parcel arrived damaged.",
+        "explanation": "Use 'My parcel arrived damaged'."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Mailing packages: 'I would like to send this package to [Destination], please'",
+        "Inquiring cost: 'How much will it cost to send via express courier?'",
+        "Tracking status: 'Does this delivery option include a tracking number?'",
+        "Fragile warning: 'Please handle this box with care because it contains fragile glassware'",
+        "Customs rules: 'Do I need to fill out an international customs declaration form?'",
+        "Package pickup: 'I received a delivery notification slip to pick up a package under my name'"
+      ],
+      "essentialVocabularyRecap": [
+        "Parcel",
+        "Postage",
+        "Stamp",
+        "Envelope",
+        "Tracking Number",
+        "Registered Mail",
+        "Express Delivery",
+        "Customs Declaration",
+        "Fragile",
+        "Recipient",
+        "Sender",
+        "Address",
+        "Delivery Estimate",
+        "Scale",
+        "Insurance",
+        "Signature Required"
+      ],
+      "topExpressionsRecap": [
+        "Good morning. I'd like to send this package to Canada, please.",
+        "How much will it cost to send via express courier?",
+        "Does this delivery option include a tracking number?",
+        "Do I need to fill out an international customs declaration form?",
+        "Please handle this box with care because it contains fragile ceramics.",
+        "I would like to send these documents by registered mail with signature required."
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Post Office & Parcel Logistics Final Mastery Test",
+      "description": "Demonstrate complete English fluency in mailing domestic and international parcels, customs declarations, tracking, registered mail, and purchasing supplies.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_p1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are at the post office counter.",
+          "partnerStatement": "Postal Clerk: 'How can I help you at the counter today?'",
+          "prompt": "State politely that you would like to send a package to Canada.",
+          "expectedAnswer": "Good morning. I would like to send this package to Canada, please.",
+          "acceptedVariants": [
+            "Good morning. I would like to send this package to Canada, please",
+            "I would like to send this package to Canada, please",
+            "I'd like to send this package to Canada, please"
+          ],
+          "requiredKeywords": [
+            "send",
+            "package",
+            "Canada"
+          ],
+          "explanation": "Use 'I would like to send this package to Canada, please'.",
+          "nativeHint": {
+            "bn": "কানাডায় একটি পার্সেল পাঠাতে চান বলে ভদ্রভাবে জানান।",
+            "hi": "विनम्रता से कहें कि आप कनाडा में एक पैकेज भेजना चाहते हैं।",
+            "es": "Diga educadamente que le gustaría enviar un paquete a Canadá.",
+            "ar": "قل بلطف أنك ترغب في إرسال طرد إلى كندا.",
+            "fr": "Dites poliment que vous aimeriez envoyer un colis au Canada.",
+            "de": "Sagen Sie höflich, dass Sie ein Paket nach Kanada schicken möchten."
+          }
+        },
+        {
+          "id": "fmt_p2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are mailing an international parcel overseas.",
+          "partnerStatement": "Postal Clerk: 'This box is going overseas to Germany.'",
+          "prompt": "Ask if you need to fill out an international customs declaration form.",
+          "expectedAnswer": "Do I need to fill out an international customs declaration form?",
+          "acceptedVariants": [
+            "Do I need to fill out an international customs declaration form",
+            "Do I need to fill out a customs declaration form",
+            "Do I need to fill out a customs form"
+          ],
+          "requiredKeywords": [
+            "customs",
+            "declaration",
+            "form"
+          ],
+          "explanation": "Ask 'Do I need to fill out an international customs declaration form?'.",
+          "nativeHint": {
+            "bn": "কাস্টমস ডিক্লারেশন ফর্ম পূরণ করতে হবে কিনা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि क्या आपको सीमा शुल्क घोषणा फॉर्म भरने की आवश्यकता है।",
+            "es": "Pregunte si necesita llenar un formulario de declaración de aduana internacional.",
+            "ar": "اسأل عما إذا كنت بحاجة إلى ملء نموذج إقرار جمركي دولي.",
+            "fr": "Demandez si vous devez remplir un formulaire de déclaration en douane internationale.",
+            "de": "Fragen Sie, ob Sie eine internationale Zollerklärung ausfüllen müssen."
+          }
+        },
+        {
+          "id": "fmt_p3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "Your box contains delicate glass ceramics.",
+          "partnerStatement": "Postal Clerk: 'I will scan your parcel now.'",
+          "prompt": "Ask the clerk politely to handle the box with care because it contains fragile glassware.",
+          "expectedAnswer": "Please handle this box with care because it contains fragile glassware.",
+          "acceptedVariants": [
+            "Please handle this box with care because it contains fragile glassware",
+            "Please handle this box with care because it contains fragile items",
+            "Please handle this package with care because it contains fragile glass"
+          ],
+          "requiredKeywords": [
+            "handle",
+            "care",
+            "fragile"
+          ],
+          "explanation": "Say 'Please handle this box with care because it contains fragile glassware'.",
+          "nativeHint": {
+            "bn": "ভেতরে ভঙ্গুর কাচ আছে তাই সাবধানে নাড়াচাড়া করতে বলুন।",
+            "hi": "बताएं कि अंदर नाजुक कांच का सामान है इसलिए ध्यान से संभालें।",
+            "es": "Pida por favor manejar la caja con cuidado porque contiene cristal frágil.",
+            "ar": "اطلب التعامل مع الصندوق بحذر لأنه يحتوي على زجاج قابل للكسر.",
+            "fr": "Demandez poliment de manipuler la boîte avec soin car elle contient du verre fragile.",
+            "de": "Bitten Sie darum, den Karton vorsichtig zu behandeln, da er zerbrechliches Glas enthält."
+          }
+        },
+        {
+          "id": "fmt_p4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You have a yellow missed delivery notice slip.",
+          "partnerStatement": "Postal Clerk: 'Welcome to the pickup counter.'",
+          "prompt": "State that you received a delivery notification slip to pick up a package.",
+          "expectedAnswer": "Hello. I received a delivery notification slip to pick up a package.",
+          "acceptedVariants": [
+            "Hello. I received a delivery notification slip to pick up a package",
+            "I received a delivery notification slip to pick up a package",
+            "I received a delivery slip to pick up a package"
+          ],
+          "requiredKeywords": [
+            "delivery",
+            "notification slip",
+            "package"
+          ],
+          "explanation": "State 'I received a delivery notification slip to pick up a package'.",
+          "nativeHint": {
+            "bn": "পার্সেল তোলার জন্য ডেলিভারি নোটিফিকেশন স্লিপ পেয়েছেন বলুন।",
+            "hi": "कहें कि आपको पैकेज लेने के लिए एक डिलीवरी अधिसूचना पर्ची मिली है।",
+            "es": "Diga que recibió un aviso de entrega para recoger un paquete.",
+            "ar": "اذكر أنك تلقيت قسيمة إشعار تسليم لاستلام طرد.",
+            "fr": "Dites que vous avez reçu un avis de passage pour chercher un colis.",
+            "de": "Sagen Sie, dass Sie einen Benachrichtigungsschein erhalten haben, um ein Paket abzuholen."
+          }
+        },
+        {
+          "id": "fmt_p5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'tracking number' used for?",
+          "options": [
+            "Monitoring package shipment and delivery status online",
+            "Paying for postal coffee",
+            "Buying bus tickets",
+            "Unlocking post office doors"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Tracking numbers monitor parcel shipping status online.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'registered mail' provide?",
+          "options": [
+            "Proof of mailing and recipient signature delivery confirmation",
+            "Free stamps for a month",
+            "Free shipping boxes",
+            "Discounted airline tickets"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Registered mail offers posting proof and signature delivery.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What sticker should be placed on breakable glass items?",
+          "options": [
+            "Fragile sticker",
+            "Express sticker",
+            "Heavy sticker",
+            "Discount sticker"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Fragile stickers alert handlers to breakable contents.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I would like to send this ___ to Canada, please.",
+          "options": [
+            "package",
+            "ticket",
+            "seat",
+            "bus"
+          ],
+          "correctAnswer": "package",
+          "explanation": "'Package' or 'parcel' is mailed.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Does this delivery option include a tracking ___?",
+          "options": [
+            "number",
+            "card",
+            "stamp",
+            "box"
+          ],
+          "correctAnswer": "number",
+          "explanation": "'Tracking number' monitors parcel progress.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Please handle this box with care because it contains ___ glass.",
+          "options": [
+            "fragile",
+            "heavy",
+            "hard",
+            "big"
+          ],
+          "correctAnswer": "fragile",
+          "explanation": "'Fragile' describes breakable items.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request sending a parcel to Canada:",
+          "scrambledTokens": [
+            "package",
+            "send",
+            "like",
+            "this",
+            "to",
+            "Canada.",
+            "I'd",
+            "to"
+          ],
+          "correctSentence": "I'd like to send this package to Canada.",
+          "explanation": "Subject + verb + infinitive + object + destination.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask express courier shipping costs:",
+          "scrambledTokens": [
+            "courier?",
+            "will",
+            "much",
+            "it",
+            "cost",
+            "via",
+            "express",
+            "How"
+          ],
+          "correctSentence": "How much will it cost via express courier?",
+          "explanation": "Question phrase + modal + subject + verb + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to give fragile item warning:",
+          "scrambledTokens": [
+            "contains",
+            "because",
+            "care",
+            "with",
+            "it",
+            "Handle",
+            "glass."
+          ],
+          "correctSentence": "Handle with care because it contains glass.",
+          "explanation": "Imperative verb + phrase + clause.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Who is the 'recipient' of a package?",
+          "options": [
+            "The person or business receiving the mailed package",
+            "The truck driver",
+            "The postal clerk",
+            "The sender"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "The recipient is the receiving party.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'padded envelope'?",
+          "options": [
+            "An envelope lined with bubble wrap to cushion contents",
+            "A wooden crate",
+            "A thin paper receipt",
+            "A plastic bag"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Padded envelopes protect delicate mail.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I would like to send these documents by ___ mail.",
+          "options": [
+            "registered",
+            "slow",
+            "free",
+            "blank"
+          ],
+          "correctAnswer": "registered",
+          "explanation": "'Registered mail' provides secure delivery proof.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I need to buy ten international postage ___.",
+          "options": [
+            "stamps",
+            "cards",
+            "tickets",
+            "boxes"
+          ],
+          "correctAnswer": "stamps",
+          "explanation": "Postage stamps pay for letter mailing.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to request buying postage stamps:",
+          "scrambledTokens": [
+            "stamps.",
+            "buy",
+            "to",
+            "need",
+            "I",
+            "ten"
+          ],
+          "correctSentence": "I need to buy ten stamps.",
+          "explanation": "Subject + verb + infinitive + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to state held parcel pickup slip check-in:",
+          "scrambledTokens": [
+            "slip.",
+            "a",
+            "received",
+            "delivery",
+            "I"
+          ],
+          "correctSentence": "I received a delivery slip.",
+          "explanation": "Subject + verb + object noun phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'postal insurance' protect against?",
+          "options": [
+            "Financial compensation covering lost or damaged mail",
+            "Parking tickets",
+            "Free stamps",
+            "Letter weight limits"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Postal insurance compensates for lost or damaged mail.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'P.O. Box'?",
+          "options": [
+            "A rented private mailbox located inside a post office building",
+            "A shipping container",
+            "A mail truck",
+            "A street mailbox"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "P.O. Box is a rented lockbox inside a post office.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Is it possible to purchase postal ___ for this package?",
+          "options": [
+            "insurance",
+            "ticket",
+            "card",
+            "tax"
+          ],
+          "correctAnswer": "insurance",
+          "explanation": "'Postal insurance' covers lost mail.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The clerk placed my box onto the digital ___.",
+          "options": [
+            "scale",
+            "table",
+            "chair",
+            "desk"
+          ],
+          "correctAnswer": "scale",
+          "explanation": "Scales weigh package mass.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask about purchasing postal insurance:",
+          "scrambledTokens": [
+            "insurance?",
+            "purchase",
+            "I",
+            "Can",
+            "postal"
+          ],
+          "correctSentence": "Can I purchase postal insurance?",
+          "explanation": "Modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask clerk to check tracking status:",
+          "scrambledTokens": [
+            "status?",
+            "the",
+            "check",
+            "you",
+            "tracking",
+            "Could"
+          ],
+          "correctSentence": "Could you check the tracking status?",
+          "explanation": "Modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'Return to Sender' mean on mail?",
+          "options": [
+            "Mail returned to original sender due to wrong address or refusal",
+            "Sending a gift box to a friend",
+            "Buying stamps at counter",
+            "Paying postal fees"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Return to sender returns undeliverable mail.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'express courier' delivery?",
+          "options": [
+            "Accelerated priority shipping arriving in 1 to 3 business days",
+            "Slow sea freight shipping",
+            "Free delivery",
+            "Hand carrying letters"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Express courier offers priority fast shipping.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_p28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Drop your stamped letter into the street ___.",
+          "options": [
+            "mailbox",
+            "station",
+            "desk",
+            "window"
+          ],
+          "correctAnswer": "mailbox",
+          "explanation": "Letters are posted in a mailbox.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

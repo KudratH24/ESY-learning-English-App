@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Past Habits & States: Used to + V1 (অতীতের অভ্যাস ও অবস্থা)",
+        "explanation": "অতীতে নিয়মিত কোনো কাজ করা হতো কিন্তু এখন আর করা হয় না, অথবা অতীতে কোনো স্থায়ী অবস্থা ছিল তা প্রকাশ করতে 'used to + Base Verb (V1)' ব্যবহৃত হয়।",
+        "formula": "Subject + used to + Verb(V1)  (I used to live in Paris / She used to smoke)",
+        "examples": [
+          {
+            "textEn": "I used to live in London when I was a student.",
+            "translations": {
+              "bn": "আমি যখন ছাত্র ছিলাম তখন লন্ডনে বাস করতাম। (এখন আর করি না)",
+              "hi": "जब मैं एक छात्र था तब मैं लंदन में रहता था।",
+              "es": "Solía vivir en Londres cuando era estudiante.",
+              "ar": "كنت أعيش في لندَن عندما كنت طالباً.",
+              "fr": "J'habitais à Londres quand j'étais étudiant.",
+              "de": "Ich habe in London gelebt, als ich Student war."
+            },
+            "audioPhrase": "I used to live in London when I was a student."
+          },
+          {
+            "textEn": "She used to have long black hair when she was younger.",
+            "translations": {
+              "bn": "ছোটবেলায় তার লম্বা কালো চুল ছিল।",
+              "hi": "जब वह छोटी थी तो उसके लंबे काले बाल हुआ करते थे।",
+              "es": "Solía tener el pelo largo y negro cuando era más joven.",
+              "ar": "كان شعرها أسود طويلاً عندما كانت أصغر سناً.",
+              "fr": "Elle avait de longs cheveux noirs quand elle était plus jeune.",
+              "de": "Sie hatte früher lange schwarze Haare, als sie jünger war."
+            },
+            "audioPhrase": "She used to have long black hair when she was younger."
+          },
+          {
+            "textEn": "They didn't use to like spicy food, but now they love it.",
+            "translations": {
+              "bn": "তারা আগে ঝাল খাবার পছন্দ করত না, কিন্তু এখন খুব ভালোবাসে।",
+              "hi": "उन्हें मसालेदार खाना पसंद नहीं था, लेकिन अब वे इसे पसंद करते हैं।",
+              "es": "No les solía gustar la comida picante, pero ahora les encanta.",
+              "ar": "لم يعتادوا على حب الطعام الحار، لكنهم يعشقونه الآن.",
+              "fr": "Ils n'aimaient pas la nourriture épicée, mais maintenant ils l'adorent.",
+              "de": "Sie mochten früher kein scharfes Essen, aber jetzt lieben sie es."
+            },
+            "audioPhrase": "They didn't use to like spicy food, but now they love it."
+          }
+        ]
+      },
+      {
+        "title": "2. Repeated Past Actions: Would + V1 (অতীতে বারবার ঘটা কাজ)",
+        "explanation": "অতীতে নিয়মিত বা বারবার ঘটে যাওয়া কোনো কাজের বর্ণনায় 'used to'-র পাশাপাশি 'would + V1' ব্যবহৃত হয়। তবে স্থায়ী অবস্থার (state verbs like live, have, be) ক্ষেত্রে 'would' বসে না।",
+        "formula": "Subject + would + Verb(V1)  (Every summer, we would go to the beach)",
+        "examples": [
+          {
+            "textEn": "Every summer, my grandfather would tell us stories by the fireplace.",
+            "translations": {
+              "bn": "প্রতি গ্রীষ্মে আমার দাদা ফায়ারপ্লেসের পাশে বসে আমাদের গল্প বলতেন।",
+              "hi": "हर गर्मी में मेरे दादाजी हमें चिमनी के पास कहानियां सुनाया करते थे।",
+              "es": "Cada verano, mi abuelo nos contaba historias junto a la chimenea.",
+              "ar": "كل صيف، كان جدي يروي لنا القصص بجوار الموقد.",
+              "fr": "Chaque été, mon grand-père nous racontait des histoires au coin du feu.",
+              "de": "Jeden Sommer erzählte uns mein Großvater Geschichten am Kamin."
+            },
+            "audioPhrase": "Every summer, my grandfather would tell us stories by the fireplace."
+          },
+          {
+            "textEn": "When we were children, we would play football in the park every evening.",
+            "translations": {
+              "bn": "আমরা যখন ছোট ছিলাম, প্রতিদিন বিকালে পার্কে ফুটবল খেলতাম।",
+              "hi": "जब हम बच्चे थे, तो हम हर शाम पार्क में फुटबॉल खेलते थे।",
+              "es": "Cuando éramos niños, jugábamos al fútbol en el parque todas las tardes.",
+              "ar": "عندما كنا أطفالاً، كنا نلعب كرة القدم في الحديقة كل مساء.",
+              "fr": "Quand nous étions enfants, nous jouions au football au parc tous les soirs.",
+              "de": "Als wir Kinder waren, spielten wir jeden Abend im Park Fußball."
+            },
+            "audioPhrase": "When we were children, we would play football in the park every evening."
+          },
+          {
+            "textEn": "Whenever she felt sad, she would listen to relaxing music.",
+            "translations": {
+              "bn": "যখনই সে মন খারাপ বোধ করত, সে রিল্যাক্সিং গান শুনত।",
+              "hi": "जब भी वह उदास होती, तो आरामदायक संगीत सुनती थी।",
+              "es": "Cada vez que se sentía triste, escuchaba música relajante.",
+              "ar": "كلما شعرت بالحزن، كانت تستمع إلى موسيقى مريحة.",
+              "fr": "Chaque fois qu'elle se sentait triste, elle écoutait de la musique relaxante.",
+              "de": "Wann immer sie sich traurig fühlte, hörte sie entspannende Musik."
+            },
+            "audioPhrase": "Whenever she felt sad, she would listen to relaxing music."
+          }
+        ]
+      },
+      {
+        "title": "3. Current Familiarity & Habituation: Be / Get used to (অভ্যস্ত হওয়া)",
+        "explanation": "বর্তমানে কোনো কিছুতে অভ্যস্ত থাকা বোঝাতে 'be used to + V-ing/Noun' এবং নতুন কোনো কিছুতে অভ্যস্ত হওয়া প্রকাশ করতে 'get used to + V-ing/Noun' ব্যবহৃত হয়।",
+        "formula": "Subject + am/is/are + used to + Verb(-ing)  |  Subject + get/got used to + Verb(-ing)",
+        "examples": [
+          {
+            "textEn": "I am used to waking up early at 6 AM every day.",
+            "translations": {
+              "bn": "আমি প্রতিদিন সকাল ৬টায় ঘুম থেকে ওঠায় অভ্যস্ত। (বর্তমান অভ্যাস)",
+              "hi": "मुझे हर दिन सुबह 6 बजे जल्दी उठने की आदत है।",
+              "es": "Estoy acostumbrado a me levantar temprano a las 6 AM todos los días.",
+              "ar": "أنا معتاد على الاستيقاظ مبكراً في الساعة 6 صباحاً كل يوم.",
+              "fr": "Je suis habitué à me lever tôt à 6h du matin tous les jours.",
+              "de": "Ich bin es gewohnt, jeden Tag um 6 Uhr morgens früh aufzustehen."
+            },
+            "audioPhrase": "I am used to waking up early at 6 AM every day."
+          },
+          {
+            "textEn": "He is getting used to driving on the left side of the road in the UK.",
+            "translations": {
+              "bn": "যুক্তরাজ্যে রাস্তার বাম পাশে গাড়ি চালানোতে সে ধীরে ধীরে অভ্যস্ত হয়ে উঠছে।",
+              "hi": "वह यूके में सड़क के बाईं ओर गाड़ी चलाने का आदी हो रहा है।",
+              "es": "Se está acostumbrando a conducir por el lado izquierdo de la carretera en el Reino Unido.",
+              "ar": "إنه يعتاد على القيادة على الجانب الأيسر من الطريق في المملكة المتحدة.",
+              "fr": "Il s'habitue à conduire du côté gauche de la route au Royaume-Uni.",
+              "de": "Er gewöhnt sich daran, im Vereinigten Königreich auf der linken Straßenseite zu fahren."
+            },
+            "audioPhrase": "He is getting used to driving on the left side of the road in the UK."
+          },
+          {
+            "textEn": "She got used to the cold weather after living in Canada for a year.",
+            "translations": {
+              "bn": "কানাডায় এক বছর বসবাস করার পর সে ওখানকার ঠান্ডা আবহাওয়ায় অভ্যস্ত হয়ে গিয়েছিল।",
+              "hi": "कनाडा में एक साल रहने के बाद वह ठंडे मौसम की आदी हो गई।",
+              "es": "Se acostumbró al clima frío después de vivir en Canadá durante un año.",
+              "ar": "اعتادت على الطقس البارد بعد العيش في كندا لمدة عام.",
+              "fr": "Elle s'est habituée au temps froid après avoir vécu au Canada pendant un an.",
+              "de": "Sie hat sich an das kalte Wetter gewöhnt, nachdem sie ein Jahr in Kanada gelebt hatte."
+            },
+            "audioPhrase": "She got used to the cold weather after living in Canada for a year."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Used to live in London student, Used to have long black hair",
+      "Grandfather would tell stories fireplace, Would play football park",
+      "Am used to waking up early 6 AM, Getting used to driving left side"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for past habits that are no longer true:",
+      "options": ["be used to + V-ing", "get used to + V1", "used to + V1", "would + V-ing"],
+      "correctOptionIndex": 2,
+      "explanation": "'used to + base verb (V1)' expresses past habits or states that no longer happen."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for a past state: 'He ______ in New York before moving to Tokyo.'",
+      "options": ["used to live", "is used to living", "would live", "gets used to live"],
+      "correctOptionIndex": 0,
+      "explanation": "'used to live' describes a past state. 'Would' cannot be used with state verbs like live."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct form for current habituation: 'She is used to ______ in heavy traffic.'",
+      "options": ["drive", "drove", "driven", "driving"],
+      "correctOptionIndex": 3,
+      "explanation": "'be used to' is followed by a gerund ('driving')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct sentence for being accustomed to something in present:",
+      "options": ["I used to waking up early.", "I am used to waking up early every morning.", "I would waking up early.", "I get used to wake up early."],
+      "correctOptionIndex": 1,
+      "explanation": "'I am used to waking up early' means you are accustomed to it right now."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'Did you ______ have pets when you were a child?'",
+      "options": ["used to", "used", "use to", "would"],
+      "correctOptionIndex": 2,
+      "explanation": "In questions with 'Did', 'use to' loses the 'd' ('Did you use to...')."
+    },
+    {
+      "id": "q6",
+      "prompt": "Choose the sentence describing repeated past action using 'would':",
+      "options": ["When we were children, we would play in the park every evening.", "We would be students in 2010.", "We would have a big house.", "We would live in Paris."],
+      "correctOptionIndex": 0,
+      "explanation": "'would' is used for repeated past actions ('would play'), not past states ('live', 'have', 'be')."
+    },
+    {
+      "id": "q7",
+      "prompt": "What is the key difference between 'used to + V1' and 'be used to + V-ing'?",
+      "options": ["Both mean the exact same thing", "Used to is future; Be used to is past", "Used to is written; Be used to is spoken", "Be/Get used to expresses current familiarity or habituation to something"],
+      "correctOptionIndex": 3,
+      "explanation": "'used to + V1' is a past discontinued habit; 'be used to + V-ing' means being accustomed to something currently."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence for a past state:",
+      "options": ["She would have long hair.", "She used to have long hair when she was younger.", "She is used to have long hair.", "She gets used to had long hair."],
+      "correctOptionIndex": 1,
+      "explanation": "'used to have' is correct for past states."
+    }
+  ]
+}

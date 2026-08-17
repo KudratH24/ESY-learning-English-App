@@ -1,0 +1,238 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Present Subjunctive with Demand/Suggest Verbs (আদেশ ও প্রস্তাবসূচক বাক্য)",
+        "explanation": "Suggest, insist, demand, recommend, request-এর পর 'that'-ক্লজে Subject থার্ড পারসন হলেও Verb-এর মূল রূপ (Base Verb - V1) বসে; s/es যুক্ত হয় না।",
+        "formula": "Subject + suggest/insist/demand + THAT + Subject + Base Verb (V1 without s/es)",
+        "examples": [
+          {
+            "textEn": "The doctor recommended that he rest for at least two weeks.",
+            "translations": {
+              "bn": "ডাক্তার পরামর্শ দিয়েছিলেন যেন সে অন্তত দুই সপ্তাহ বিশ্রাম নেয়। (he rests নয়)",
+              "hi": "डॉक्टर ने सिफारिश की कि वह कम से कम दो सप्ताह आराम करे।",
+              "es": "El médico recomendó que descansara durante al menos dos semanas.",
+              "ar": "أوصى الطبيب بأن يستريح لمدة أسبوعين على الأقل.",
+              "fr": "Le médecin a recommandé qu'il se repose pendant au moins deux semaines.",
+              "de": "Der Arzt empfahl, dass er sich mindestens zwei Wochen ausruht."
+            },
+            "audioPhrase": "The doctor recommended that he rest for at least two weeks."
+          },
+          {
+            "textEn": "She insisted that he be present at the board meeting.",
+            "translations": {
+              "bn": "সে জোড় দিয়েছিল যেন সে বোর্ড মিটিংয়ে উপস্থিত থাকে। (he is নয়, he be)",
+              "hi": "उसने जोर देकर कहा कि वह बोर्ड बैठक में उपस्थित रहे।",
+              "es": "Ella insistió en que él estuviera presente en la reunión de la junta.",
+              "ar": "أصرت على أن يكون حاضراً في اجتماع مجلس الإدارة.",
+              "fr": "Elle a insisté pour qu'il soit présent à la réunion du conseil.",
+              "de": "Sie bestand darauf, dass er bei der Vorstandsitzung anwesend ist."
+            },
+            "audioPhrase": "She insisted that he be present at the board meeting."
+          },
+          {
+            "textEn": "The committee demanded that the president resign immediately.",
+            "translations": {
+              "bn": "কমিটি দাবি করেছিল যেন প্রেসিডেন্ট অবিলম্বে পদত্যাগ করেন। (resigns নয়)",
+              "hi": "समिति ने मांग की कि अध्यक्ष तुरंत इस्तीफा दें।",
+              "es": "El comité exigió que el presidente renunciara de inmediato.",
+              "ar": "طالبت اللجنة بأن يستقيل الرئيس فوراً.",
+              "fr": "Le comité a exigé que le président démissionne immédiatement.",
+              "de": "Das Komitee forderte, dass der Präsident sofort zurücktritt."
+            },
+            "audioPhrase": "The committee demanded that the president resign immediately."
+          }
+        ]
+      },
+      {
+        "title": "2. Subjunctive with Essential/Crucial Adjectives (জরুরি বিষয়ের Subjunctive)",
+        "explanation": "It is essential, crucial, vital, important-এর মতো বিশেষণের পর 'that'-ক্লজেও সর্বদা Base Verb (V1) বসে।",
+        "formula": "It is essential/crucial/vital + THAT + Subject + Base Verb (V1)",
+        "examples": [
+          {
+            "textEn": "It is essential that every candidate submit their documents on time.",
+            "translations": {
+              "bn": "এটি অত্যন্ত প্রয়োজনীয় যেন প্রতিটি প্রার্থী যথাসময়ে তাদের কাগজপত্র জমা দেয়।",
+              "hi": "यह आवश्यक है कि प्रत्येक उम्मीदवार समय पर अपने दस्तावेज जमा करे।",
+              "es": "Es esencial que cada candidato entregue sus documentos a tiempo.",
+              "ar": "من الضروري أن يقدم كل مرشح مستنداته في الوقت المحدد.",
+              "fr": "Il est essentiel que chaque candidat soumette ses documents à temps.",
+              "de": "Es ist unerlässlich, dass jeder Kandidat seine Unterlagen pünktlich einreicht."
+            },
+            "audioPhrase": "It is essential that every candidate submit their documents on time."
+          },
+          {
+            "textEn": "It is vital that she be informed of the flight schedule changes.",
+            "translations": {
+              "bn": "এটি অত্যন্ত গুরুত্বপূর্ণ যেন তাকে ফ্লাইটের সময়সূচির পরিবর্তন জানানো হয়।",
+              "hi": "यह बहुत महत्वपूर्ण है कि उसे उड़ान के समय में बदलाव के बारे में सूचित किया जाए।",
+              "es": "Es vital que se le informe de los cambios en el horario de vuelos.",
+              "ar": "من الحيوية أن يتم إبلاغها بتغييرات جدول الرحلات الجوية.",
+              "fr": "Il est vital qu'elle soit informée des changements d'horaires de vol.",
+              "de": "Es ist wichtig, dass sie über die Flugplanänderungen informiert wird."
+            },
+            "audioPhrase": "It is vital that she be informed of the flight schedule changes."
+          },
+          {
+            "textEn": "It is crucial that the laboratory remain sterile during the experiment.",
+            "translations": {
+              "bn": "এটি অত্যন্ত গুরুত্বপূর্ণ যে পরীক্ষার সময় ল্যাবরেটরি জীবাণুমুক্ত থাকবে।",
+              "hi": "यह महत्वपूर्ण है कि प्रयोग के दौरान प्रयोगशाला जीवाणुहीन रहे।",
+              "es": "Es crucial que el laboratorio permanezca estéril durante el experimento.",
+              "ar": "من الحاسم أن يظل المختبر معقماً أثناء التجربة.",
+              "fr": "Il est crucial que le laboratoire reste stérile pendant l'expérience.",
+              "de": "Es ist von entscheidender Bedeutung, dass das Labor während des Experiments steril bleibt."
+            },
+            "audioPhrase": "It is crucial that the laboratory remain sterile during the experiment."
+          }
+        ]
+      },
+      {
+        "title": "3. Past Subjunctive & 'It is high time' (উপযুক্ত সময় পেরিয়ে যাওয়ার উক্তি)",
+        "explanation": "কোনো কাজ করার সময় পেরিয়ে যাচ্ছে বা অবিলম্বে করা দরকার তা প্রকাশ করতে 'It is high time / It is time + Subject + Simple Past (V2)' কাঠামো বসে।",
+        "formula": "It is high time + Subject + Simple Past (V2)  (It is high time we started studying)",
+        "examples": [
+          {
+            "textEn": "It is high time we took action against plastic pollution.",
+            "translations": {
+              "bn": "প্লাস্টিক দূষণের বিরুদ্ধে ব্যবস্থা নেওয়ার এটাই উপযুক্ত সময় (ইতিমধ্যেই দেরি হয়ে গেছে)।",
+              "hi": "प्लास्टिक प्रदूषण के खिलाफ कार्रवाई करने का यही सही समय है।",
+              "es": "Ya es hora de que tomemos medidas contra la contaminación por plásticos.",
+              "ar": "لقد حان الوقت للتحرك ضد التلوث البلاستيكي.",
+              "fr": "Il est grand temps que nous agissions contre la pollution plastique.",
+              "de": "Es ist höchste Zeit, dass wir gegen die Plastikverschmutzung vorgehen."
+            },
+            "audioPhrase": "It is high time we took action against plastic pollution."
+          },
+          {
+            "textEn": "It is time she left for the airport to avoid missing her flight.",
+            "translations": {
+              "bn": "ফ্লাইট মিস করা এড়াতে তার এখন এয়ারপোর্টের উদ্দেশ্যে রওনা হওয়ার উপযুক্ত সময়।",
+              "hi": "उड़ान छूटने से बचने के लिए उसके एयरपोर्ट निकलने का समय हो गया है।",
+              "es": "Es hora de que salga hacia el aeropuerto para evitar perder su vuelo.",
+              "ar": "حان الوقت لكي تغادر إلى المطار لتجنب فوات رحلتها.",
+              "fr": "Il est temps qu'elle parte pour l'aéroport afin d'éviter de manquer son vol.",
+              "de": "Es ist Zeit, dass sie zum Flughafen aufbricht, um ihren Flug nicht zu verpassen."
+            },
+            "audioPhrase": "It is time she left for the airport to avoid missing her flight."
+          },
+          {
+            "textEn": "If I were in your position, I would accept the international scholarship.",
+            "translations": {
+              "bn": "আমি যদি তোমার জায়গায় হতাম, তবে আন্তর্জাতিক স্কলারশিপটি গ্রহণ করতাম।",
+              "hi": "अगर मैं आपकी जगह होता, तो मैं अंतरराष्ट्रीय छात्रवृत्ति स्वीकार कर लेता।",
+              "es": "Si estuviera en tu lugar, aceptaría la beca internacional.",
+              "ar": "لو كنت في مكانك لقبلت المنحة الدراسية الدولية.",
+              "fr": "Si j'étais à votre place, j'accepterais la bourse internationale.",
+              "de": "Wenn ich an deiner Stelle wäre, würde ich das internationale Stipendium annehmen."
+            },
+            "audioPhrase": "If I were in your position, I would accept the international scholarship."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Recommended he rest two weeks, Insisted he be present",
+      "Essential candidate submit documents, Vital she be informed schedule",
+      "It is high time took action pollution, If I were in position accept"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What form does the verb take in a Present Subjunctive clause?",
+      "options": [
+        "Past participle V3",
+        "Gerund V-ing",
+        "Future tense will + V1",
+        "Base verb V1 without s/es endings regardless of subject"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "The present subjunctive requires the uninflected base verb (V1) for all subjects."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'The manager suggested that he ______ the presentation earlier.'",
+      "options": [
+        "finish",
+        "finishes",
+        "finished",
+        "is finish"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'suggested that he finish...' uses subjunctive base verb 'finish'."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct Subjunctive sentence with 'be':",
+      "options": [
+        "It is essential that she is present.",
+        "It is essential that she be present.",
+        "It is essential that she was present.",
+        "It is essential that she will be present."
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "'that she be present' uses the subjunctive form 'be'."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete: 'It is high time we ______ working on the new project.'",
+      "options": [
+        "start",
+        "starting",
+        "started",
+        "will start"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'It is high time + Subject + Simple Past (started)' is the correct structure."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank: 'The judge ordered that the prisoner ______ released immediately.'",
+      "options": [
+        "is",
+        "was",
+        "been",
+        "be"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "'ordered that the prisoner be released' uses passive subjunctive 'be'."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence using 'insisted':",
+      "options": [
+        "She insisted that he sign the contract.",
+        "She insisted that he signs the paper.",
+        "She insisted that he signed the contract.",
+        "She insisted that he will sign."
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "'insisted that he sign...' uses subjunctive base verb 'sign' without 's'."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does 'It is high time + Simple Past' express?",
+      "options": [
+        "An action happening right now",
+        "An action that should have been done already and is overdue",
+        "A future probability",
+        "A past habit"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "It indicates that something should be done immediately because the appropriate time has passed."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct Subjunctive sentence:",
+      "options": [
+        "It is vital that he attends the meeting.",
+        "It is vital that he attended meeting.",
+        "It is vital that he attend the meeting.",
+        "It is vital that he will attend."
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "'It is vital that he attend...' correctly omits the 3rd person '-s'."
+    }
+  ]
+}

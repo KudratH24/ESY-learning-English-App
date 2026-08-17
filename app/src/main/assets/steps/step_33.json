@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Past Certainty: Must Have & Can't Have (অতীতের নিশ্চিত অনুমান)",
+        "explanation": "অতীতে কোনো ঘটনা ঘটার ব্যাপারে নিশ্চিত ধারণা প্রকাশ করতে 'must have + V3' এবং ঘটা অসম্ভব বোঝাতে 'can't have / couldn't have + V3' ব্যবহৃত হয়।",
+        "formula": "Must have + Verb(V3)  [High certainty]  |  Can't have + Verb(V3)  [Impossible in past]",
+        "examples": [
+          {
+            "textEn": "The ground is completely wet; it must have rained heavily last night.",
+            "translations": {
+              "bn": "মাটি সম্পূর্ণ ভেজা; নিশ্চিতভাবেই গত রাতে খুব বৃষ্টি হয়েছিল।",
+              "hi": "जमीन पूरी तरह से गीली है; कल रात निश्चित रूप से भारी बारिश हुई होगी।",
+              "es": "El suelo está completamente mojado; debe haber llovido mucho anoche.",
+              "ar": "الأرض مبتلة تماماً؛ لابد أنها أمطرت بغزارة الليلة الماضية.",
+              "fr": "Le sol est complètement trempé; il a dû pleuvoir abondamment hier soir.",
+              "de": "Der Boden ist komplett nass; es muss letzte Nacht schwer geregnet haben."
+            },
+            "audioPhrase": "The ground is completely wet; it must have rained heavily last night."
+          },
+          {
+            "textEn": "He can't have stolen the money because he was with me all day.",
+            "translations": {
+              "bn": "সে টাকা চুরি করতে পারে না, কারণ সে সারাদিন আমার সাথেই ছিল।",
+              "hi": "वह पैसे नहीं चुरा सकता था क्योंकि वह पूरे दिन मेरे साथ था।",
+              "es": "Él no puede haber robado el dinero porque estuvo conmigo todo el día.",
+              "ar": "لا يمكن أن يكون قد سرق المال لأنه كان معي طوال اليوم.",
+              "fr": "Il ne peut pas avoir volé l'argent car il était avec moi toute la journée.",
+              "de": "Er kann das Geld nicht gestohlen haben, weil er den ganzen Tag bei mir war."
+            },
+            "audioPhrase": "He can't have stolen the money because he was with me all day."
+          },
+          {
+            "textEn": "She didn't answer the door; she must have fallen asleep.",
+            "translations": {
+              "bn": "সে দরজায় সাড়া দেয়নি; সে নিশ্চয়ই ঘুমিয়ে পড়েছিল।",
+              "hi": "उसने दरवाजा नहीं खोला; वह ज़रूर सो गई होगी।",
+              "es": "Ella no respondió a la puerta; debe haberse quedado dormida.",
+              "ar": "لم تجب على الباب؛ لابد أنها نامت.",
+              "fr": "Elle n'a pas répondu à la porte; elle a dû s'endormir.",
+              "de": "Sie hat nicht auf das Klopfen geantwortet; sie muss eingeschlafen sein."
+            },
+            "audioPhrase": "She didn't answer the door; she must have fallen asleep."
+          }
+        ]
+      },
+      {
+        "title": "2. Past Possibility: Might Have & Could Have (অতীতের সম্ভাবনা)",
+        "explanation": "অতীতে কোনো ঘটনা ঘটে থাকতে পারে কিন্তু নিশ্চিত নয়, এমন সম্ভাবনা বোঝাতে 'might have / may have / could have + V3' ব্যবহৃত হয়।",
+        "formula": "Might have / Could have + Verb(V3)  [Past possibility (unconfirmed)]",
+        "examples": [
+          {
+            "textEn": "She is late for the party; she might have missed the bus.",
+            "translations": {
+              "bn": "পার্টিতে তার দেরি হচ্ছে; সে হয়তো বাসটি মিস করে থাকতে পারে।",
+              "hi": "उसे पार्टी के लिए देर हो रही है; शायद उसकी बस छूट गई होगी।",
+              "es": "Ella llega tarde a la fiesta; tal vez haya perdido el autobús.",
+              "ar": "لقد تأخرت عن الحفلة؛ لربما فاتتها الحافلة.",
+              "fr": "Elle est en retard pour la fête; elle a peut-être manqué le bus.",
+              "de": "Sie kommt zu spät zur Party; sie könnte den Bus verpasst haben."
+            },
+            "audioPhrase": "She is late for the party; she might have missed the bus."
+          },
+          {
+            "textEn": "I can't find my keys; I could have left them in the office.",
+            "translations": {
+              "bn": "আমি আমার চাবিগুলো পাচ্ছি না; আমি হয়তো সেগুলো অফিসে ফেলে এসেছি।",
+              "hi": "मुझे मेरी चाबियाँ नहीं मिल रही हैं; हो सकता है कि मैंने उन्हें कार्यालय में छोड़ दिया हो।",
+              "es": "No puedo encontrar mis llaves; podría haberlas dejado en la oficina.",
+              "ar": "لا أستطيع العثور على مفاتيحي؛ لربما تركتها في المكتب.",
+              "fr": "Je ne trouve pas mes clés; je pourrais les avoir laissées au bureau.",
+              "de": "Ich kann meine Schlüssel nicht finden; ich könnte sie im Büro gelassen haben."
+            },
+            "audioPhrase": "I can't find my keys; I could have left them in the office."
+          },
+          {
+            "textEn": "They may have arrived early, so let's call them right now.",
+            "translations": {
+              "bn": "তারা হয়তো আগেই পৌঁছে থাকতে পারে, তাই চল এখনই তাদের কল করি।",
+              "hi": "वे जल्दी पहुँच चुके होंगे, इसलिए चलिए उन्हें अभी फोन करते हैं।",
+              "es": "Es posible que hayan llegado temprano, así que llamémoslos ahora mismo.",
+              "ar": "قد يكونون قد وصلوا مبكراً، لذا فلنتصل بهم الآن.",
+              "fr": "Ils sont peut-être arrivés tôt, alors appelons-les dès maintenant.",
+              "de": "Sie sind möglicherweise früh angekommen, also rufen wir sie gleich an."
+            },
+            "audioPhrase": "They may have arrived early, so let's call them right now."
+          }
+        ]
+      },
+      {
+        "title": "3. Regret & Criticism: Should Have (উচিত ছিল কিন্তু করা হয়নি)",
+        "explanation": "অতীতে কোনো কাজ করা উচিত ছিল কিন্তু করা হয়নি বা ভুল হয়েছিল বোঝাতে 'should have + V3' বা 'shouldn't have + V3' ব্যবহৃত হয়।",
+        "formula": "Should have + Verb(V3)  [Recommendation/Regret]  |  Shouldn't have + Verb(V3)  [Criticism]",
+        "examples": [
+          {
+            "textEn": "You should have studied harder for the final test.",
+            "translations": {
+              "bn": "চূড়ান্ত পরীক্ষার জন্য তোমার আরও ভালো পড়াশোনা করা উচিত ছিল।",
+              "hi": "आपको अंतिम परीक्षा के लिए अधिक मेहनत करनी चाहिए थी।",
+              "es": "Deberías haber estudiado más para la prueba final.",
+              "ar": "كان ينبغي عليك أن تدرس بجدية أكبر للاختبار النهائي.",
+              "fr": "Tu aurais dû étudier plus dur pour le test final.",
+              "de": "Du hättest fleißiger für den Abschlusstest lernen sollen."
+            },
+            "audioPhrase": "You should have studied harder for the final test."
+          },
+          {
+            "textEn": "I shouldn't have eaten that third slice of cake.",
+            "translations": {
+              "bn": "আমার কেকের ৩য় টুকরোটি খাওয়া উচিত হয়নি। (পেট খারাপ বা অনুতাপ)",
+              "hi": "मुझे केक का वह तीसरा टुकड़ा नहीं खाना चाहिए था।",
+              "es": "No debería haber comido esa tercera rebanada de pastel.",
+              "ar": "ما كان ينبغي لي أن آكل تلك القطعة الثالثة من الكعك.",
+              "fr": "Je n'aurais pas dû manger cette troisième part de gâteau.",
+              "de": "Ich hätte dieses dritte Stück Kuchen nicht essen sollen."
+            },
+            "audioPhrase": "I shouldn't have eaten that third slice of cake."
+          },
+          {
+            "textEn": "They should have called us before coming over.",
+            "translations": {
+              "bn": "আসার আগে তাদের আমাদের কল করা উচিত ছিল।",
+              "hi": "उन्हें आने से पहले हमें फोन करना चाहिए था।",
+              "es": "Deberían habernos llamado antes de venir.",
+              "ar": "كان ينبغي عليهم الاتصال بنا قبل القدوم.",
+              "fr": "Ils auraient dû nous appeler avant de venir.",
+              "de": "Sie hätten uns anrufen sollen, bevor sie vorbeikamen."
+            },
+            "audioPhrase": "They should have called us before coming over."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Must have rained heavily, Can't have stolen money",
+      "Might have missed bus, Could have left keys office",
+      "Should have studied harder, Shouldn't have eaten cake"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which modal verb phrase expresses strong logical certainty about a past event?",
+      "options": ["should have + V3", "must have + V3", "might have + V3", "can't have + V3"],
+      "correctOptionIndex": 1,
+      "explanation": "'must have + V3' expresses high logical certainty about something that happened in the past."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for an impossible past action: 'He was abroad last week, so he ______ the car here.'",
+      "options": ["must have stolen", "should have stolen", "can't have stolen", "might have stolen"],
+      "correctOptionIndex": 2,
+      "explanation": "'can't have stolen' expresses an impossibility in the past."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete: 'She didn't answer the phone; she ______ her mobile at home.'",
+      "options": ["must have forgotten", "should forget", "can forget", "might forget"],
+      "correctOptionIndex": 0,
+      "explanation": "'must have forgotten' expresses past logical deduction."
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose the expression of criticism/regret: 'We failed the presentation; we ______ better.'",
+      "options": ["must prepare", "can have prepared", "might prepare", "should have prepared"],
+      "correctOptionIndex": 3,
+      "explanation": "'should have prepared' expresses past regret for an action that was not done."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for past possibility: 'He is not here yet; he ______ the 8 o'clock bus.'",
+      "options": ["must miss", "might have missed", "should miss", "can miss"],
+      "correctOptionIndex": 1,
+      "explanation": "'might have missed' expresses unconfirmed past possibility."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct sentence expressing advice/regret about past:",
+      "options": ["You should tell me earlier.", "You must to tell me earlier.", "You should have told me earlier.", "You can have told me earlier."],
+      "correctOptionIndex": 2,
+      "explanation": "'You should have told me earlier' is the correct past modal structure."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does 'Must Have + V3' signify?",
+      "options": ["A strong logical certainty about a past event", "A future obligation", "A present refusal", "An impossible past event"],
+      "correctOptionIndex": 0,
+      "explanation": "'Must have + V3' means you are almost 100% sure something happened in the past based on evidence."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence using 'can't have':",
+      "options": ["He can't have be at home.", "He can't have being at home.", "He can't was at home.", "He can't have been at home because I saw him in town."],
+      "correctOptionIndex": 3,
+      "explanation": "'can't have been' is grammatically correct."
+    }
+  ]
+}

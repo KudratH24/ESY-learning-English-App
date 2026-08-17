@@ -1,0 +1,3521 @@
+{
+  "id": "scenario_shopping",
+  "title": "How to Speak English when Shopping",
+  "subtitle": "Master asking for sizes and colors, inquiring about sales, using fitting rooms, handling payment and receipts, returning items, and claiming tourist tax refunds.",
+  "category": "Shopping & Services",
+  "difficulty": "Beginner / Intermediate",
+  "estimatedMinutes": 30,
+  "iconName": "shopping_cart",
+  "imageResName": "img_shopping_scenario",
+  "sortOrder": 4,
+  "prerequisiteScenarioId": "scenario_hotel",
+  "content": {
+    "situationIntro": {
+      "title": "Shopping, Retail & Customer Returns",
+      "location": "Grand Central Mall & Department Store",
+      "description": "Navigating international retail stores requires knowing how to ask sales associates for specific clothing sizes and colors, inquire about current discounts, locate fitting rooms, understand store return policies, pay by card or cash, request gift receipts, and apply for tourist tax refunds.",
+      "communicationGoals": [
+        "Ask sales associates for help finding specific clothing items, sizes, or colors",
+        "Inquire about current promotions, clearance sales, and discount coupons",
+        "Locate fitting rooms and ask to try on clothes",
+        "Ask about payment options, gift cards, and request itemized purchase receipts",
+        "Handle returns, exchanges, and defective item complaints with store policy",
+        "Inquire about tourist duty-free purchasing and tax-free refund documentation",
+        "Request gift wrapping services or shopping bags"
+      ],
+      "culturalTips": [
+        "Sales associates in Western stores usually greet shoppers with 'Hi, can I help you find anything?' Polite replies include 'Just browsing, thank you!' or 'Yes, I'm looking for...'",
+        "Fitting rooms often have item limits (e.g., maximum 5 garments at a time). Show your items to the attendant before entering.",
+        "Keep your original purchase receipt safe. Most retail stores require the paper receipt for full cash refunds within 30 days.",
+        "When asking for discounts, note that prices on tags in fixed-price department stores are non-negotiable unless items are marked as damaged."
+      ]
+    },
+    "whatYouNeedToSay": [
+      {
+        "goalTitle": "1. Finding Items, Sizes & Colors",
+        "exampleSentences": [
+          {
+            "textEn": "Excuse me, do you have this jacket in a medium size and black color?",
+            "textBn": "ক্ষমা করবেন, আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজ ও কালো রঙে আছে?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজ ও কালো রঙে আছে?",
+              "hi": "माफ कीजिए, क्या आपके पास यह जैकेट मध्यम आकार और काले रंग में है?",
+              "es": "Disculpe, ¿tiene esta chaqueta en talla mediana y color negro?",
+              "ar": "معذرة، هل لديك هذه السترة بمقاس متوسط ولون أسود؟",
+              "fr": "Excusez-moi, avez-vous cette veste en taille moyenne et en couleur noire?",
+              "de": "Entschuldigung, haben Sie diese Jacke in mittlerer Größe und schwarzer Farbe?"
+            }
+          },
+          {
+            "textEn": "Where can I find the women's shoe department?",
+            "textBn": "মহিলাদের জুতোর বিভাগটি কোথায় পেতে পারি?",
+            "translations": {
+              "bn": "মহিলাদের জুতোর বিভাগটি কোথায় পেতে পারি?",
+              "hi": "महिला जूतों का विभाग कहां मिलेगा?",
+              "es": "¿Dónde puedo encontrar el departamento de calzado de mujer?",
+              "ar": "أين يمكنني العثور على قسم الأحذية النسائية؟",
+              "fr": "Où puis-je trouver le rayon chaussures pour femmes?",
+              "de": "Wo finde ich die Damen-Schuhabteilung?"
+            }
+          },
+          {
+            "textEn": "Thank you, I'm just browsing for now.",
+            "textBn": "ধন্যবাদ, আমি এখন শুধু ঘুরে দেখছি।",
+            "translations": {
+              "bn": "ধন্যবাদ, আমি এখন শুধু ঘুরে দেখছি।",
+              "hi": "धन्यवाद, मैं अभी बस देख रहा हूं।",
+              "es": "Gracias, solo estoy mirando por ahora.",
+              "ar": "شكراً لك، أنا فقط أتصفح الآن.",
+              "fr": "Merci, je regarde simplement pour l'instant.",
+              "de": "Danke, ich sehe mich vorerst nur um."
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "2. Inquiring About Prices & Discounts",
+        "exampleSentences": [
+          {
+            "textEn": "Is this denim jeans pair currently on sale?",
+            "textBn": "এই জিন্স প্যান্টের জোড়াটি কি বর্তমানে ডিসকাউন্টে আছে?",
+            "translations": {
+              "bn": "এই জিন্স প্যান্টের জোড়াটি কি বর্তমানে ডিসকাউন্টে আছে?",
+              "hi": "क्या यह डेनिम जींस जोड़ी अभी छूट पर है?",
+              "es": "¿Este par de pantalones vaqueros está actualmente en oferta?",
+              "ar": "هل بنطال الجينز هذا عليه خصم حالياً؟",
+              "fr": "Ce jean en denim est-il actuellement en promotion?",
+              "de": "Ist diese Jeans derzeit im Angebot?"
+            }
+          },
+          {
+            "textEn": "How much discount is applied to this red tag item?",
+            "textBn": "এই লাল ট্যাগের পণ্যে কত শতাংশ ডিসকাউন্ট পাওয়া যাবে?",
+            "translations": {
+              "bn": "এই লাল ট্যাগের পণ্যে কত শতাংশ ডিসকাউন্ট পাওয়া যাবে?",
+              "hi": "इस लाल टैग आइटम पर कितनी छूट लागू है?",
+              "es": "¿Cuánto descuento se aplica a este artículo de etiqueta roja?",
+              "ar": "ما مقدار الخصم المطبق على هذا العنصر ذي العلامة الحمراء؟",
+              "fr": "Quelle est la réduction appliquée sur cet article à étiquette rouge?",
+              "de": "Wie viel Rabatt gibt es auf diesen Artikel mit rotem Etikett?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "3. Using Fitting Rooms",
+        "exampleSentences": [
+          {
+            "textEn": "Where are the fitting rooms located, please?",
+            "textBn": "ফিটিং রুমগুলো কোথায় অবস্থিত, বলবেন?",
+            "translations": {
+              "bn": "ফিটিং রুমগুলো কোথায় অবস্থিত, বলবেন?",
+              "hi": "फिटिंग रूम कहाँ स्थित हैं, कृपया?",
+              "es": "¿Dónde están ubicados los probadores, por favor?",
+              "ar": "أين تقع غرف قياس الملابس، من فضلك؟",
+              "fr": "Où se trouvent les cabines d'essayage, s'il vous plaît?",
+              "de": "Wo befinden sich bitte die Umkleidekabinen?"
+            }
+          },
+          {
+            "textEn": "Could I try this dress on in a larger size?",
+            "textBn": "আমি কি এই পোশাকটি আরও বড় সাইজে পরব দেখতে পারি?",
+            "translations": {
+              "bn": "আমি কি এই পোশাকটি আরও বড় সাইজে পরব দেখতে পারি?",
+              "hi": "क्या मैं इस पोशाक को बड़े आकार में पहनकर देख सकती हूँ?",
+              "es": "¿Podría probarme este vestido en una talla más grande?",
+              "ar": "هل يمكنني تجربة هذا الفستان بمقاس أكبر؟",
+              "fr": "Puis-je essayer cette robe dans une taille plus grande?",
+              "de": "Könnte ich dieses Kleid in einer größeren Größe anprobieren?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "4. Paying at Register & Receipts",
+        "exampleSentences": [
+          {
+            "textEn": "Do you accept contactless mobile payments or Visa cards?",
+            "textBn": "আপনারা কি কন্ট্যাক্টলেস মোবাইল পেমেন্ট বা ভিসা কার্ড গ্রহণ করেন?",
+            "translations": {
+              "bn": "আপনারা কি কন্ট্যাক্টলেস মোবাইল পেমেন্ট বা ভিসা কার্ড গ্রহণ করেন?",
+              "hi": "क्या आप संपर्क रहित मोबाइल भुगतान या वीजा कार्ड स्वीकार करते हैं?",
+              "es": "¿Aceptan pagos móviles sin contacto o tarjetas Visa?",
+              "ar": "هل تقبلون الدفع عبر الهاتف المحمول التلامسي أو بطاقات فيزا؟",
+              "fr": "Acceptez-vous les paiements mobiles sans contact ou les cartes Visa?",
+              "de": "Akzeptieren Sie kontaktlose mobile Zahlungen oder Visa-Karten?"
+            }
+          },
+          {
+            "textEn": "Could I please get a gift receipt for this purchase?",
+            "textBn": "আমি কি এই কেনাকাটার জন্য একটি উপহারের রসিদ পেতে পারি?",
+            "translations": {
+              "bn": "আমি কি এই কেনাকাটার জন্য একটি উপহারের রসিদ পেতে পারি?",
+              "hi": "क्या मुझे इस खरीदारी की उपहार रसीद मिल सकती है?",
+              "es": "¿Podría obtener un recibo de regalo para esta compra, por favor?",
+              "ar": "هل يمكنني الحصول على إيصال هدية لهذه الشراء، من فضلك؟",
+              "fr": "Puis-je avoir un reçu cadeau pour cet achat, s'il vous plaît?",
+              "de": "Könnte ich bitte einen Geschenkgutschein / Geschenkbeleg für diesen Kauf bekommen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "5. Returns, Exchanges & Refunds",
+        "exampleSentences": [
+          {
+            "textEn": "I would like to return this shirt for a full refund. Here is my receipt.",
+            "textBn": "আমি সম্পূর্ণ রিফান্ডের জন্য এই শার্টটি ফেরত দিতে চাই। এই নিন আমার রসিদ।",
+            "translations": {
+              "bn": "আমি সম্পূর্ণ রিফান্ডের জন্য এই শার্টটি ফেরত দিতে চাই। এই নিন আমার রসিদ।",
+              "hi": "मैं पूर्ण रिफंड के लिए इस शर्ट को वापस करना चाहता हूं। यह मेरी रसीद है।",
+              "es": "Me gustaría devolver esta camisa para un reembolso completo. Aquí está mi recibo.",
+              "ar": "أود إعادة هذه القميص لاسترداد أموالي بالكامل. إليك الإيصال.",
+              "fr": "Je voudrais retourner cette chemise pour un remboursement complet. Voici mon reçu.",
+              "de": "Ich möchte dieses Hemd gegen eine vollständige Rückerstattung zurückgeben. Hier ist meine Quittung."
+            }
+          },
+          {
+            "textEn": "Can I exchange this sweater for a smaller size?",
+            "textBn": "আমি কি এই সোয়েটারটি একটি ছোট সাইজে পরিবর্তন করতে পারি?",
+            "translations": {
+              "bn": "আমি কি এই সোয়েটারটি একটি ছোট সাইজে পরিবর্তন করতে পারি?",
+              "hi": "क्या मैं इस स्वेटर को छोटे आकार से बदल सकता हूं?",
+              "es": "¿Puedo cambiar este suéter por una talla más pequeña?",
+              "ar": "هل يمكنني استبدال هذه السترة بمقاس أصغر؟",
+              "fr": "Puis-je échanger ce pull contre une taille plus petite?",
+              "de": "Kann ich diesen Pullover gegen eine kleinere Größe umtauschen?"
+            }
+          }
+        ]
+      },
+      {
+        "goalTitle": "6. Tourist Tax Refunds & Duty-Free",
+        "exampleSentences": [
+          {
+            "textEn": "Do you provide tax-free VAT refund forms for overseas tourists?",
+            "textBn": "আপনারা কি বিদেশী পর্যটকদের জন্য ট্যাক্স-ফ্রি ভ্যাট রিফান্ড ফর্ম সরবরাহ করেন?",
+            "translations": {
+              "bn": "আপনারা কি বিদেশী পর্যটকদের জন্য ট্যাক্স-ফ্রি ভ্যাট রিফান্ড ফর্ম সরবরাহ করেন?",
+              "hi": "क्या आप विदेशी पर्यटकों के लिए कर-मुक्त वैट रिफंड फॉर्म प्रदान करते हैं?",
+              "es": "¿Proporcionan formularios de devolución de IVA libre de impuestos para turistas extranjeros?",
+              "ar": "هل تقدمون استمارات استرداد ضريبة القيمة المضافة المعفاة من الضرائب للسياح الأجانب؟",
+              "fr": "Fournissez-vous des formulaires de remboursement de TVA détaxée pour les touristes étrangers?",
+              "de": "Bieten Sie Tax-Free-Mehrwertsteuer-Rückerstattungsformulare für ausländische Touristen an?"
+            }
+          }
+        ]
+      }
+    ],
+    "essentialVocabulary": [
+      {
+        "id": "sv1",
+        "word": "Fitting Room",
+        "ipa": "/ˈfɪt̬.ɪŋ ˌruːm/",
+        "meaning": "A private booth in a clothing store used for trying on garments.",
+        "exampleSentence": "The fitting room is located near the rear wall.",
+        "translations": {
+          "bn": "ফিটিং রুম (পোশাক ট্রায়াল রুম)",
+          "hi": "फिटिंग रूम (कपड़े पहनकर देखने का कमरा)",
+          "es": "Probador",
+          "ar": "غرفة قياس الملابس",
+          "fr": "Cabine d'essayage",
+          "de": "Umkleidekabine"
+        }
+      },
+      {
+        "id": "sv2",
+        "word": "Discount",
+        "ipa": "/ˈdɪs.kaʊnt/",
+        "meaning": "A reduction in the regular retail price of an item.",
+        "exampleSentence": "This jacket has a 30% discount today.",
+        "translations": {
+          "bn": "মূল্যছাড় (ডিসকাউন্ট)",
+          "hi": "छूट / डिस्काउंट",
+          "es": "Descuento",
+          "ar": "خصم / تخفيض",
+          "fr": "Réduction / Remise",
+          "de": "Rabatt / Preisnachlass"
+        }
+      },
+      {
+        "id": "sv3",
+        "word": "Receipt",
+        "ipa": "/rɪˈsiːt/",
+        "meaning": "A printed paper proof of payment for goods purchased.",
+        "exampleSentence": "Keep your receipt in case you want to return the item.",
+        "translations": {
+          "bn": "ক্রয় রসিদ (রিসিট)",
+          "hi": "रसीद (खरीदारी का प्रमाण)",
+          "es": "Recibo / Comprobante",
+          "ar": "إيصال الشراء",
+          "fr": "Reçu / Ticket de caisse",
+          "de": "Kassenbon / Quittung"
+        }
+      },
+      {
+        "id": "sv4",
+        "word": "Refund",
+        "ipa": "/ˈriː.fʌnd/",
+        "meaning": "A repayment of money to a customer who returns a purchase.",
+        "exampleSentence": "The cashier issued a full refund to my credit card.",
+        "translations": {
+          "bn": "টাকা ফেরত (রিফান্ড)",
+          "hi": "रिफंड (पैसे की वापसी)",
+          "es": "Reembolso",
+          "ar": "استرداد الأموال",
+          "fr": "Remboursement",
+          "de": "Rückerstattung"
+        }
+      },
+      {
+        "id": "sv5",
+        "word": "Exchange",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "meaning": "Swapping a purchased item for a different size, color, or product.",
+        "exampleSentence": "I exchanged the small shirt for a medium size.",
+        "translations": {
+          "bn": "পণ্য পরিবর্তন (এক্সচেঞ্জ)",
+          "hi": "अदला-बदली (एक्सचेंज)",
+          "es": "Cambio de producto",
+          "ar": "استبدال",
+          "fr": "Échange",
+          "de": "Umtausch"
+        }
+      },
+      {
+        "id": "sv6",
+        "word": "Cashier",
+        "ipa": "/kæˈʃɪr/",
+        "meaning": "A store employee who operates the cash register counter.",
+        "exampleSentence": "Pay the cashier at the front counter.",
+        "translations": {
+          "bn": "ক্যাশিয়ার (অর্থ গ্রাহক কর্মী)",
+          "hi": "कैशियर (नकद जमा करने वाला)",
+          "es": "Cajero/a",
+          "ar": "أمين الصندوق / الكاشير",
+          "fr": "Caissier / Caissière",
+          "de": "Kassierer / Kassiererin"
+        }
+      },
+      {
+        "id": "sv7",
+        "word": "Price Tag",
+        "ipa": "/ˈpraɪs ˌtæɡ/",
+        "meaning": "A label attached to merchandise indicating cost.",
+        "exampleSentence": "Check the price tag before taking items to the register.",
+        "translations": {
+          "bn": "মূল্য তালিকা ট্যাগ",
+          "hi": "मूल्य टैग",
+          "es": "Etiqueta de precio",
+          "ar": "بطاقة السعر",
+          "fr": "Étiquette de prix",
+          "de": "Preisschild"
+        }
+      },
+      {
+        "id": "sv8",
+        "word": "Clearance",
+        "ipa": "/ˈklɪr.əns/",
+        "meaning": "A sale of discontinued merchandise at heavily reduced prices.",
+        "exampleSentence": "I found these winter coats in the clearance section.",
+        "translations": {
+          "bn": "ক্লিয়ারেন্স বিক্রয় (বিশেষ মূল্যছাড়)",
+          "hi": "क्लियरेंस बिक्री",
+          "es": "Liquidación / Rebajas",
+          "ar": "تصفية / بيع التصفية",
+          "fr": "Liquidation / Braderie",
+          "de": "Räumungsverkauf / Schnäppchen"
+        }
+      },
+      {
+        "id": "sv9",
+        "word": "Sales Associate",
+        "ipa": "/seɪlz əˈsoʊ.si.eɪt/",
+        "meaning": "A store employee who assists customers on the shop floor.",
+        "exampleSentence": "The sales associate helped me find the right shoe size.",
+        "translations": {
+          "bn": "সেলস অ্যাসোসিয়েট (বিক্রয় সহকারী)",
+          "hi": "बिक्री सहायक",
+          "es": "Vendedor/a / Dependiente/a",
+          "ar": "مساعد المبيعات",
+          "fr": "Vendeur / Vendeuse",
+          "de": "Verkäufer / Verkäuferin"
+        }
+      },
+      {
+        "id": "sv10",
+        "word": "Out of Stock",
+        "ipa": "/aʊt əv ˈstɑːk/",
+        "meaning": "Temporarily unavailable in the store inventory.",
+        "exampleSentence": "That brown leather belt is currently out of stock.",
+        "translations": {
+          "bn": "মজুদ শেষ (আউট অফ স্টক)",
+          "hi": "स्टॉक में नहीं",
+          "es": "Agotado",
+          "ar": "نفد من المخزن",
+          "fr": "Épuisé / Rupture de stock",
+          "de": "Ausverkauft"
+        }
+      },
+      {
+        "id": "sv11",
+        "word": "Store Credit",
+        "ipa": "/stɔːr ˈkred.ɪt/",
+        "meaning": "A store voucher given for returned goods without original receipt.",
+        "exampleSentence": "They gave me store credit instead of a cash refund.",
+        "translations": {
+          "bn": "স্টোর ক্রেডিট ভাউচার",
+          "hi": "स्टोर क्रेडिट",
+          "es": "Crédito de la tienda / Vale",
+          "ar": "رصيد المتجر",
+          "fr": "Avoir / Crédit en magasin",
+          "de": "Gutschein / Warengutschein"
+        }
+      },
+      {
+        "id": "sv12",
+        "word": "Sales Tax",
+        "ipa": "/seɪlz tæks/",
+        "meaning": "A government tax added to the retail price of goods at checkout.",
+        "exampleSentence": "Sales tax is calculated at the cash register in North America.",
+        "translations": {
+          "bn": "বিক্রয় কর (সেলস ট্যাক্স)",
+          "hi": "बिक्री कर",
+          "es": "Impuesto sobre ventas / IVA",
+          "ar": "ضريبة المبيعات",
+          "fr": "Taxe sur les ventes / TVA",
+          "de": "Mehrwertsteuer / Umsatzsteuer"
+        }
+      },
+      {
+        "id": "sv13",
+        "word": "Duty-Free",
+        "ipa": "/ˈduː.t̬i ˌfriː/",
+        "meaning": "Exempt from national import taxes, usually available at international airports or designated shops.",
+        "exampleSentence": "She bought perfume at the duty-free shop.",
+        "translations": {
+          "bn": "শুল্কমুক্ত (ডিউটি-ফ্রি)",
+          "hi": "शुल्क-मुक्त",
+          "es": "Libre de impuestos / Duty-free",
+          "ar": "معفى من الرسوم الجمركية",
+          "fr": "Détaxé / Duty-free",
+          "de": "Zollfrei / Duty-Free"
+        }
+      },
+      {
+        "id": "sv14",
+        "word": "Gift Receipt",
+        "ipa": "/ˈɡɪft rɪˌsiːt/",
+        "meaning": "A purchase receipt that conceals prices so recipients can exchange gifts.",
+        "exampleSentence": "Please include a gift receipt inside the bag.",
+        "translations": {
+          "bn": "উপহার রসিদ (মূল্যহীন এক্সচেঞ্জ রসিদ)",
+          "hi": "उपहार रसीद",
+          "es": "Recibo de regalo",
+          "ar": "إيصال هدية",
+          "fr": "Ticket cadeau",
+          "de": "Geschenkbon"
+        }
+      },
+      {
+        "id": "sv15",
+        "word": "Warranty",
+        "ipa": "/ˈwɔːr.ən.t̬i/",
+        "meaning": "A formal guarantee promising to repair or replace defective goods.",
+        "exampleSentence": "This digital camera comes with a two-year warranty.",
+        "translations": {
+          "bn": "ওয়ারেন্টি (প্রস্তুতকারকের নিশ্চয়তা)",
+          "hi": "वारंटी (गारंटी)",
+          "es": "Garantía",
+          "ar": "ضمان",
+          "fr": "Garantie",
+          "de": "Garantie"
+        }
+      },
+      {
+        "id": "sv16",
+        "word": "Shopping Cart",
+        "ipa": "/ˈʃɑː.pɪŋ ˌkɑːrt/",
+        "meaning": "A wheeled basket used for holding goods in stores.",
+        "exampleSentence": "Push your shopping cart near the checkout lane.",
+        "translations": {
+          "bn": "শপিং ট্রলি / কার্ট",
+          "hi": "शॉपिंग कार्ट / ट्रॉली",
+          "es": "Carrito de compras",
+          "ar": "عربة التسوق",
+          "fr": "Caddie / Chariot de courses",
+          "de": "Einkaufswagen"
+        }
+      },
+      {
+        "id": "sv17",
+        "word": "Barcode",
+        "ipa": "/ˈbɑːr.koʊd/",
+        "meaning": "A pattern of printed parallel lines scanned by a optical laser at checkout.",
+        "exampleSentence": "The cashier scanned the barcode on the tag.",
+        "translations": {
+          "bn": "বারকোড (পণ্য কোড)",
+          "hi": "बारकोड",
+          "es": "Código de barras",
+          "ar": "الرمز شريطي / باركود",
+          "fr": "Code-barres",
+          "de": "Barcode / Strichcode"
+        }
+      },
+      {
+        "id": "sv18",
+        "word": "Shopping Mall",
+        "ipa": "/ˈʃɑː.pɪŋ ˌmɑːl/",
+        "meaning": "A large indoor building containing multiple retail stores and restaurants.",
+        "exampleSentence": "The new shopping mall has over 200 stores.",
+        "translations": {
+          "bn": "শপিং মল (বিশাল বিপণিবিতান)",
+          "hi": "शॉपिंग मॉल",
+          "es": "Centro comercial",
+          "ar": "مركز تسوق / مول",
+          "fr": "Centre commercial",
+          "de": "Einkaufszentrum / Mall"
+        }
+      },
+      {
+        "id": "sv19",
+        "word": "Special Offer",
+        "ipa": "/ˈspeʃ.əl ˈɑː.fɚ/",
+        "meaning": "A temporary promotional price reduction or deal.",
+        "exampleSentence": "Buy one get one free is a special offer today.",
+        "translations": {
+          "bn": "বিশেষ মূল্যছাড়ের অফার",
+          "hi": "विशेष ऑफर",
+          "es": "Oferta especial",
+          "ar": "عرض خاص",
+          "fr": "Offre spéciale",
+          "de": "Sonderangebot"
+        }
+      },
+      {
+        "id": "sv20",
+        "word": "Coupon",
+        "ipa": "/ˈkuː.pɑːn/",
+        "meaning": "A voucher granting a discount on specified purchases.",
+        "exampleSentence": "Hand this 20% discount coupon to the cashier.",
+        "translations": {
+          "bn": "কুপন (ডিসকাউন্ট ভাউচার)",
+          "hi": "कूपन",
+          "es": "Cupón de descuento",
+          "ar": "قسيمة خصم / كوبون",
+          "fr": "Coupon de réduction",
+          "de": "Gutschein / Rabattcoupon"
+        }
+      },
+      {
+        "id": "sv21",
+        "word": "Defective",
+        "ipa": "/dɪˈfek.tɪv/",
+        "meaning": "Faulty, broken, or not working correctly.",
+        "exampleSentence": "I returned the clock because it was defective.",
+        "translations": {
+          "bn": "ত্রুটিপূর্ণ (নষ্ট / মানহীন)",
+          "hi": "दोषपूर्ण / खराब",
+          "es": "Defectuoso",
+          "ar": "معيب / تالف",
+          "fr": "Défectueux",
+          "de": "Defekt / Fehlerhaft"
+        }
+      },
+      {
+        "id": "sv22",
+        "word": "Loyalty Card",
+        "ipa": "/ˈlɔɪ.əl.ti ˌkɑːrd/",
+        "meaning": "A plastic card issued by stores to reward frequent shoppers with points.",
+        "exampleSentence": "Scan your loyalty card to earn purchase reward points.",
+        "translations": {
+          "bn": "লয়ালটি কার্ড (গ্রাহক সুবিধা কার্ড)",
+          "hi": "वफादारी कार्ड / लॉयल्टी कार्ड",
+          "es": "Tarjeta de fidelización",
+          "ar": "بطاقة الولاء",
+          "fr": "Carte de fidélité",
+          "de": "Treuekarte / Kundenkarte"
+        }
+      },
+      {
+        "id": "sv23",
+        "word": "Return Policy",
+        "ipa": "/rɪˈtɝːn ˌpɑː.lə.si/",
+        "meaning": "Rules governing customer product returns and refunds.",
+        "exampleSentence": "The store return policy allows refunds within 30 days.",
+        "translations": {
+          "bn": "পণ্য ফেরতের নিয়মাবলী",
+          "hi": "वापसी नीति",
+          "es": "Política de devoluciones",
+          "ar": "سياسة الإرجاع",
+          "fr": "Politique de retour",
+          "de": "Rückgaberecht / Rückgabefrist"
+        }
+      },
+      {
+        "id": "sv24",
+        "word": "Customer Service",
+        "ipa": "/ˈkʌs.tə.mɚ ˌsɝː.vɪs/",
+        "meaning": "The desk providing help, complaint handling, and refunds to shoppers.",
+        "exampleSentence": "Visit the customer service counter on floor 1 for exchanges.",
+        "translations": {
+          "bn": "কাস্টমার সার্ভিস (গ্রাহক সেবা কাউন্টার)",
+          "hi": "ग्राहक सेवा",
+          "es": "Atención al cliente",
+          "ar": "خدمة العملاء",
+          "fr": "Service client",
+          "de": "Kundenservice"
+        }
+      },
+      {
+        "id": "sv25",
+        "word": "Size Chart",
+        "ipa": "/saɪz tʃɑːrt/",
+        "meaning": "A printed table showing body measurement equivalents for sizes.",
+        "exampleSentence": "Check the size chart to convert European sizes to US sizes.",
+        "translations": {
+          "bn": "সাইজ চার্ট (পরিমাপ তালিকা)",
+          "hi": "आकार चार्ट",
+          "es": "Tabla de tallas",
+          "ar": "جدول المقاسات",
+          "fr": "Guide des tailles",
+          "de": "Größentabelle"
+        }
+      }
+    ],
+    "usefulExpressions": [
+      {
+        "id": "se1",
+        "expression": "Excuse me, do you work here?",
+        "contextNote": "Polite greeting to approach a sales associate.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ক্ষমা করবেন, আপনি কি এখানে কাজ করেন?",
+          "hi": "माफ कीजिए, क्या आप यहाँ काम करते हैं?",
+          "es": "Disculpe, ¿trabaja aquí?",
+          "ar": "معذرة، هل تعمل هنا؟",
+          "fr": "Excusez-moi, travaillez-vous ici?",
+          "de": "Entschuldigung, arbeiten Sie hier?"
+        }
+      },
+      {
+        "id": "se2",
+        "expression": "Could you help me find this item in a larger size?",
+        "contextNote": "Asking assistance for size availability.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমাকে এই জিনিসটি একটি বড় সাইজে খুঁজে পেতে সাহায্য করবেন?",
+          "hi": "क्या आप मुझे यह वस्तु बड़े आकार में खोजने में मदद कर सकते हैं?",
+          "es": "¿Podría ayudarme a encontrar este artículo en una talla más grande?",
+          "ar": "هل يمكنك مساعدتي في العثور على هذا العنصر بمقاس أكبر؟",
+          "fr": "Pourriez-vous m'aider à trouver cet article dans une taille plus grande?",
+          "de": "Könnten Sie mir helfen, diesen Artikel in einer größeren Größe zu finden?"
+        }
+      },
+      {
+        "id": "se3",
+        "expression": "Where are the fitting rooms located?",
+        "contextNote": "Asking directions for trial rooms.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "ফিটিং রুমগুলো কোথায় অবস্থিত?",
+          "hi": "फिटिंग रूम कहाँ स्थित हैं?",
+          "es": "¿Dónde están los probadores?",
+          "ar": "أين تقع غرف قياس الملابس؟",
+          "fr": "Où sont les cabines d'essayage?",
+          "de": "Wo sind die Umkleidekabinen?"
+        }
+      },
+      {
+        "id": "se4",
+        "expression": "How much does this pair of shoes cost?",
+        "contextNote": "Inquiring about product price.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "এই এক জোড়া জুতোর দাম কত?",
+          "hi": "इस जूते की जोड़ी की कीमत कितनी है?",
+          "es": "¿Cuánto cuesta este par de zapatos?",
+          "ar": "كم سعر زوج الأحذية هذا؟",
+          "fr": "Combien coûte cette paire de chaussures?",
+          "de": "Wie viel kostet dieses Paar Schuhe?"
+        }
+      },
+      {
+        "id": "se5",
+        "expression": "Is this item on sale or full price?",
+        "contextNote": "Clarifying discount status.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "এই জিনিসটি কি অফারে আছে নাকি রেগুলার দামের?",
+          "hi": "क्या यह वस्तु बिक्री पर है या पूर्ण मूल्य पर?",
+          "es": "¿Este artículo está en oferta o a precio regular?",
+          "ar": "هل هذا العنصر مخفض السعر أم بسعره الكامل؟",
+          "fr": "Cet article est-il en solde ou au prix normal?",
+          "de": "Ist dieser Artikel im Angebot oder zum regulären Preis?"
+        }
+      },
+      {
+        "id": "se6",
+        "expression": "Could I try this jacket on in medium?",
+        "contextNote": "Requesting to wear clothing item in trial room.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি কি এই জ্যাকেটটি মিডিয়াম সাইজে পরে দেখতে পারি?",
+          "hi": "क्या मैं यह जैकेट मीडियम साइज में पहनकर देख सकता हूँ?",
+          "es": "¿Puedo probarme esta chaqueta en talla mediana?",
+          "ar": "هل يمكنني تجربة هذه السترة بمقاس متوسط؟",
+          "fr": "Puis-je essayer cette veste en taille moyenne?",
+          "de": "Kann ich diese Jacke in Größe M anprobieren?"
+        }
+      },
+      {
+        "id": "se7",
+        "expression": "Do you accept credit cards or Apple Pay?",
+        "contextNote": "Inquiring about digital register payment options.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আপনারা কি ক্রেডিট কার্ড বা অ্যাপল পে গ্রহণ করেন?",
+          "hi": "क्या आप क्रेडिट कार्ड या एप्पल पे स्वीकार करते हैं?",
+          "es": "¿Aceptan tarjetas de crédito o Apple Pay?",
+          "ar": "هل تقبلون البطاقات الائتمانية أو أبل باي؟",
+          "fr": "Acceptez-vous les cartes de crédit ou Apple Pay?",
+          "de": "Akzeptieren Sie Kreditkarten oder Apple Pay?"
+        }
+      },
+      {
+        "id": "se8",
+        "expression": "Could I please get a gift receipt with this?",
+        "contextNote": "Asking cashier for non-priced receipt.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "আমি কি এটার সাথে একটি উপহার রসিদ পেতে পারি?",
+          "hi": "क्या मुझे इसके साथ उपहार रसीद मिल सकती है?",
+          "es": "¿Podría obtener un recibo de regalo con esto, por favor?",
+          "ar": "هل يمكنني الحصول على إيصال هدية مع هذا، من فضلك؟",
+          "fr": "Puis-je avoir un reçu cadeau avec ceci, s'il vous plaît?",
+          "de": "Könnte ich bitte einen Geschenkgutschein dazu bekommen?"
+        }
+      },
+      {
+        "id": "se9",
+        "expression": "I'd like to return this dress for a full refund.",
+        "contextNote": "Initiating item return at customer service.",
+        "politenessLevel": "Polite Assertive",
+        "translations": {
+          "bn": "আমি সম্পূর্ণ রিফান্ডের জন্য এই পোশাকটি ফেরত দিতে চাই।",
+          "hi": "मैं पूर्ण रिफंड के लिए यह पोशाक वापस करना चाहता हूं।",
+          "es": "Me gustaría devolver este vestido para un reembolso completo.",
+          "ar": "أود إعادة هذا الفستان لاسترداد أموالي بالكامل.",
+          "fr": "Je voudrais retourner cette robe pour un remboursement complet.",
+          "de": "Ich möchte dieses Kleid gegen eine vollständige Rückerstattung zurückgeben."
+        }
+      },
+      {
+        "id": "se10",
+        "expression": "Can I exchange this sweater for a smaller size?",
+        "contextNote": "Swapping garment for different sizing.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি কি এই সোয়েটারটি একটি ছোট সাইজে পরিবর্তন করতে পারি?",
+          "hi": "क्या मैं इस स्वेटर को छोटे आकार से बदल सकता हूं?",
+          "es": "¿Puedo cambiar este suéter por una talla más pequeña?",
+          "ar": "هل يمكنني استبدال هذه السترة بمقاس أصغر؟",
+          "fr": "Puis-je échanger ce pull contre une taille plus petite?",
+          "de": "Kann ich diesen Pullover gegen eine kleinere Größe umtauschen?"
+        }
+      },
+      {
+        "id": "se11",
+        "expression": "Do you provide tax-free refund documents for tourists?",
+        "contextNote": "Asking about VAT refund forms.",
+        "politenessLevel": "Formal Polite",
+        "translations": {
+          "bn": "আপনারা কি পর্যটকদের জন্য ট্যাক্স-ফ্রি রিফান্ড কাগজপত্র সরবরাহ করেন?",
+          "hi": "क्या आप पर्यटकों के लिए कर-मुक्त रिफंड दस्तावेज प्रदान करते हैं?",
+          "es": "¿Proporcionan documentos de reembolso libre de impuestos para turistas?",
+          "ar": "هل تقدمون مستندات استرداد الضرائب للسياح؟",
+          "fr": "Fournissez-vous des documents de remboursement détaxé pour les touristes?",
+          "de": "Bieten Sie Tax-Free-Rückerstattungsdokumente für Touristen an?"
+        }
+      },
+      {
+        "id": "se12",
+        "expression": "Could you wrap this up as a gift, please?",
+        "contextNote": "Requesting complimentary gift packaging.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "দয়া করে এটি কি একটি উপহার হিসেবে র‍্যাপ করে দেবেন?",
+          "hi": "क्या आप कृपया इसे उपहार के रूप में लपेट सकते हैं?",
+          "es": "¿Podría envolver esto como regalo, por favor?",
+          "ar": "هل يمكنك تغليف هذا كهدية، من فضلك؟",
+          "fr": "Pourriez-vous emballer ceci comme un cadeau, s'il vous plaît?",
+          "de": "Könnten Sie das bitte als Geschenk einpacken?"
+        }
+      },
+      {
+        "id": "se13",
+        "expression": "Do you have this handbag in stock in other colors?",
+        "contextNote": "Inquiring about alternate color inventory.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আপনার স্টকে কি এই হ্যান্ডব্যাগটি অন্য রঙে আছে?",
+          "hi": "क्या आपके पास यह हैंडबैग अन्य रंगों में उपलब्ध है?",
+          "es": "¿Tiene este bolso en stock en otros colores?",
+          "ar": "هل لديك حقيبة اليد هذه في المخزن بألوان أخرى؟",
+          "fr": "Avez-vous ce sac à main en stock dans d'autres couleurs?",
+          "de": "Haben Sie diese Handtasche in anderen Farben auf Lager?"
+        }
+      },
+      {
+        "id": "se14",
+        "expression": "Where is the customer service exchange desk?",
+        "contextNote": "Asking directions for store help counter.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "কাস্টমার সার্ভিস এক্সচেঞ্জ ডেস্কে কোথায়?",
+          "hi": "ग्राहक सेवा विनिमय डेस्क कहाँ है?",
+          "es": "¿Dónde está el mostrador de atención al cliente para cambios?",
+          "ar": "أين يقع مكتب تبادل خدمة العملاء؟",
+          "fr": "Où se trouve le comptoir d'échange du service client?",
+          "de": "Wo ist der Kundenservice-Umtauschschalter?"
+        }
+      },
+      {
+        "id": "se15",
+        "expression": "Could I get a shopping bag for these items, please?",
+        "contextNote": "Asking cashier for carrying bag.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "আমি কি এই জিনিসগুলোর জন্য একটি শপিং ব্যাগ পেতে পারি?",
+          "hi": "क्या मुझे इन वस्तुओं के लिए एक शॉपिंग बैग मिल सकता है?",
+          "es": "¿Podría obtener una bolsa de compras para estos artículos, por favor?",
+          "ar": "هل يمكنني الحصول على حقيبة تسوق لهذه العناصر، من فضلك؟",
+          "fr": "Puis-je avoir un sac de shopping pour ces articles, s'il vous plaît?",
+          "de": "Könnte ich bitte eine Einkaufstasche für diese Artikel bekommen?"
+        }
+      },
+      {
+        "id": "se16",
+        "expression": "What is the return policy duration for clothing items?",
+        "contextNote": "Clarifying return deadline rules.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "পোশাক পণ্যের রিটার্ন পলিসির সময়সীমা কতদিন?",
+          "hi": "कपड़ों की वस्तुओं के लिए वापसी नीति की अवधि क्या है?",
+          "es": "¿Cuál es la duración de la política de devoluciones para ropa?",
+          "ar": "ما هي مدة سياسة الإرجاع لقطع الملابس؟",
+          "fr": "Quelle est la durée de la politique de retour pour les vêtements?",
+          "de": "Wie lange ist das Rückgaberecht für Bekleidungsartikel?"
+        }
+      },
+      {
+        "id": "se17",
+        "expression": "This item is damaged. Can I get a fresh piece?",
+        "contextNote": "Requesting replacement for defective merchandise.",
+        "politenessLevel": "Polite Assertive",
+        "translations": {
+          "bn": "এই জিনিসটি ত্রুটিপূর্ণ। আমি কি একটি নতুন ফ্রেশ পিস পেতে পারি?",
+          "hi": "यह वस्तु क्षतिग्रस्त है। क्या मुझे एक नया पीस मिल सकता है?",
+          "es": "Este artículo está dañado. ¿Puedo obtener una pieza nueva?",
+          "ar": "هذا العنصر تالف. هل يمكنني الحصول على قطعة جديدة؟",
+          "fr": "Cet article est endommagé. Puis-je avoir une pièce neuve?",
+          "de": "Dieser Artikel ist beschädigt. Kann ich ein neues Stück bekommen?"
+        }
+      },
+      {
+        "id": "se18",
+        "expression": "Can I combine these two promotion coupons?",
+        "contextNote": "Asking about stacking discount vouchers.",
+        "politenessLevel": "Standard",
+        "translations": {
+          "bn": "আমি কি এই দুটি প্রমোশন কুপন একসাথে ব্যবহার করতে পারি?",
+          "hi": "क्या मैं इन दो प्रचार कूपनों को जोड़ सकता हूं?",
+          "es": "¿Puedo combinar estos dos cupones de promoción?",
+          "ar": "هل يمكنني دمج هذين الكوبونين الترويجيين؟",
+          "fr": "Puis-je combiner ces deux coupons de promotion?",
+          "de": "Kann ich diese zwei Rabattcoupons kombinieren?"
+        }
+      },
+      {
+        "id": "se19",
+        "expression": "No thank you, I am just browsing for now.",
+        "contextNote": "Politely declining associate assistance while browsing.",
+        "politenessLevel": "Polite",
+        "translations": {
+          "bn": "ধন্যবাদ লাগবে না, আমি এখন শুধু ঘুরে দেখছি।",
+          "hi": "जी नहीं धन्यवाद, मैं अभी बस देख रहा हूँ।",
+          "es": "No gracias, solo estoy mirando por ahora.",
+          "ar": "لا شكراً لك، أنا فقط أتصفح الآن.",
+          "fr": "Non merci, je regarde simplement pour l'instant.",
+          "de": "Nein danke, ich sehe mich vorerst nur um."
+        }
+      },
+      {
+        "id": "se20",
+        "expression": "Could you check if another store branch has this size?",
+        "contextNote": "Requesting cross-store inventory search.",
+        "politenessLevel": "Very Polite",
+        "translations": {
+          "bn": "অন্য কোনো শাখায় এই সাইজটি আছে কিনা একটু পরীক্ষা করে দেখবেন?",
+          "hi": "क्या आप जांच सकते हैं कि क्या किसी अन्य स्टोर शाखा में यह आकार उपलब्ध है?",
+          "es": "¿Podría comprobar si otra sucursal de la tienda tiene esta talla?",
+          "ar": "هل يمكنك التحقق مما إذا كان لدى فرع متجر آخر هذا المقاس؟",
+          "fr": "Pourriez-vous vérifier si une autre succursale a cette taille?",
+          "de": "Könnten Sie bitte nachsehen, ob eine andere Filiale diese Größe hat?"
+        }
+      }
+    ],
+    "sentencePatterns": [
+      {
+        "patternFormula": "Do you have this + [Item] + in + [Size / Color]?",
+        "usageExplanation": "The essential pattern for asking sales staff about product variants.",
+        "examples": [
+          {
+            "textEn": "Do you have this jacket in a medium size?",
+            "textBn": "আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজে আছে?",
+            "translations": {
+              "bn": "আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজে আছে?",
+              "hi": "क्या आपके पास यह जैकेट मीडियम साइज में है?",
+              "es": "¿Tiene esta chaqueta en talla mediana?",
+              "ar": "هل لديك هذه السترة بمقاس متوسط؟",
+              "fr": "Avez-vous cette veste en taille moyenne?",
+              "de": "Haben Sie diese Jacke in Größe M?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could I try + [Item] + on in the fitting room?",
+        "usageExplanation": "Polite structure for requesting to test clothes in trial rooms.",
+        "examples": [
+          {
+            "textEn": "Could I try these blue jeans on in the fitting room?",
+            "textBn": "আমি কি ফিটিং রুমে এই নীল জিন্স দুটি পরে দেখতে পারি?",
+            "translations": {
+              "bn": "আমি কি ফিটিং রুমে এই নীল জিন্স দুটি পরে দেখতে পারি?",
+              "hi": "क्या मैं फिटिंग रूम में इन नीली जींस को पहनकर देख सकता हूं?",
+              "es": "¿Puedo probarme estos pantalones vaqueros azules en el probador?",
+              "ar": "هل يمكنني تجربة هذا الجينز الأزرق في غرفة القياس؟",
+              "fr": "Puis-je essayer ce jean bleu dans la cabine d'essayage?",
+              "de": "Kann ich diese blaue Jeans in der Umkleidekabine anprobieren?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "How much is this + [Item] + with discount?",
+        "usageExplanation": "Inquiring about final calculated price after sales reduction.",
+        "examples": [
+          {
+            "textEn": "How much is this leather jacket with discount?",
+            "textBn": "ডিসকাউন্ট সহ এই চামড়ার জ্যাকেটটির দাম কত?",
+            "translations": {
+              "bn": "ডিসকাউন্ট সহ এই চামড়ার জ্যাকেটটির দাম কত?",
+              "hi": "छूट के साथ इस लेदर जैकेट की कीमत कितनी है?",
+              "es": "¿Cuánto cuesta esta chaqueta de cuero con descuento?",
+              "ar": "كم سعر هذه السترة الجلدية مع الخصم؟",
+              "fr": "Combien coûte cette veste en cuir avec réduction?",
+              "de": "Wie viel kostet diese Lederjacke mit Rabatt?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "I would like to return + [Item] + for a + [Refund / Exchange]",
+        "usageExplanation": "Customer service pattern for returning unwanted or defective items.",
+        "examples": [
+          {
+            "textEn": "I would like to return this shirt for a full refund.",
+            "textBn": "আমি সম্পূর্ণ রিফান্ডের জন্য এই শার্টটি ফেরত দিতে চাই।",
+            "translations": {
+              "bn": "আমি সম্পূর্ণ রিফান্ডের জন্য এই শার্টটি ফেরত দিতে চাই।",
+              "hi": "मैं पूर्ण रिफंड के लिए इस शर्ट को वापस करना चाहता हूं।",
+              "es": "Me gustaría devolver esta camisa para un reembolso completo.",
+              "ar": "أود إعادة هذه القميص لاسترداد أموالي بالكامل.",
+              "fr": "Je voudrais retourner cette chemise pour un remboursement complet.",
+              "de": "Ich möchte dieses Hemd gegen eine vollständige Rückerstattung zurückgeben."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Do you accept + [Payment Method] + at the register?",
+        "usageExplanation": "Asking cashiers about supported payment modes.",
+        "examples": [
+          {
+            "textEn": "Do you accept contactless cards at the register?",
+            "textBn": "আপনারা কি কাউন্টারে কন্ট্যাক্টলেস কার্ড গ্রহণ করেন?",
+            "translations": {
+              "bn": "আপনারা কি কাউন্টারে কন্ট্যাক্টলেস কার্ড গ্রহণ করেন?",
+              "hi": "क्या आप रजिस्टर पर संपर्क रहित कार्ड स्वीकार करते हैं?",
+              "es": "¿Aceptan tarjetas sin contacto en la caja?",
+              "ar": "هل تقبلون البطاقات اللاتلامسية عند الصندوق؟",
+              "fr": "Acceptez-vous les cartes sans contact à la caisse?",
+              "de": "Akzeptieren Sie kontaktlose Karten an der Kasse?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could I get a + [Gift Receipt / Shopping Bag] + please?",
+        "usageExplanation": "Requesting additional purchase add-ons at checkout.",
+        "examples": [
+          {
+            "textEn": "Could I get a gift receipt please?",
+            "textBn": "আমি কি একটি উপহারের রসিদ পেতে পারি?",
+            "translations": {
+              "bn": "আমি কি একটি উপহারের রসিদ পেতে পারি?",
+              "hi": "क्या मुझे उपहार की रसीद मिल सकती है?",
+              "es": "¿Podría obtener un recibo de regalo, por favor?",
+              "ar": "هل يمكنني الحصول على إيصال هدية من فضلك؟",
+              "fr": "Puis-je avoir un reçu cadeau s'il vous plaît?",
+              "de": "Könnte ich bitte einen Geschenkgutschein / Beleg bekommen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Where is the + [Department / Section] + located?",
+        "usageExplanation": "Navigating department stores and finding product aisles.",
+        "examples": [
+          {
+            "textEn": "Where is the footwear department located?",
+            "textBn": "জুতো ও জুতো বিভাগটি কোথায় অবস্থিত?",
+            "translations": {
+              "bn": "জুতো ও জুতো বিভাগটি কোথায় অবস্থিত?",
+              "hi": "जूता विभाग कहाँ स्थित है?",
+              "es": "¿Dónde está ubicado el departamento de calzado?",
+              "ar": "أين يقع قسم الأحذية؟",
+              "fr": "Où se trouve le rayon chaussures?",
+              "de": "Wo befindet sich die Schuhabteilung?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Is this item on + [Sale / Clearance]?",
+        "usageExplanation": "Asking if an item carries promo discount pricing.",
+        "examples": [
+          {
+            "textEn": "Is this winter coat on clearance?",
+            "textBn": "এই শীতের কোটটি কি ক্লিয়ারেন্স অফারে আছে?",
+            "translations": {
+              "bn": "এই শীতের কোটটি কি ক্লিয়ারেন্স অফারে আছে?",
+              "hi": "क्या यह शीतकालीन कोट क्लीयरेंस पर है?",
+              "es": "¿Este abrigo de invierno está en liquidación?",
+              "ar": "هل معطف الشتاء هذا في التصفية؟",
+              "fr": "Ce manteau d'hiver est-il en liquidation?",
+              "de": "Ist dieser Wintermantel im Räumungsverkauf?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you check if + [Size / Color] + is in stock?",
+        "usageExplanation": "Asking staff to check stockroom inventory.",
+        "examples": [
+          {
+            "textEn": "Could you check if size 10 is in stock?",
+            "textBn": "১০ সাইজটি স্টকে আছে কিনা একটু পরীক্ষা করে দেখবেন?",
+            "translations": {
+              "bn": "১০ সাইজটি স্টকে আছে কিনা একটু পরীক্ষা করে দেখবেন?",
+              "hi": "क्या आप जांच सकते हैं कि आकार 10 स्टॉक में है या नहीं?",
+              "es": "¿Podría comprobar si la talla 10 está en stock?",
+              "ar": "هل يمكنك التحقق مما إذا كان المقاس 10 متوفراً في المخزن؟",
+              "fr": "Pourriez-vous vérifier si la taille 10 est en stock?",
+              "de": "Könnten Sie prüfen, ob Größe 10 auf Lager ist?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Can I exchange this for a + [Different Size / Color]?",
+        "usageExplanation": "Exchanging a purchased garment for another size.",
+        "examples": [
+          {
+            "textEn": "Can I exchange this for a smaller size?",
+            "textBn": "আমি কি এটি একটি ছোট সাইজে পরিবর্তন করতে পারি?",
+            "translations": {
+              "bn": "আমি কি এটি একটি ছোট সাইজে পরিবর্তন করতে পারি?",
+              "hi": "क्या मैं इसे छोटे आकार से बदल सकता हूं?",
+              "es": "¿Puedo cambiar esto por una talla más pequeña?",
+              "ar": "هل يمكنني استبدال هذا بمقاس أصغر؟",
+              "fr": "Puis-je échanger ceci contre une taille plus petite?",
+              "de": "Kann ich das gegen eine kleinere Größe umtauschen?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Do you offer tax-free + [Refund / Documents] + for tourists?",
+        "usageExplanation": "Asking about VAT refund forms for overseas visitors.",
+        "examples": [
+          {
+            "textEn": "Do you offer tax-free documents for international tourists?",
+            "textBn": "আপনারা কি আন্তর্জাতিক পর্যটকদের জন্য ট্যাক্স-ফ্রি ডকুমেন্ট সরবরাহ করেন?",
+            "translations": {
+              "bn": "আপনারা কি আন্তর্জাতিক পর্যটকদের জন্য ট্যাক্স-ফ্রি ডকুমেন্ট সরবরাহ করেন?",
+              "hi": "क्या आप अंतरराष्ट्रीय पर्यटकों के लिए कर-मुक्त दस्तावेज प्रदान करते हैं?",
+              "es": "¿Ofrecen documentos libres de impuestos para turistas internacionales?",
+              "ar": "هل تقدمون مستندات معفاة من الضرائب للسياح الدوليين؟",
+              "fr": "Proposez-vous des documents détaxés pour les touristes internationaux?",
+              "de": "Bieten Sie Tax-Free-Dokumente für internationale Touristen an?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "Could you wrap this up as a + [Gift / Package]?",
+        "usageExplanation": "Requesting complimentary gift packaging at checkout.",
+        "examples": [
+          {
+            "textEn": "Could you wrap this up as a gift?",
+            "textBn": "এটি কি একটি উপহার হিসেবে প্যাকেট করে দেবেন?",
+            "translations": {
+              "bn": "এটি কি একটি উপহার হিসেবে প্যাকেট করে দেবেন?",
+              "hi": "क्या आप इसे उपहार के रूप में लपेट सकते हैं?",
+              "es": "¿Podría envolver esto como regalo?",
+              "ar": "هل يمكنك تغليف هذا كهدية؟",
+              "fr": "Pourriez-vous emballer ceci comme un cadeau?",
+              "de": "Könnten Sie das als Geschenk einpacken?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "What is your return policy for + [Category]?",
+        "usageExplanation": "Inquiring about store terms for returns and store credits.",
+        "examples": [
+          {
+            "textEn": "What is your return policy for electronics?",
+            "textBn": "ইলেকট্রনিক্স পণ্যের জন্য আপনাদের রিটার্ন পলিসি কী?",
+            "translations": {
+              "bn": "ইলেকট্রনিক্স পণ্যের জন্য আপনাদের রিটার্ন পলিসি কী?",
+              "hi": "इलेक्ट्रॉनिक्स के लिए आपकी वापसी नीति क्या है?",
+              "es": "¿Cuál es su política de devoluciones para productos electrónicos?",
+              "ar": "ما هي سياسة الإرجاع الخاصة بكم للإلكترونيات؟",
+              "fr": "Quelle est votre politique de retour pour les produits électroniques?",
+              "de": "Wie ist Ihr Rückgaberecht für Elektronikartikel?"
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "This item is + [Defective / Damaged], I would like a replacement.",
+        "usageExplanation": "Reporting faulty merchandise at customer service counter.",
+        "examples": [
+          {
+            "textEn": "This watch is defective, I would like a replacement.",
+            "textBn": "এই ঘড়িটি ত্রুটিপূর্ণ, আমি একটি নতুন বদলি পিস চাই।",
+            "translations": {
+              "bn": "এই ঘড়িটি ত্রুটিপূর্ণ, আমি একটি নতুন বদলি পিস চাই।",
+              "hi": "यह घड़ी खराब है, मुझे एक नया पीस चाहिए।",
+              "es": "Este reloj está defectuoso, me gustaría un reemplazo.",
+              "ar": "هذه الساعة معيبة، أود الحصول على بديل.",
+              "fr": "Cette montre est défectueuse, je voudrais un remplacement.",
+              "de": "Diese Uhr ist defekt, ich hätte gerne einen Ersatz."
+            }
+          }
+        ]
+      },
+      {
+        "patternFormula": "No thank you, I am just + [Browsing / Looking]",
+        "usageExplanation": "Polite phrase declining associate assistance.",
+        "examples": [
+          {
+            "textEn": "No thank you, I am just browsing for now.",
+            "textBn": "ধন্যবাদ লাগবে না, আমি এখন শুধু ঘুরে দেখছি।",
+            "translations": {
+              "bn": "ধন্যবাদ লাগবে না, আমি এখন শুধু ঘুরে দেখছি।",
+              "hi": "जी नहीं धन्यवाद, मैं अभी बस देख रहा हूँ।",
+              "es": "No gracias, solo estoy mirando por ahora.",
+              "ar": "لا شكراً لك، أنا فقط أتصفح الآن.",
+              "fr": "Non merci, je regarde simplement pour l'instant.",
+              "de": "Nein danke, ich sehe mich vorerst nur um."
+            }
+          }
+        ]
+      }
+    ],
+    "sentenceBuildingExercises": [
+      {
+        "id": "ssb1",
+        "prompt": "Construct a polite request asking if a jacket comes in medium size.",
+        "scrambledChunks": [
+          "Do you have",
+          "this jacket in",
+          "a medium size,",
+          "please?"
+        ],
+        "correctSentence": "Do you have this jacket in a medium size, please?",
+        "nativeHint": {
+          "bn": "আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজে আছে?",
+          "hi": "क्या आपके पास यह जैकेट मीडियम साइज में है?",
+          "es": "¿Tiene esta chaqueta en talla mediana, por favor?",
+          "ar": "هل لديك هذه السترة بمقاس متوسط، من فضلك؟",
+          "fr": "Avez-vous cette veste en taille moyenne, s'il vous plaît?",
+          "de": "Haben Sie diese Jacke in Größe M, bitte?"
+        }
+      },
+      {
+        "id": "ssb2",
+        "prompt": "Ask sales associate where fitting rooms are located.",
+        "scrambledChunks": [
+          "Where are the",
+          "fitting rooms located",
+          "in this store,",
+          "please?"
+        ],
+        "correctSentence": "Where are the fitting rooms located in this store, please?",
+        "nativeHint": {
+          "bn": "এই দোকানে ফিটিং রুমগুলো কোথায় অবস্থিত?",
+          "hi": "इस स्टोर में फिटिंग रूम कहाँ हैं?",
+          "es": "¿Dónde están ubicados los probadores en esta tienda?",
+          "ar": "أين تقع غرف قياس الملابس في هذا المتجر؟",
+          "fr": "Où se trouvent les cabines d'essayage dans ce magasin?",
+          "de": "Wo befinden sich bitte die Umkleidekabinen in diesem Geschäft?"
+        }
+      },
+      {
+        "id": "ssb3",
+        "prompt": "Ask if an item is currently on clearance sale.",
+        "scrambledChunks": [
+          "Is this winter coat",
+          "currently on clearance",
+          "or full price",
+          "today?"
+        ],
+        "correctSentence": "Is this winter coat currently on clearance or full price today?",
+        "nativeHint": {
+          "bn": "এই শীতের কোটটি কি ক্লিয়ারেন্স অফারে আছে নাকি রেগুলার দামের?",
+          "hi": "क्या यह शीतकालीन कोट आज क्लीयरेंस पर है या पूर्ण मूल्य पर?",
+          "es": "¿Este abrigo de invierno está actualmente en liquidación o a precio regular hoy?",
+          "ar": "هل معطف الشتاء هذا في التصفية حالياً أم بسعره الكامل اليوم؟",
+          "fr": "Ce manteau d'hiver est-il actuellement en liquidation ou au prix normal aujourd'hui?",
+          "de": "Ist dieser Wintermantel heute im Räumungsverkauf oder zum regulären Preis?"
+        }
+      },
+      {
+        "id": "ssb4",
+        "prompt": "Request a gift receipt from cashier.",
+        "scrambledChunks": [
+          "Could I please",
+          "get a gift receipt",
+          "for this purchase,",
+          "cashier?"
+        ],
+        "correctSentence": "Could I please get a gift receipt for this purchase, cashier?",
+        "nativeHint": {
+          "bn": "আমি কি এই কেনাকাটার জন্য একটি উপহারের রসিদ পেতে পারি?",
+          "hi": "क्या मुझे इस खरीदारी के लिए एक उपहार रसीद मिल सकती है?",
+          "es": "¿Podría obtener un recibo de regalo para esta compra, por favor?",
+          "ar": "هل يمكنني الحصول على إيصال هدية لهذه الشراء، من فضلك؟",
+          "fr": "Puis-je avoir un reçu cadeau pour cet achat, s'il vous plaît?",
+          "de": "Könnte ich bitte einen Geschenkbeleg für diesen Kauf bekommen?"
+        }
+      },
+      {
+        "id": "ssb5",
+        "prompt": "Request returning a garment for full refund with receipt.",
+        "scrambledChunks": [
+          "I would like to return",
+          "this sweater for a",
+          "full refund with my",
+          "receipt."
+        ],
+        "correctSentence": "I would like to return this sweater for a full refund with my receipt.",
+        "nativeHint": {
+          "bn": "আমি রসিদসহ সম্পূর্ণ রিফান্ডের জন্য সোয়েটারটি ফেরত দিতে চাই।",
+          "hi": "मैं अपनी रसीद के साथ पूर्ण रिफंड के लिए यह स्वेटर वापस करना चाहता हूं।",
+          "es": "Me gustaría devolver este suéter para un reembolso completo con mi recibo.",
+          "ar": "أود إعادة هذه السترة لاسترداد أموالي بالكامل مع الإيصال.",
+          "fr": "Je voudrais retourner ce pull pour un remboursement complet avec mon reçu.",
+          "de": "Ich möchte diesen Pullover gegen eine vollständige Rückerstattung mit meiner Quittung zurückgeben."
+        }
+      },
+      {
+        "id": "ssb6",
+        "prompt": "Inquire about tourist VAT refund forms.",
+        "scrambledChunks": [
+          "Do you provide",
+          "tax-free VAT refund",
+          "forms for foreign",
+          "tourists?"
+        ],
+        "correctSentence": "Do you provide tax-free VAT refund forms for foreign tourists?",
+        "nativeHint": {
+          "bn": "আপনারা কি বিদেশী পর্যটকদের জন্য ট্যাক্স-ফ্রি ফর্ম দেন?",
+          "hi": "क्या आप विदेशी पर्यटकों के लिए कर-मुक्त वैट रिफंड फॉर्म प्रदान करते हैं?",
+          "es": "¿Proporcionan formularios de devolución de IVA libre de impuestos para turistas extranjeros?",
+          "ar": "هل تقدمون استمارات استرداد ضريبة القيمة المضافة المعفاة للسياح الأجانب؟",
+          "fr": "Fournissez-vous des formulaires de remboursement de TVA détaxée pour les touristes étrangers?",
+          "de": "Bieten Sie Tax-Free-Mehrwertsteuer-Rückerstattungsformulare für ausländische Touristen an?"
+        }
+      },
+      {
+        "id": "ssb7",
+        "prompt": "Decline sales help politely while looking around.",
+        "scrambledChunks": [
+          "No thank you,",
+          "I am just browsing",
+          "the store shelves",
+          "for now."
+        ],
+        "correctSentence": "No thank you, I am just browsing the store shelves for now.",
+        "nativeHint": {
+          "bn": "ধন্যবাদ লাগবে না, আমি এখন শুধু ঘুরে দেখছি।",
+          "hi": "जी नहीं धन्यवाद, मैं अभी बस स्टोर देख रहा हूँ।",
+          "es": "No gracias, solo estoy mirando los estantes por ahora.",
+          "ar": "لا شكراً لك، أنا فقط أتصفح رفوف المتجر الآن.",
+          "fr": "Non merci, je regarde simplement les étagères du magasin pour l'instant.",
+          "de": "Nein danke, ich sehe mich vorerst nur in den Regalen um."
+        }
+      },
+      {
+        "id": "ssb8",
+        "prompt": "Ask if contactless payment cards are accepted.",
+        "scrambledChunks": [
+          "Do you accept",
+          "contactless mobile payments",
+          "or credit cards",
+          "here?"
+        ],
+        "correctSentence": "Do you accept contactless mobile payments or credit cards here?",
+        "nativeHint": {
+          "bn": "আপনারা কি কন্ট্যাক্টলেস মোবাইল পেমেন্ট বা কার্ড গ্রহণ করেন?",
+          "hi": "क्या आप यहाँ संपर्क रहित मोबाइल भुगतान या क्रेडिट कार्ड स्वीकार करते हैं?",
+          "es": "¿Aceptan pagos móviles sin contacto o tarjetas de crédito aquí?",
+          "ar": "هل تقبلون الدفع عبر المحمول اللاتلامسي أو البطاقات الائتمانية هنا؟",
+          "fr": "Acceptez-vous les paiements mobiles sans contact ou les cartes de crédit ici?",
+          "de": "Akzeptieren Sie hier kontaktlose mobile Zahlungen oder Kreditkarten?"
+        }
+      },
+      {
+        "id": "ssb9",
+        "prompt": "Ask to try on clothes in a larger size.",
+        "scrambledChunks": [
+          "Could I try",
+          "this dress on in",
+          "a larger size,",
+          "please?"
+        ],
+        "correctSentence": "Could I try this dress on in a larger size, please?",
+        "nativeHint": {
+          "bn": "আমি কি এই ড্রেসটি একটি বড় সাইজে ট্রায়াল দিয়ে দেখতে পারি?",
+          "hi": "क्या मैं इस पोशाक को बड़े आकार में पहनकर देख सकता हूँ?",
+          "es": "¿Podría probarme este vestido en una talla más grande, por favor?",
+          "ar": "هل يمكنني تجربة هذا الفستان بمقاس أكبر، من فضلك؟",
+          "fr": "Puis-je essayer cette robe dans une taille plus grande, s'il vous plaît?",
+          "de": "Könnte ich dieses Kleid bitte in einer größeren Größe anprobieren?"
+        }
+      },
+      {
+        "id": "ssb10",
+        "prompt": "Inquire if another store location has item in stock.",
+        "scrambledChunks": [
+          "Could you check",
+          "if another store branch",
+          "has this item in",
+          "stock?"
+        ],
+        "correctSentence": "Could you check if another store branch has this item in stock?",
+        "nativeHint": {
+          "bn": "অন্য কোনো শাখায় এই জিনিসটি স্টকে আছে কিনা দেখতে পারবেন?",
+          "hi": "क्या आप जांच सकते हैं कि किसी अन्य स्टोर शाखा में यह वस्तु उपलब्ध है?",
+          "es": "¿Podría comprobar si otra sucursal de la tienda tiene este artículo en stock?",
+          "ar": "هل يمكنك التحقق مما إذا كان لدى فرع متجر آخر هذا العنصر في المخزن؟",
+          "fr": "Pourriez-vous vérifier si une autre succursale a cet article en stock?",
+          "de": "Könnten Sie nachsehen, ob eine andere Filiale diesen Artikel auf Lager hat?"
+        }
+      },
+      {
+        "id": "ssb11",
+        "prompt": "Request gift wrap packaging.",
+        "scrambledChunks": [
+          "Could you please",
+          "wrap this up as a",
+          "birthday gift for",
+          "me?"
+        ],
+        "correctSentence": "Could you please wrap this up as a birthday gift for me?",
+        "nativeHint": {
+          "bn": "এটি কি জন্মদিনের উপহার হিসেবে র‍্যাপ করে দিতে পারবেন?",
+          "hi": "क्या आप कृपया इसे मेरे लिए जन्मदिन के उपहार के रूप में लपेट सकते हैं?",
+          "es": "¿Podría envolver esto como regalo de cumpleaños para mí, por favor?",
+          "ar": "هل يمكنك تغليف هذا كهدية عيد ميلاد لي، من فضلك؟",
+          "fr": "Pourriez-vous emballer ceci comme un cadeau d'anniversaire pour moi, s'il vous plaît?",
+          "de": "Könnten Sie das bitte als Geburtstagsgeschenk für mich einpacken?"
+        }
+      },
+      {
+        "id": "ssb12",
+        "prompt": "Ask for location of shoe department.",
+        "scrambledChunks": [
+          "Where can I find",
+          "the footwear department",
+          "on this floor,",
+          "please?"
+        ],
+        "correctSentence": "Where can I find the footwear department on this floor, please?",
+        "nativeHint": {
+          "bn": "এই তলায় জুতোর বিভাগটি কোথায় পাব?",
+          "hi": "इस मंजिल पर जूते का विभाग कहाँ मिलेगा?",
+          "es": "¿Dónde puedo encontrar el departamento de calzado en este piso, por favor?",
+          "ar": "أين يمكنني العثور على قسم الأحذية في هذا الطابق، من فضلك؟",
+          "fr": "Où puis-je trouver le rayon chaussures à cet étage, s'il vous plaît?",
+          "de": "Wo finde ich bitte die Schuhabteilung auf dieser Etage?"
+        }
+      },
+      {
+        "id": "ssb13",
+        "prompt": "Report defective merchandise for replacement.",
+        "scrambledChunks": [
+          "This watch is defective,",
+          "could I exchange it for",
+          "a working replacement",
+          "piece?"
+        ],
+        "correctSentence": "This watch is defective, could I exchange it for a working replacement piece?",
+        "nativeHint": {
+          "bn": "ঘড়িটি ত্রুটিপূর্ণ, বদলে একটি ভালো ঘড়ি নেওয়া যাবে?",
+          "hi": "यह घड़ी खराब है, क्या मैं इसे चालू घड़ी से बदल सकता हूं?",
+          "es": "Este reloj está defectuoso, ¿podría cambiarlo por una pieza de repuesto que funcione?",
+          "ar": "هذه الساعة معيبة، هل يمكنني استبدالها بقطعة بديلة تعمل؟",
+          "fr": "Cette montre est défectueuse, puis-je l'échanger contre une pièce de rechange qui fonctionne?",
+          "de": "Diese Uhr ist defekt, kann ich sie gegen ein funktionierendes Ersatzstück umtauschen?"
+        }
+      },
+      {
+        "id": "ssb14",
+        "prompt": "Ask cashier for a shopping carry bag.",
+        "scrambledChunks": [
+          "Could I please get",
+          "a shopping bag to carry",
+          "these clothing items",
+          "home?"
+        ],
+        "correctSentence": "Could I please get a shopping bag to carry these clothing items home?",
+        "nativeHint": {
+          "bn": "পোশাকগুলো বাসায় নেওয়ার জন্য শপিং ব্যাগ দেওয়া যাবে?",
+          "hi": "क्या मुझे इन कपड़ों को घर ले जाने के लिए एक शॉपिंग बैग मिल सकता है?",
+          "es": "¿Podría obtener una bolsa de compras para llevar estos artículos de ropa a casa, por favor?",
+          "ar": "هل يمكنني الحصول على حقيبة تسوق لحمل هذه الملابس إلى المنزل؟",
+          "fr": "Puis-je avoir un sac de shopping pour emporter ces vêtements à la maison, s'il vous plaît?",
+          "de": "Könnte ich bitte eine Einkaufstasche bekommen, um diese Kleidungsstücke nach Hause zu tragen?"
+        }
+      },
+      {
+        "id": "ssb15",
+        "prompt": "Ask duration of return policy for items.",
+        "scrambledChunks": [
+          "What is your return",
+          "policy duration for items",
+          "purchased on sale",
+          "today?"
+        ],
+        "correctSentence": "What is your return policy duration for items purchased on sale today?",
+        "nativeHint": {
+          "bn": "অফারে কেনা পণ্যের রিটার্ন পলিসির মেয়াদ কতদিন?",
+          "hi": "आज बिक्री पर खरीदी गई वस्तुओं के लिए आपकी वापसी नीति की अवधि क्या है?",
+          "es": "¿Cuál es la duración de su política de devoluciones para artículos comprados en oferta hoy?",
+          "ar": "ما هي مدة سياسة الإرجاع الخاصة بكم للعناصر المشتراة في التخفيضات اليوم؟",
+          "fr": "Quelle est la durée de votre politique de retour pour les articles achetés en solde aujourd'hui?",
+          "de": "Wie lange ist Ihr Rückgaberecht für heute im Angebot gekaufte Artikel?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["warranty", "money", "days"],
+        "patternReference": "What is your + [Policy] + for + [Item]?"
+      },
+      {
+        "id": "ssb16",
+        "prompt": "Ask if student discounts apply on regular items.",
+        "scrambledChunks": [
+          "Do you offer student",
+          "discounts on regular priced",
+          "clothing items?"
+        ],
+        "correctSentence": "Do you offer student discounts on regular priced clothing items?",
+        "nativeHint": {
+          "bn": "রেগুলার দামের পোশাকে কি শিক্ষার্থীদের কোনো ছাড় আছে?",
+          "hi": "क्या आप नियमित मूल्य वाले कपड़ों पर छात्र छूट प्रदान करते हैं?",
+          "es": "¿Ofrecen descuentos para estudiantes en prendas de vestir a precio regular?",
+          "ar": "هل تقدمون خصومات للطلاب على الملابس ذات الأسعار العادية؟",
+          "fr": "Offrez-vous des réductions pour étudiants sur les vêtements à prix normal ?",
+          "de": "Bieten Sie Studentenrabatte auf regulär bepreiste Kleidungsstücke an?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["sale", "coupon", "card"],
+        "patternReference": "Do you offer + [Discount] + on + [Items]?"
+      },
+      {
+        "id": "ssb17",
+        "prompt": "Ask to hold an item until tomorrow evening.",
+        "scrambledChunks": [
+          "Can I put this",
+          "leather jacket on hold",
+          "until tomorrow evening?"
+        ],
+        "correctSentence": "Can I put this leather jacket on hold until tomorrow evening?",
+        "nativeHint": {
+          "bn": "কাল সন্ধ্যা পর্যন্ত কি এই চামড়ার জ্যাকেটটি আমার জন্য হোল্ডে রাখা যাবে?",
+          "hi": "क्या मैं इस चमड़े की जैकेट को कल शाम तक होल्ड पर रख सकता हूँ?",
+          "es": "¿Puedo reservar esta chaqueta de cuero hasta mañana por la noche?",
+          "ar": "هل يمكنني حجز هذه السترة الجلدية حتى مساء الغد؟",
+          "fr": "Puis-je réserver cette veste en cuir jusqu'à demain soir ?",
+          "de": "Kann ich diese Lederjacke bis morgen Abend zurücklegen lassen?"
+        },
+        "difficulty": "Hard",
+        "contextualDistractors": ["buy", "keep", "store"],
+        "patternReference": "Can I put this + [Item] + on hold until + [Time]?"
+      },
+      {
+        "id": "ssb18",
+        "prompt": "Ask to price-check an item with a missing tag.",
+        "scrambledChunks": [
+          "Could you check the price",
+          "of this item because the",
+          "barcode tag is missing?"
+        ],
+        "correctSentence": "Could you check the price of this item because the barcode tag is missing?",
+        "nativeHint": {
+          "bn": "বারকোড ট্যাগটি নেই, পণ্যটির দাম কত একটু দেখে দেবেন কি?",
+          "hi": "क्या आप इस वस्तु की कीमत जांच सकते हैं क्योंकि बारकोड टैग गायब है?",
+          "es": "¿Podría verificar el precio de este artículo porque le falta la etiqueta de código de barras?",
+          "ar": "هل يمكنك التحقق من سعر هذا الصنف لعدم وجود ملصق الرمز الشريطي؟",
+          "fr": "Pourriez-vous vérifier le prix de cet article car l'étiquette code-barres est manquante ?",
+          "de": "Könnten Sie bitte den Preis dieses Artikels prüfen, da das Barcode-Etikett fehlt?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["scan", "cost", "label"],
+        "patternReference": "Could you check + [Property] + because + [Reason]?"
+      },
+      {
+        "id": "ssb19",
+        "prompt": "State that you want to split payment between cash and card.",
+        "scrambledChunks": [
+          "We would like to pay",
+          "partially in cash and put",
+          "the rest on card."
+        ],
+        "correctSentence": "We would like to pay partially in cash and put the rest on card.",
+        "nativeHint": {
+          "bn": "আমরা কিছুটা ক্যাশে এবং বাকিটা কার্ডে পরিশোধ করতে চাই।",
+          "hi": "हम कुछ नकद में भुगतान करना चाहते हैं और बाकी कार्ड पर।",
+          "es": "Nos gustaría pagar parte en efectivo y el resto con tarjeta.",
+          "ar": "نود أن ندفع جزئياً نقداً ونضع الباقي على البطاقة.",
+          "fr": "Nous aimerions payer une partie en espèces et le reste par carte.",
+          "de": "Wir möchten teilweise bar bezahlen und den Rest mit Karte begleichen."
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["money", "split", "bill"],
+        "patternReference": "We would like to + [Action] + and + [Action]"
+      },
+      {
+        "id": "ssb20",
+        "prompt": "Politely ask if a discount voucher is still valid.",
+        "scrambledChunks": [
+          "Could you please check",
+          "if this promotional coupon",
+          "is valid today?"
+        ],
+        "correctSentence": "Could you please check if this promotional coupon is valid today?",
+        "nativeHint": {
+          "bn": "এই প্রোমোশনাল কুপনটি আজ কার্যকর কিনা একটু দেখে দেবেন কি?",
+          "hi": "क्या आप कृपया देख सकते हैं कि यह प्रोमोशनल कूपन आज मान्य है या नहीं?",
+          "es": "¿Podría verificar si este cupón promocional es válido hoy?",
+          "ar": "هل يمكنك التحقق مما إذا كانت هذه القسيمة الترويجية صالحة اليوم؟",
+          "fr": "Pourriez-vous vérifier si ce coupon promotionnel est valide aujourd'hui ?",
+          "de": "Könnten Sie bitte prüfen, ob dieser Werbegutschein heute gültig ist?"
+        },
+        "difficulty": "Challenge",
+        "contextualDistractors": ["ticket", "discount", "code"],
+        "patternReference": "Could you please check if + [Item] + is + [Status]?"
+      }
+    ],
+    "miniDialogues": [
+      {
+        "dialogueId": "sd1",
+        "contextTitle": "Asking for Help Finding Size",
+        "lines": [
+          {
+            "speaker": "Sales Associate",
+            "textEn": "Hi there! Welcome to Apex Retail. Can I help you find anything today?",
+            "translations": {
+              "bn": "হ্যালো! অ্যাপেক্স রিটেইলে স্বাগতম। আজ আপনাকে কী খুঁজে পেতে সাহায্য করতে পারি?",
+              "hi": "नमस्ते! एपेक्स रिटेल में आपका स्वागत है। क्या मैं आज आपको कुछ खोजने में मदद कर सकता हूं?",
+              "es": "¡Hola! Bienvenido a Apex Retail. ¿Puedo ayudarle a encontrar algo hoy?",
+              "ar": "مرحباً! مرحباً بكم في أيبكس ريتيل. هل يمكنني مساعدتك في العثور على أي شيء اليوم؟",
+              "fr": "Bonjour! Bienvenue chez Apex Retail. Puis-je vous aider à trouver quelque chose aujourd'hui?",
+              "de": "Hallo! Willkommen bei Apex Retail. Kann ich Ihnen heute helfen, etwas zu finden?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Yes, please! Do you have this jacket in a medium size and navy blue?",
+            "translations": {
+              "bn": "হ্যাঁ, প্লিজ! আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজ এবং নেভি ব্লু রঙে আছে?",
+              "hi": "हाँ, कृपया! क्या आपके पास यह जैकेट मध्यम आकार और नेवी ब्लू में है?",
+              "es": "¡Sí, por favor! ¿Tiene esta chaqueta en talla mediana y azul marino?",
+              "ar": "نعم من فضلك! هل لديك هذه السترة بمقاس متوسط ولون أزرق داكن؟",
+              "fr": "Oui s'il vous plaît! Avez-vous cette veste en taille moyenne et bleu marine?",
+              "de": "Ja, bitte! Haben Sie diese Jacke in Größe M und Marineblau?"
+            }
+          },
+          {
+            "speaker": "Sales Associate",
+            "textEn": "Let me check our stockroom computer. Yes, we have one medium left in the back!",
+            "translations": {
+              "bn": "আমাকে আমাদের স্টক রুমের কম্পিউটার পরীক্ষা করতে দিন। হ্যাঁ, পেছনে আমাদের একটি মিডিয়াম সাইজ বাকি আছে!",
+              "hi": "मुझे हमारे स्टॉक रूम कंप्यूटर की जांच करने दें। हां, हमारे पास पीछे एक मीडियम बचा है!",
+              "es": "Déjeme comprobar el ordenador de nuestro almacén. ¡Sí, nos queda una mediana en el almacén!",
+              "ar": "دعني أتحقق من كمبيوتر المخزن. نعم، لدينا مقاس متوسط واحد متبقٍ في الخلف!",
+              "fr": "Laissez-moi vérifier notre ordinateur de stock. Oui, il nous reste un taille moyenne en réserve!",
+              "de": "Lassen Sie mich den Lagercomputer überprüfen. Ja, wir haben noch eine M im Lager!"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Wonderful! Could I try it on in the fitting room?",
+            "translations": {
+              "bn": "দারুণ! আমি কি ফিটিং রুমে এটি পরে দেখতে পারি?",
+              "hi": "अद्भुत! क्या मैं इसे फिटिंग रूम में पहनकर देख सकता हूँ?",
+              "es": "¡Maravilloso! ¿Puedo probármela en el probador?",
+              "ar": "رائع! هل يمكنني تجربتها في غرفة القياس؟",
+              "fr": "Merveilleux! Puis-je l'essayer dans la cabine d'essayage?",
+              "de": "Wunderbar! Kann ich sie in der Umkleidekabine anprobieren?"
+            }
+          },
+          {
+            "speaker": "Sales Associate",
+            "textEn": "Right this way! Fitting rooms are just past the mirror on the left.",
+            "translations": {
+              "bn": "এদিকে আসুন! ফিটিং রুমগুলো বাঁদিকের আয়নার ঠিক পাশেই।",
+              "hi": "इस तरफ! फिटिंग रूम बाईं ओर दर्पण के ठीक आगे हैं।",
+              "es": "¡Por aquí! Los probadores están justo pasando el espejo a la izquierda.",
+              "ar": "من هذا الاتجاه! غرف القياس تقع بعد المرآة مباشرة على اليسار.",
+              "fr": "Par ici! Les cabines d'essayage sont juste après le miroir sur la gauche.",
+              "de": "Hier entlang! Die Umkleidekabinen befinden sich gleich links hinter dem Spiegel."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "sd2",
+        "contextTitle": "Inquiring About Discounts",
+        "lines": [
+          {
+            "speaker": "Shopper",
+            "textEn": "Excuse me, is this rack of winter coats on sale today?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, শীতের কোটের এই র্যাকটি কি আজ অফারে আছে?",
+              "hi": "माफ कीजिए, क्या शीतकालीन कोट का यह रैक आज बिक्री पर है?",
+              "es": "Disculpe, ¿está este perchero de abrigos de invierno en oferta hoy?",
+              "ar": "معذرة، هل رف معاطف الشتاء هذا في التخفيضات اليوم؟",
+              "fr": "Excusez-moi, ce portant de manteaux d'hiver est-il en solde aujourd'hui?",
+              "de": "Entschuldigung, ist dieser Ständer mit Wintermänteln heute im Angebot?"
+            }
+          },
+          {
+            "speaker": "Sales Associate",
+            "textEn": "Yes! All items with yellow tags carry a 40% discount off the ticketed price.",
+            "translations": {
+              "bn": "হ্যাঁ! হলুদ ট্যাগ থাকা সমস্ত পণ্যে ট্যাগের দামের ওপর ৪০% ডিসকাউন্ট রয়েছে।",
+              "hi": "हाँ! पीले टैग वाली सभी वस्तुओं पर टिकट वाले मूल्य पर 40% की छूट है।",
+              "es": "¡Sí! Todos los artículos con etiquetas amarillas tienen un 40% de descuento sobre el precio marcado.",
+              "ar": "نعم! جميع العناصر ذات العلامات الصفراء عليها خصم 40% من السعر المحدد.",
+              "fr": "Oui! Tous les articles avec des étiquettes jaunes bénéficient d'une réduction de 40% sur le prix étiqueté.",
+              "de": "Ja! Alle Artikel mit gelben Etiketten haben 40% Rabatt auf den ausgezeichneten Preis."
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Great! Does the discount apply automatically at the checkout register?",
+            "translations": {
+              "bn": "চমৎকার! ডিসকাউন্ট কি ক্যাশ কাউন্টারে স্বয়ংক্রিয়ভাবে কাটা হবে?",
+              "hi": "बहुत बढ़िया! क्या छूट चेकआउट रजिस्टर पर स्वचालित रूप से लागू होती है?",
+              "es": "¡Genial! ¿El descuento se aplica automáticamente en la caja?",
+              "ar": "رائع! هل يتم تطبيق الخصم تلقائياً عند الصندوق؟",
+              "fr": "Super! La réduction s'applique-t-elle automatiquement à la caisse?",
+              "de": "Toll! Wird der Rabatt an der Kasse automatisch abgezogen?"
+            }
+          },
+          {
+            "speaker": "Sales Associate",
+            "textEn": "Yes, the barcode will calculate the reduced price when scanned.",
+            "translations": {
+              "bn": "হ্যাঁ, স্ক্যান করার সময় বারকোড স্বয়ংক্রিয়ভাবে ছাড় দেওয়া দাম হিসাব করে নেবে।",
+              "hi": "हाँ, बारकोड स्कैन करने पर घटे हुए मूल्य की गणना करेगा।",
+              "es": "Sí, el código de barras calculará el precio reducido al escanearlo.",
+              "ar": "نعم، سيقوم الرمز الشريط بحساب السعر المخفض عند مسحه ضوئياً.",
+              "fr": "Oui, le code-barres calculera le prix réduit lors du scan.",
+              "de": "Ja, der Barcode berechnet den reduzierten Preis beim Scannen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "sd3",
+        "contextTitle": "Paying at Cash Register",
+        "lines": [
+          {
+            "speaker": "Cashier",
+            "textEn": "Hello! Did you find everything okay today?",
+            "translations": {
+              "bn": "হ্যালো! আজকের কেনাকাটায় সবকিছু ঠিকঠাক পেয়েছেন তো?",
+              "hi": "नमस्ते! क्या आपको आज सब कुछ ठीक मिला?",
+              "es": "¡Hola! ¿Encontró todo bien hoy?",
+              "ar": "مرحباً! هل وجدت كل شيء على ما يرام اليوم؟",
+              "fr": "Bonjour! Avez-vous tout trouvé à votre convenance aujourd'hui?",
+              "de": "Hallo! Haben Sie heute alles gut gefunden?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Yes, thank you. I'm taking these two sweaters and a belt.",
+            "translations": {
+              "bn": "হ্যাঁ, ধন্যবাদ। আমি এই দুটি সোয়েটার এবং একটি বেল্ট নিচ্ছি।",
+              "hi": "हाँ, धन्यवाद। मैं ये दो स्वेटर और एक बेल्ट ले रहा हूँ।",
+              "es": "Sí, gracias. Me llevo estos dos suéteres y un cinturón.",
+              "ar": "نعم، شكراً لك. سآخذ هذين السوترين وحزاماً.",
+              "fr": "Oui, merci. Je prends ces deux pulls et une ceinture.",
+              "de": "Ja, danke. Ich nehme diese zwei Pullover und einen Gürtel."
+            }
+          },
+          {
+            "speaker": "Cashier",
+            "textEn": "Your total comes to $85.50 after tax. How will you be paying?",
+            "translations": {
+              "bn": "ট্যাক্সসহ আপনার মোট বিল ৮৫.৫০ ডলার। আপনি কীভাবে বিল পরিশোধ করবেন?",
+              "hi": "टैक्स के बाद आपका कुल $85.50 होता है। आप भुगतान कैसे करेंगे?",
+              "es": "Su total es de $85.50 con impuestos incluidos. ¿Cómo va a pagar?",
+              "ar": "الإجمالي هو 85.50 دولاراً بعد الضريبة. كيف ستدفع؟",
+              "fr": "Votre total s'élève à 85,50 $ taxes comprises. Comment allez-vous payer?",
+              "de": "Ihr Gesamtbetrag beträgt 85,50 $ inkl. MwSt. Wie möchten Sie bezahlen?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "I will pay with Visa card. Could I also get a gift receipt for the blue sweater?",
+            "translations": {
+              "bn": "আমি ভিসা কার্ডে পেমেন্ট করব। নীল সোয়েটারটির জন্য কি একটি উপহারের রসিদও পেতে পারি?",
+              "hi": "मैं वीजा कार्ड से भुगतान करूंगा। क्या मुझे नीले स्वेटर की उपहार रसीद भी मिल सकती है?",
+              "es": "Pagaré con tarjeta Visa. ¿Podría obtener también un recibo de regalo para el suéter azul?",
+              "ar": "سأدفع ببطاقة فيزا. هل يمكنني أيضاً الحصول على إيصال هدية للسترة الأزرق؟",
+              "fr": "Je vais payer par carte Visa. Puis-je également avoir un reçu cadeau pour le pull bleu?",
+              "de": "Ich bezahle mit Visa. Könnte ich auch einen Geschenkgutschein für den blauen Pullover bekommen?"
+            }
+          },
+          {
+            "speaker": "Cashier",
+            "textEn": "Here is your gift receipt and main receipt in the bag. Have a great day!",
+            "translations": {
+              "bn": "ব্যাগে আপনার উপহারের রসিদ এবং মূল রসিদ দেওয়া হয়েছে। শুভ দিন!",
+              "hi": "यह थैले में आपकी उपहार रसीद और मुख्य रसीद है। आपका दिन शुभ हो!",
+              "es": "Aquí está su recibo de regalo y su recibo principal en la bolsa. ¡Que tenga un buen día!",
+              "ar": "إليك إيصال الهدية والإيصال الرئيسي في الحقيبة. أتمنى لك يوماً رائعاً!",
+              "fr": "Voici votre reçu cadeau et votre reçu principal dans le sac. Bonne journée!",
+              "de": "Hier sind Ihr Geschenkbeleg und Ihre Hauptquittung in der Tasche. Einen schönen Tag noch!"
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "sd4",
+        "contextTitle": "Returning Defective Item",
+        "lines": [
+          {
+            "speaker": "Customer Service",
+            "textEn": "Welcome to Customer Service. How can I assist you with your purchase?",
+            "translations": {
+              "bn": "কাস্টমার সার্ভিসে স্বাগতম। আপনার কেনাকাটা সংক্রান্ত কীভাবে সাহায্য করতে পারি?",
+              "hi": "ग्राहक सेवा में आपका स्वागत है। आपकी खरीदारी में मैं आपकी क्या मदद कर सकता हूं?",
+              "es": "Bienvenido a Atención al Cliente. ¿Cómo puedo ayudarle con su compra?",
+              "ar": "مرحباً بكم في خدمة العملاء. كيف يمكنني مساعدتك في مشترياتك؟",
+              "fr": "Bienvenue au Service Client. Comment puis-je vous aider avec votre achat?",
+              "de": "Willkommen beim Kundenservice. Wie kann ich Ihnen mit Ihrem Kauf helfen?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Hello. I bought this leather handbag yesterday, but the zipper is defective.",
+            "translations": {
+              "bn": "হ্যালো। আমি গতকাল এই চামড়ার হ্যান্ডব্যাগটি কিনেছিলাম, কিন্তু এটার জিপারটি নষ্ট।",
+              "hi": "नमस्ते। मैंने कल यह लेदर का बैग खरीदा था, लेकिन इसकी ज़िप खराब है।",
+              "es": "Hola. Compré este bolso de cuero ayer, pero la cremallera está defectuosa.",
+              "ar": "مرحباً. اشتريت حقيبة اليد الجلدية هذه أمس، لكن السحاب معيب.",
+              "fr": "Bonjour. J'ai acheté ce sac à main en cuir hier, mais la fermeture éclair est défectueuse.",
+              "de": "Hallo. Ich habe gestern diese Lederhandtasche gekauft, aber der Reißverschluss ist defekt."
+            }
+          },
+          {
+            "speaker": "Customer Service",
+            "textEn": "I apologize for the inconvenience! Do you have your original purchase receipt?",
+            "translations": {
+              "bn": "অসুবিধার জন্য আমি দুঃখ প্রকাশ করছি! আপনার কাছে কি আসল কেনাকাটার রসিদটি আছে?",
+              "hi": "असुविधा के लिए मैं क्षमा चाहता हूँ! क्या आपके पास अपनी मूल खरीदारी रसीद है?",
+              "es": "¡Le pido disculpas por la molestia! ¿Tiene su recibo de compra original?",
+              "ar": "أعتذر عن هذا الإزعاج! هل لديك إيصال الشراء الأصلي؟",
+              "fr": "Je m'excuse pour le désagrément! Avez-vous votre reçu d'achat original?",
+              "de": "Ich entschuldige mich für die Unannehmlichkeiten! Haben Sie Ihre originale Kaufquittung?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Yes, right here. I would like to exchange it for a fresh one or get a refund.",
+            "translations": {
+              "bn": "হ্যাঁ, এই যে রসিদ। আমি এটি বদলে একটি নতুন ব্যাগ নিতে চাই অথবা রিফান্ড চাই।",
+              "hi": "हाँ, यहीं है। मैं इसे एक नए से बदलना चाहता हूँ या रिफंड पाना चाहता हूँ।",
+              "es": "Sí, aquí mismo. Me gustaría cambiarlo por uno nuevo o recibir un reembolso.",
+              "ar": "نعم، هنا تماماً. أود استبدالها بقطعة جديدة أو الحصول على استرداد.",
+              "fr": "Oui, juste ici. Je voudrais l'échanger contre un neuf ou obtenir un remboursement.",
+              "de": "Ja, genau hier. Ich möchte sie gegen eine neue austauschen oder eine Rückerstattung erhalten."
+            }
+          },
+          {
+            "speaker": "Customer Service",
+            "textEn": "Since you have the receipt within 30 days, I can process a full refund to your card right now.",
+            "translations": {
+              "bn": "যেহেতু ৩০ দিনের মধ্যে আপনার রসিদ আছে, আমি এখনই আপনার কার্ডে পুরো টাকা রিফান্ড করে দিচ্ছি।",
+              "hi": "चूंकि आपके पास 30 दिनों के भीतर रसीद है, मैं अभी आपके कार्ड पर पूरा रिफंड कर सकता हूं।",
+              "es": "Como tiene el recibo dentro de los 30 días, puedo procesar un reembolso completo a su tarjeta ahora mismo.",
+              "ar": "بما أن لديك الإيصال خلال 30 يوماً، يمكنني إجراء استرداد كامل لمبلغك إلى بطاقتك الآن.",
+              "fr": "Comme vous avez le reçu dans les 30 jours, je peux effectuer un remboursement complet sur votre carte dès maintenant.",
+              "de": "Da Sie die Quittung innerhalb von 30 Tagen haben, kann ich jetzt eine vollständige Rückerstattung auf Ihre Karte veranlassen."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "sd5",
+        "contextTitle": "Tourist Tax Refund Request",
+        "lines": [
+          {
+            "speaker": "Shopper",
+            "textEn": "Excuse me, I spent over $150 today. Do you issue tax-free tourist forms?",
+            "translations": {
+              "bn": "ক্ষমা করবেন, আমি আজ ১৫০ ডলারের বেশি কেনাকাটা করেছি। আপনারা কি ট্যাক্স-ফ্রি ফর্ম দেন?",
+              "hi": "माफ कीजिए, मैंने आज $150 से अधिक खर्च किए हैं। क्या आप पर्यटकों के लिए टैक्स-फ्री फॉर्म जारी करते हैं?",
+              "es": "Disculpe, gasté más de $150 hoy. ¿Emiten formularios libres de impuestos para turistas?",
+              "ar": "معذرة، لقد أنفقت أكثر من 150 دولاراً اليوم. هل تصدرون استمارات معفاة من الضرائب للسياح؟",
+              "fr": "Excusez-moi, j'ai dépensé plus de 150 $ aujourd'hui. Délivrez-vous des formulaires de détaxe pour les touristes?",
+              "de": "Entschuldigung, ich habe heute über 150 $ ausgegeben. Stellen Sie Tax-Free-Formulare für Touristen aus?"
+            }
+          },
+          {
+            "speaker": "Cashier",
+            "textEn": "Yes, we participate in the Global Tax-Free program! May I see your international passport?",
+            "translations": {
+              "bn": "হ্যাঁ, আমরা গ্লোবাল ট্যাক্স-ফ্রি প্রোগ্রামে যুক্ত আছি! আমি কি আপনার পাসপোর্ট দেখতে পারি?",
+              "hi": "हाँ, हम ग्लोबल टैक्स-फ्री कार्यक्रम में भाग लेते हैं! क्या मैं आपका अंतर्राष्ट्रीय पासपोर्ट देख सकता हूँ?",
+              "es": "¡Sí, participamos en el programa Global Tax-Free! ¿Puedo ver su pasaporte internacional?",
+              "ar": "نعم، نحن نشارك في برنامج التخفيض الضريبي العالمي! هل يمكنني رؤية جواز سفرك الدولي؟",
+              "fr": "Oui, nous participons au programme Global Tax-Free! Puis-je voir votre passeport international?",
+              "de": "Ja, wir nehmen am Global Tax-Free-Programm teil! Kann ich Ihren internationalen Reisepass sehen?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Here is my passport. Where do I claim the VAT refund at the airport?",
+            "translations": {
+              "bn": "এই যে আমার পাসপোর্ট। বিমানবন্দরে গিয়ে আমি কোথায় ভ্যাট রিফান্ড দাবি করব?",
+              "hi": "यह रहा मेरा पासपोर्ट। मैं हवाई अड्डे पर वैट रिफंड का दावा कहाँ करूँ?",
+              "es": "Aquí está mi pasaporte. ¿Dónde reclamo el reembolso del IVA en el aeropuerto?",
+              "ar": "إليك جواز سفري. أين يمكنني المطالبة باسترداد ضريبة القيمة المضافة في المطار؟",
+              "fr": "Voici mon passeport. Où puis-je demander le remboursement de la TVA à l'aéroport?",
+              "de": "Hier ist mein Reisepass. Wo beantrage ich die Mehrwertsteuer-Rückerstattung am Flughafen?"
+            }
+          },
+          {
+            "speaker": "Cashier",
+            "textEn": "Present this stamped document at the customs desk in the departure terminal before check-in.",
+            "translations": {
+              "bn": "চেক-ইনের আগে ডিপার্চার টার্মিনালের কাস্টমস ডেস্কে এই সিল মারা কাগজটি জমা দিন।",
+              "hi": "चेक-इन से पहले प्रस्थान टर्मिनल पर सीमा शुल्क डेस्क पर इस मुहर लगे दस्तावेज को प्रस्तुत करें।",
+              "es": "Presente este documento sellado en la aduana de la terminal de salidas antes de facturar.",
+              "ar": "قدم هذا المستند المختوم في مكتب الجمارك في مبنى المغادرة قبل تسجيل الوصول.",
+              "fr": "Présentez ce document tamponné au bureau des douanes du terminal de départ avant l'enregistrement.",
+              "de": "Legen Sie dieses gestempelte Dokument vor dem Check-in am Zollschalter im Abflugterminal vor."
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "sd6",
+        "contextTitle": "Exchange Without Receipt (Store Credit)",
+        "lines": [
+          {
+            "speaker": "Shopper",
+            "textEn": "Hi. I received this scarf as a gift, but I don't have the original receipt.",
+            "translations": {
+              "bn": "হাই। আমি এই স্কার্ফটি উপহার হিসেবে পেয়েছিলাম, কিন্তু আমার কাছে আসল রসিদটি নেই।",
+              "hi": "नमस्ते। मुझे यह स्कार्फ उपहार के रूप में मिला था, लेकिन मेरे पास मूल रसीद नहीं है।",
+              "es": "Hola. Recibí esta bufanda como regalo, pero no tengo el recibo original.",
+              "ar": "مرحباً. تلقيت هذا الوشاح كهدية، لكن ليس لدي الإيصال الأصلي.",
+              "fr": "Bonjour. J'ai reçu cette écharpe en cadeau, mais je n'ai pas le reçu original.",
+              "de": "Hallo. Ich habe diesen Schal als Geschenk erhalten, habe aber die originale Quittung nicht."
+            }
+          },
+          {
+            "speaker": "Customer Service",
+            "textEn": "No problem! Since it still has the original tags, we can offer store credit.",
+            "translations": {
+              "bn": "কোন সমস্যা নেই! যেহেতু এটার সাথে এখনও মূল ট্যাগ আছে, আমরা স্টোর ক্রেডিট দিতে পারি।",
+              "hi": "कोई बात नहीं! चूंकि इसमें अभी भी मूल टैग हैं, हम स्टोर क्रेडिट की पेशकश कर सकते हैं।",
+              "es": "¡No hay problema! Como aún tiene las etiquetas originales, podemos ofrecerle crédito en la tienda.",
+              "ar": "لا مشكلة! بما أنها لا تزال تحمل العلامات الأصلية، يمكننا تقديم رصيد في المتجر.",
+              "fr": "Pas de problème! Comme il a toujours ses étiquettes d'origine, nous pouvons vous offrir un avoir en magasin.",
+              "de": "Kein Problem! Da die Originaletiketten noch dran sind, können wir Ihnen einen Warengutschein anbieten."
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "That sounds fair! Can I use the store credit to buy gloves today?",
+            "translations": {
+              "bn": "তাতেই হবে! আমি কি আজ গ্লাভস কেনার জন্য স্টোর ক্রেডিট ব্যবহার করতে পারি?",
+              "hi": "यह ठीक लगता है! क्या मैं आज दस्ताने खरीदने के लिए स्टोर क्रेडिट का उपयोग कर सकता हूं?",
+              "es": "¡Eso me parece justo! ¿Puedo usar el crédito de la tienda para comprar guantes hoy?",
+              "ar": "هذا يبدو عادلاً! هل يمكنني استخدام رصيد المتجر لشراء قفازات اليوم؟",
+              "fr": "Cela me paraît équitable! Puis-je utiliser l'avoir en magasin pour acheter des gants aujourd'hui?",
+              "de": "Das klingt fair! Kann ich den Gutschein heute zum Kauf von Handschuhen verwenden?"
+            }
+          },
+          {
+            "speaker": "Customer Service",
+            "textEn": "Yes! Here is your store credit voucher card. Happy shopping!",
+            "translations": {
+              "bn": "হ্যাঁ! এই নিন আপনার স্টোর ক্রেডিট ভাউচার কার্ড। আনন্দদায়ক কেনাকাটা হোক!",
+              "hi": "हाँ! यह आपका स्टोर क्रेडिट वाउचर कार्ड है। खुशहाल खरीदारी!",
+              "es": "¡Sí! Aquí está su tarjeta de crédito de la tienda. ¡Feliz compra!",
+              "ar": "نعم! إليك بطاقة قسيمة رصيد المتجر. تسوق سعيد!",
+              "fr": "Oui! Voici votre carte d'avoir en magasin. Bon shopping!",
+              "de": "Ja! Hier ist Ihre Warengutscheinkarte. Viel Spaß beim Einkaufen!"
+            }
+          }
+        ]
+      },
+      {
+        "dialogueId": "sd7",
+        "contextTitle": "Fitting Room Assistance",
+        "lines": [
+          {
+            "speaker": "Fitting Room Attendant",
+            "textEn": "Welcome to the fitting rooms! How many items do you have to try on today?",
+            "translations": {
+              "bn": "ফিটিং রুমে স্বাগতম! আজ আপনার কাছে ট্রায়াল দেওয়ার জন্য কয়টি পোশাক আছে?",
+              "hi": "फिटिंग रूम में आपका स्वागत है! आज आपके पास पहनने के लिए कितने कपड़े हैं?",
+              "es": "¡Bienvenido a los probadores! ¿Cuántos artículos tiene para probarse hoy?",
+              "ar": "مرحباً بكم في غرف قياس الملابس! كم عنصراً لديك لتجربته اليوم؟",
+              "fr": "Bienvenue aux cabines d'essayage! Combien d'articles avez-vous à essayer aujourd'hui?",
+              "de": "Willkommen in den Umkleidekabinen! Wie viele Artikel möchten Sie heute anprobieren?"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "I have three pairs of trousers and two shirts.",
+            "translations": {
+              "bn": "আমার কাছে তিনটি প্যান্ট এবং দুটি শার্ট আছে।",
+              "hi": "मेरे पास तीन पतलून और दो शर्ट हैं।",
+              "es": "Tengo tres pantalones y dos camisas.",
+              "ar": "لدي ثلاثة بناطيل وقميصان.",
+              "fr": "J'ai trois pantalons et deux chemises.",
+              "de": "Ich habe drei Hosen und zwei Hemden."
+            }
+          },
+          {
+            "speaker": "Fitting Room Attendant",
+            "textEn": "Great, booth number 4 is ready for you. Let me know if you need a different size!",
+            "translations": {
+              "bn": "চমৎকার, ৪ নম্বর বুথ আপনার জন্য প্রস্তুত। অন্য সাইজের প্রয়োজন হলে আমাকে বলবেন!",
+              "hi": "बहुत बढ़िया, बूथ नंबर 4 आपके लिए तैयार है। यदि आपको किसी अन्य आकार की आवश्यकता हो तो मुझे बताएं!",
+              "es": "¡Genial! El probador número 4 está listo para usted. ¡Avíseme si necesita otra talla!",
+              "ar": "رائع، الكابينة رقم 4 جاهزة لك. أخبرني إذا كنت بحاجة إلى مقاس مختلف!",
+              "fr": "Super, la cabine numéro 4 est prête. Dites-moi si vous avez besoin d'une taille différente!",
+              "de": "Toll, Kabine Nummer 4 ist für Sie bereit. Geben Sie Bescheid, wenn Sie eine andere Größe brauchen!"
+            }
+          },
+          {
+            "speaker": "Shopper",
+            "textEn": "Thank you! Could you bring me these trousers in a waist size 32 if they don't fit?",
+            "translations": {
+              "bn": "ধন্যবাদ! ফিট না হলে আমাকে কি এই প্যান্টটি ৩২ কোমর সাইজে এনে দিতে পারবেন?",
+              "hi": "धन्यवाद! यदि ये ठीक न आएँ तो क्या आप मेरे लिए 32 कमर वाली यह पतलून ला सकते हैं?",
+              "es": "¡Gracias! ¿Podría traerme estos pantalones en una talla 32 de cintura si no me quedan bien?",
+              "ar": "شكراً لك! هل يمكنك إحضار هذا البنطال بمقاس خصر 32 إذا لم يناسبني؟",
+              "fr": "Merci! Pourriez-vous m'apporter ce pantalon en taille 32 s'il ne me va pas?",
+              "de": "Vielen Dank! Könnten Sie mir diese Hose in Bundweite 32 bringen, falls sie nicht passt?"
+            }
+          }
+        ]
+      }
+    ],
+    "listeningSpeakingExercises": [
+      {
+        "id": "sls1",
+        "instruction": "Practice asking sales associate for size availability politely.",
+        "targetPhraseEn": "Excuse me, do you have this jacket in a medium size?",
+        "phoneticHint": "ɪkˈskjuːz miː duː juː hæv ðɪs ˈdʒæk.ɪt ɪn ə ˈmiː.di.əm saɪz",
+        "translations": {
+          "bn": "ক্ষমা করবেন, আপনার কি এই জ্যাকেটটি মিডিয়াম সাইজে আছে?",
+          "hi": "माफ कीजिए, क्या आपके पास यह जैकेट मीडियम साइज में है?",
+          "es": "Disculpe, ¿tiene esta chaqueta en talla mediana?",
+          "ar": "معذرة، هل لديك هذه السترة بمقاس متوسط؟",
+          "fr": "Excusez-moi, avez-vous cette veste en taille moyenne?",
+          "de": "Entschuldigung, haben Sie diese Jacke in Größe M?"
+        }
+      },
+      {
+        "id": "sls2",
+        "instruction": "Practice asking for fitting room location.",
+        "targetPhraseEn": "Where are the fitting rooms located, please?",
+        "phoneticHint": "wer ɑːr ðə ˈfɪt̬.ɪŋ ruːmz loʊˈkeɪ.t̬ɪd pliːz",
+        "translations": {
+          "bn": "ফিটিং রুমগুলো কোথায় অবস্থিত, বলবেন?",
+          "hi": "फिटिंग रूम कहाँ स्थित हैं, कृपया?",
+          "es": "¿Dónde están ubicados los probadores, por favor?",
+          "ar": "أين تقع غرف قياس الملابس، من فضلك؟",
+          "fr": "Où se trouvent les cabines d'essayage, s'il vous plaît?",
+          "de": "Wo befinden sich bitte die Umkleidekabinen?"
+        }
+      },
+      {
+        "id": "sls3",
+        "instruction": "Practice requesting a full refund with receipt.",
+        "targetPhraseEn": "I would like to return this shirt for a full refund.",
+        "phoneticHint": "aɪ wʊd laɪk tuː rɪˈtɝːn ðɪs ʃɝːt fɔːr ə fʊl ˈriː.fʌnd",
+        "translations": {
+          "bn": "আমি সম্পূর্ণ রিফান্ডের জন্য এই শার্টটি ফেরত দিতে চাই।",
+          "hi": "मैं पूर्ण रिफंड के लिए इस शर्ट को वापस करना चाहता हूं।",
+          "es": "Me gustaría devolver esta camisa para un reembolso completo.",
+          "ar": "أود إعادة هذه القميص لاسترداد أموالي بالكامل.",
+          "fr": "Je voudrais retourner cette chemise pour un remboursement complet.",
+          "de": "Ich möchte dieses Hemd gegen eine vollständige Rückerstattung zurückgeben."
+        }
+      },
+      {
+        "id": "sls4",
+        "instruction": "Practice asking for gift receipt at cash register.",
+        "targetPhraseEn": "Could I please get a gift receipt for this purchase?",
+        "phoneticHint": "kʊd aɪ pliːz ɡet ə ˈɡɪft rɪˌsiːt fɔːr ðɪs ˈpɝː.tʃəs",
+        "translations": {
+          "bn": "আমি কি এই কেনাকাটার জন্য একটি উপহারের রসিদ পেতে পারি?",
+          "hi": "क्या मुझे इस खरीदारी की उपहार रসিद मिल सकती है?",
+          "es": "¿Podría obtener un recibo de regalo para esta compra, por favor?",
+          "ar": "هل يمكنني الحصول على إيصال هدية لهذه الشراء، من فضلك؟",
+          "fr": "Puis-je avoir un reçu cadeau pour cet achat, s'il vous plaît?",
+          "de": "Könnte ich bitte einen Geschenkbeleg für diesen Kauf bekommen?"
+        }
+      },
+      {
+        "id": "sls5",
+        "instruction": "Practice asking about clearance sale prices.",
+        "targetPhraseEn": "How much discount is applied to this red tag item?",
+        "phoneticHint": "haʊ mʌtʃ ˈdɪs.kaʊnt ɪz əˈplaɪd tuː ðɪs red tæɡ ˈaɪ.t̬əm",
+        "translations": {
+          "bn": "এই লাল ট্যাগের পণ্যে কত শতাংশ ডিসকাউন্ট দেওয়া হবে?",
+          "hi": "इस लाल टैग आइटम पर कितनी छूट लागू है?",
+          "es": "¿Cuánto descuento se aplica a este artículo de etiqueta roja?",
+          "ar": "ما مقدار الخصم المطبق على هذا العنصر ذي العلامة الحمراء؟",
+          "fr": "Quelle est la réduction appliquée sur cet article à étiquette rouge?",
+          "de": "Wie viel Rabatt gibt es auf diesen Artikel mit rotem Etikett?"
+        }
+      },
+      {
+        "id": "sls6",
+        "instruction": "Practice asking for tourist tax refund documentation.",
+        "targetPhraseEn": "Do you provide tax-free VAT refund forms for overseas tourists?",
+        "phoneticHint": "duː juː prəˈvaɪd tæks friː viː eɪ tiː ˈriː.fʌnd fɔːrmz fɔːr ˌoʊ.vɚˈsiːz ˈtʊr.ɪsts",
+        "translations": {
+          "bn": "আপনারা কি বিদেশী পর্যটকদের জন্য ট্যাক্স-ফ্রি রিফান্ড ফর্ম দেন?",
+          "hi": "क्या आप विदेशी पर्यटकों के लिए कर-मुक्त वैट रिफंड फॉर्म प्रदान करते हैं?",
+          "es": "¿Proporcionan formularios de devolución de IVA libre de impuestos para turistas extranjeros?",
+          "ar": "هل تقدمون استمارات استرداد ضريبة القيمة المضافة المعفاة للسياح الأجانب؟",
+          "fr": "Fournissez-vous des formulaires de remboursement de TVA détaxée pour les touristes étrangers?",
+          "de": "Bieten Sie Tax-Free-Mehrwertsteuer-Rückerstattungsformulare für ausländische Touristen an?"
+        }
+      },
+      {
+        "id": "sls7",
+        "instruction": "Practice declining sales associate help politely.",
+        "targetPhraseEn": "Thank you, I am just browsing the store for now.",
+        "phoneticHint": "θæŋk juː aɪ æm dʒʌst ˈbraʊ.zɪŋ ðə stɔːr fɔːr naʊ",
+        "translations": {
+          "bn": "ধন্যবাদ, আমি এখন শুধু দোকানে ঘুরে দেখছি।",
+          "hi": "धन्यवाद, मैं अभी बस स्टोर देख रहा हूँ।",
+          "es": "Gracias, solo estoy mirando la tienda por ahora.",
+          "ar": "شكراً لك، أنا فقط أتصفح المتجر الآن.",
+          "fr": "Merci, je regarde simplement dans le magasin pour l'instant.",
+          "de": "Danke, ich sehe mich vorerst nur im Geschäft um."
+        }
+      },
+      {
+        "id": "sls8",
+        "instruction": "Practice asking for shoe department location.",
+        "targetPhraseEn": "Where can I find the footwear and shoe department?",
+        "phoneticHint": "wer kæn aɪ faɪnd ðə ˈfʊt.wer ænd ʃuː dɪˈpɑːrt.mənt",
+        "translations": {
+          "bn": "জুতো ও ফুটওয়্যার বিভাগটি কোথায় পাব?",
+          "hi": "जूता विभाग कहाँ मिलेगा?",
+          "es": "¿Dónde puedo encontrar el departamento de calzado y zapatos?",
+          "ar": "أين يمكنني العثور على قسم الأحذية؟",
+          "fr": "Où puis-je trouver le rayon chaussures?",
+          "de": "Wo finde ich die Schuhabteilung?"
+        }
+      },
+      {
+        "id": "sls9",
+        "instruction": "Practice asking for contactless payment compatibility.",
+        "targetPhraseEn": "Do you accept contactless mobile payments or Visa credit cards?",
+        "phoneticHint": "duː juː əkˈsept ˈkɑːn.tæk.ləs ˈmoʊ.bəl ˈpeɪ.mənts ɔːr ˈviː.zə ˈkred.ɪt kɑːrdz",
+        "translations": {
+          "bn": "আপনারা কি কন্ট্যাক্টলেস পেমেন্ট বা ভিসা কার্ড গ্রহণ করেন?",
+          "hi": "क्या आप संपर्क रहित मोबाइल भुगतान या वीजा क्रेडिट कार्ड स्वीकार करते हैं?",
+          "es": "¿Aceptan pagos móviles sin contacto o tarjetas de crédito Visa?",
+          "ar": "هل تقبلون الدفع عبر المحمول اللاتلامسي أو بطاقات فيزا الائتمانية؟",
+          "fr": "Acceptez-vous les paiements mobiles sans contact ou les cartes de crédit Visa?",
+          "de": "Akzeptieren Sie kontaktlose mobile Zahlungen oder Visa-Kreditkarten?"
+        }
+      },
+      {
+        "id": "sls10",
+        "instruction": "Practice asking for gift packaging at register.",
+        "targetPhraseEn": "Could you please wrap this item up as a gift?",
+        "phoneticHint": "kʊd juː pliːz ræp ðɪs ˈaɪ.t̬əm ʌp æz ə ɡɪft",
+        "translations": {
+          "bn": "দয়া করে এই জিনিসটি কি একটি উপহার হিসেবে প্যাকেট করবেন?",
+          "hi": "क्या आप कृपया इस वस्तु को उपहार के रूप में लपेट सकते हैं?",
+          "es": "¿Podría envolver este artículo como regalo, por favor?",
+          "ar": "هل يمكنك تغليف هذا العنصر كهدية، من فضلك؟",
+          "fr": "Pourriez-vous emballer cet article comme un cadeau, s'il vous plaît?",
+          "de": "Könnten Sie diesen Artikel bitte als Geschenk einpacken?"
+        }
+      },
+      {
+        "id": "sls11",
+        "instruction": "Practice requesting garment size exchange.",
+        "targetPhraseEn": "Can I exchange this sweater for a smaller size?",
+        "phoneticHint": "kæn aɪ ɪksˈtʃeɪndʒ ðɪs ˈswet̬.ɚ fɔːr ə ˈsmɑː.lɚ saɪz",
+        "translations": {
+          "bn": "আমি কি এই সোয়েটারটি একটি ছোট সাইজে পরিবর্তন করতে পারি?",
+          "hi": "क्या मैं इस स्वेटर को छोटे आकार से बदल सकता हूं?",
+          "es": "¿Puedo cambiar este suéter por una talla más pequeña?",
+          "ar": "هل يمكنني استبدال هذه السترة بمقاس أصغر؟",
+          "fr": "Puis-je échanger ce pull contre une taille plus petite?",
+          "de": "Kann ich diesen Pullover gegen eine kleinere Größe umtauschen?"
+        }
+      },
+      {
+        "id": "sls12",
+        "instruction": "Practice inquiring cross-store inventory status.",
+        "targetPhraseEn": "Could you check if another store branch has this size?",
+        "phoneticHint": "kʊd juː tʃek ɪf əˈnʌð.ɚ stɔːr bræntʃ hæz ðɪs saɪz",
+        "translations": {
+          "bn": "অন্য কোনো শাখায় এই সাইজটি আছে কিনা একটু দেখবেন?",
+          "hi": "क्या आप जांच सकते हैं कि किसी अन्य स्टोर शाखा में यह आकार उपलब्ध है?",
+          "es": "¿Podría comprobar si otra sucursal de la tienda tiene esta talla?",
+          "ar": "هل يمكنك التحقق مما إذا كان لدى فرع متجر آخر هذا المقاس؟",
+          "fr": "Pourriez-vous vérifier si une autre succursale a cette taille?",
+          "de": "Könnten Sie prüfen, ob eine andere Filiale diese Größe hat?"
+        }
+      },
+      {
+        "id": "sls13",
+        "instruction": "Practice reporting defective item for replacement.",
+        "targetPhraseEn": "This handbag is defective, could I exchange it for a fresh one?",
+        "phoneticHint": "ðɪs ˈhænd.bæɡ ɪz dɪˈfek.tɪv kʊd aɪ ɪksˈtʃeɪndʒ ɪt fɔːr ə freʃ wʌn",
+        "translations": {
+          "bn": "এই ব্যাগটি নষ্ট, বদলে কি একটি নতুন ব্যাগ পাওয়া যাবে?",
+          "hi": "यह बैग खराब है, क्या मैं इसे नए बैग से बदल सकता हूं?",
+          "es": "Este bolso está defectuoso, ¿podría cambiarlo por uno nuevo?",
+          "ar": "حقيبة اليد هذه معيبة، هل يمكنني استبدالها بواحدة جديدة؟",
+          "fr": "Ce sac à main est défectueux, puis-je l'échanger contre un neuf?",
+          "de": "Diese Handtasche ist defekt, kann ich sie gegen eine neue umtauschen?"
+        }
+      },
+      {
+        "id": "sls14",
+        "instruction": "Practice asking for shopping bag at register.",
+        "targetPhraseEn": "Could I get a shopping bag for these purchases, please?",
+        "phoneticHint": "kʊd aɪ ɡet ə ˈʃɑː.pɪŋ bæɡ fɔːr ðiːz ˈpɝː.tʃə.sɪz pliːz",
+        "translations": {
+          "bn": "এই কেনাকাটার জিনিসগুলোর জন্য একটি শপিং ব্যাগ পাওয়া যাবে?",
+          "hi": "क्या मुझे इन खरीदारी के लिए एक शॉपिंग बैग मिल सकता है?",
+          "es": "¿Podría obtener una bolsa de compras para estas compras, por favor?",
+          "ar": "هل يمكنني الحصول على حقيبة تسوق لهذه المشتريات، من فضلك؟",
+          "fr": "Puis-je avoir un sac de shopping pour ces achats, s'il vous plaît?",
+          "de": "Könnte ich bitte eine Einkaufstasche für diese Einkäufe bekommen?"
+        }
+      },
+      {
+        "id": "sls15",
+        "instruction": "Practice asking about store return policy timeframe.",
+        "targetPhraseEn": "What is the return policy duration for clothing items?",
+        "phoneticHint": "wɑːt ɪz ðə rɪˈtɝːn ˌpɑː.lə.si dʊˈreɪ.ʃən fɔːr ˈkloʊ.ðɪŋ ˈaɪ.t̬əmz",
+        "translations": {
+          "bn": "পোশাক রিটার্ন পলিসির সময়সীমা কতদিন?",
+          "hi": "कपड़ों की वस्तुओं के लिए वापसी नीति की अवधि क्या है?",
+          "es": "¿Cuál es la duración de la política de devoluciones para ropa?",
+          "ar": "ما هي مدة سياسة الإرجاع لقطع الملابس؟",
+          "fr": "Quelle est la durée de la politique de retour pour les vêtements?",
+          "de": "Wie lange ist das Rückgaberecht für Bekleidungsartikel?"
+        }
+      }
+    ],
+    "multipleChoiceQuestions": [
+      {
+        "id": "smcq1",
+        "prompt": "What is the polite way to ask a sales associate for a different size?",
+        "options": [
+          "Give me large jacket now!",
+          "Excuse me, do you have this jacket in a medium size?",
+          "Where are large clothes?",
+          "I take clothes from rack."
+        ],
+        "correctOptionIndex": 1,
+        "explanation": "'Excuse me, do you have this [item] in a [size]?' is standard polite phrasing."
+      },
+      {
+        "id": "smcq2",
+        "prompt": "What is a 'fitting room' used for in a retail store?",
+        "options": [
+          "A private area for trying on clothes before purchasing",
+          "A room where cashiers count money",
+          "A place for storing extra paper bags",
+          "An office for store managers"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Fitting rooms allow customers to try on garments privately."
+      },
+      {
+        "id": "smcq3",
+        "prompt": "What does a 'clearance' tag mean on clothing items?",
+        "options": [
+          "Merchandise offered at heavily discounted final sale prices",
+          "Clothes reserved for store employees",
+          "Items that cannot be touched",
+          "New arrival luxury items"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Clearance' indicates items discounted heavily to make room for new inventory."
+      },
+      {
+        "id": "smcq4",
+        "prompt": "What document do stores usually require to issue a full cash refund?",
+        "options": [
+          "The original purchase receipt",
+          "A handwritten letter from a friend",
+          "Your driver license photo",
+          "A bus ticket"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Stores require the original printed purchase receipt to grant full cash refunds."
+      },
+      {
+        "id": "smcq5",
+        "prompt": "What is a 'gift receipt'?",
+        "options": [
+          "A purchase receipt that omits item prices so recipients can exchange gifts",
+          "A gift card worth $100",
+          "A free box of chocolates",
+          "A receipt given only on birthdays"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Gift receipts allow gift recipients to exchange items without revealing the cost."
+      },
+      {
+        "id": "smcq6",
+        "prompt": "How do you politely decline help when browsing in a store?",
+        "options": [
+          "Thank you, I'm just browsing for now.",
+          "Go away from me!",
+          "Don't speak to humans.",
+          "I am shopping alone."
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Thank you, I'm just browsing for now' is the universal polite response."
+      },
+      {
+        "id": "smcq7",
+        "prompt": "What is 'store credit'?",
+        "options": [
+          "A store voucher or card value issued for returned goods without cash receipt",
+          "A loan from a bank",
+          "Free money given to everyone",
+          "A discount code for online food"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Store credit allows you to spend the returned value on other items in the store."
+      },
+      {
+        "id": "smcq8",
+        "prompt": "What does 'out of stock' mean?",
+        "options": [
+          "The product is currently unavailable in store inventory",
+          "The store is open 24 hours",
+          "The price is half off",
+          "The item is free"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Out of stock' means all units of that item have been sold."
+      },
+      {
+        "id": "smcq9",
+        "prompt": "How do international tourists claim VAT tax refunds?",
+        "options": [
+          "By filling out tax-free forms in store and presenting them at airport customs",
+          "By asking for cash on the street",
+          "By taking off tax stickers",
+          "By paying double price"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Tourists request tax-free forms at checkout and process them at airport customs desks."
+      },
+      {
+        "id": "smcq10",
+        "prompt": "What is a 'price tag'?",
+        "options": [
+          "A label attached to merchandise showing its cost",
+          "A plastic bag handle",
+          "A store name sign",
+          "A credit card chip"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Price tags are labels showing retail item prices."
+      },
+      {
+        "id": "smcq11",
+        "prompt": "What is an 'exchange' in retail?",
+        "options": [
+          "Swapping a purchased item for a different size, color, or product",
+          "Throwing away old clothes",
+          "Paying with two different credit cards",
+          "Buying ten items at once"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Exchanging means replacing one item with another equivalent item."
+      },
+      {
+        "id": "smcq12",
+        "prompt": "What is a 'sales associate'?",
+        "options": [
+          "A store employee who assists customers on the shop floor",
+          "A security guard outside",
+          "A truck driver delivering boxes",
+          "A customer buying shoes"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Sales associates help shoppers locate items, sizes, and fitting rooms."
+      },
+      {
+        "id": "smcq13",
+        "prompt": "What does 'defective' mean when returning a garment?",
+        "options": [
+          "Faulty, torn, broken, or not working correctly",
+          "Too beautiful to wear",
+          "Very expensive",
+          "Imported from overseas"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Defective merchandise has manufacturing flaws or damage."
+      },
+      {
+        "id": "smcq14",
+        "prompt": "What is a 'loyalty card' used for?",
+        "options": [
+          "Earning reward points and member discounts when shopping",
+          "Unlocking store doors at night",
+          "Paying monthly rent",
+          "Ordering taxi rides"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "Loyalty cards grant shoppers reward points and exclusive promotions."
+      },
+      {
+        "id": "smcq15",
+        "prompt": "How do you ask if mobile payments are accepted at checkout?",
+        "options": [
+          "Do you accept contactless mobile payments or credit cards?",
+          "Can I throw phone at counter?",
+          "Is phone money real?",
+          "Pay with text message?"
+        ],
+        "correctOptionIndex": 0,
+        "explanation": "'Do you accept contactless mobile payments?' is standard phrasing."
+      }
+    ],
+    "fillInTheBlankQuestions": [
+      {
+        "id": "sfib1",
+        "sentenceWithBlank": "Do you have this jacket ___ a medium size?",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "with"
+        ],
+        "correctAnswer": "in",
+        "explanation": "The idiom for garment sizing is 'in a [Size]'."
+      },
+      {
+        "id": "sfib2",
+        "sentenceWithBlank": "Where are the fitting rooms ___?",
+        "options": [
+          "located",
+          "placed",
+          "sat",
+          "pointed"
+        ],
+        "correctAnswer": "located",
+        "explanation": "'Located' is standard when asking for room directions."
+      },
+      {
+        "id": "sfib3",
+        "sentenceWithBlank": "I would like to return this shirt for a full ___.",
+        "options": [
+          "refund",
+          "discount",
+          "price",
+          "sale"
+        ],
+        "correctAnswer": "refund",
+        "explanation": "'Full refund' means receiving 100% money back."
+      },
+      {
+        "id": "sfib4",
+        "sentenceWithBlank": "Could I please get a gift ___ with this purchase?",
+        "options": [
+          "receipt",
+          "card",
+          "tag",
+          "form"
+        ],
+        "correctAnswer": "receipt",
+        "explanation": "A 'gift receipt' omits product prices."
+      },
+      {
+        "id": "sfib5",
+        "sentenceWithBlank": "That coat is currently out of ___.",
+        "options": [
+          "stock",
+          "store",
+          "shop",
+          "rack"
+        ],
+        "correctAnswer": "stock",
+        "explanation": "'Out of stock' means inventory is sold out."
+      },
+      {
+        "id": "sfib6",
+        "sentenceWithBlank": "No thank you, I am just ___ for now.",
+        "options": [
+          "browsing",
+          "walking",
+          "seeing",
+          "running"
+        ],
+        "correctAnswer": "browsing",
+        "explanation": "'Browsing' means looking at items without immediate intent to buy."
+      },
+      {
+        "id": "sfib7",
+        "sentenceWithBlank": "Is this winter jacket on ___ or regular price?",
+        "options": [
+          "sale",
+          "sell",
+          "sold",
+          "selling"
+        ],
+        "correctAnswer": "sale",
+        "explanation": "'On sale' refers to discounted pricing."
+      },
+      {
+        "id": "sfib8",
+        "sentenceWithBlank": "Can I exchange this sweater for a ___ size?",
+        "options": [
+          "smaller",
+          "short",
+          "tiny",
+          "little"
+        ],
+        "correctAnswer": "smaller",
+        "explanation": "'Smaller size' is the correct comparative adjective."
+      },
+      {
+        "id": "sfib9",
+        "sentenceWithBlank": "The cashier scanned the ___ on the price tag.",
+        "options": [
+          "barcode",
+          "number",
+          "line",
+          "sticker"
+        ],
+        "correctAnswer": "barcode",
+        "explanation": "A 'barcode' is scanned at checkout to read item prices."
+      },
+      {
+        "id": "sfib10",
+        "sentenceWithBlank": "Do you offer tax-free VAT refund ___ for foreign tourists?",
+        "options": [
+          "forms",
+          "papers",
+          "cards",
+          "tickets"
+        ],
+        "correctAnswer": "forms",
+        "explanation": "'Refund forms' are official documents for tax-free claims."
+      },
+      {
+        "id": "sfib11",
+        "sentenceWithBlank": "Visit customer service on floor 1 for item ___.",
+        "options": [
+          "exchanges",
+          "changes",
+          "swaps",
+          "moves"
+        ],
+        "correctAnswer": "exchanges",
+        "explanation": "'Exchanges' is the retail term for product swaps."
+      },
+      {
+        "id": "sfib12",
+        "sentenceWithBlank": "Could you wrap this up as a ___ for my friend?",
+        "options": [
+          "gift",
+          "present",
+          "box",
+          "pack"
+        ],
+        "correctAnswer": "gift",
+        "explanation": "'Wrap up as a gift' refers to gift wrapping."
+      },
+      {
+        "id": "sfib13",
+        "sentenceWithBlank": "The customer received store ___ instead of cash.",
+        "options": [
+          "credit",
+          "cash",
+          "money",
+          "paper"
+        ],
+        "correctAnswer": "credit",
+        "explanation": "'Store credit' is a voucher balance usable in the shop."
+      },
+      {
+        "id": "sfib14",
+        "sentenceWithBlank": "Check the price ___ before heading to the register.",
+        "options": [
+          "tag",
+          "label",
+          "card",
+          "paper"
+        ],
+        "correctAnswer": "tag",
+        "explanation": "'Price tag' is the retail label showing item cost."
+      },
+      {
+        "id": "sfib15",
+        "sentenceWithBlank": "The shirt was ___ so I asked for a fresh replacement.",
+        "options": [
+          "defective",
+          "broken",
+          "bad",
+          "wrong"
+        ],
+        "correctAnswer": "defective",
+        "explanation": "'Defective' means possessing manufacturing flaws or damage."
+      }
+    ],
+    "arrangeSentenceQuestions": [
+      {
+        "id": "sas1",
+        "prompt": "Arrange the tokens to ask for a jacket in medium size:",
+        "scrambledTokens": [
+          "medium",
+          "jacket",
+          "this",
+          "have",
+          "you",
+          "size?",
+          "in",
+          "Do"
+        ],
+        "correctSentence": "Do you have this jacket in medium size?",
+        "explanation": "Auxiliary (Do) + subject (you) + verb (have) + object (this jacket) + phrase (in medium size)."
+      },
+      {
+        "id": "sas2",
+        "prompt": "Arrange the tokens to ask where fitting rooms are:",
+        "scrambledTokens": [
+          "located?",
+          "fitting",
+          "Where",
+          "rooms",
+          "are",
+          "the"
+        ],
+        "correctSentence": "Where are the fitting rooms located?",
+        "explanation": "Question word (Where) + verb (are) + subject (the fitting rooms) + participle (located)."
+      },
+      {
+        "id": "sas3",
+        "prompt": "Arrange the tokens to request a full refund with receipt:",
+        "scrambledTokens": [
+          "return",
+          "this",
+          "like",
+          "to",
+          "shirt.",
+          "would",
+          "I"
+        ],
+        "correctSentence": "I would like to return this shirt.",
+        "explanation": "Subject (I) + modal (would like to) + verb (return) + object (this shirt)."
+      },
+      {
+        "id": "sas4",
+        "prompt": "Arrange the tokens to ask for a gift receipt:",
+        "scrambledTokens": [
+          "receipt?",
+          "gift",
+          "a",
+          "get",
+          "I",
+          "Could"
+        ],
+        "correctSentence": "Could I get a gift receipt?",
+        "explanation": "Modal (Could) + subject (I) + verb (get) + object (a gift receipt)."
+      },
+      {
+        "id": "sas5",
+        "prompt": "Arrange the tokens to decline help politely while browsing:",
+        "scrambledTokens": [
+          "just",
+          "am",
+          "I",
+          "browsing.",
+          "thank",
+          "No",
+          "you,"
+        ],
+        "correctSentence": "No thank you, I am just browsing.",
+        "explanation": "Polite formula (No thank you) + clause (I am just browsing)."
+      },
+      {
+        "id": "sas6",
+        "prompt": "Arrange the tokens to ask if an item is on sale:",
+        "scrambledTokens": [
+          "coat",
+          "sale?",
+          "on",
+          "Is",
+          "this"
+        ],
+        "correctSentence": "Is this coat on sale?",
+        "explanation": "Verb (Is) + subject (this coat) + prepositional phrase (on sale)."
+      },
+      {
+        "id": "sas7",
+        "prompt": "Arrange the tokens to ask for tourist tax-free documents:",
+        "scrambledTokens": [
+          "forms?",
+          "tax-free",
+          "provide",
+          "you",
+          "Do"
+        ],
+        "correctSentence": "Do you provide tax-free forms?",
+        "explanation": "Auxiliary (Do) + subject (you) + verb (provide) + object (tax-free forms)."
+      },
+      {
+        "id": "sas8",
+        "prompt": "Arrange the tokens to ask to exchange for a smaller size:",
+        "scrambledTokens": [
+          "smaller",
+          "exchange",
+          "a",
+          "Can",
+          "this",
+          "size?",
+          "for",
+          "I"
+        ],
+        "correctSentence": "Can I exchange this for a smaller size?",
+        "explanation": "Modal (Can) + subject (I) + verb (exchange) + object (this) + phrase (for a smaller size)."
+      },
+      {
+        "id": "sas9",
+        "prompt": "Arrange the tokens to ask for a shopping bag:",
+        "scrambledTokens": [
+          "bag?",
+          "a",
+          "get",
+          "Could",
+          "I",
+          "shopping"
+        ],
+        "correctSentence": "Could I get a shopping bag?",
+        "explanation": "Modal (Could) + subject (I) + verb (get) + object (a shopping bag)."
+      },
+      {
+        "id": "sas10",
+        "prompt": "Arrange the tokens to ask to wrap an item as a gift:",
+        "scrambledTokens": [
+          "gift?",
+          "wrap",
+          "you",
+          "this",
+          "Could",
+          "as",
+          "a"
+        ],
+        "correctSentence": "Could you wrap this as a gift?",
+        "explanation": "Modal (Could) + subject (you) + verb (wrap) + object (this) + phrase (as a gift)."
+      },
+      {
+        "id": "sas11",
+        "prompt": "Arrange the tokens to ask if contactless payments work:",
+        "scrambledTokens": [
+          "contactless",
+          "accept",
+          "you",
+          "Do",
+          "cards?"
+        ],
+        "correctSentence": "Do you accept contactless cards?",
+        "explanation": "Auxiliary (Do) + subject (you) + verb (accept) + object (contactless cards)."
+      },
+      {
+        "id": "sas12",
+        "prompt": "Arrange the tokens to ask for the shoe department location:",
+        "scrambledTokens": [
+          "the",
+          "shoe",
+          "is",
+          "Where",
+          "department?"
+        ],
+        "correctSentence": "Where is the shoe department?",
+        "explanation": "Question word (Where) + verb (is) + subject (the shoe department)."
+      },
+      {
+        "id": "sas13",
+        "prompt": "Arrange the tokens to report a defective item:",
+        "scrambledTokens": [
+          "item",
+          "This",
+          "defective.",
+          "is"
+        ],
+        "correctSentence": "This item is defective.",
+        "explanation": "Subject (This item) + verb (is) + adjective (defective)."
+      },
+      {
+        "id": "sas14",
+        "prompt": "Arrange the tokens to ask for cross-store stock check:",
+        "scrambledTokens": [
+          "branch",
+          "in",
+          "stock?",
+          "has",
+          "this",
+          "if",
+          "Check",
+          "another"
+        ],
+        "correctSentence": "Check if another branch has this in stock?",
+        "explanation": "Imperative (Check) + clause (if another branch has this in stock)."
+      },
+      {
+        "id": "sas15",
+        "prompt": "Arrange the tokens to ask about store return policy timeframe:",
+        "scrambledTokens": [
+          "return",
+          "What",
+          "your",
+          "policy?",
+          "is"
+        ],
+        "correctSentence": "What is your return policy?",
+        "explanation": "Question word (What) + verb (is) + subject (your return policy)."
+      }
+    ],
+    "realLifeResponseExercises": [
+      {
+        "id": "srlr1",
+        "situationPrompt": "A sales associate approaches you and asks: 'Hi! Can I help you find a size or color today?'",
+        "partnerStatement": "Hi! Can I help you find a size or color today?",
+        "responseOptions": [
+          "Yes please! Do you have this jacket in a medium size?",
+          "No clothes here.",
+          "I buy nothing.",
+          "Where is exit?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State your requested item and size politely."
+      },
+      {
+        "id": "srlr2",
+        "situationPrompt": "You want to try on three shirts you selected.",
+        "partnerStatement": "Can I help you with those garments?",
+        "responseOptions": [
+          "Yes please, where are the fitting rooms located?",
+          "I wear them now.",
+          "Give me free shirt.",
+          "Put in bag."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask for the fitting room location politely."
+      },
+      {
+        "id": "srlr3",
+        "situationPrompt": "You want to buy a gift for a friend and want them to be able to exchange it.",
+        "partnerStatement": "Your total is $45. Would you like a receipt in the bag?",
+        "responseOptions": [
+          "Yes please, could I also get a gift receipt without prices printed?",
+          "No receipt needed.",
+          "Keep my money.",
+          "Give me discount."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Requesting a 'gift receipt' hides prices for easy recipient exchange."
+      },
+      {
+        "id": "srlr4",
+        "situationPrompt": "You bought a sweater yesterday that has a torn seam.",
+        "partnerStatement": "Customer service desk. How can I assist your return?",
+        "responseOptions": [
+          "Hello. This sweater is defective. I would like to exchange it for a fresh one with my receipt.",
+          "You sold me garbage!",
+          "I want free clothes.",
+          "Close store now."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Explain the defect politely and present your receipt for exchange."
+      },
+      {
+        "id": "srlr5",
+        "situationPrompt": "You just want to look around without store associate help.",
+        "partnerStatement": "Good afternoon! Are you looking for anything specific today?",
+        "responseOptions": [
+          "No thank you, I am just browsing for now.",
+          "Go away person.",
+          "I don't talk.",
+          "Where is food?"
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "'No thank you, I am just browsing for now' is polite and clear."
+      },
+      {
+        "id": "srlr6",
+        "situationPrompt": "You are a tourist spending over $200 and want tax refund documents.",
+        "partnerStatement": "Will there be anything else with your purchase today?",
+        "responseOptions": [
+          "Yes, do you provide tax-free VAT refund forms for overseas tourists?",
+          "Give me cash tax now.",
+          "No taxes in my country.",
+          "Free shopping today."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire politely about tax-free VAT refund documents."
+      },
+      {
+        "id": "srlr7",
+        "situationPrompt": "You want to know if a coat is discounted.",
+        "partnerStatement": "May I help you with that winter coat?",
+        "responseOptions": [
+          "Is this coat currently on sale or regular price?",
+          "Is this cheap?",
+          "Give 90% discount.",
+          "Coat is heavy."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Is this item on sale or regular price?'."
+      },
+      {
+        "id": "srlr8",
+        "situationPrompt": "You want to pay using Apple Pay at checkout.",
+        "partnerStatement": "That will be $62.00. How would you like to pay?",
+        "responseOptions": [
+          "Do you accept contactless mobile payments like Apple Pay?",
+          "Take my phone.",
+          "No money here.",
+          "Pay later next year."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask if contactless mobile payments are supported."
+      },
+      {
+        "id": "srlr9",
+        "situationPrompt": "The size on the rack is too small for you.",
+        "partnerStatement": "How did that dress fit you in the fitting room?",
+        "responseOptions": [
+          "It's a bit small. Could I try this dress on in a larger size?",
+          "Too small, bad dress.",
+          "I rip the dress.",
+          "Give me shoes instead."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "State fitting feedback politely and request a larger size."
+      },
+      {
+        "id": "srlr10",
+        "situationPrompt": "You need a bag to carry multiple clothing items.",
+        "partnerStatement": "Here are your purchased garments.",
+        "responseOptions": [
+          "Thank you! Could I get a shopping bag to carry these home?",
+          "Throw in box.",
+          "I carry in hands.",
+          "Give plastic free."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request a shopping carry bag politely."
+      },
+      {
+        "id": "srlr11",
+        "situationPrompt": "You want a purchased gift to be nicely wrapped.",
+        "partnerStatement": "Is this purchase a gift for someone special?",
+        "responseOptions": [
+          "Yes! Could you please wrap this up as a gift?",
+          "Paper wrap bad.",
+          "Put tape on it.",
+          "No gift box."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask the associate to wrap the item up as a gift."
+      },
+      {
+        "id": "srlr12",
+        "situationPrompt": "You want to know where women's shoes are.",
+        "partnerStatement": "Welcome to Grand Central Department Store!",
+        "responseOptions": [
+          "Excuse me, where can I find the women's shoe department?",
+          "Where shoes?",
+          "Floor 1 shoe.",
+          "I want boots."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask 'Where can I find the [department]?'."
+      },
+      {
+        "id": "srlr13",
+        "situationPrompt": "You want to know how long you have to return an item.",
+        "partnerStatement": "Here is your itemized purchase receipt.",
+        "responseOptions": [
+          "Thank you! What is your return policy duration for clothing?",
+          "I return next year.",
+          "No return rules.",
+          "Keep receipt."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Inquire about return policy duration."
+      },
+      {
+        "id": "srlr14",
+        "situationPrompt": "The item size is out of stock in this branch.",
+        "partnerStatement": "I'm sorry, size 8 is out of stock in our store today.",
+        "responseOptions": [
+          "Could you check if another store branch has this size in stock?",
+          "Order 100 pieces.",
+          "I am angry.",
+          "Close store."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Ask if another store branch has inventory."
+      },
+      {
+        "id": "srlr15",
+        "situationPrompt": "You return an item without a paper receipt.",
+        "partnerStatement": "Without a paper receipt, we cannot issue a cash refund.",
+        "responseOptions": [
+          "I understand. Could I get store credit or an exchange instead?",
+          "Give cash now!",
+          "I call police.",
+          "Money is mine."
+        ],
+        "correctOptionIndex": 0,
+        "feedbackExplanation": "Request 'store credit' or an 'exchange' as per policy."
+      }
+    ],
+    "mistakeCorrections": [
+      {
+        "id": "smc1",
+        "incorrectPhrase": "❌ Give me medium size jacket right now.",
+        "naturalPhrase": "✅ Excuse me, do you have this jacket in a medium size?",
+        "explanation": "Imperative demands sound rude to retail staff. Use polite modal phrasing ('Excuse me, do you have...')."
+      },
+      {
+        "id": "smc2",
+        "incorrectPhrase": "❌ Where is dress try room?",
+        "naturalPhrase": "✅ Where are the fitting rooms located, please?",
+        "explanation": "The proper retail term is 'fitting room' or 'dressing room'."
+      },
+      {
+        "id": "smc3",
+        "incorrectPhrase": "❌ I want back money for shirt.",
+        "naturalPhrase": "✅ I would like to return this shirt for a full refund.",
+        "explanation": "Use 'return for a refund' when bringing back items to customer service."
+      },
+      {
+        "id": "smc4",
+        "incorrectPhrase": "❌ Give gift paper receipt with no money numbers.",
+        "naturalPhrase": "✅ Could I please get a gift receipt?",
+        "explanation": "'Gift receipt' is the standard term for non-priced exchange documentation."
+      },
+      {
+        "id": "smc5",
+        "incorrectPhrase": "❌ Is this coat cheap sale?",
+        "naturalPhrase": "✅ Is this coat currently on sale?",
+        "explanation": "Ask 'Is this item on sale?' to inquire about discounted pricing."
+      },
+      {
+        "id": "smc6",
+        "incorrectPhrase": "❌ Don't talk me, I look clothes.",
+        "naturalPhrase": "✅ Thank you, I am just browsing for now.",
+        "explanation": "'I am just browsing' politely declines sales assistant help."
+      },
+      {
+        "id": "smc7",
+        "incorrectPhrase": "❌ Give store voucher money.",
+        "naturalPhrase": "✅ Could I receive store credit instead?",
+        "explanation": "The retail term for unreceipted returns voucher is 'store credit'."
+      },
+      {
+        "id": "smc8",
+        "incorrectPhrase": "❌ No have clothes in box.",
+        "naturalPhrase": "✅ This item is currently out of stock.",
+        "explanation": "'Out of stock' means inventory is exhausted."
+      },
+      {
+        "id": "smc9",
+        "incorrectPhrase": "❌ Give tax back money for foreign human.",
+        "naturalPhrase": "✅ Do you provide tax-free VAT refund forms for overseas tourists?",
+        "explanation": "Use 'tax-free VAT refund forms' for tourist tax claims."
+      },
+      {
+        "id": "smc10",
+        "incorrectPhrase": "❌ Change shirt for small size.",
+        "naturalPhrase": "✅ Can I exchange this sweater for a smaller size?",
+        "explanation": "Use 'exchange for a [size]' when swapping garment sizing."
+      },
+      {
+        "id": "smc11",
+        "incorrectPhrase": "❌ I pay phone tap money.",
+        "naturalPhrase": "✅ Do you accept contactless mobile payments?",
+        "explanation": "The official term is 'contactless mobile payments'."
+      },
+      {
+        "id": "smc12",
+        "incorrectPhrase": "❌ Wrap gift paper on box.",
+        "naturalPhrase": "✅ Could you please wrap this up as a gift?",
+        "explanation": "Use 'wrap this up as a gift' for complimentary packaging."
+      },
+      {
+        "id": "smc13",
+        "incorrectPhrase": "❌ Shirt has broken zip problem.",
+        "naturalPhrase": "✅ This shirt is defective, could I get a replacement?",
+        "explanation": "Use 'defective' to describe damaged or faulty merchandise."
+      },
+      {
+        "id": "smc14",
+        "incorrectPhrase": "❌ Where shoes department place?",
+        "naturalPhrase": "✅ Where is the footwear department located?",
+        "explanation": "Use 'Where is the [department] located?' for store navigation."
+      }
+    ],
+    "reviewSummary": {
+      "keyTakeaways": [
+        "Ask for garment variants using 'Do you have this in a [Size / Color]?'",
+        "Locate trial rooms using 'Where are the fitting rooms located?'",
+        "Decline associate help politely with 'Thank you, I am just browsing for now'",
+        "Request non-priced receipts using 'Could I please get a gift receipt?'",
+        "Process returns smoothly using 'I would like to return this for a full refund'"
+      ],
+      "essentialVocabularyRecap": [
+        "Fitting Room",
+        "Discount",
+        "Receipt",
+        "Refund",
+        "Exchange",
+        "Cashier",
+        "Clearance",
+        "Sales Associate",
+        "Out of Stock",
+        "Store Credit",
+        "Duty-Free",
+        "Gift Receipt",
+        "Defective",
+        "Return Policy"
+      ],
+      "topExpressionsRecap": [
+        "Excuse me, do you have this in a medium size?",
+        "Where are the fitting rooms located?",
+        "Thank you, I'm just browsing for now.",
+        "I would like to return this item for a full refund.",
+        "Could I please get a gift receipt?",
+        "Do you provide tax-free VAT refund forms?"
+      ]
+    },
+    "finalMasteryTest": {
+      "title": "Shopping Final Mastery Test",
+      "description": "Demonstrate complete English fluency across all retail and shopping scenarios.",
+      "passScorePercentage": 80,
+      "questions": [
+        {
+          "id": "fmt_s1",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You want to find a jacket in medium size.",
+          "partnerStatement": "Sales associate: 'Hi! Can I help you find any clothes today?'",
+          "prompt": "Ask if they have the jacket in a medium size.",
+          "expectedAnswer": "Excuse me, do you have this jacket in a medium size?",
+          "acceptedVariants": [
+            "Excuse me, do you have this jacket in a medium size",
+            "Do you have this jacket in a medium size",
+            "Do you have this jacket in medium size"
+          ],
+          "requiredKeywords": [
+            "jacket",
+            "medium"
+          ],
+          "explanation": "Ask 'Do you have this [item] in a [size]?'.",
+          "nativeHint": {
+            "bn": "জ্যাকেটটি মিডিয়াম সাইজে আছে কিনা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि क्या यह जैकेट मीडियम साइज में है।",
+            "es": "Pregunte si tienen esta chaqueta en talla mediana.",
+            "ar": "اسأل عما إذا كان لديهم هذه السترة بمقاس متوسط.",
+            "fr": "Demandez s'ils ont cette veste en taille moyenne.",
+            "de": "Fragen Sie, ob sie diese Jacke in Größe M haben."
+          }
+        },
+        {
+          "id": "fmt_s2",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You bought a defective item and have your receipt.",
+          "partnerStatement": "Customer service clerk: 'How can I assist your return today?'",
+          "prompt": "State that you would like to return the shirt for a full refund.",
+          "expectedAnswer": "I would like to return this shirt for a full refund.",
+          "acceptedVariants": [
+            "I would like to return this shirt for a full refund",
+            "I'd like to return this shirt for a full refund",
+            "I want to return this shirt for a refund"
+          ],
+          "requiredKeywords": [
+            "return",
+            "refund"
+          ],
+          "explanation": "Use 'return [item] for a full refund'.",
+          "nativeHint": {
+            "bn": "সম্পূর্ণ রিফান্ডের জন্য শার্টটি ফেরত দিতে চান বলুন।",
+            "hi": "कहें कि आप पूर्ण रिफंड के लिए यह शर्ट वापस करना चाहते हैं।",
+            "es": "Diga que le gustaría devolver la camisa para un reembolso completo.",
+            "ar": "اذكر أنك تود إعادة القميص لاسترداد المبلغ بالكامل.",
+            "fr": "Dites que vous aimeriez retourner la chemise pour un remboursement complet.",
+            "de": "Sagen Sie, dass Sie das Hemd gegen eine vollständige Rückerstattung zurückgeben möchten."
+          }
+        },
+        {
+          "id": "fmt_s3",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You want to try on clothes before buying.",
+          "partnerStatement": "Associate: 'Let me know if you need anything else.'",
+          "prompt": "Ask where the fitting rooms are located.",
+          "expectedAnswer": "Where are the fitting rooms located, please?",
+          "acceptedVariants": [
+            "Where are the fitting rooms located, please",
+            "Where are the fitting rooms located",
+            "Where are the fitting rooms"
+          ],
+          "requiredKeywords": [
+            "fitting rooms"
+          ],
+          "explanation": "Ask 'Where are the fitting rooms located?'.",
+          "nativeHint": {
+            "bn": "ফিটিং রুমগুলো কোথায় অবস্থিত তা জিজ্ঞাসা করুন।",
+            "hi": "पूछें कि फिटिंग रूम कहाँ स्थित हैं।",
+            "es": "Pregunte dónde están ubicados los probadores.",
+            "ar": "اسأل أين تقع غرف قياس الملابس.",
+            "fr": "Demandez où se trouvent les cabines d'essayage.",
+            "de": "Fragen Sie, wo sich die Umkleidekabinen befinden."
+          }
+        },
+        {
+          "id": "fmt_s4",
+          "type": "OPEN_ENDED_RESPONSE",
+          "situationContext": "You are buying a gift for a relative.",
+          "partnerStatement": "Cashier: 'That will be $45.00 total.'",
+          "prompt": "Ask if you can get a gift receipt.",
+          "expectedAnswer": "Could I please get a gift receipt for this purchase?",
+          "acceptedVariants": [
+            "Could I please get a gift receipt for this purchase",
+            "Could I get a gift receipt please",
+            "Can I get a gift receipt"
+          ],
+          "requiredKeywords": [
+            "gift receipt"
+          ],
+          "explanation": "Use 'gift receipt' for non-priced exchange receipts.",
+          "nativeHint": {
+            "bn": "একটি উপহারের রসিদ চাওয়া কথা বলুন।",
+            "hi": "पूछें कि क्या आपको उपहार रसीद मिल सकती है।",
+            "es": "Pregunte si puede obtener un recibo de regalo.",
+            "ar": "اسأل عما إذا كان يمكنك الحصول على إيصال هدية.",
+            "fr": "Demandez si vous pouvez avoir un reçu cadeau.",
+            "de": "Fragen Sie, ob Sie einen Geschenkbeleg bekommen können."
+          }
+        },
+        {
+          "id": "fmt_s5",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'fitting room' used for in a retail store?",
+          "options": [
+            "A private booth for trying on garments",
+            "A storage room for extra boxes",
+            "A place where cashiers count money",
+            "A lunch break room for staff"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Fitting rooms are private spaces for trying on clothes.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s6",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "How do you politely decline sales associate help while browsing?",
+          "options": [
+            "Thank you, I am just browsing for now.",
+            "Don't touch me!",
+            "I never buy anything.",
+            "Go to counter."
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Thank you, I am just browsing for now' is standard polite store etiquette.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s7",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is 'store credit'?",
+          "options": [
+            "A voucher balance usable for future store purchases",
+            "A credit card issued by a bank",
+            "Free cash given on holidays",
+            "A discount coupon for food"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Store credit is voucher value issued when returns lack cash receipts.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s8",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Do you have this jacket ___ a medium size?",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "with"
+          ],
+          "correctAnswer": "in",
+          "explanation": "'In a [Size]' is the correct preposition for garment sizing.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s9",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "I would like to return this shirt for a full ___.",
+          "options": [
+            "refund",
+            "discount",
+            "sale",
+            "price"
+          ],
+          "correctAnswer": "refund",
+          "explanation": "'Full refund' means 100% money back.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s10",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "That item is currently out of ___ in our inventory.",
+          "options": [
+            "stock",
+            "store",
+            "shop",
+            "box"
+          ],
+          "correctAnswer": "stock",
+          "explanation": "'Out of stock' means inventory is sold out.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s11",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for jacket in medium size:",
+          "scrambledTokens": [
+            "jacket",
+            "this",
+            "medium",
+            "have",
+            "you",
+            "size?",
+            "in",
+            "Do"
+          ],
+          "correctSentence": "Do you have this jacket in medium size?",
+          "explanation": "Auxiliary + subject + verb + object + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s12",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask where fitting rooms are:",
+          "scrambledTokens": [
+            "rooms",
+            "fitting",
+            "Where",
+            "located?",
+            "are",
+            "the"
+          ],
+          "correctSentence": "Where are the fitting rooms located?",
+          "explanation": "Question word + verb + subject + participle.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s13",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for a gift receipt:",
+          "scrambledTokens": [
+            "a",
+            "Could",
+            "gift",
+            "get",
+            "receipt?",
+            "I"
+          ],
+          "correctSentence": "Could I get a gift receipt?",
+          "explanation": "Modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s14",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'clearance' tag indicate on merchandise?",
+          "options": [
+            "Heavily discounted final sale items",
+            "New luxury expensive items",
+            "Items for staff only",
+            "Reserved items"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "'Clearance' indicates heavy discount pricing.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s15",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What document is required for full cash refunds in most stores?",
+          "options": [
+            "The original purchase receipt",
+            "A library card",
+            "A bus pass",
+            "A handwritten note"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "The original purchase receipt is mandatory for cash refunds.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s16",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "No thank you, I am just ___ for now.",
+          "options": [
+            "browsing",
+            "running",
+            "seeing",
+            "walking"
+          ],
+          "correctAnswer": "browsing",
+          "explanation": "'Browsing' means looking at items without buying.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s17",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Do you provide tax-free VAT refund ___ for overseas tourists?",
+          "options": [
+            "forms",
+            "cards",
+            "papers",
+            "tickets"
+          ],
+          "correctAnswer": "forms",
+          "explanation": "'Refund forms' are official tax refund documents.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s18",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to decline help politely:",
+          "scrambledTokens": [
+            "just",
+            "browsing.",
+            "am",
+            "No",
+            "you,",
+            "thank",
+            "I"
+          ],
+          "correctSentence": "No thank you, I am just browsing.",
+          "explanation": "Polite formula + clause.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s19",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask if coat is on sale:",
+          "scrambledTokens": [
+            "coat",
+            "on",
+            "Is",
+            "sale?",
+            "this"
+          ],
+          "correctSentence": "Is this coat on sale?",
+          "explanation": "Verb + subject + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s20",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is a 'price tag'?",
+          "options": [
+            "A label attached to merchandise showing its cost",
+            "A shopping bag handle",
+            "A store door sign",
+            "A credit card chip"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Price tags show retail prices.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s21",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does 'defective' mean when returning an item?",
+          "options": [
+            "Faulty, damaged, or not working correctly",
+            "Too expensive",
+            "Very beautiful",
+            "Very small"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Defective items have manufacturing flaws or damage.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s22",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "The cashier scanned the ___ on the price tag.",
+          "options": [
+            "barcode",
+            "number",
+            "line",
+            "sticker"
+          ],
+          "correctAnswer": "barcode",
+          "explanation": "Barcodes are scanned to read item costs.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s23",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Could you please wrap this item up as a ___?",
+          "options": [
+            "gift",
+            "box",
+            "pack",
+            "card"
+          ],
+          "correctAnswer": "gift",
+          "explanation": "'Wrap up as a gift' refers to gift packaging.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s24",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask for a shopping bag:",
+          "scrambledTokens": [
+            "bag?",
+            "a",
+            "shopping",
+            "get",
+            "I",
+            "Could"
+          ],
+          "correctSentence": "Could I get a shopping bag?",
+          "explanation": "Modal + subject + verb + object.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s25",
+          "type": "ARRANGE_SENTENCE",
+          "prompt": "Arrange the tokens to ask to wrap item as gift:",
+          "scrambledTokens": [
+            "as",
+            "a",
+            "wrap",
+            "you",
+            "Could",
+            "this",
+            "gift?"
+          ],
+          "correctSentence": "Could you wrap this as a gift?",
+          "explanation": "Modal + subject + verb + object + phrase.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s26",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What is an 'exchange' in retail shopping?",
+          "options": [
+            "Swapping a purchased item for a different size, color, or item",
+            "Paying with cash",
+            "Throwing away clothes",
+            "Buying ten items"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Exchanging swaps one item for another item.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s27",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "What does a 'loyalty card' provide for frequent shoppers?",
+          "options": [
+            "Reward points and exclusive member discounts",
+            "Free plane tickets",
+            "Free parking for a year",
+            "Free hotel rooms"
+          ],
+          "correctOptionIndex": 0,
+          "explanation": "Loyalty cards offer member points and promotional rewards.",
+          "nativeHint": {}
+        },
+        {
+          "id": "fmt_s28",
+          "type": "FILL_IN_BLANK",
+          "sentenceWithBlank": "Visit customer service on floor 1 for item ___.",
+          "options": [
+            "exchanges",
+            "swaps",
+            "changes",
+            "moves"
+          ],
+          "correctAnswer": "exchanges",
+          "explanation": "'Exchanges' is the retail term for product swaps.",
+          "nativeHint": {}
+        }
+      ]
+    },
+    "completionRewardXp": 50
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Modal Passives (Modal Verbs এর Passive রূপ)",
+        "explanation": "Modal Verbs (can, must, should, may, will) সম্বলিত বাক্যকে Passive এ রূপান্তরের সময় Modal-এর পর 'be' এবং Verb-এর ৩য় রূপ (V3) বসে।",
+        "formula": "Object + Modal (can/must/should) + be + Verb(V3)  (This task can be done easily)",
+        "examples": [
+          {
+            "textEn": "This difficult math problem can be solved easily.",
+            "translations": {
+              "bn": "এই কঠিন গণিতের সমস্যাটি সহজেই সমাধান করা যেতে পারে।",
+              "hi": "गणित की इस कठिन समस्या को आसानी से हल किया जा सकता है।",
+              "es": "Este difícil problema de matemáticas se puede resolver fácilmente.",
+              "ar": "يمكن حل هذه المسألة الرياضية الصعبة بسهولة.",
+              "fr": "Ce problème de maths difficile peut être résolu facilement.",
+              "de": "Dieses schwierige Mathe-Problem kann leicht gelöst werden."
+            },
+            "audioPhrase": "This difficult math problem can be solved easily."
+          },
+          {
+            "textEn": "All official documents must be submitted before Friday.",
+            "translations": {
+              "bn": "সকল অফিসিয়াল কাগজপত্র শুক্রবারের আগে জমা দিতে হবে।",
+              "hi": "शुक्रवार से पहले सभी आधिकारिक दस्तावेज जमा किए जाने चाहिए।",
+              "es": "Todos los documentos oficiales deben entregarse antes del viernes.",
+              "ar": "يجب تقديم جميع المستندات الرسمية قبل يوم الجمعة.",
+              "fr": "Tous les documents officiels doivent être soumis avant vendredi.",
+              "de": "Alle offiziellen Dokumente müssen vor Freitag eingereicht werden."
+            },
+            "audioPhrase": "All official documents must be submitted before Friday."
+          },
+          {
+            "textEn": "Safety rules should be followed strictly in the laboratory.",
+            "translations": {
+              "bn": "পরীক্ষাগারে নিরাপত্তার নিয়মাবলী কঠোরভাবে মেনে চলা উচিত।",
+              "hi": "प्रयोगशाला में सुरक्षा नियमों का कड़ाई से पालन किया जाना चाहिए।",
+              "es": "Las normas de seguridad deben seguirse estrictamente en el laboratorio.",
+              "ar": "يجب اتباع قواعد السلامة بصرامة في المختبر.",
+              "fr": "Les règles de sécurité doivent être strictement suivies au laboratoire.",
+              "de": "Die Sicherheitsregeln sollten im Labor strikt befolgt werden."
+            },
+            "audioPhrase": "Safety rules should be followed strictly in the laboratory."
+          }
+        ]
+      },
+      {
+        "title": "2. Present & Past Continuous Passives (চলমান বিষয়ের Passive রূপ)",
+        "explanation": "বর্তমানে বা অতীতে কোনো কাজ চলাকালীন তার Passive প্রকাশ করতে am/is/are/was/were-এর পর 'being' এবং Verb-এর ৩য় রূপ (V3) ব্যবহৃত হয়।",
+        "formula": "Object + am/is/are/was/were + BEING + Verb(V3)  (The car is being washed)",
+        "examples": [
+          {
+            "textEn": "The broken road is being repaired by the construction crew right now.",
+            "translations": {
+              "bn": "ভাঙা রাস্তাটি এই মুহূর্তে নির্মাণ শ্রমিকদের দ্বারা মেরামত করা হচ্ছে।",
+              "hi": "टूटी सड़क की मरम्मत निर्माण श्रमिकों द्वारा की जा रही है।",
+              "es": "La carretera rota está siendo reparada por el equipo de construcción ahora mismo.",
+              "ar": "يتم إصلاح الطريق المكسور بواسطة طاقم البناء الآن.",
+              "fr": "La route endommagée est en train d'être réparée par l'équipe de construction.",
+              "de": "Die kaputte Straße wird gerade von der Baukolonne repariert."
+            },
+            "audioPhrase": "The broken road is being repaired by the construction crew right now."
+          },
+          {
+            "textEn": "A new hospital was being built in our city last year.",
+            "translations": {
+              "bn": "গত বছর আমাদের শহরে একটি নতুন হাসপাতাল নির্মিত হচ্ছিল।",
+              "hi": "पिछले साल हमारे शहर में एक नया अस्पताल बनाया जा रहा था।",
+              "es": "Se estaba construyendo un nuevo hospital en nuestra ciudad el año pasado.",
+              "ar": "كان يجري بناء مستشفى جديد في مدينتنا العام الماضي.",
+              "fr": "Un nouvel hôpital était en cours de construction dans notre ville l'année dernière.",
+              "de": "Im vergangenen Jahr wurde in unserer Stadt ein neues Krankenhaus gebaut."
+            },
+            "audioPhrase": "A new hospital was being built in our city last year."
+          },
+          {
+            "textEn": "The patients are being treated by senior doctors in the ward.",
+            "translations": {
+              "bn": "ওয়ার্ডে জ্যেষ্ঠ ডাক্তারদের দ্বারা রোগীদের চিকিৎসা দেওয়া হচ্ছে।",
+              "hi": "वार्ड में वरिष्ठ डॉक्टरों द्वारा मरीजों का इलाज किया जा रहा है।",
+              "es": "Los pacientes están siendo atendidos por médicos sénior en la sala.",
+              "ar": "يتم علاج المرضى بواسطة كبار الأطباء في العنبر.",
+              "fr": "Les patients sont traités par des médecins seniors dans la salle.",
+              "de": "Die Patienten werden auf der Station von leitenden Ärzten behandelt."
+            },
+            "audioPhrase": "The patients are being treated by senior doctors in the ward."
+          }
+        ]
+      },
+      {
+        "title": "3. Perfect Passives (Present & Past Perfect Passive)",
+        "explanation": "কোনো কাজ ইতিমধ্যেই সম্পন্ন হয়েছে বা হয়েছিল বোঝাতে have/has/had-এর পর 'been' এবং Verb-এর ৩য় রূপ (V3) ব্যবহৃত হয়।",
+        "formula": "Object + have/has/had + BEEN + Verb(V3)  (The project has been completed)",
+        "examples": [
+          {
+            "textEn": "The project report has been completed successfully by the team.",
+            "translations": {
+              "bn": "টিম কর্তৃক প্রজেক্ট রিপোর্টটি সফলভাবে সম্পন্ন করা হয়েছে।",
+              "hi": "टीम द्वारा परियोजना रिपोर्ट सफलतापूर्वक पूरी कर ली गई है।",
+              "es": "El informe del proyecto ha sido completado con éxito por el equipo.",
+              "ar": "تم إنجاز تقرير المشروع بنجاح بواسطة الفريق.",
+              "fr": "Le rapport de projet a été complété avec succès par l'équipe.",
+              "de": "Der Projektbericht wurde vom Team erfolgreich abgeschlossen."
+            },
+            "audioPhrase": "The project report has been completed successfully by the team."
+          },
+          {
+            "textEn": "All concert tickets had been sold out before noon.",
+            "translations": {
+              "bn": "দুপুরের আগেই কনসার্টের সব টিকিট বিক্রি হয়ে গিয়েছিল।",
+              "hi": "दोपहर से पहले ही कॉन्सर्ट के सभी टिकट बिक चुके थे।",
+              "es": "Todas las entradas del concierto se habían agotado antes del mediodía.",
+              "ar": "كانت جميع تذاكر الحفلة الموسيقية قد بيعت قبل الظهر.",
+              "fr": "Tous les billets de concert avaient été vendus avant midi.",
+              "de": "Alle Konzertkarten waren vor dem Mittag ausverkauft."
+            },
+            "audioPhrase": "All concert tickets had been sold out before noon."
+          },
+          {
+            "textEn": "The official contract has been signed by both parties.",
+            "translations": {
+              "bn": "উভয় পক্ষ কর্তৃক অফিশিয়াল চুক্তিটি স্বাক্ষরিত হয়েছে।",
+              "hi": "दोनों पक्षों द्वारा आधिकारिक अनुबंध पर हस्ताक्षर कर दिए गए हैं।",
+              "es": "El contrato oficial ha sido firmado por ambas partes.",
+              "ar": "تم توقيع العقد الرسمي من قبل الكلا الطرفين.",
+              "fr": "Le contrat officiel a été signé par les deux parties.",
+              "de": "Der offizielle Vertrag wurde von beiden Parteien unterzeichnet."
+            },
+            "audioPhrase": "The official contract has been signed by both parties."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Math problem can be solved, All documents must be submitted",
+      "Broken road is being repaired, New hospital was being built",
+      "Project report has been completed, Contract signed both parties"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct formula for Modal Passives:",
+      "options": ["Modal + Verb-ing", "Modal + be + Past Participle (V3)", "Modal + have + V1", "Modal + being + V2"],
+      "correctOptionIndex": 1,
+      "explanation": "Modal Passive formula: Modal (can/must/should) + be + Verb(V3)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for an action happening right now: 'The car ______ at the workshop.'",
+      "options": ["is being repaired", "was repair", "repaired", "is repair"],
+      "correctOptionIndex": 0,
+      "explanation": "'is being repaired' expresses Present Continuous Passive."
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete the modal passive sentence: 'All assignments ______ before midnight.'",
+      "options": ["must submit", "must be submitting", "must be submitted", "must been submitted"],
+      "correctOptionIndex": 2,
+      "explanation": "'must be submitted' is the correct Modal Passive form."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct Present Continuous Passive sentence:",
+      "options": ["Engineers are construct bridge.", "The bridge is constructing by engineers.", "The bridge is constructed right now.", "The new bridge is being constructed by engineers."],
+      "correctOptionIndex": 3,
+      "explanation": "'is being constructed' correctly forms the Present Continuous Passive."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for Present Perfect Passive: 'The registration process ______ successfully.'",
+      "options": ["has being completed", "has been completed", "is complete", "was complete"],
+      "correctOptionIndex": 1,
+      "explanation": "'has been completed' is Present Perfect Passive."
+    },
+    {
+      "id": "q6",
+      "prompt": "Choose the correct sentence using 'should be':",
+      "options": ["Safety rules should follow strictly.", "Safety rules should being followed.", "All safety rules should be followed strictly.", "Safety rules should be follow."],
+      "correctOptionIndex": 2,
+      "explanation": "'should be followed' is grammatically correct."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does Present Continuous Passive ('is being + V3') express?",
+      "options": ["An action happening right now to an object receiving it", "A past completed habit", "A future condition", "A habitual daily routine"],
+      "correctOptionIndex": 0,
+      "explanation": "It expresses an action currently in progress being performed on the subject."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct Perfect Passive sentence:",
+      "options": ["The contract has signed.", "The contract is signed yesterday.", "The contract was been signed.", "The contract has been signed by both parties."],
+      "correctOptionIndex": 3,
+      "explanation": "'has been signed by both parties' is grammatically accurate."
+    }
+  ]
+}

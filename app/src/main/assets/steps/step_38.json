@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Indefinite Pronouns: Everyone, Someone, Neither (একবচন Pronoun)",
+        "explanation": "Everyone, someone, anyone, no one, everybody, nobody, each, neither, either প্রভূতি Indefinite Pronoun এর পর সবসময় Singular Verb (is, was, has, s/es) বসে।",
+        "formula": "Everyone / Someone / Each / Neither + Singular Verb (is/has/V-s)",
+        "examples": [
+          {
+            "textEn": "Everyone in the audience was clapping enthusiastically.",
+            "translations": {
+              "bn": "দর্শকদের প্রত্যেকেই উৎসাহের সাথে তালি দিচ্ছিল।",
+              "hi": "दर्शकों में मौजूद हर कोई उत्साहपूर्वक तालियाँ बजा रहा था।",
+              "es": "Todos en el público estaban aplaudiendo con entusiasmo.",
+              "ar": "كان الجميع في الجمهور يصفق بحماس.",
+              "fr": "Tout le monde dans le public applaudissait avec enthousiasme.",
+              "de": "Jeder im Publikum klatschte begeistert."
+            },
+            "audioPhrase": "Everyone in the audience was clapping enthusiastically."
+          },
+          {
+            "textEn": "Neither of the two candidates is suitable for the post.",
+            "translations": {
+              "bn": "দুজন প্রার্থীর কেউই এই পদের জন্য উপযুক্ত নয়।",
+              "hi": "दोनों उम्मीदवारों में से कोई भी इस पद के लिए उपयुक्त नहीं है।",
+              "es": "Ninguno de los dos candidatos es adecuado para el puesto.",
+              "ar": "كلا المرشحين غير مناسب للمنصب.",
+              "fr": "Aucun des deux candidats ne convient pour le poste.",
+              "de": "Keiner der beiden Kandidaten ist für die Stelle geeignet."
+            },
+            "audioPhrase": "Neither of the two candidates is suitable for the post."
+          },
+          {
+            "textEn": "Each of the students receives a certificate upon completion.",
+            "translations": {
+              "bn": "শিক্ষার্থীদের প্রত্যেকে সম্পন্ন করার পর একটি সনদপত্র পায়।",
+              "hi": "प्रत्येक छात्र को पूरा होने पर एक प्रमाण पत्र मिलता है।",
+              "es": "Cada uno de los estudiantes recibe un certificado al finalizar.",
+              "ar": "يتلقى كل طالب شهادة عند الإكمال.",
+              "fr": "Chacun des étudiants reçoit un certificat à la fin.",
+              "de": "Jeder der Studenten erhält nach Abschluss ein Zertifikat."
+            },
+            "audioPhrase": "Each of the students receives a certificate upon completion."
+          }
+        ]
+      },
+      {
+        "title": "2. Correlative Connectors: Either...or / Neither...nor (নিকটবর্তী Subject অনুসারী)",
+        "explanation": "Either...or এবং Neither...nor দ্বারা দুটি Subject যুক্ত থাকলে Verb টি ঠিক তার পূর্ববর্তী (নিকটতম) Subject অনুযায়ী নির্ধারিত হয়।",
+        "formula": "Either A or B + Verb (Agrees with B)  |  Neither A nor B + Verb (Agrees with B)",
+        "examples": [
+          {
+            "textEn": "Either John or his brothers are going to host the party.",
+            "translations": {
+              "bn": "হয় জন অথবা তার ভাইয়েরা পার্টি আয়োজন করতে যাচ্ছে। (brothers ➔ are)",
+              "hi": "या तो जॉन या उसके भाई पार्टी की मेजबानी करने जा रहे हैं।",
+              "es": "O John o sus hermanos van a organizar la fiesta.",
+              "ar": "إما جون أو إخوته سيستضيفون الحفلة.",
+              "fr": "Soit John, soit ses frères vont organiser la fête.",
+              "de": "Entweder John oder seine Brüder werden die Party veranstalten."
+            },
+            "audioPhrase": "Either John or his brothers are going to host the party."
+          },
+          {
+            "textEn": "Neither the manager nor the employee was present at the meeting.",
+            "translations": {
+              "bn": "ম্যানেজার বা কর্মচারী কেউই মিটিংয়ে উপস্থিত ছিলেন না। (employee ➔ was)",
+              "hi": "मीटिंग में न तो मैनेजर और न ही कर्मचारी मौजूद थे।",
+              "es": "Ni el gerente ni el empleado estaban presentes en la reunión.",
+              "ar": "لم يكن المدير ولا الموظف حاضراً في الاجتماع.",
+              "fr": "Ni le manager ni l'employé n'était présent à la réunion.",
+              "de": "Weder der Manager noch der Mitarbeiter war bei der Besprechung anwesend."
+            },
+            "audioPhrase": "Neither the manager nor the employee was present at the meeting."
+          },
+          {
+            "textEn": "Either the teachers or the principal is going to make the announcement.",
+            "translations": {
+              "bn": "হয় শিক্ষকমণ্ডলী অথবা প্রধান শিক্ষক ঘোষণাটি দিতে যাচ্ছেন। (principal ➔ is)",
+              "hi": "या तो शिक्षक या प्रधानाचार्य घोषणा करने जा रहे हैं।",
+              "es": "O los profesores o el director van a hacer el anuncio.",
+              "ar": "إما المعلمون أو المدير سيقوم بالإعلان.",
+              "fr": "Soit les professeurs, soit le directeur va faire l'annonce.",
+              "de": "Entweder die Lehrer oder der Schulleiter wird die Ankündigung machen."
+            },
+            "audioPhrase": "Either the teachers or the principal is going to make the announcement."
+          }
+        ]
+      },
+      {
+        "title": "3. Collective Nouns & Amounts (সমষ্টিবাচক বিশেষ্য ও পরিমাণ)",
+        "explanation": "Team, family, committee, audience প্রভূতি Collective Noun যখন একক ইউনিট হিসেবে কাজ করে তখন Singular Verb বসে। এছাড়া দূরত্ব, অর্থ বা সময় বোঝাতে একবচন Verb বসে।",
+        "formula": "Collective Noun (as one unit) + Singular Verb  |  Amount of Money / Distance + Singular Verb",
+        "examples": [
+          {
+            "textEn": "The team is working hard to win the championship final.",
+            "translations": {
+              "bn": "দলটি চ্যাম্পিয়নশিপের ফাইনালে জয়ের জন্য কঠোর পরিশ্রম করছে।",
+              "hi": "टीम चैंपियनशिप फाइनल जीतने के लिए कड़ी मेहनत कर रही है।",
+              "es": "El equipo está trabajando duro para ganar la final del campeonato.",
+              "ar": "يعمل الفريق بجد للفوز بنهائي البطولة.",
+              "fr": "L'équipe travaille dur pour gagner la finale du championnat.",
+              "de": "Das Team arbeitet hart daran, das Meisterschaftsfinale zu gewinnen."
+            },
+            "audioPhrase": "The team is working hard to win the championship final."
+          },
+          {
+            "textEn": "Ten miles is a long distance to walk on foot.",
+            "translations": {
+              "bn": "দশ মাইল পায়ে হেঁটে যাওয়ার জন্য বেশ দীর্ঘ দূরত্ব।",
+              "hi": "दस मील पैदल चलने के लिए एक लंबी दूरी है।",
+              "es": "Diez millas es una gran distancia para recorrer a pie.",
+              "ar": "عشرة أميال مسافة طويلة للمشي على الأقدام.",
+              "fr": "Dix milles est une longue distance à parcourir à pied.",
+              "de": "Zehn Meilen sind eine lange Strecke zu Fuß zu gehen."
+            },
+            "audioPhrase": "Ten miles is a long distance to walk on foot."
+          },
+          {
+            "textEn": "Fifty dollars is too expensive for this shirt.",
+            "translations": {
+              "bn": "এই শার্টের জন্য ৫০ ডলার বড্ড বেশি দাম।",
+              "hi": "इस शर्ट के लिए पचास डॉलर बहुत महंगे हैं।",
+              "es": "Cincuenta dólares es demasiado caro para esta camisa.",
+              "ar": "خمسون دولاراً باهظة الثمن لهذا القميص.",
+              "fr": "Cinquante dollars est trop cher pour cette chemise.",
+              "de": "Fünfzig Dollar sind zu teuer für dieses Hemd."
+            },
+            "audioPhrase": "Fifty dollars is too expensive for this shirt."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Everyone audience clapping, Neither of two candidates is suitable",
+      "Either John or brothers are going, Neither manager nor employee was",
+      "Team is working hard, Ten miles is long distance"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What is the core rule of Subject-Verb Agreement?",
+      "options": ["Singular verb for singular subjects; Plural verb for plural subjects", "Always use plural verb after pronouns", "Always use past tense for team subjects", "Verb agreement does not depend on subject"],
+      "correctOptionIndex": 0,
+      "explanation": "Subject-Verb Agreement dictates that a singular subject takes a singular verb and a plural subject takes a plural verb."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'Everyone in the class ______ present today.'",
+      "options": ["are", "were", "is", "be"],
+      "correctOptionIndex": 2,
+      "explanation": "'Everyone' is an indefinite pronoun requiring a singular verb ('is')."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct verb for amount: 'One hundred dollars ______ spent on groceries.'",
+      "options": ["are", "were", "have", "was"],
+      "correctOptionIndex": 3,
+      "explanation": "Specific sums of money take a singular verb ('was')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Select the correct sentence with 'Neither of':",
+      "options": ["Neither of the answers are correct.", "Neither of the answers is correct.", "Neither of the answers were correct.", "Neither of answers have correct."],
+      "correctOptionIndex": 1,
+      "explanation": "'Neither of + plural noun' takes a singular verb ('is')."
+    },
+    {
+      "id": "q5",
+      "prompt": "Fill in the blank for closest subject: 'Either the captain or the players ______ responsible.'",
+      "options": ["is", "was", "are", "has"],
+      "correctOptionIndex": 2,
+      "explanation": "With 'Either...or', verb agrees with closest subject ('players' -> 'are')."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the grammatically correct sentence:",
+      "options": ["Everyone in the room was listening attentively.", "Everyone in the room were listening attentively.", "Everyone in room have listening.", "Everyone are listening."],
+      "correctOptionIndex": 0,
+      "explanation": "'Everyone... was listening' correctly uses a singular verb."
+    },
+    {
+      "id": "q7",
+      "prompt": "With 'Neither...nor', how is the verb agreement determined?",
+      "options": ["Determined by the first subject", "Always plural", "Always past tense", "Determined by the subject closer to the verb (nor/or)"],
+      "correctOptionIndex": 3,
+      "explanation": "The verb agrees with the subject closest to it."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct collective noun sentence:",
+      "options": ["The team are playing well today.", "The team is playing well today.", "The team play well today.", "The team have played well today."],
+      "correctOptionIndex": 1,
+      "explanation": "'The team is playing well' treats the team as a single collective unit."
+    }
+  ]
+}

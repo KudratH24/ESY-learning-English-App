@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Direct vs Indirect Speech (প্রত্যক্ষ ও পরোক্ষ উক্তি)",
+        "explanation": "কারো বলা কথাকে হুবহু না বলে নিজের ভাষায় প্রকাশ করাকে Indirect/Reported Speech বলে। Reporting Verb যদি Past Tense (said/told) হয়, তবে Direct Speech-এর Verb-এর Tense এক ধাপ অতীতে (Backshift) পরিবর্তিত হয়।",
+        "formula": "Direct: She said, \"I am happy.\"  ➔  Reported: She said that she was happy.",
+        "examples": [
+          {
+            "textEn": "Direct: He said, \"I am tired.\" ➔ Reported: He said that he was tired.",
+            "translations": {
+              "bn": "প্রত্যক্ষ: সে বলল, \"আমি ক্লান্ত।\" ➔ পরোক্ষ: সে বলল যে সে ক্লান্ত ছিল।",
+              "hi": "प्रत्यक्ष: उसने कहा, \"मैं थका हुआ हूँ।\" ➔ अप्रत्यक्ष: उसने कहा कि वह थका हुआ था।",
+              "es": "Directa: Él dijo: \"Estoy cansado\". ➔ Indirecta: Dijo que estaba cansado.",
+              "ar": "مباشر: قال \"أنا متعب\". ➔ غير مباشر: قال إنه كان متعباً.",
+              "fr": "Direct: Il a dit: \"Je suis fatigué.\" ➔ Indirect: Il a dit qu'il était fatigué.",
+              "de": "Direkt: Er sagte: \"Ich bin müde.\" ➔ Indirekt: Er sagte, dass er müde sei."
+            },
+            "audioPhrase": "He said that he was tired."
+          },
+          {
+            "textEn": "Direct: She said, \"I live in London.\" ➔ Reported: She said that she lived in London.",
+            "translations": {
+              "bn": "প্রত্যক্ষ: সে বলল, \"আমি লন্ডনে বাস করি।\" ➔ পরোক্ষ: সে বলল যে সে লন্ডনে বাস করত।",
+              "hi": "प्रत्यक्ष: उसने कहा, \"मैं लंदन में रहती हूँ।\" ➔ अप्रत्यक्ष: उसने कहा कि वह लंदन में रहती थी।",
+              "es": "Directa: Ella dijo: \"Vivo en Londres\". ➔ Indirecta: Dijo que vivía en Londres.",
+              "ar": "مباشر: قالت \"أعيش في لندن\". ➔ غير مباشر: قالت إنها تعيش في لندن.",
+              "fr": "Direct: Elle a dit: \"J'habite à Londres.\" ➔ Indirect: Elle a dit qu'elle habitait à Londres.",
+              "de": "Direkt: Sie sagte: \"Ich wohne in London.\" ➔ Indirekt: Sie sagte, dass sie in London wohne."
+            },
+            "audioPhrase": "She said that she lived in London."
+          },
+          {
+            "textEn": "Direct: They said, \"We are playing.\" ➔ Reported: They said that they were playing.",
+            "translations": {
+              "bn": "প্রত্যক্ষ: তারা বলল, \"আমরা খেলছি।\" ➔ পরোক্ষ: তারা বলল যে তারা খেলছিল।",
+              "hi": "प्रत्यक्ष: उन्होंने कहा, \"हम खेल रहे हैं।\" ➔ अप्रत्यक्ष: उन्होंने कहा कि वे खेल रहे थे।",
+              "es": "Directa: Dijeron: \"Estamos jugando\". ➔ Indirecta: Dijeron que estaban jugando.",
+              "ar": "مباشر: قالوا \"نحن نلعب\". ➔ غير مباشر: قالوا إنهم كانوا يلعبون.",
+              "fr": "Direct: Ils ont dit: \"Nous jouons.\" ➔ Indirect: Ils ont dit qu'ils jouaient.",
+              "de": "Direkt: Sie sagten: \"Wir spielen.\" ➔ Indirekt: Sie sagten, dass sie spielten."
+            },
+            "audioPhrase": "They said that they were playing."
+          }
+        ]
+      },
+      {
+        "title": "2. Saying vs Telling (Said এবং Told-এর পার্থক্য)",
+        "explanation": "'Said'-এর পরListener/Object সরাসরি বসে না (She said that...), কিন্তু 'Told'-এর পর Listener/Object অবশ্যই বসাতে হয় (She told ME that...)।",
+        "formula": "said + (that) + Clause  |  told + Listener (me/him/them) + (that) + Clause",
+        "examples": [
+          {
+            "textEn": "She told me that she was moving to Canada.",
+            "translations": {
+              "bn": "সে আমাকে বলেছিল যে সে কানাডায় চলে যাচ্ছে।",
+              "hi": "उसने मुझसे कहा कि वह कनाडा जा रही है।",
+              "es": "Me dijo que se mudaba a Canadá.",
+              "ar": "أخبرتني أنها تنتقل إلى كندا.",
+              "fr": "Elle m'a dit qu'elle déménageait au Canada.",
+              "de": "Sie hat mir gesagt, dass sie nach Kanada zieht."
+            },
+            "audioPhrase": "She told me that she was moving to Canada."
+          },
+          {
+            "textEn": "He said that he would call me later.",
+            "translations": {
+              "bn": "সে বলেছিল যে সে আমাকে পরে কল করবে।",
+              "hi": "उसने कहा कि वह मुझे बाद में फोन करेगा।",
+              "es": "Dijo que me llamaría más tarde.",
+              "ar": "قال إنه سيتصل بي لاحقاً.",
+              "fr": "Il a dit qu'il m'appellerait plus tard.",
+              "de": "Er sagte, dass er mich später anrufen werde."
+            },
+            "audioPhrase": "He said that he would call me later."
+          },
+          {
+            "textEn": "The teacher told the students that the test was postponed.",
+            "translations": {
+              "bn": "শিক্ষক শিক্ষার্থীদের বলেছিলেন যে পরীক্ষাটি স্থগিত করা হয়েছে।",
+              "hi": "शिक्षक ने छात्रों को बताया कि परीक्षा स्थगित कर दी गई है।",
+              "es": "El profesor les dijo a los estudiantes que el examen se había pospuesto.",
+              "ar": "أخبر المعلم الطلاب أنه تم تأجيل الاختبار.",
+              "fr": "Le professeur a dit aux élèves que le test était reporté.",
+              "de": "Der Lehrer teilte den Schülern mit, dass der Test verschoben wurde."
+            },
+            "audioPhrase": "The teacher told the students that the test was postponed."
+          }
+        ]
+      },
+      {
+        "title": "3. Tense Backshift Rules (কাল পরিবর্তনের নিয়মাবলী)",
+        "explanation": "Reported Speech-এ Tense ব্যাকশিফটের নিয়ম: Present Simple ➔ Past Simple | Present Continuous ➔ Past Continuous | Present Perfect ➔ Past Perfect | Will ➔ Would।",
+        "formula": "Simple Present ➔ Simple Past  |  will ➔ would  |  can ➔ could",
+        "examples": [
+          {
+            "textEn": "Direct: \"I can swim.\" ➔ Reported: He said that he could swim.",
+            "translations": {
+              "bn": "প্রত্যক্ষ: \"আমি সাঁতার কাটতে পারি।\" ➔ পরোক্ষ: সে বলল যে সে সাঁতার কাটতে পারত।",
+              "hi": "प्रत्यक्ष: \"मैं तैर सकता हूँ।\" ➔ अप्रत्यक्ष: उसने कहा कि वह तैर सकता था।",
+              "es": "Directa: \"Puedo nadar\". ➔ Indirecta: Dijo que podía nadar.",
+              "ar": "مباشر: \"يمكنني السباحة\". ➔ غير مباشر: قال إنه يستطيع السباحة.",
+              "fr": "Direct: \"Je peux nager.\" ➔ Indirect: Il a dit qu'il pouvait nager.",
+              "de": "Direkt: \"Ich kann schwimmen.\" ➔ Indirekt: Er sagte, dass er schwimmen könne."
+            },
+            "audioPhrase": "He said that he could swim."
+          },
+          {
+            "textEn": "Direct: \"I have finished my work.\" ➔ Reported: She said she had finished her work.",
+            "translations": {
+              "bn": "প্রত্যক্ষ: \"আমি আমার কাজ শেষ করেছি।\" ➔ পরোক্ষ: সে বলল যে সে তার কাজ শেষ করে ফেলেছে।",
+              "hi": "प्रत्यक्ष: \"मैंने अपना काम पूरा कर लिया है।\" ➔ अप्रत्यक्ष: उसने कहा कि उसने अपना काम पूरा कर लिया है।",
+              "es": "Directa: \"He terminado mi trabajo\". ➔ Indirecta: Dijo que había terminado su trabajo.",
+              "ar": "مباشر: \"لقد أنهيت عملي\". ➔ غير مباشر: قالت إنها أنهت عملها.",
+              "fr": "Direct: \"J'ai terminé mon travail.\" ➔ Indirect: Elle a dit qu'elle avait terminé son travail.",
+              "de": "Direkt: \"Ich habe meine Arbeit beendet.\" ➔ Indirekt: Sie sagte, sie habe ihre Arbeit beendet."
+            },
+            "audioPhrase": "She said she had finished her work."
+          },
+          {
+            "textEn": "Direct: \"I will buy the ticket.\" ➔ Reported: He said he would buy the ticket.",
+            "translations": {
+              "bn": "প্রত্যক্ষ: \"আমি টিকিট কিনব।\" ➔ পরোক্ষ: সে বলল যে সে টিকিট কিনবে।",
+              "hi": "प्रत्यक्ष: \"मैं टिकट खरीदूंगा।\" ➔ अप्रत्यक्ष: उसने कहा कि वह टिकट खरीदेगा।",
+              "es": "Directa: \"Compraré el billete\". ➔ Indirecta: Dijo que compraría el billete.",
+              "ar": "مباشر: \"سأشتري التذكرة\". ➔ غير مباشر: قال إنه سيشتري التذكرة.",
+              "fr": "Direct: \"J'achèterai le billet.\" ➔ Indirect: Il a dit qu'il achèterait le billet.",
+              "de": "Direkt: \"Ich werde das Ticket kaufen.\" ➔ Indirekt: Er sagte, er werde das Ticket kaufen."
+            },
+            "audioPhrase": "He said he would buy the ticket."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "He said that he was tired, She said she lived in London",
+      "She told me moving Canada, He said would call later",
+      "He said he could swim, She said she had finished work"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "What happens to Present Simple in Reported Speech when reporting verb is in past?",
+      "options": ["Remains Present Simple", "Changes to Future Simple", "Backshift to Past Simple ('said he was tired')", "Changes to Present Continuous"],
+      "correctOptionIndex": 2,
+      "explanation": "Present Simple backshifts to Past Simple in Reported Speech."
+    },
+    {
+      "id": "q2",
+      "prompt": "Convert to Reported Speech: 'He said, \"I am happy.\"'",
+      "options": ["He said that he was happy.", "He said that I am happy.", "He told that he is happy.", "He said that he will be happy."],
+      "correctOptionIndex": 0,
+      "explanation": "'am' changes to 'was' in reported speech."
+    },
+    {
+      "id": "q3",
+      "prompt": "Fill in the blank: 'She ______ me that the concert was canceled.'",
+      "options": ["said", "says", "speak", "told"],
+      "correctOptionIndex": 3,
+      "explanation": "'told' requires a listener object ('me')."
+    },
+    {
+      "id": "q4",
+      "prompt": "Convert Present Perfect to Reported Speech: 'She said, \"I have finished my homework.\"'",
+      "options": ["She said that she finishes homework.", "She said that she had finished her homework.", "She said that she has finished homework.", "She said that she is finishing homework."],
+      "correctOptionIndex": 1,
+      "explanation": "Present Perfect ('have finished') backshifts to Past Perfect ('had finished')."
+    },
+    {
+      "id": "q5",
+      "prompt": "What is the key difference between Direct and Reported Speech?",
+      "options": ["No difference", "Direct speech uses 'will'; reported speech uses 'shall'", "Direct speech quotes exact words; Reported speech reports meaning with backshifted tenses", "Reported speech is only written"],
+      "correctOptionIndex": 2,
+      "explanation": "Direct speech repeats exact spoken words in quotes; reported speech conveys the message with backshifted tenses."
+    },
+    {
+      "id": "q6",
+      "prompt": "Convert modal 'can': 'He said, \"I can solve this math problem.\"'",
+      "options": ["He said that he could solve the math problem.", "He said that he can solve the problem.", "He told he will solve problem.", "He says he can solved problem."],
+      "correctOptionIndex": 0,
+      "explanation": "'can' changes to 'could' in Reported Speech."
+    },
+    {
+      "id": "q7",
+      "prompt": "Convert Future 'will': 'John said, \"I will call you tomorrow.\"'",
+      "options": ["that he calls me tomorrow.", "that he will calling me.", "that he can call me tomorrow.", "that he would call me tomorrow."],
+      "correctOptionIndex": 3,
+      "explanation": "'will' changes to 'would' in Reported Speech."
+    },
+    {
+      "id": "q8",
+      "prompt": "Select the correct sentence using 'told':",
+      "options": ["She told that she liked coffee.", "She told me that she liked coffee.", "She told to me that she liked coffee.", "She said me that she liked coffee."],
+      "correctOptionIndex": 1,
+      "explanation": "'told + me + that' is the correct structure."
+    }
+  ]
+}

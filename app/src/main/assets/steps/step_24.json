@@ -1,0 +1,198 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Future Continuous Structure (ভবিষ্যতের চলমান কাজ)",
+        "explanation": "ভবিষ্যতে কোনো নির্দিষ্ট সময়ে কোনো কাজ চলতে থাকবে বোঝাতে Future Continuous Tense ব্যবহৃত হয়। Subject-এর পর 'will be' এবং Verb-এর সাথে -ing যুক্ত হয়।",
+        "formula": "Subject + will be + Verb(-ing) + Object  (I will be working / They will be traveling)",
+        "examples": [
+          {
+            "textEn": "This time tomorrow, I will be flying to Tokyo.",
+            "translations": {
+              "bn": "আগামীকাল এই সময়ে আমি টোকিও উড়ে যাব (বিমানে ভ্রমণরত থাকব)।",
+              "hi": "कल इस समय, मैं टोक्यो के लिए उड़ान भर रहा हूँगा।",
+              "es": "Mañana a esta hora, estaré volando a Tokio.",
+              "ar": "في مثل هذا الوقت غداً، سأكون مسافراً إلى طوكيو.",
+              "fr": "Demain à la même heure, je serai en train de voler vers Tokyo.",
+              "de": "Morgen um diese Zeit werde ich nach Tokio fliegen."
+            },
+            "audioPhrase": "This time tomorrow, I will be flying to Tokyo."
+          },
+          {
+            "textEn": "They will be having dinner at 8 PM tonight.",
+            "translations": {
+              "bn": "আজ রাত ৮টায় তারা রাতের খাবার খেতে থাকবে।",
+              "hi": "वे आज रात 8 बजे खाना खा रहे होंगे।",
+              "es": "Estarán cenando a las 8 PM esta noche.",
+              "ar": "سيكونون يتناولون العشاء في الساعة 8 مساءً الليلة.",
+              "fr": "Ils dîneront à 20h ce soir.",
+              "de": "Sie werden heute Abend um 20 Uhr zu Abend essen."
+            },
+            "audioPhrase": "They will be having dinner at 8 PM tonight."
+          },
+          {
+            "textEn": "She will be presenting the project report during the meeting.",
+            "translations": {
+              "bn": "মিটিং চলাকালীন সে প্রজেক্ট রিপোর্ট উপস্থাপন করতে থাকবে।",
+              "hi": "वह बैठक के दौरान परियोजना रिपोर्ट प्रस्तुत कर रही होगी।",
+              "es": "Ella estará presentando el informe del proyecto durante la reunión.",
+              "ar": "ستكون تقدم تقرير المشروع خلال الاجتماع.",
+              "fr": "Elle présentera le rapport de projet pendant la réunion.",
+              "de": "Sie wird den Projektbericht während der Besprechung vorlegen."
+            },
+            "audioPhrase": "She will be presenting the project report during the meeting."
+          }
+        ]
+      },
+      {
+        "title": "2. Polite Inquiries & Scheduled Events (নম্র জিজ্ঞাসাবাদ ও নির্ধারিত সূচি)",
+        "explanation": "ভবিষ্যতের কাজের ব্যাপারে নম্রভাবে জানতে বা পূর্ব-নির্ধারিত সূচি প্রকাশে Future Continuous ব্যবহৃত হয়।",
+        "formula": "Will + Subject + be + Verb(-ing)?  (Will you be using the car later?)",
+        "examples": [
+          {
+            "textEn": "Will you be using your computer this evening?",
+            "translations": {
+              "bn": "আপনি কি আজ সন্ধ্যায় আপনার কম্পিউটার ব্যবহার করতে থাকবেন?",
+              "hi": "क्या आप आज शाम अपने कंप्यूटर का उपयोग कर रहे होंगे?",
+              "es": "¿Estarás usando tu computadora esta noche?",
+              "ar": "هل ستستخدم حاسوبك هذا المساء؟",
+              "fr": "Utiliserez-vous votre ordinateur ce soir?",
+              "de": "Wirst du heute Abend deinen Computer benutzen?"
+            },
+            "audioPhrase": "Will you be using your computer this evening?"
+          },
+          {
+            "textEn": "We will be attending the global conference next week.",
+            "translations": {
+              "bn": "আমরা আগামী সপ্তাহে বিশ্ব সম্মেলনে যোগ দেব।",
+              "hi": "हम अगले सप्ताह वैश्विक सम्मेलन में भाग ले रहे होंगे।",
+              "es": "Estaremos asistiendo a la conferencia mundial la próxima semana.",
+              "ar": "سنكون حاضرين في المؤتمر العالمي الأسبوع المقبل.",
+              "fr": "Nous assisterons à la conférence mondiale la semaine prochaine.",
+              "de": "Wir werden nächste Woche an der weltweiten Konferenz teilnehmen."
+            },
+            "audioPhrase": "We will be attending the global conference next week."
+          },
+          {
+            "textEn": "He will be waiting for you at the airport arrival terminal.",
+            "translations": {
+              "bn": "সে বিমানবন্দরে আগমন টার্মিনালে তোমার জন্য অপেক্ষা করতে থাকবে।",
+              "hi": "वह हवाई अड्डे के आगमन टर्मिनल पर आपका इंतजार कर रहा होगा।",
+              "es": "Él te estará esperando en la terminal de llegadas del aeropuerto.",
+              "ar": "سيكون في انتظارك في صالة الوصول بالمطار.",
+              "fr": "Il vous attendra au terminal des arrivées de l'aéroport.",
+              "de": "Er wird am Ankunftsterminal des Flughafens auf Sie warten."
+            },
+            "audioPhrase": "He will be waiting for you at the airport arrival terminal."
+          }
+        ]
+      },
+      {
+        "title": "3. Future Continuous Negatives (না-বোধক রূপ)",
+        "explanation": "না-বোধক বাক্য তৈরি করতে will not be (won't be) + Verb(-ing) ব্যবহৃত হয়।",
+        "formula": "Subject + won't be + Verb(-ing) + Object",
+        "examples": [
+          {
+            "textEn": "I won't be working on Sunday morning.",
+            "translations": {
+              "bn": "আমি রবিবার সকালে কাজ করতে থাকব না।",
+              "hi": "मैं रविवार सुबह काम नहीं कर रहा हूँगा।",
+              "es": "No estaré trabajando el domingo por la mañana.",
+              "ar": "لن أكون أعمل صباح يوم الأحد.",
+              "fr": "Je ne travaillerai pas dimanche matin.",
+              "de": "Ich werde am Sonntagmorgen nicht arbeiten."
+            },
+            "audioPhrase": "I won't be working on Sunday morning."
+          },
+          {
+            "textEn": "They won't be staying at the hotel this time.",
+            "translations": {
+              "bn": "তারা এবার হোটেলে অবস্থান করতে থাকবে না।",
+              "hi": "वे इस बार होटल में नहीं रुक रहे होंगे।",
+              "es": "No se estarán quedando en el hotel esta vez.",
+              "ar": "لن يكونوا يقيمون في الفندق هذه المرة.",
+              "fr": "Ils ne resteront pas à l'hôtel cette fois-ci.",
+              "de": "Sie werden dieses Mal nicht im Hotel übernachten."
+            },
+            "audioPhrase": "They won't be staying at the hotel this time."
+          },
+          {
+            "textEn": "She won't be driving in the heavy snowfall.",
+            "translations": {
+              "bn": "প্রবল তুষারপাতের মধ্যে সে গাড়ি চালাতে থাকবে না।",
+              "hi": "वह भारी बर्फबारी में गाड़ी नहीं चला रही होगी।",
+              "es": "Ella no estará conduciendo bajo la nevada intensa.",
+              "ar": "لن تكون تقود السيارة أثناء تساقط الثلوج الكثيف.",
+              "fr": "Elle ne conduira pas sous les fortes chutes de neige.",
+              "de": "Sie wird bei dem starken Schneefall nicht fahren."
+            },
+            "audioPhrase": "She won't be driving in the heavy snowfall."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "Flying to Tokyo, Having dinner at 8 PM",
+      "Will you be using computer, Attending global conference",
+      "Won't be working on Sunday, Won't be staying at hotel"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Select the correct structure for Future Continuous Tense:",
+      "options": ["Subject + will + V1", "Subject + will + V3", "Subject + will be + V-ing", "Subject + am/is/are + V-ing"],
+      "correctOptionIndex": 2,
+      "explanation": "Formula: Subject + will be + Verb(-ing)."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank: 'At 10 AM tomorrow, she ______ her final exam.'",
+      "options": ["will be taking", "will take", "took", "is taken"],
+      "correctOptionIndex": 0,
+      "explanation": "'will be taking' represents an action in progress at a specific future moment."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct verb form: 'This time next week, I ______ over the Atlantic.'",
+      "options": ["flying", "will fly", "am flew", "will be flying"],
+      "correctOptionIndex": 3,
+      "explanation": "'will be flying' is the Future Continuous form."
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete the polite question: '______ for me at the station?'",
+      "options": ["Will you waiting", "Will you be waiting", "Are you wait", "Did you waiting"],
+      "correctOptionIndex": 1,
+      "explanation": "'Will you be waiting' is the correct Future Continuous question format."
+    },
+    {
+      "id": "q5",
+      "prompt": "Form the question in Future Continuous:",
+      "options": ["Do you be using laptop?", "Will you using laptop?", "Will you be using your laptop this evening?", "Are you will use laptop?"],
+      "correctOptionIndex": 2,
+      "explanation": "'Will + Subject + be + V-ing' is the correct question structure."
+    },
+    {
+      "id": "q6",
+      "prompt": "Select the correct negative sentence:",
+      "options": ["He will not working tomorrow.", "He won't work tomorrow.", "He will be not working tomorrow.", "He won't be working on Sunday morning."],
+      "correctOptionIndex": 3,
+      "explanation": "'won't be working' is the correct negative Future Continuous structure."
+    },
+    {
+      "id": "q7",
+      "prompt": "What does Future Continuous Tense express?",
+      "options": ["An action that will be in progress at a specific time in the future", "A completed past event", "A habitual daily routine", "A past decision"],
+      "correctOptionIndex": 0,
+      "explanation": "Future Continuous expresses actions that will be ongoing at a specific time in the future."
+    },
+    {
+      "id": "q8",
+      "prompt": "Identify the correct sentence:",
+      "options": ["This time next week, we will relax on the beach.", "This time next week, we will be relaxing on the beach.", "This time next week, we are relaxed on the beach.", "This time next week, we were relaxing on the beach."],
+      "correctOptionIndex": 1,
+      "explanation": "'will be relaxing' correctly expresses continuous action at 'this time next week'."
+    }
+  ]
+}

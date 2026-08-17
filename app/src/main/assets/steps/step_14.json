@@ -1,0 +1,171 @@
+{
+  "content": {
+    "sections": [
+      {
+        "title": "1. Ability & Permission: Can & Could (সামর্থ্য ও অনুমতি)",
+        "explanation": "সামর্থ্য (ability) এবং অনুমতি চাইতে 'Can' (বর্তমান) এবং 'Could' (অতীত বা নম্রভাবে অনুমতি চাইতে) ব্যবহৃত হয়।",
+        "formula": "Subject + Modal Verb (can/could) + Verb(base)  (I can swim / Could you help me?)",
+        "examples": [
+          {
+            "textEn": "I can speak three languages fluently.",
+            "translations": {
+              "bn": "আমি সাবলীলভাবে তিনটি ভাষা বলতে পারি।",
+              "hi": "मैं धाराप्रवाह तीन भाषाएं बोल सकता हूँ।",
+              "es": "Puedo hablar tres idiomas con fluidez."
+            },
+            "audioPhrase": "I can speak three languages fluently."
+          },
+          {
+            "textEn": "Could you please pass me the salt?",
+            "translations": {
+              "bn": "আপনি কি দয়া করে আমাকে লবণটি বাড়িয়ে দেবেন?",
+              "hi": "क्या आप कृपया मुझे नमक बढ़ा सकते हैं?",
+              "es": "¿Podrías pasarme la sal, por favor?"
+            },
+            "audioPhrase": "Could you please pass me the salt?"
+          },
+          {
+            "textEn": "When I was young, I could run very fast.",
+            "translations": {
+              "bn": "আমি যখন ছোট ছিলাম, আমি খুব দ্রুত দৌড়াতে পারতাম।",
+              "hi": "जब मैं छोटा था, मैं बहुत तेज़ दौड़ सकता था।",
+              "es": "Cuando era joven, podía correr muy rápido."
+            },
+            "audioPhrase": "When I was young, I could run very fast."
+          }
+        ]
+      },
+      {
+        "title": "2. Advice & Obligation: Should & Must (পরামর্শ ও বাধ্যবাধকতা)",
+        "explanation": "কাউকে কোনো পরামর্শ বা উচিত উপদেশ দিতে 'Should' এবং অবশ্যই পালনীয় বাধ্যবাধকতা বোঝাতে 'Must' ব্যবহৃত হয়।",
+        "formula": "Subject + should/must + Verb(base)  (You should rest / You must follow rules)",
+        "examples": [
+          {
+            "textEn": "You should drink plenty of water every day.",
+            "translations": {
+              "bn": "তোমার প্রতিদিন প্রচুর পানি পান করা উচিত।",
+              "hi": "आपको रोजाना खूब पानी पीना चाहिए।",
+              "es": "Deberías beber mucha agua todos los días."
+            },
+            "audioPhrase": "You should drink plenty of water every day."
+          },
+          {
+            "textEn": "Drivers must obey the traffic signals.",
+            "translations": {
+              "bn": "চালকদের অবশ্যই ট্রাফিক সংকেত মেনে চলতে হবে।",
+              "hi": "चालकों को ट्रैफिक सिग्नल का पालन अवश्य करना चाहिए।",
+              "es": "Los conductores deben obedecer las señales de tráfico."
+            },
+            "audioPhrase": "Drivers must obey the traffic signals."
+          },
+          {
+            "textEn": "You shouldn't eat too much fast food.",
+            "translations": {
+              "bn": "তোমার খুব বেশি ফাস্টফুড খাওয়া উচিত নয়।",
+              "hi": "आपको बहुत ज्यादा फास्ट फूड नहीं खाना चाहिए।",
+              "es": "No deberías comer demasiada comida rápida."
+            },
+            "audioPhrase": "You shouldn't eat too much fast food."
+          }
+        ]
+      },
+      {
+        "title": "3. Possibility & Permission: May & Might (সম্ভাবনা ও বিনীত অনুমতি)",
+        "explanation": "কোনো ঘটনা ঘটার সম্ভাবনা থাকলে বা আনুষ্ঠানিক অনুমতি চাইতে 'May' বা 'Might' ব্যবহৃত হয়।",
+        "formula": "Subject + may/might + Verb(base)  (It may rain / May I come in?)",
+        "examples": [
+          {
+            "textEn": "May I come in, Sir?",
+            "translations": {
+              "bn": "আমি কি ভেতরে আসতে পারি, স্যার?",
+              "hi": "क्या मैं अंदर आ सकता हूँ, सर?",
+              "es": "¿Puedo entrar, señor?"
+            },
+            "audioPhrase": "May I come in, Sir?"
+          },
+          {
+            "textEn": "We might go to the museum tomorrow.",
+            "translations": {
+              "bn": "আমরা আগামীকাল জাদুঘরে যেতে পারি (সম্ভাবনা আছে)।",
+              "hi": "हम कल संग्रहालय जा सकते हैं।",
+              "es": "Es posible que vayamos al museo mañana."
+            },
+            "audioPhrase": "We might go to the museum tomorrow."
+          },
+          {
+            "textEn": "She may arrive late due to heavy traffic.",
+            "translations": {
+              "bn": "ভারী যানজটের কারণে সে দেরিতে পৌঁছাতে পারে।",
+              "hi": "भारी ट्रैफिक के कारण उसे पहुंचने में देरी हो सकती है।",
+              "es": "Ella puede llegar tarde debido al tráfico pesado."
+            },
+            "audioPhrase": "She may arrive late due to heavy traffic."
+          }
+        ]
+      }
+    ],
+    "audioPhrases": [
+      "I can speak English, Could you pass the salt",
+      "You should drink water, Drivers must obey rules",
+      "May I come in, We might go tomorrow"
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "q1",
+      "prompt": "Which modal verb expresses strong obligation?",
+      "options": ["should", "may", "could", "must"],
+      "correctOptionIndex": 3,
+      "explanation": "'must' expresses strong necessity or obligation."
+    },
+    {
+      "id": "q2",
+      "prompt": "Fill in the blank for giving friendly advice: 'You ______ sleep early tonight.'",
+      "options": ["should", "must to", "canned", "might to"],
+      "correctOptionIndex": 0,
+      "explanation": "'should' is used for recommendations and advice."
+    },
+    {
+      "id": "q3",
+      "prompt": "Choose the correct polite request:",
+      "options": ["Must you help me?", "You can to help me?", "Could you help me?", "Did you can help me?"],
+      "correctOptionIndex": 2,
+      "explanation": "'Could you...' is a polite form for asking favors."
+    },
+    {
+      "id": "q4",
+      "prompt": "Which verb form follows a modal verb like 'can' or 'should'?",
+      "options": ["Base form (V1)", "Past form (V2)", "-ing form", "To-infinitive"],
+      "correctOptionIndex": 0,
+      "explanation": "Modal verbs are directly followed by the base form of the verb without 'to'."
+    },
+    {
+      "id": "q5",
+      "prompt": "Select the correct sentence expressing permission:",
+      "options": ["Must I leave early today?", "May I leave early today?", "Should I leaving early?", "Can I to leave early?"],
+      "correctOptionIndex": 1,
+      "explanation": "'May I...' is the formal way to request permission."
+    },
+    {
+      "id": "q6",
+      "prompt": "Complete: 'She ______ swim when she was five years old.'",
+      "options": ["can", "must", "should", "could"],
+      "correctOptionIndex": 3,
+      "explanation": "'could' represents past ability."
+    },
+    {
+      "id": "q7",
+      "prompt": "Identify the incorrect modal usage:",
+      "options": ["I can play guitar.", "He should to go home.", "They must follow rules.", "It might rain."],
+      "correctOptionIndex": 1,
+      "explanation": "'should to go' is incorrect because modal verbs are followed by base verb without 'to'."
+    },
+    {
+      "id": "q8",
+      "prompt": "What does 'It may snow tonight' mean?",
+      "options": ["It definitely will snow.", "There is a possibility of snow.", "It never snows.", "It snowed yesterday."],
+      "correctOptionIndex": 1,
+      "explanation": "'may' indicates possibility."
+    }
+  ]
+}
